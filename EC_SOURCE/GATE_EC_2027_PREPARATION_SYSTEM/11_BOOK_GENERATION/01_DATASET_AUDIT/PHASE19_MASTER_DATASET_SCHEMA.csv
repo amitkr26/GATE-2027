@@ -1,0 +1,26 @@
+Column_Name,Data_Type,Total_Rows,Non_Null_Count,Null_or_Empty_Count,Unique_Values_Count,Sample_Value
+question_id,STRING,1170,1170,0,1170,GATE_2012_Q1
+year,INTEGER,1170,1170,0,15,2012
+question_number,INTEGER,1170,1170,0,65,1
+subject,STRING,1170,1170,0,10,General Aptitude
+topic,STRING,1170,1170,0,59,Digital Modulation & Performance
+subtopic,STRING,1170,1170,0,65,Coherent Detection & BER Formulation
+primary_concept,STRING,1170,1170,0,85,Constellation Distance & Q-Function Error Probabil
+marks,INTEGER,1170,1170,0,2,1
+question_type,STRING,1170,1170,0,3,MCQ
+difficulty,STRING,1170,1170,0,5,Medium
+nature,STRING,1170,1170,0,4,Mixed
+answer,STRING,1170,1170,0,222,C
+answer_status,STRING,1170,1170,0,3,VERIFIED_MULTI_SOURCE
+source_type,STRING,1170,1170,0,4,UNAVAILABLE
+exact_source_reference,STRING,1170,1170,0,689,Made Easy EC Solutions & Gateforum Series (2012 Q.
+verification_method,STRING,1170,1170,0,4,UNVERIFIED
+confidence,STRING,1170,1170,0,2,NONE
+review_status,STRING,1170,1170,0,2,AUTOMATED_HIGH_CONFIDENCE
+source_file,STRING,1170,1170,0,16,EC2012.pdf
+question_text,STRING,1170,1144,26,1143,Q.1 – Q.25 carry 1 mark each. Questions Q.26 – Q.5
+answer_source,STRING,1170,130,1040,2,GATEFORUM / MADE EASY Companion
+verification_status,STRING,1170,520,650,3,SOURCE_AND_MATH_VERIFIED
+session,STRING,1170,390,780,5,Session_1
+ocr_confidence,FLOAT,1170,390,780,2,HIGH
+diagram_dependency,STRING,1170,390,780,3,TEXT_AND_DIAGRAM_COMPLETE

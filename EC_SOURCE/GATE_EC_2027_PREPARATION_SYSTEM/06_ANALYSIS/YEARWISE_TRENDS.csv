@@ -1,0 +1,50 @@
+Subject,Topic,2012_Qs,2012_Marks,2013_Qs,2013_Marks,2014_Qs,2014_Marks,2016_Qs,2016_Marks,2018_Qs,2018_Marks,2020_Qs,2020_Marks,2021_Qs,2021_Marks,2022_Qs,2022_Marks,2023_Qs,2023_Marks,2024_Qs,2024_Marks,2025_Qs,2025_Marks,2026_Qs,2026_Marks,Total_Questions,Total_Marks,Last5Y_Qs,Last3Y_Qs,Years_Appeared,Most_Recent_Year
+Analog Circuits,Diode Applications & Power Circuits,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,2020
+Analog Circuits,Operational Amplifiers & Applications,0,0,3,5,2,4,1,1,3,4,1,1,2,2,0,0,2,4,2,2,0,0,3,5,19,28,7,5,9,2026
+Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,0,0,1,2,3,6,1,1,1,1,0,0,0,0,0,0,2,2,0,0,2,2,0,0,10,14,4,2,6,2025
+Communications,Analog Modulation & Demodulation,0,0,0,0,0,0,1,1,0,0,0,0,1,2,0,0,0,0,0,0,3,4,1,2,6,9,4,4,4,2026
+Communications,Baseband Transmission & Matched Filter,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,2012
+Communications,Digital Modulation & Performance,4,6,4,6,3,5,2,3,3,4,2,3,4,7,4,5,1,2,3,4,3,5,2,3,35,53,13,8,12,2026
+Communications,Information Theory & Error Control Coding,0,0,1,2,1,2,1,2,1,1,0,0,1,2,2,3,0,0,0,0,2,3,1,2,10,17,5,3,8,2026
+Communications,Pulse Code Modulation & Digital Baseband,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,0,0,1,2,0,0,0,0,2,4,1,1,2,2024
+Communications,Random Processes & Noise in Receivers,1,1,0,0,1,2,2,4,1,2,1,1,1,2,1,1,2,3,1,1,1,2,0,0,12,19,5,2,10,2025
+Control Systems,Compensators & Controllers,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,4,1,1,2,2026
+Control Systems,Frequency Domain Analysis,0,0,1,1,3,4,0,0,2,3,0,0,3,4,2,3,2,4,1,1,1,1,1,1,16,22,7,3,9,2026
+Control Systems,Root Locus Technique,0,0,0,0,0,0,1,2,0,0,1,2,0,0,0,0,0,0,0,0,0,0,0,0,2,4,0,0,2,2020
+Control Systems,State Space Analysis,0,0,0,0,1,2,0,0,1,2,1,2,0,0,0,0,1,2,1,2,0,0,0,0,5,10,2,1,5,2024
+Control Systems,Time Domain Analysis & System Response,0,0,0,0,0,0,1,2,0,0,1,2,0,0,1,2,1,2,0,0,0,0,0,0,4,8,2,0,4,2023
+Control Systems,"Transfer Functions, Block Diagrams & SFG",1,1,3,5,1,1,2,3,1,2,4,6,2,3,2,3,2,3,1,1,2,4,2,3,23,35,9,5,12,2026
+Digital Circuits,Boolean Algebra & K-Maps,1,1,3,4,3,5,3,5,4,5,2,4,4,6,5,8,2,3,7,9,3,4,7,12,44,66,24,17,12,2026
+Digital Circuits,CMOS Logic Families,0,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,1,2018
+Digital Circuits,Combinational Logic Design,2,3,0,0,0,0,2,4,1,2,1,1,2,3,1,1,0,0,2,4,2,3,2,4,15,25,7,6,9,2026
+Digital Circuits,Data Converters (ADC & DAC),0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,2,1,1,1,2,2,3,0,0,6,9,5,3,5,2025
+Digital Circuits,Sequential Circuits & Timing,2,3,0,0,2,2,2,2,2,3,2,3,2,3,2,3,2,3,0,0,2,4,3,5,21,31,9,5,10,2026
+Electromagnetics,Antennas & Radiation Mechanisms,1,1,0,0,1,2,1,2,0,0,1,2,1,1,0,0,0,0,0,0,0,0,1,1,6,9,1,1,6,2026
+Electromagnetics,Transmission Lines & Smith Chart,2,3,0,0,0,0,0,0,1,1,2,2,1,1,0,0,3,6,1,2,1,2,1,2,12,19,6,3,8,2026
+Electromagnetics,Uniform Plane Waves & Boundary Conditions,2,2,1,2,0,0,0,0,2,4,1,2,0,0,0,0,2,3,0,0,0,0,1,1,9,14,3,1,6,2026
+Electromagnetics,Waveguides & Resonators,1,2,1,1,0,0,0,0,1,2,0,0,1,2,1,2,0,0,0,0,0,0,1,1,6,10,2,1,6,2026
+Electronic Devices,MOSFET Physics & MOS Capacitors,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0,0,1,2,0,0,0,0,2,4,1,1,2,2024
+Electronic Devices,PN Junction Electrostatics & Diodes,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,1,2012
+Electronic Devices,Semiconductor Physics & Carrier Transport,0,0,0,0,2,4,3,4,2,4,1,1,3,4,2,2,0,0,2,4,1,2,1,2,17,27,6,4,9,2026
+Engineering Mathematics,Calculus,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,1,2014
+Engineering Mathematics,Complex Analysis,0,0,0,0,0,0,1,2,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,4,0,0,2,2018
+Engineering Mathematics,Differential Equations,2,3,1,2,1,2,0,0,2,4,1,2,1,2,0,0,0,0,1,1,1,2,0,0,10,18,2,2,8,2025
+Engineering Mathematics,Linear Algebra,0,0,2,3,1,1,1,1,1,1,2,3,0,0,1,1,2,3,0,0,3,4,3,3,16,20,9,6,9,2026
+Engineering Mathematics,Probability & Statistics,0,0,1,2,2,3,1,1,2,3,3,5,2,4,1,2,0,0,2,3,1,2,0,0,15,25,4,3,9,2025
+Engineering Mathematics,Vector Calculus,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,2013
+General Aptitude,Data Interpretation,0,0,0,0,1,2,0,0,0,0,0,0,1,2,0,0,0,0,1,2,0,0,0,0,3,6,1,1,3,2024
+General Aptitude,Logical Reasoning,0,0,2,3,0,0,1,2,0,0,0,0,1,2,1,2,1,1,0,0,1,2,1,1,8,13,4,2,7,2026
+General Aptitude,Numerical Ability,5,8,5,7,5,9,5,7,5,8,5,7,3,4,5,7,4,5,4,5,2,3,4,7,52,77,19,10,12,2026
+General Aptitude,Spatial/Analytical Reasoning,3,5,3,5,0,0,0,0,0,0,3,5,2,2,3,4,2,3,2,4,5,8,1,1,24,37,13,8,9,2026
+General Aptitude,Verbal Ability,2,2,0,0,4,4,4,6,5,7,2,3,3,5,1,2,3,6,3,4,2,2,4,6,33,47,13,9,11,2026
+Networks,Basic Circuit Analysis & Laws,24,39,23,36,22,31,18,28,19,29,23,36,14,21,24,40,17,25,19,30,22,34,19,27,244,376,101,60,12,2026
+Networks,Network Theorems,1,2,2,3,1,1,1,2,0,0,1,1,0,0,0,0,0,0,1,2,0,0,0,0,7,11,1,1,6,2024
+Networks,Sinusoidal Steady-State & Resonance,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,4,1,1,2,2026
+Networks,Transient Analysis,1,1,0,0,0,0,2,3,1,2,0,0,3,4,1,1,3,4,1,1,0,0,0,0,12,16,5,1,7,2024
+Networks,Two-Port Networks,1,2,0,0,0,0,0,0,0,0,0,0,1,2,0,0,2,3,1,2,0,0,1,2,6,11,4,2,5,2026
+Signals and Systems,Discrete Fourier Transform & FFT,0,0,1,2,0,0,0,0,0,0,1,2,1,2,1,2,2,3,0,0,0,0,0,0,6,11,3,0,5,2023
+Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",1,2,0,0,1,2,1,2,1,1,1,2,2,3,1,1,4,5,2,4,2,3,1,2,17,27,10,5,11,2026
+Signals and Systems,Laplace Transform & Continuous Systems,1,1,1,2,0,0,1,2,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,5,7,2,2,5,2026
+Signals and Systems,Sampling Theorem & Reconstruction,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,2013
+Signals and Systems,Signal Classification & LTI System Properties,3,6,4,5,2,2,4,5,1,1,1,1,1,2,2,3,2,4,3,5,1,1,1,2,25,37,9,5,12,2026
+Signals and Systems,Z-Transform & Discrete Systems,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,0,0,2,2016

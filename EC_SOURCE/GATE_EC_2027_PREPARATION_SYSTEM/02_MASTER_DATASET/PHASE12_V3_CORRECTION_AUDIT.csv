@@ -1,0 +1,2 @@
+question_id,year,question_number,field_audited,v3_candidate_value,corrected_value,audit_rationale,evidence_source,audit_verdict
+GATE_2013_Q10,2013,10,answer,C,B,Phase 11.5 proven correction: Font symbol minus dropped in raw PDF; actual answer is Option B (-0.7V) via grounded-base NPN transdiode circuit.,EC2013.pdf (Page 4) & IIT Bombay Official Key,CORRECTED_TO_B

@@ -1,0 +1,2602 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<html b:version='2' class='v2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+<meta charset='UTF-8'/>
+<meta content='width=device-width, initial-scale=1, shrink-to-fit=no' name='viewport'/>
+<meta content='blogger' name='generator'/>
+<meta content='#1D4ED8' name='theme-color'/>
+<meta content='general' name='rating'/>
+<meta content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' name='robots'/>
+<meta content='Edutube Education' name='author'/>
+<meta content='GATE ECE notes, GATE 2026 notes, Network Theory notes, Electromagnetic Theory notes, Control Systems notes, Digital Electronics notes, Signals and Systems notes, Communication Systems notes, GATE ECE PYQ, GATE ECE syllabus, GATE ECE preparation strategy' name='keywords'/>
+<link href='/sitemap.xml' rel='sitemap' type='application/xml'/>
+
+<b:if cond='data:blog.pageType == &quot;index&quot;'>
+  <b:if cond='data:blog.url == data:blog.homepageUrl'>
+    <title><data:blog.title/> | GATE ECE Notes, Syllabus, PYQs &amp; Preparation Strategy</title>
+  <b:else/>
+    <title><data:blog.pageName/> &#8211; <data:blog.title/></title>
+  </b:if>
+<b:elseif cond='data:blog.pageType == &quot;error_page&quot;'/>
+  <title>Page Not Found &#8211; <data:blog.title/></title>
+<b:else/>
+  <title><data:blog.pageName/> &#8211; <data:blog.title/></title>
+</b:if>
+
+<b:if cond='data:blog.url == data:blog.homepageUrl'>
+<meta content='Free GATE ECE handwritten notes covering Network Theory, EMT, Control Systems, Electronic Devices, Analog &amp; Digital Electronics, Signals &amp; Systems and Communication Systems, plus GATE ECE syllabus, PYQs and preparation strategy.' name='description'/>
+<b:else/>
+<meta expr:content='data:blog.metaDescription' name='description'/>
+</b:if>
+
+<link expr:href='data:blog.url' rel='canonical'/>
+<link expr:href='data:blog.homepageUrl + &quot;feeds/posts/default&quot;' expr:title='data:blog.title + &quot; - Atom&quot;' rel='alternate' type='application/atom+xml'/>
+<link expr:href='data:blog.homepageUrl + &quot;feeds/posts/default?alt=rss&quot;' expr:title='data:blog.title + &quot; - RSS&quot;' rel='alternate' type='application/rss+xml'/>
+<link href='/favicon.ico' rel='icon' type='image/x-icon'/>
+<link href='https://fonts.gstatic.com' rel='preconnect'/>
+<link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+<link href='https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap' rel='stylesheet'/>
+
+<meta expr:content='data:blog.title' property='og:site_name'/>
+<meta expr:content='data:blog.url' property='og:url'/>
+<meta content='en_IN' property='og:locale'/>
+<b:if cond='data:blog.pageType == &quot;item&quot;'>
+<meta content='article' property='og:type'/>
+<meta expr:content='data:blog.pageName' property='og:title'/>
+<b:if cond='data:blog.postImageUrl'>
+<meta expr:content='data:blog.postImageUrl' property='og:image'/>
+</b:if>
+<b:else/>
+<meta content='website' property='og:type'/>
+<meta expr:content='data:blog.pageTitle' property='og:title'/>
+</b:if>
+<meta expr:content='data:blog.metaDescription' property='og:description'/>
+<meta content='summary_large_image' name='twitter:card'/>
+
+<script type='application/ld+json'>
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;EducationalOrganization&quot;,
+  &quot;name&quot;: &quot;<data:blog.title/>&quot;,
+  &quot;alternateName&quot;: &quot;EduTube Education&quot;,
+  &quot;url&quot;: &quot;<data:blog.homepageUrl/>&quot;,
+  &quot;logo&quot;: &quot;https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6gMtfYnZxPDiMYjr0aKw457QDuAY-9ox7x2YLiILojvW7RDHlXiVRrMlp1yN3Pzns3ajl2btdngpZgloHg88bwD-BeEue1PWgHmUSMA24hBHed6uuFLjef-4sazzgNC9xvUHr9NFEHss/s512/Edutube.gif&quot;,
+  &quot;description&quot;: &quot;Free GATE ECE handwritten notes, syllabus, previous year questions and preparation strategy for GATE ECE aspirants.&quot;,
+  &quot;areaServed&quot;: &quot;IN&quot;,
+  &quot;knowsAbout&quot;: [&quot;GATE ECE&quot;, &quot;Network Theory&quot;, &quot;Electromagnetic Theory&quot;, &quot;Control Systems&quot;, &quot;Electronic Devices and Circuits&quot;, &quot;Analog Electronics&quot;, &quot;Digital Circuits&quot;, &quot;Signals and Systems&quot;, &quot;Communication Systems&quot;]
+}
+</script>
+<script type='application/ld+json'>
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;WebSite&quot;,
+  &quot;name&quot;: &quot;<data:blog.title/>&quot;,
+  &quot;url&quot;: &quot;<data:blog.homepageUrl/>&quot;,
+  &quot;potentialAction&quot;: { &quot;@type&quot;: &quot;SearchAction&quot;, &quot;target&quot;: &quot;<data:blog.homepageUrl/>search?q={search_term_string}&quot;, &quot;query-input&quot;: &quot;required name=search_term_string&quot; }
+}
+</script>
+<b:if cond='data:blog.url == data:blog.homepageUrl'>
+<script type='application/ld+json'>
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;ItemList&quot;,
+  &quot;name&quot;: &quot;GATE ECE Notes Library&quot;,
+  &quot;itemListElement&quot;: [
+    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:1,&quot;name&quot;:&quot;Network Theory Notes&quot;},
+    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;name&quot;:&quot;Electromagnetic Theory Notes&quot;},
+    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:3,&quot;name&quot;:&quot;Control Systems Notes&quot;},
+    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:4,&quot;name&quot;:&quot;Electronic Devices and Circuits Notes&quot;},
+    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:5,&quot;name&quot;:&quot;Analog Electronics Notes&quot;},
+    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:6,&quot;name&quot;:&quot;Digital Circuits Notes&quot;},
+    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:7,&quot;name&quot;:&quot;Signals and Systems Notes&quot;},
+    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:8,&quot;name&quot;:&quot;Communication Systems Notes&quot;}
+  ]
+}
+</script>
+<script type='application/ld+json'>
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Course&quot;,
+  &quot;name&quot;: &quot;GATE ECE Preparation&quot;,
+  &quot;description&quot;: &quot;Free structured notes and previous year questions covering all core Electronics and Communication Engineering subjects for the GATE ECE exam.&quot;,
+  &quot;provider&quot;: { &quot;@type&quot;: &quot;EducationalOrganization&quot;, &quot;name&quot;: &quot;<data:blog.title/>&quot;, &quot;sameAs&quot;: &quot;<data:blog.homepageUrl/>&quot; },
+  &quot;hasCourseInstance&quot;: { &quot;@type&quot;: &quot;CourseInstance&quot;, &quot;courseMode&quot;: &quot;online&quot;, &quot;courseWorkload&quot;: &quot;PT0H&quot; }
+}
+</script>
+<script type='application/ld+json'>
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;HowTo&quot;,
+  &quot;name&quot;: &quot;How to prepare for GATE ECE using handwritten notes&quot;,
+  &quot;step&quot;: [
+    {&quot;@type&quot;:&quot;HowToStep&quot;,&quot;name&quot;:&quot;Learn the syllabus&quot;,&quot;text&quot;:&quot;Go through the GATE ECE syllabus and identify high-weightage subjects such as Network Theory, EMT and Control Systems.&quot;},
+    {&quot;@type&quot;:&quot;HowToStep&quot;,&quot;name&quot;:&quot;Read subject-wise notes&quot;,&quot;text&quot;:&quot;Study each core subject using concise handwritten notes rather than full textbooks for faster revision.&quot;},
+    {&quot;@type&quot;:&quot;HowToStep&quot;,&quot;name&quot;:&quot;Practice previous year questions&quot;,&quot;text&quot;:&quot;Solve at least ten years of GATE ECE previous year questions under timed conditions.&quot;},
+    {&quot;@type&quot;:&quot;HowToStep&quot;,&quot;name&quot;:&quot;Revise with formula sheets&quot;,&quot;text&quot;:&quot;In the final weeks, revise using a single formula sheet per subject instead of full notes.&quot;}
+  ]
+}
+</script>
+</b:if>
+
+<b:if cond='data:blog.pageType == &quot;item&quot;'>
+<script type='application/ld+json'>
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;LearningResource&quot;,
+  &quot;headline&quot;: &quot;<data:blog.pageName/>&quot;,
+  &quot;name&quot;: &quot;<data:blog.pageName/>&quot;,
+  &quot;description&quot;: &quot;<data:blog.metaDescription/>&quot;,
+  &quot;mainEntityOfPage&quot;: { &quot;@type&quot;: &quot;WebPage&quot;, &quot;@id&quot;: &quot;<data:blog.url/>&quot; },
+  &quot;educationalLevel&quot;: &quot;Undergraduate&quot;,
+  &quot;learningResourceType&quot;: &quot;Study Notes&quot;,
+  &quot;audience&quot;: { &quot;@type&quot;: &quot;EducationalAudience&quot;, &quot;educationalRole&quot;: &quot;student&quot; },
+  &quot;provider&quot;: { &quot;@type&quot;: &quot;EducationalOrganization&quot;, &quot;name&quot;: &quot;<data:blog.title/>&quot; },
+  &quot;speakable&quot;: { &quot;@type&quot;: &quot;SpeakableSpecification&quot;, &quot;cssSelector&quot;: [&quot;.post-title&quot;, &quot;.tldr-box&quot;] }
+}
+</script>
+<script type='application/ld+json'>
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+  &quot;itemListElement&quot;: [
+    { &quot;@type&quot;: &quot;ListItem&quot;, &quot;position&quot;: 1, &quot;name&quot;: &quot;Home&quot;, &quot;item&quot;: &quot;<data:blog.homepageUrl/>&quot; },
+    { &quot;@type&quot;: &quot;ListItem&quot;, &quot;position&quot;: 2, &quot;name&quot;: &quot;<data:blog.pageName/>&quot;, &quot;item&quot;: &quot;<data:blog.url/>&quot; }
+  ]
+}
+</script>
+</b:if>
+
+<b:include data='blog' name='all-head-content'/>
+
+<b:skin><![CDATA[
+/* ============================================================
+   Edutube Education — Redesign v2
+   Editorial / study-hub visual language for GATE ECE prep
+   Author: Edutubeeducation
+   ============================================================ */
+:root{
+  --ink:#0F1729;
+  --ink-soft:#4B5568;
+  --paper:#FBFAF7;
+  --paper-raised:#FFFFFF;
+  --line:#E6E2D8;
+  --brand:#1D4ED8;
+  --brand-deep:#152F87;
+  --brand-tint:#EEF2FF;
+  --amber:#F97316;
+  --amber-tint:#FFF1E6;
+  --ok:#0E9F6E;
+  --radius:14px;
+  --radius-lg:22px;
+  --shadow:0 1px 2px rgba(15,23,41,.05),0 8px 24px rgba(15,23,41,.06);
+  --shadow-hover:0 16px 36px rgba(15,23,41,.12);
+  --serif:'Sora','Inter',system-ui,sans-serif;
+  --sans:'Inter',system-ui,-apple-system,sans-serif;
+  --wrap:1220px;
+}
+html[data-theme="dark"]{
+  --ink:#EDEFF7;--ink-soft:#9AA2B8;--paper:#0B0E17;--paper-raised:#131826;--line:#232B3F;
+  --brand-tint:#141E3D;--amber-tint:#2B1D10;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{margin:0!important;padding:0!important;scroll-behavior:smooth}
+body{margin:0!important;padding:0!important;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h5,h6{font-family:var(--serif);font-weight:700;line-height:1.2;letter-spacing:-.01em;margin:0 0 .5em}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block;height:auto}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+/* ---------- Buttons & chips ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:10px;font-weight:600;font-size:14.5px;cursor:pointer;border:2px solid transparent;transition:all .15s ease}
+.btn-solid{background:var(--ink);color:var(--paper-raised)}
+.btn-solid:hover{background:var(--brand)}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--paper-raised)}
+.btn-amber{background:var(--amber);color:#2A1200}
+.btn-amber:hover{filter:brightness(1.06)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.chip-brand{background:var(--brand-tint);color:var(--brand)}
+.chip-amber{background:var(--amber-tint);color:#B45309}
+
+/* ---------- Sections ---------- */
+.section{padding:70px 0}
+.section-sm{padding:44px 0}
+.kicker{display:block;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);margin-bottom:10px}
+.head-row{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:30px}
+.head-row h2{font-size:clamp(24px,3vw,34px)}
+.rule{height:3px;width:56px;background:var(--amber);border-radius:2px;margin:14px 0 0}
+
+.grid{display:grid;gap:22px}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1000px){.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr}}
+
+/* ---------- Header ---------- */
+.topbar{background:var(--ink);color:#D7DCEC;font-size:12.5px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:7px 22px;gap:10px}
+.topbar a{opacity:.9}
+.topbar a:hover{opacity:1;color:#fff}
+.topbar-links{display:flex;gap:16px}
+.site-header{position:sticky;top:0;z-index:999;background:var(--paper-raised);border-bottom:1px solid var(--line)}
+.header-row{display:flex;align-items:center;gap:20px;padding:14px 22px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:800;font-size:19px;flex-shrink:0}
+.brand img{width:38px;height:38px;border-radius:9px}
+.main-nav{flex:1;display:flex;justify-content:center}
+.main-nav ul{list-style:none;display:flex;gap:2px}
+.main-nav li{position:relative}
+.main-nav a{display:block;padding:9px 15px;border-radius:8px;font-weight:600;font-size:14px}
+.main-nav a:hover{background:var(--brand-tint);color:var(--brand)}
+.mega{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);min-width:440px;background:var(--paper-raised);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-hover);padding:16px;display:none;grid-template-columns:repeat(2,1fr);gap:14px}
+.main-nav li:hover .mega{display:grid}
+.mega-col h4{font-size:10.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--brand);margin-bottom:8px}
+.mega-col a{display:block;padding:5px 0;font-size:13.5px;border-radius:0}
+.header-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.search-pill{display:flex;align-items:center;gap:8px;background:var(--paper);border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;width:190px}
+.search-pill input{border:none;background:none;flex:1;font-size:13px;color:var(--ink)}
+.icon-btn{width:38px;height:38px;border-radius:9px;background:var(--paper);border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:16px;cursor:pointer}
+.icon-btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.nav-toggle{display:none}
+#mobile-nav{position:fixed;top:0;left:-100%;width:82%;max-width:340px;height:100vh;background:var(--paper-raised);z-index:1001;transition:left .3s ease;padding:20px;overflow-y:auto;box-shadow:var(--shadow-hover)}
+#mobile-nav.is-active{left:0}
+#mobile-nav ul{list-style:none;display:flex;flex-direction:column;gap:2px;margin-top:16px}
+#mobile-nav a{display:block;padding:13px 14px;border-radius:9px;font-weight:600;font-size:14.5px}
+#mobile-nav a:hover{background:var(--brand-tint);color:var(--brand)}
+.nav-scrim{position:fixed;inset:0;background:rgba(15,23,41,.5);z-index:1000;display:none}
+.nav-scrim.is-active{display:block}
+@media(min-width:1001px){#mobile-nav,.nav-scrim{display:none!important}}
+@media(max-width:1000px){.main-nav,.search-pill{display:none}.nav-toggle{display:flex}}
+@media(max-width:640px){.topbar{display:none}.header-row{padding:12px 16px}.brand span{display:none}}
+
+/* ---------- Hero (editorial split) ---------- */
+.hero{border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--brand-tint),var(--paper) 65%)}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;padding:54px 0 60px}
+@media(max-width:920px){.hero-inner{grid-template-columns:1fr;padding:34px 0 40px}}
+.hero h1{font-size:clamp(30px,4.4vw,52px)}
+.hero p{color:var(--ink-soft);font-size:17px;max-width:540px;margin:16px 0 26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero-search{display:flex;background:var(--paper-raised);border:1.5px solid var(--ink);border-radius:12px;overflow:hidden;max-width:480px}
+.hero-search input{flex:1;border:none;padding:14px 16px;font-size:15px;background:none;color:var(--ink)}
+.hero-search button{border-radius:0;padding:14px 22px}
+.hero-facts{display:flex;gap:30px;margin-top:30px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+.hero-facts div b{display:block;font-family:var(--serif);font-size:24px}
+.hero-facts div span{font-size:12.5px;color:var(--ink-soft)}
+.hero-visual-wrap{position:relative}
+.hero-visual{border-radius:var(--radius-lg);box-shadow:var(--shadow-hover)}
+.hero-tag{position:absolute;background:var(--paper-raised);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow);max-width:190px}
+.hero-tag.tag-a{top:-16px;right:-14px}
+.hero-tag.tag-b{bottom:-16px;left:-14px}
+@media(max-width:920px){.hero-tag{position:static;max-width:none;margin-top:12px}}
+
+/* ---------- Subject / quick-link tiles ---------- */
+.tile{display:flex;flex-direction:column;gap:10px;padding:22px 20px;background:var(--paper-raised);border:1px solid var(--line);border-radius:var(--radius);transition:all .18s ease}
+.tile:hover{border-color:var(--brand);box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.tile .ico{width:44px;height:44px;border-radius:11px;background:var(--brand-tint);color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:20px}
+.tile b{font-size:14.5px}
+.tile small{color:var(--ink-soft);font-size:12px}
+
+/* ---------- Note cards ---------- */
+.note-card{background:var(--paper-raised);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:all .18s ease;display:flex;flex-direction:column}
+.note-card:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.note-thumb{aspect-ratio:16/10;background:var(--brand-tint) center/cover no-repeat;position:relative}
+.note-thumb .chip{position:absolute;top:12px;left:12px}
+.note-body{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.note-cat{font-size:11.5px;font-weight:700;letter-spacing:.03em;color:var(--brand);text-transform:uppercase}
+.note-title{font-size:16px;font-weight:700}
+.note-excerpt{font-size:13.5px;color:var(--ink-soft)}
+.note-meta{display:flex;gap:12px;font-size:12px;color:var(--ink-soft);margin-top:4px}
+.scroller{display:flex;gap:18px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.scroller>*{scroll-snap-align:start;flex:0 0 270px}
+
+/* ---------- Notes library (accordion) ---------- */
+.lib-accordion{border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;background:var(--paper-raised)}
+.lib-item{border-bottom:1px solid var(--line)}
+.lib-item:last-child{border-bottom:none}
+.lib-q{width:100%;display:flex;align-items:center;gap:14px;padding:18px 22px;background:none;border:none;cursor:pointer;text-align:left}
+.lib-q .ico{width:38px;height:38px;border-radius:10px;background:var(--brand-tint);color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+.lib-q .txt{flex:1}
+.lib-q b{display:block;font-size:15.5px}
+.lib-q small{color:var(--ink-soft);font-size:12.5px}
+.lib-q .chev{transition:transform .2s ease;color:var(--ink-soft)}
+.lib-item.is-open .chev{transform:rotate(180deg)}
+.lib-panel{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.lib-item.is-open .lib-panel{max-height:900px}
+.lib-panel-inner{padding:0 22px 20px 74px;display:flex;flex-wrap:wrap;gap:10px}
+.pdf-link{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:9px;background:var(--paper);border:1px solid var(--line);font-size:13px;font-weight:600}
+.pdf-link:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pdf-link .dot{width:6px;height:6px;border-radius:50%;background:var(--amber)}
+
+/* ---------- Tabs ---------- */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tab-btn{padding:9px 18px;border-radius:9px;border:1.5px solid var(--line);background:var(--paper-raised);font-weight:600;font-size:13.5px;cursor:pointer;color:var(--ink)}
+.tab-btn.is-active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tab-panel{display:none}
+.tab-panel.is-active{display:block}
+
+/* ---------- Stats ---------- */
+.stats-band{background:var(--ink);border-radius:var(--radius-lg);padding:40px 30px;color:#fff}
+.stats-band .grid-4{gap:20px;text-align:center}
+.stats-band b{display:block;font-family:var(--serif);font-size:clamp(24px,3vw,36px);color:var(--amber)}
+.stats-band span{font-size:13px;opacity:.75}
+
+/* ---------- FAQ ---------- */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);margin-bottom:10px;overflow:hidden;background:var(--paper-raised)}
+.faq-q{width:100%;text-align:left;padding:17px 20px;display:flex;justify-content:space-between;align-items:center;background:none;border:none;font-weight:700;font-size:15px;cursor:pointer;color:var(--ink)}
+.faq-item.is-open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .25s ease;padding:0 20px;font-size:14px;color:var(--ink-soft)}
+.faq-item.is-open .faq-a{padding-bottom:17px}
+
+/* ---------- Testimonials ---------- */
+.testi-card{padding:24px;background:var(--paper-raised);border:1px solid var(--line);border-radius:var(--radius)}
+.testi-stars{color:var(--amber);margin-bottom:10px}
+.testi-name{display:flex;align-items:center;gap:10px;margin-top:14px}
+.testi-avatar{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px}
+
+/* ---------- Newsletter ---------- */
+.newsletter{background:var(--brand);color:#fff;border-radius:var(--radius-lg);padding:44px 32px;text-align:center}
+.newsletter form{display:flex;gap:10px;max-width:440px;margin:20px auto 0}
+.newsletter input{flex:1;padding:13px 16px;border-radius:9px;border:none;font-size:14.5px}
+
+/* ---------- Sidebar ---------- */
+.layout-2col{display:grid;grid-template-columns:2.3fr 1fr;gap:36px;align-items:start}
+@media(max-width:960px){.layout-2col{grid-template-columns:1fr}}
+.widget-box{background:var(--paper-raised);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-bottom:20px}
+.widget-box h3{font-size:13.5px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:14px}
+.widget-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.widget-list li a:hover{color:var(--brand)}
+.label-cloud{display:flex;flex-wrap:wrap;gap:8px}
+.label-cloud a{font-size:12px;padding:6px 12px;background:var(--paper);border:1px solid var(--line);border-radius:999px;font-weight:600}
+.label-cloud a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* ---------- Post page ---------- */
+.breadcrumbs{font-size:12.5px;color:var(--ink-soft);display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.post-title{font-size:clamp(23px,3.4vw,36px)}
+.post-cover{border-radius:var(--radius-lg);margin:20px 0;box-shadow:var(--shadow)}
+.post-toc{background:var(--brand-tint);border-radius:var(--radius);padding:16px 20px;margin:22px 0}
+.post-body{font-size:16px;line-height:1.85}
+.post-body h2{font-size:22px;margin-top:1.6em;scroll-margin-top:80px}
+.post-body h3{font-size:18px;margin-top:1.4em;scroll-margin-top:80px}
+.post-body a{color:var(--brand);text-decoration:underline}
+.post-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.post-body th{background:var(--ink);color:#fff;padding:10px 12px;text-align:left}
+.post-body td{padding:10px 12px;border-top:1px solid var(--line)}
+.tldr-box{background:var(--amber-tint);border-left:4px solid var(--amber);border-radius:0 var(--radius) var(--radius) 0;padding:16px 20px;margin:20px 0}
+.tldr-box b{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:#B45309;margin-bottom:5px}
+.share-row{display:flex;gap:10px;margin:26px 0;flex-wrap:wrap}
+.share-btn{width:40px;height:40px;border-radius:50%;background:var(--paper);border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.share-btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.post-labels{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.author-box{display:flex;gap:16px;align-items:center;padding:20px;margin:30px 0;background:var(--paper-raised);border:1px solid var(--line);border-radius:var(--radius)}
+.author-avatar{width:56px;height:56px;border-radius:50%;background:var(--brand-tint);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:19px;color:var(--brand)}
+.prevnext{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:30px 0}
+@media(max-width:600px){.prevnext{grid-template-columns:1fr}}
+.prevnext a{padding:16px;border:1px solid var(--line);border-radius:var(--radius);display:flex;flex-direction:column;gap:4px}
+#related-posts .related{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:760px){#related-posts .related{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){#related-posts .related{grid-template-columns:1fr}}
+
+/* ---------- Archive ---------- */
+.archive-toolbar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:24px;justify-content:space-between}
+.view-toggle{display:flex;gap:4px;background:var(--paper);border:1px solid var(--line);padding:4px;border-radius:9px}
+.view-toggle button{width:32px;height:30px;border-radius:6px;border:none;background:transparent;cursor:pointer;color:var(--ink-soft)}
+.view-toggle button.is-active{background:var(--paper-raised);color:var(--brand);box-shadow:var(--shadow)}
+.archive-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:900px){.archive-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.archive-grid{grid-template-columns:1fr}}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--ink);color:#C8CEE3;margin-top:64px}
+.footer-top{padding:44px 0 26px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:24px}
+@media(max-width:900px){.footer-top{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.footer-top{grid-template-columns:1fr;padding:32px 0 16px;gap:16px}}
+.footer-top h4{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#fff;margin-bottom:14px}
+.footer-top ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer-top a{font-size:13.5px;opacity:.85}
+.footer-top a:hover{opacity:1;color:var(--amber)}
+.footer-bottom{border-top:1px solid #262E45;padding:20px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;opacity:.75}
+.footer-social{display:flex;gap:10px}
+.footer-social a{width:36px;height:36px;border-radius:9px;background:#1B2338;display:flex;align-items:center;justify-content:center}
+.footer-social a:hover{background:var(--amber);color:#2A1200}
+
+@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+#back-to-top{position:fixed;bottom:22px;right:22px;width:44px;height:44px;border-radius:12px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:opacity .2s;z-index:50;border:none;cursor:pointer}
+#back-to-top.is-visible{opacity:1;pointer-events:auto}
+.reading-progress{position:fixed;top:0;left:0;height:3px;background:var(--amber);z-index:1002;width:0%}
+
+@media(max-width:768px){
+  .section{padding:44px 0}.section-sm{padding:30px 0}
+  .hero-actions{flex-direction:column}.hero-actions .btn{width:100%}
+  .hero-search{flex-direction:column}.hero-search input,.hero-search button{width:100%}
+  .stats-band{padding:26px 18px}
+}
+]]></b:skin>
+</head>
+<body>
+
+<a class='visually-hidden' href='#main-content' style='position:absolute;left:-9999px'>Skip to main content</a>
+
+<div class='topbar'>
+  <div class='wrap'>
+    <div class='topbar-links'>
+      <a href='/p/about-us.html'>About</a>
+      <a href='/p/contact-us.html'>Contact</a>
+    </div>
+    <div class='topbar-links'>
+      <a href='#' rel='nofollow'>Facebook</a>
+      <a href='#' rel='nofollow'>Instagram</a>
+    </div>
+  </div>
+</div>
+
+<header class='site-header'>
+  <div class='wrap header-row'>
+    <a class='brand' expr:href='data:blog.homepageUrl'>
+      <img alt='Edutube Education logo' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6gMtfYnZxPDiMYjr0aKw457QDuAY-9ox7x2YLiILojvW7RDHlXiVRrMlp1yN3Pzns3ajl2btdngpZgloHg88bwD-BeEue1PWgHmUSMA24hBHed6uuFLjef-4sazzgNC9xvUHr9NFEHss/s150/Edutube.gif'/>
+      <span><b:if cond='data:title'><data:title/><b:else/><data:blog.title/></b:if></span>
+    </a>
+    <nav aria-label='Primary' class='main-nav'>
+      <ul>
+        <li><a expr:href='data:blog.homepageUrl'>Home</a></li>
+        <li><a href='/search/label/Notes'>ECE Notes &#9660;</a>
+          <div class='mega'><div class='mega-col'><h4>Core Subjects</h4><a href='/search/label/Network-Theory'>Network Theory</a><a href='/search/label/EMT'>Electromagnetic Theory</a><a href='/search/label/Control-Systems'>Control Systems</a><a href='/search/label/Electronic-Devices'>Electronic Devices</a></div><div class='mega-col'><h4>More Subjects</h4><a href='/search/label/Analog-Electronics'>Analog Electronics</a><a href='/search/label/Digital-Circuits'>Digital Circuits</a><a href='/search/label/Signals-and-Systems'>Signals &amp; Systems</a><a href='/search/label/Communication-Systems'>Communication Systems</a></div></div>
+        </li>
+        <li><a href='#notes-library'>Notes Library</a></li>
+        <li><a href='/search/label/Syllabus'>Syllabus</a></li>
+        <li><a href='/search/label/Strategy'>Strategy &amp; Tips</a></li>
+        <li><a href='/search/label/PYQ'>PYQ</a></li>
+        <li><a href='/search'>Blog</a></li>
+      </ul>
+    </nav>
+    <div class='header-actions'>
+      <form action='/search' class='search-pill' role='search'>
+        <svg fill='none' height='14' stroke='currentColor' stroke-width='2' viewBox='0 0 24 24' width='14'><circle cx='11' cy='11' r='8'/><line x1='21' x2='16.65' y1='21' y2='16.65'/></svg>
+        <input aria-label='Search' name='q' placeholder='Search notes...' type='text'/>
+      </form>
+      <button aria-label='Dark mode' class='icon-btn' id='theme-toggle' type='button'>🌙</button>
+      <button aria-controls='mobile-nav' aria-label='Menu' class='icon-btn nav-toggle' id='mobile-nav-toggle' type='button'>&#9776;</button>
+    </div>
+  </div>
+</header>
+
+<div class='nav-scrim' id='nav-scrim'/>
+<nav aria-label='Mobile' id='mobile-nav'>
+  <div class='brand'><img alt='Edutube Education' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6gMtfYnZxPDiMYjr0aKw457QDuAY-9ox7x2YLiILojvW7RDHlXiVRrMlp1yN3Pzns3ajl2btdngpZgloHg88bwD-BeEue1PWgHmUSMA24hBHed6uuFLjef-4sazzgNC9xvUHr9NFEHss/s150/Edutube.gif'/><span><data:blog.title/></span></div>
+  <form action='/search' method='get' style='display:flex;gap:8px;margin:16px 0'>
+    <input name='q' placeholder='Search...' style='flex:1;padding:11px 14px;border-radius:9px;border:1px solid var(--line);background:var(--paper);color:var(--ink)' type='text'/>
+  </form>
+  <ul>
+    <li><a href='/'>Home</a></li>
+    <li><a href='/search/label/Network-Theory'>Network Theory</a></li>
+    <li><a href='/search/label/EMT'>Electromagnetic Theory</a></li>
+    <li><a href='/search/label/Control-Systems'>Control Systems</a></li>
+    <li><a href='/search/label/Electronic-Devices'>Electronic Devices</a></li>
+    <li><a href='/search/label/Analog-Electronics'>Analog Electronics</a></li>
+    <li><a href='/search/label/Digital-Circuits'>Digital Circuits</a></li>
+    <li><a href='/search/label/Signals-and-Systems'>Signals &amp; Systems</a></li>
+    <li><a href='/search/label/Communication-Systems'>Communication Systems</a></li>
+    <li><a href='/search/label/Syllabus'>Syllabus</a></li>
+    <li><a href='/search/label/Strategy'>Strategy &amp; Tips</a></li>
+    <li><a href='/search/label/PYQ'>PYQ</a></li>
+    <li><a href='/search'>Blog</a></li>
+  </ul>
+</nav>
+
+<div class='reading-progress' id='reading-progress'/>
+
+<b:if cond='data:blog.url == data:blog.homepageUrl'>
+<main id='main-content'>
+
+<b:section class='home-section' id='home-hero' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML16' locked='true' title='Hero' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='hero'>
+  <div class='wrap hero-inner'>
+    <div>
+      <span class='chip chip-brand'>Free GATE ECE Study Material</span>
+      <h1>Handwritten GATE ECE Notes That Actually Help You Score</h1>
+      <p>Network Theory, Electromagnetic Theory, Control Systems, Electronic Devices, Analog &amp; Digital Electronics, Signals &amp; Systems and Communication &#8212; every core subject, organised chapter-wise, free to download.</p>
+      <div class='hero-actions'>
+        <a class='btn btn-solid' href='#notes-library'>Browse Notes Library</a>
+        <a class='btn btn-line' href='/search/label/PYQ'>View PYQs</a>
+      </div>
+      <form action='/search' class='hero-search' method='get' role='search'>
+        <input name='q' placeholder='Search &quot;Network Theory notes&quot;...' type='text'/>
+        <button class='btn btn-solid' type='submit'>Search</button>
+      </form>
+      <div class='hero-facts'>
+        <div><b>8</b><span>Core subjects</span></div>
+        <div><b>30+</b><span>PDF note sets</span></div>
+        <div><b>4</b><span>Exams covered</span></div>
+        <div><b>100%</b><span>Free download</span></div>
+      </div>
+    </div>
+    <div class='hero-visual-wrap'>
+      <img alt='Engineering student preparing for GATE ECE exam with handwritten notes' class='hero-visual' height='520' loading='eager' src='https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&amp;w=900&amp;auto=format&amp;fit=crop' width='620'/>
+      <div class='hero-tag tag-a'><strong style='font-size:12.5px'>&#9989; Updated</strong><div style='font-size:12px;color:var(--ink-soft);margin-top:3px'>Control Systems notes</div></div>
+      <div class='hero-tag tag-b'><strong style='font-size:12.5px'>📥 Free PDFs</strong><div style='font-size:12px;color:var(--ink-soft);margin-top:3px'>All 8 subjects covered</div></div>
+    </div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-quick-access' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML17' locked='true' title='Quick Access' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section-sm'>
+  <div class='wrap'>
+    <div class='head-row'><h2>Jump straight to what you need</h2></div>
+    <div class='grid grid-4'>
+      <a class='tile' href='#notes-library'><span class='ico'>📚</span><b>Notes Library</b><small>All 8 subjects, chapter-wise</small></a>
+      <a class='tile' href='/search/label/GATE'><span class='ico'>🏆</span><b>GATE</b><small>ECE branch notes &amp; PYQs</small></a>
+      <a class='tile' href='/search/label/Strategy'><span class='ico'>🏆</span><b>Strategy &amp; Tips</b><small>Topper advice for GATE ECE</small></a>
+      <a class='tile' href='/search/label/PYQ'><span class='ico'>📝</span><b>PYQs</b><small>Previous year papers</small></a>
+    </div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-roadmap' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML29' locked='true' title='Study Roadmap' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section-sm' style='background:var(--brand-tint)'>
+  <div class='wrap'>
+    <div class='head-row'><div><span class='kicker'>4-step plan</span><h2>How to Prepare for GATE ECE</h2><div class='rule'/></div></div>
+    <div class='grid grid-4'>
+      <div class='tile'><span class='chip chip-amber'>Step 1</span><b style='margin-top:6px'>Learn the syllabus</b><small>Identify high-weightage subjects like Network Theory, EMT and Control Systems first.</small></div>
+      <div class='tile'><span class='chip chip-amber'>Step 2</span><b style='margin-top:6px'>Study subject-wise notes</b><small>Use concise handwritten notes for each core subject instead of full textbooks.</small></div>
+      <div class='tile'><span class='chip chip-amber'>Step 3</span><b style='margin-top:6px'>Practice PYQs</b><small>Solve at least ten years of GATE ECE previous year questions under timed conditions.</small></div>
+      <div class='tile'><span class='chip chip-amber'>Step 4</span><b style='margin-top:6px'>Revise with formula sheets</b><small>In the final weeks, revise using one formula sheet per subject.</small></div>
+    </div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-notes-library' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML28' locked='true' title='Notes Library' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section' id='notes-library'>
+  <div class='wrap'>
+    <div class='head-row'>
+      <div><span class='kicker'>Download PDFs</span><h2>GATE ECE Notes Library</h2><div class='rule'/></div>
+    </div>
+    <div class='lib-accordion' id='lib-accordion'>
+
+      <div class='lib-item is-open'>
+        <button class='lib-q'><span class='ico'>&#9889;</span><span class='txt'><b>Network Theory</b><small>5 PDF parts</small></span><span class='chev'>&#9660;</span></button>
+        <div class='lib-panel'><div class='lib-panel-inner'>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Network-Theory/1.Network-Theory_Gate-ece-Notes-free1-Copy.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 1</a>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Network-Theory/3.Network-Theory_Gate-ece-Notes-free3-Copy.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 3</a>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Network-Theory/5.Network-Theory_Gate-ece-Notes-free5.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 5</a>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Network-Theory/6.Network-Theory_Gate-ece-Notes-free6-Copy.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 6</a>
+          <a class='pdf-link' href='https://drive.google.com/file/d/1edWNGGaDlMiTviIg-EiJn3C1h7CL2HlI/view?usp=share_link' rel='noopener' target='_blank'><span class='dot'/>Bonus notes</a>
+        </div></div>
+      </div>
+
+      <div class='lib-item'>
+        <button class='lib-q'><span class='ico'>📡</span><span class='txt'><b>Electromagnetic Theory</b><small>3 PDF parts</small></span><span class='chev'>&#9660;</span></button>
+        <div class='lib-panel'><div class='lib-panel-inner'>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Electromagnetic%20Theory/1.Electromagnetic-Theory_Gate-ece-Notes-free1.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 1</a>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Electromagnetic%20Theory/2.Electromagnetic-Theory_Gate-ece-Notes-free2.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 2</a>
+          <a class='pdf-link' href='https://drive.google.com/file/d/1kVWgLHA6vnNe0jG91cqYrt9u84o-1zuI/view?usp=share_link' rel='noopener' target='_blank'><span class='dot'/>Bonus notes</a>
+        </div></div>
+      </div>
+
+      <div class='lib-item'>
+        <button class='lib-q'><span class='ico'>&#9881;</span><span class='txt'><b>Control Systems</b><small>4 PDF parts</small></span><span class='chev'>&#9660;</span></button>
+        <div class='lib-panel'><div class='lib-panel-inner'>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Control%20Systems/1.Control-Systems_Gate-ece-Notes-free1.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 1</a>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Control%20Systems/2.Control-Systems_Gate-ece-Notes-free2.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 2</a>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Control%20Systems/3.Control-Systems_Gate-ece-Notes-free3.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 3</a>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Control%20Systems/4.Control-Systems_Gate-ece-Notes-free4.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 4</a>
+        </div></div>
+      </div>
+
+      <div class='lib-item'>
+        <button class='lib-q'><span class='ico'>🔌</span><span class='txt'><b>Electronic Devices &amp; Circuits</b><small>3 PDF parts</small></span><span class='chev'>&#9660;</span></button>
+        <div class='lib-panel'><div class='lib-panel-inner'>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Electronics%20Devices%20&amp;%20Circuits/1.Electronic-Devices_Gate-ece-Notes-free1.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 1</a>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Electronics%20Devices%20&amp;%20Circuits/2.Electronic-Devices_Gate-ece-Notes-free2.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 2</a>
+          <a class='pdf-link' href='https://drive.google.com/file/d/1D76xrsaFgLOqXEIUu-onQEhyaD5yw6pe/view?usp=share_link' rel='noopener' target='_blank'><span class='dot'/>Bonus notes</a>
+        </div></div>
+      </div>
+
+      <div class='lib-item'>
+        <button class='lib-q'><span class='ico'>🔊</span><span class='txt'><b>Analog Electronics</b><small>3 PDF parts</small></span><span class='chev'>&#9660;</span></button>
+        <div class='lib-panel'><div class='lib-panel-inner'>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Analog%20Electronics/1.Analog-Electronics_Gate-ece-Notes-free1.pdf.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 1</a>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Analog%20Electronics/2.Analog-Electronics_Gate-ece-Notes-free2.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 2</a>
+          <a class='pdf-link' href='https://drive.google.com/file/d/10wNg5SNVxAL_DyfPLy2DMvAXoQvGA7yw/view?usp=share_link' rel='noopener' target='_blank'><span class='dot'/>Bonus notes</a>
+        </div></div>
+      </div>
+
+      <div class='lib-item'>
+        <button class='lib-q'><span class='ico'>💻</span><span class='txt'><b>Digital Circuits</b><small>3 PDF parts</small></span><span class='chev'>&#9660;</span></button>
+        <div class='lib-panel'><div class='lib-panel-inner'>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Digital%20Circuits/1.Digital-Electronics_Gate-ece-Notes-free1.pdf.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 1</a>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Digital%20Circuits/2.Digital-Electronics_Gate-ece-Notes-free2.pdf.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 2</a>
+          <a class='pdf-link' href='https://drive.google.com/file/d/1iPVAErMDSr0MhARSUwZ1njvL4eEIRAVo/view?usp=share_link' rel='noopener' target='_blank'><span class='dot'/>Bonus notes</a>
+        </div></div>
+      </div>
+
+      <div class='lib-item'>
+        <button class='lib-q'><span class='ico'>📡</span><span class='txt'><b>Signals &amp; Systems</b><small>3 PDF parts</small></span><span class='chev'>&#9660;</span></button>
+        <div class='lib-panel'><div class='lib-panel-inner'>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Signals%20&amp;%20Systems/1.Signal&amp;Systems_Gate-ece-Notes-free1.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 1</a>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Signals%20&amp;%20Systems/2.Signal&amp;Systems_Gate-ece-Notes-free2.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 2</a>
+          <a class='pdf-link' href='https://drive.google.com/file/d/1SCIMWadGuiJDdnrqVVo2WaTo6F1jEJ4o/view?usp=share_link' rel='noopener' target='_blank'><span class='dot'/>Bonus notes</a>
+        </div></div>
+      </div>
+
+      <div class='lib-item'>
+        <button class='lib-q'><span class='ico'>📶</span><span class='txt'><b>Communication Systems</b><small>3 PDF parts</small></span><span class='chev'>&#9660;</span></button>
+        <div class='lib-panel'><div class='lib-panel-inner'>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Communication/1.Communication-Systems_Gate-ece-Notes-free1.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 1</a>
+          <a class='pdf-link' href='https://gatenotes.in/GATE-ECE-NOTES-FREE/Communication/2.Communication-Systems_Gate-ece-Notes-free2.pdf' rel='noopener' target='_blank'><span class='dot'/>Part 2</a>
+          <a class='pdf-link' href='https://drive.google.com/file/d/1xf1MkkUzbTaJNDlA9c4x9C54PGQ6BcUx/view?usp=share_link' rel='noopener' target='_blank'><span class='dot'/>Bonus notes</a>
+        </div></div>
+      </div>
+
+      <div class='lib-item'>
+        <button class='lib-q'><span class='ico'>📦</span><span class='txt'><b>Additional Resources</b><small>5 bonus PDFs</small></span><span class='chev'>&#9660;</span></button>
+        <div class='lib-panel'><div class='lib-panel-inner'>
+          <a class='pdf-link' href='https://drive.google.com/file/d/1pN1qLBzeSINJ29a7S5wSgjbVzUpMmMjf/view?usp=sharing' rel='noopener' target='_blank'><span class='dot'/>Resource 1</a>
+          <a class='pdf-link' href='https://drive.google.com/file/d/11wPDOpTRPFmP-_j0BRWFcU3CVL0VuHdU/view?usp=sharing' rel='noopener' target='_blank'><span class='dot'/>Resource 2</a>
+          <a class='pdf-link' href='https://drive.google.com/file/d/1oXXGLfpWlSo0fErLWw1OwjXba1S__yPm/view?usp=sharing' rel='noopener' target='_blank'><span class='dot'/>Resource 3</a>
+          <a class='pdf-link' href='https://drive.google.com/file/d/1bhmMioyHIgFL2SA1z7fdAvvVV_kk-zTM/view?usp=sharing' rel='noopener' target='_blank'><span class='dot'/>Resource 4</a>
+          <a class='pdf-link' href='https://drive.google.com/file/d/1ukWzeFYERC_IoV8QTpbjCLv5NXKjsdmF/view?usp=sharing' rel='noopener' target='_blank'><span class='dot'/>Resource 5</a>
+        </div></div>
+      </div>
+
+    </div>
+    <p style='font-size:12.5px;color:var(--ink-soft);margin-top:16px'>Note: Google Drive links open in the file owner&#8217;s viewer &#8212; use &#8220;Download&#8221; from there to save a copy.</p>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-syllabus' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML30' locked='true' title='Syllabus and Exam Pattern' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section'>
+  <div class='wrap'>
+    <div class='head-row'><div><span class='kicker'>Know the exam</span><h2>GATE ECE Syllabus &amp; Subject Weightage</h2><div class='rule'/></div></div>
+    <div style='overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-lg)'>
+      <table style='width:100%;border-collapse:collapse;font-size:14px;background:var(--paper-raised)'>
+        <thead><tr>
+          <th style='background:var(--ink);color:#fff;padding:12px 16px;text-align:left'>Subject</th>
+          <th style='background:var(--ink);color:#fff;padding:12px 16px;text-align:left'>Typical Weightage</th>
+          <th style='background:var(--ink);color:#fff;padding:12px 16px;text-align:left'>Key Topics</th>
+        </tr></thead>
+        <tbody>
+          <tr><td style='padding:12px 16px;border-top:1px solid var(--line)'>Network Theory</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>High</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Circuit analysis, network theorems, two-port networks</td></tr>
+          <tr><td style='padding:12px 16px;border-top:1px solid var(--line)'>Electromagnetic Theory</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Medium</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Electrostatics, wave propagation, transmission lines</td></tr>
+          <tr><td style='padding:12px 16px;border-top:1px solid var(--line)'>Control Systems</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>High</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Stability, root locus, frequency response</td></tr>
+          <tr><td style='padding:12px 16px;border-top:1px solid var(--line)'>Electronic Devices &amp; Circuits</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Medium</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Diodes, BJT, MOSFET characteristics</td></tr>
+          <tr><td style='padding:12px 16px;border-top:1px solid var(--line)'>Analog Electronics</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Medium</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Amplifiers, op-amps, feedback circuits</td></tr>
+          <tr><td style='padding:12px 16px;border-top:1px solid var(--line)'>Digital Circuits</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Medium</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Logic gates, sequential circuits, number systems</td></tr>
+          <tr><td style='padding:12px 16px;border-top:1px solid var(--line)'>Signals &amp; Systems</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>High</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Fourier, Laplace and Z-transforms</td></tr>
+          <tr><td style='padding:12px 16px;border-top:1px solid var(--line)'>Communication Systems</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Medium</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Modulation techniques, digital communication</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style='font-size:12.5px;color:var(--ink-soft);margin-top:14px'>Weightage is indicative and based on recurring exam trends &#8212; always confirm against the official GATE syllabus for the current year.</p>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-featured' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML18' locked='true' title='Featured Notes' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section' style='background:var(--brand-tint)'>
+  <div class='wrap'>
+    <div class='head-row'>
+      <div><span class='kicker'>Handpicked</span><h2>Featured Notes</h2></div>
+      <a class='btn btn-line' href='/search/label/Featured'>View all featured</a>
+    </div>
+    <div class='grid grid-4' data-fetch-label='Featured' data-max='4' id='featured-notes'>
+      <div class='note-card is-skeleton'><div class='note-thumb'/><div class='note-body'><div class='note-title'>Loading&#8230;</div></div></div>
+    </div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-latest' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML19' locked='true' title='Latest Notes' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section'>
+  <div class='wrap'>
+    <div class='head-row'>
+      <div><span class='kicker'>Fresh uploads</span><h2>Latest Notes</h2></div>
+      <a class='btn btn-line' href='/search'>View all notes</a>
+    </div>
+    <div class='scroller' data-fetch-label='' data-max='8' id='latest-notes'>
+      <div class='note-card is-skeleton'><div class='note-thumb'/><div class='note-body'><div class='note-title'>Loading&#8230;</div></div></div>
+    </div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-exams' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML23' locked='true' title='Exam Categories' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section' style='background:var(--brand-tint)'>
+  <div class='wrap'>
+    <div class='head-row'><div><span class='kicker'>Prepare exam-wise</span><h2>Exam Categories</h2></div></div>
+    <div class='grid grid-4'>
+      <a class='tile' href='/search/label/GATE-Paper-Pattern'><span class='ico'>📋</span><b>Paper Pattern</b><small>Marks &amp; sections breakdown</small></a>
+      <a class='tile' href='/search/label/Syllabus'><span class='ico'>📚</span><b>Syllabus</b><small>Full subject-wise syllabus</small></a>
+      <a class='tile' href='/search/label/Cutoff'><span class='ico'>📈</span><b>Cutoffs</b><small>Previous year cutoff trends</small></a>
+      <a class='tile' href='/search/label/PSU-Recruitment'><span class='ico'>🏢</span><b>PSU Recruitment</b><small>PSUs hiring via GATE score</small></a>
+    </div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-blog-posts' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML25' locked='true' title='Latest Blog Posts' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section'>
+  <div class='wrap'>
+    <div class='head-row'><div><span class='kicker'>From the blog</span><h2>Latest Blog Posts</h2></div></div>
+    <div class='grid grid-3' data-fetch-label='' data-max='3' id='featured-blog-posts'>
+      <div class='note-card is-skeleton'><div class='note-thumb'/><div class='note-body'><div class='note-title'>Loading&#8230;</div></div></div>
+    </div>
+    <div style='text-align:center;margin-top:30px'><a class='btn btn-solid' href='/search'>View All Blogs</a></div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-pyq' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML26' locked='true' title='PYQ Section' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section' style='background:var(--brand-tint)'>
+  <div class='wrap'>
+    <div class='head-row'>
+      <div><span class='kicker'>Practice with real papers</span><h2>Previous Year Questions</h2></div>
+      <a class='btn btn-line' href='/search/label/PYQ'>View all PYQs</a>
+    </div>
+    <div class='grid grid-4' data-fetch-label='PYQ' data-max='4' id='pyq-notes'>
+      <div class='note-card is-skeleton'><div class='note-thumb'/><div class='note-body'><div class='note-title'>Loading&#8230;</div></div></div>
+    </div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-comparison' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML31' locked='true' title='GATE ECE Paper Pattern' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section'>
+  <div class='wrap'>
+    <div class='head-row'><div><span class='kicker'>Know the paper</span><h2>GATE ECE Paper Pattern</h2><div class='rule'/></div></div>
+    <div style='overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-lg)'>
+      <table style='width:100%;border-collapse:collapse;font-size:14px;background:var(--paper-raised)'>
+        <thead><tr>
+          <th style='background:var(--ink);color:#fff;padding:12px 16px;text-align:left'>Section</th>
+          <th style='background:var(--ink);color:#fff;padding:12px 16px;text-align:left'>Typical Share</th>
+          <th style='background:var(--ink);color:#fff;padding:12px 16px;text-align:left'>Notes</th>
+        </tr></thead>
+        <tbody>
+          <tr><td style='padding:12px 16px;border-top:1px solid var(--line)'><strong>General Aptitude</strong></td><td style='padding:12px 16px;border-top:1px solid var(--line)'>~15%</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Verbal and numerical ability, common to all GATE papers</td></tr>
+          <tr><td style='padding:12px 16px;border-top:1px solid var(--line)'><strong>Engineering Mathematics</strong></td><td style='padding:12px 16px;border-top:1px solid var(--line)'>~15%</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Linear algebra, calculus, probability, transforms</td></tr>
+          <tr><td style='padding:12px 16px;border-top:1px solid var(--line)'><strong>Core ECE Subjects</strong></td><td style='padding:12px 16px;border-top:1px solid var(--line)'>~70%</td><td style='padding:12px 16px;border-top:1px solid var(--line)'>Network Theory, EMT, Control Systems, Electronic Devices, Analog &amp; Digital Electronics, Signals &amp; Systems, Communication Systems</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style='font-size:12.5px;color:var(--ink-soft);margin-top:14px'>Section-wise share is indicative and based on recurring exam trends &#8212; always confirm against the official GATE brochure for the current year.</p>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-glossary' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML32' locked='true' title='Glossary' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section' style='background:var(--brand-tint)'>
+  <div class='wrap'>
+    <div class='head-row'><div><span class='kicker'>Key terms</span><h2>GATE ECE Glossary</h2><div class='rule'/></div></div>
+    <div class='grid grid-4'>
+      <div class='tile'><b>Two-Port Network</b><small>A circuit with two pairs of terminals used to model signal transmission, central to Network Theory.</small></div>
+      <div class='tile'><b>Root Locus</b><small>A graphical method in Control Systems showing how closed-loop poles move as a system parameter varies.</small></div>
+      <div class='tile'><b>MOSFET</b><small>A type of field-effect transistor used to switch or amplify signals, core to Electronic Devices.</small></div>
+      <div class='tile'><b>Fourier Transform</b><small>A mathematical tool in Signals &amp; Systems that converts a time-domain signal into its frequency components.</small></div>
+      <div class='tile'><b>Modulation</b><small>The process of varying a carrier signal to transmit information, fundamental to Communication Systems.</small></div>
+      <div class='tile'><b>Transmission Line</b><small>A structure that guides electromagnetic waves, studied in Electromagnetic Theory.</small></div>
+      <div class='tile'><b>Sequential Circuit</b><small>A digital circuit whose output depends on current input and past state, e.g. flip-flops and counters.</small></div>
+      <div class='tile'><b>Op-Amp</b><small>An operational amplifier, a core building block in Analog Electronics circuits.</small></div>
+    </div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-toppers' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML2' locked='false' title='Toppers Strategy' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section'>
+  <div class='wrap'>
+    <div class='head-row'><div><span class='kicker'>Learn from the best</span><h2>GATE &amp; ESE Toppers&#8217; Strategy</h2></div></div>
+    <div class='grid grid-3'>
+      <div class='tile'><h3 style='font-size:16px'>Build a subject-wise revision cycle</h3><p style='color:var(--ink-soft);font-size:13.5px'>Revise Network Theory, EMT and Control Systems on a fixed weekly rotation using short handwritten notes.</p></div>
+      <div class='tile'><h3 style='font-size:16px'>Solve PYQs on a timer</h3><p style='color:var(--ink-soft);font-size:13.5px'>Practising the last ten years of GATE and ESE PYQs under exam-like time limits is the most repeated topper advice.</p></div>
+      <div class='tile'><h3 style='font-size:16px'>Keep one formula sheet per subject</h3><p style='color:var(--ink-soft);font-size:13.5px'>A single, well-organised formula sheet per subject makes last-week revision fast and stress-free.</p></div>
+    </div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-faq' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML3' locked='false' title='FAQ' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section' style='background:var(--brand-tint)'>
+  <div class='wrap' style='max-width:800px'>
+    <div class='head-row'><div><span class='kicker'>Common questions</span><h2>Frequently Asked Questions</h2></div></div>
+    <div id='faq-list'>
+      <div class='faq-item'><button class='faq-q'>Are the GATE ECE notes free to download?<span class='plus'>+</span></button><div class='faq-a'><p>Yes. Every note, PYQ set and formula sheet on Edutube Education is free to view and download, with no signup required.</p></div></div>
+      <div class='faq-item'><button class='faq-q'>Which subjects are covered in the Notes Library?<span class='plus'>+</span></button><div class='faq-a'><p>Network Theory, Electromagnetic Theory, Control Systems, Electronic Devices &amp; Circuits, Analog Electronics, Digital Circuits, Signals &amp; Systems and Communication Systems.</p></div></div>
+      <div class='faq-item'><button class='faq-q'>Are these notes enough for GATE and ESE preparation?<span class='plus'>+</span></button><div class='faq-a'><p>These handwritten notes work best alongside standard textbooks and regular PYQ practice &#8212; they are designed for quick revision, not as a replacement for full study.</p></div></div>
+      <div class='faq-item'><button class='faq-q'>Can I download the notes as PDF?<span class='plus'>+</span></button><div class='faq-a'><p>Yes, every subject in the Notes Library links directly to a downloadable PDF.</p></div></div>
+      <div class='faq-item'><button class='faq-q'>What is the difference between GATE and ESE?<span class='plus'>+</span></button><div class='faq-a'><p>GATE is mainly used for M.Tech admissions and PSU recruitment, while ESE (Engineering Services Examination) recruits directly into Indian government engineering services.</p></div></div>
+      <div class='faq-item'><button class='faq-q'>Which GATE ECE subject has the highest weightage?<span class='plus'>+</span></button><div class='faq-a'><p>Network Theory, Control Systems and Signals &amp; Systems typically carry high weightage in the GATE ECE exam based on recurring past-year trends.</p></div></div>
+      <div class='faq-item'><button class='faq-q'>How should I start GATE ECE preparation?<span class='plus'>+</span></button><div class='faq-a'><p>Start by reviewing the syllabus, then study each core subject using concise notes, followed by regular PYQ practice and formula-sheet revision in the final weeks.</p></div></div>
+      <div class='faq-item'><button class='faq-q'>Does Edutube Education cover PSU exam preparation?<span class='plus'>+</span></button><div class='faq-a'><p>Yes, many PSUs recruit through GATE scores, so the same core-subject notes and PYQs on this site support PSU exam preparation as well.</p></div></div>
+    </div>
+  </div>
+</section>
+<script type='application/ld+json'>
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;FAQPage&quot;,
+  &quot;mainEntity&quot;: [
+    {&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;Are the GATE ECE notes free to download?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;Yes. Every note, PYQ set and formula sheet on Edutube Education is free to view and download, with no signup required.&quot;}},
+    {&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;Which subjects are covered in the Notes Library?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;Network Theory, Electromagnetic Theory, Control Systems, Electronic Devices and Circuits, Analog Electronics, Digital Circuits, Signals and Systems, and Communication Systems.&quot;}},
+    {&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;Are these notes enough for GATE and ESE preparation?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;These handwritten notes work best alongside standard textbooks and regular PYQ practice, designed for quick revision rather than a full replacement.&quot;}},
+    {&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;Can I download the notes as PDF?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;Yes, every subject in the Notes Library links directly to a downloadable PDF.&quot;}},
+    {&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;What is the difference between GATE and ESE?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;GATE is mainly used for M.Tech admissions and PSU recruitment, while ESE recruits directly into Indian government engineering services.&quot;}},
+    {&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;Which GATE ECE subject has the highest weightage?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;Network Theory, Control Systems and Signals and Systems typically carry high weightage based on recurring past-year trends.&quot;}},
+    {&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;How should I start GATE ECE preparation?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;Start by reviewing the syllabus, study each core subject using concise notes, then practice PYQs regularly and revise with formula sheets in the final weeks.&quot;}},
+    {&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;Does Edutube Education cover PSU exam preparation?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;Yes, many PSUs recruit through GATE scores, so the same core-subject notes and PYQs support PSU exam preparation as well.&quot;}}
+  ]
+}
+</script>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-newsletter' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML4' locked='false' title='Newsletter' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section'>
+  <div class='wrap'>
+    <div class='newsletter'>
+      <span class='chip' style='background:rgba(255,255,255,.15);color:#fff'>Stay updated</span>
+      <h2 style='color:#fff;margin-top:10px'>Get new notes in your inbox</h2>
+      <p style='opacity:.9;max-width:480px;margin:0 auto'>Join GATE, ESE, JEE and NEET aspirants who get notified the moment new notes, PYQs and formula sheets go live.</p>
+      <form action='#REPLACE-WITH-YOUR-EMAIL-PROVIDER-ENDPOINT' method='post'>
+        <input name='email' placeholder='Enter your email address' required='required' type='email'/>
+        <button class='btn btn-amber' type='submit'>Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-about' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML5' locked='false' title='About Website' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section' style='background:var(--brand-tint)'>
+  <div class='wrap' style='display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center'>
+    <div style='border-radius:var(--radius-lg);overflow:hidden'>
+      <img alt='Students preparing for GATE and ESE exams' src='https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&amp;w=600&amp;auto=format&amp;fit=crop' style='width:100%;aspect-ratio:4/3;object-fit:cover'/>
+    </div>
+    <div>
+      <span class='kicker'>About us</span>
+      <h2>Why Edutube Education exists</h2>
+      <p style='color:var(--ink-soft);font-size:15px'>Edutube Education was started to give GATE, ESE, JEE and NEET aspirants free access to high-quality handwritten notes, previous year questions and exam guides &#8212; the same kind of concise, exam-focused material that toppers use for revision.</p>
+    </div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-stats' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML27' locked='true' title='Statistics' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section'>
+  <div class='wrap'>
+    <div class='stats-band'>
+      <div class='grid grid-4'>
+        <div><b class='stat-counter' data-target='25000'>0</b><span>Total Downloads</span></div>
+        <div><b class='stat-counter' data-target='30'>0</b><span>PDF Note Sets</span></div>
+        <div><b class='stat-counter' data-target='8'>0</b><span>Core Subjects</span></div>
+        <div><b class='stat-counter' data-target='20000'>0</b><span>Monthly Visitors</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+<b:section class='home-section' id='home-testimonials' maxwidgets='1' showaddelement='yes'>
+  <b:widget id='HTML7' locked='false' title='Testimonials' type='HTML' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='content'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+<section class='section' style='background:var(--brand-tint)'>
+  <div class='wrap'>
+    <div class='head-row'><div><span class='kicker'>What students say</span><h2>Testimonials</h2></div></div>
+    <div class='grid grid-3'>
+      <div class='testi-card'><div class='testi-stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div><p style='font-size:14px'>&#8220;The Network Theory notes helped me revise the entire syllabus in the last two weeks before GATE.&#8221;</p><div class='testi-name'><div class='testi-avatar'>A</div><div><strong style='font-size:13px'>Aditi Sharma</strong><div style='font-size:11.5px;color:var(--ink-soft)'>GATE Aspirant</div></div></div></div>
+      <div class='testi-card'><div class='testi-stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div><p style='font-size:14px'>&#8220;PYQs with clear solutions made a huge difference to my ESE score.&#8221;</p><div class='testi-name'><div class='testi-avatar'>R</div><div><strong style='font-size:13px'>Rohan Verma</strong><div style='font-size:11.5px;color:var(--ink-soft)'>ESE Aspirant</div></div></div></div>
+      <div class='testi-card'><div class='testi-stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div><p style='font-size:14px'>&#8220;Having every subject&#8217;s PDFs in one library saved me so much time.&#8221;</p><div class='testi-name'><div class='testi-avatar'>S</div><div><strong style='font-size:13px'>Sneha Patil</strong><div style='font-size:11.5px;color:var(--ink-soft)'>JEE Aspirant</div></div></div></div>
+    </div>
+  </div>
+</section>
+</b:includable>
+  </b:widget>
+</b:section>
+
+</main>
+</b:if>
+
+<b:if cond='data:blog.url != data:blog.homepageUrl'>
+<main class='wrap' id='main-content' style='padding:32px 0 8px'>
+  <div class='layout-2col'>
+    <div class='main-col'>
+    <b:section class='main-section' id='main' maxwidgets='1' showaddelement='no'>
+      <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
+        <b:widget-settings>
+          <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+          <b:widget-setting name='commentLabel'>Comments</b:widget-setting>
+          <b:widget-setting name='style.textcolor'>#ffffff</b:widget-setting>
+          <b:widget-setting name='showShareButtons'>true</b:widget-setting>
+          <b:widget-setting name='authorLabel'>Posted by:</b:widget-setting>
+          <b:widget-setting name='showCommentLink'>true</b:widget-setting>
+          <b:widget-setting name='style.urlcolor'>#ffffff</b:widget-setting>
+          <b:widget-setting name='showAuthor'>true</b:widget-setting>
+          <b:widget-setting name='style.linkcolor'>#ffffff</b:widget-setting>
+          <b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+          <b:widget-setting name='style.bgcolor'>#ffffff</b:widget-setting>
+          <b:widget-setting name='timestampLabel'/>
+          <b:widget-setting name='reactionsLabel'/>
+          <b:widget-setting name='showAuthorProfile'>true</b:widget-setting>
+          <b:widget-setting name='style.layout'>1x1</b:widget-setting>
+          <b:widget-setting name='showLabels'>true</b:widget-setting>
+          <b:widget-setting name='showLocation'>false</b:widget-setting>
+          <b:widget-setting name='postLabelsLabel'>Tags:</b:widget-setting>
+          <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+          <b:widget-setting name='postsPerAd'>1</b:widget-setting>
+          <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+          <b:widget-setting name='style.bordercolor'>#ffffff</b:widget-setting>
+          <b:widget-setting name='showInlineAds'>false</b:widget-setting>
+          <b:widget-setting name='showReactions'>false</b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'>
+      <b:if cond='data:blog.pageType == &quot;item&quot;'>
+        <b:loop values='data:posts' var='post'><b:include data='post' name='post'/></b:loop>
+      <b:elseif cond='data:blog.pageType == &quot;static_page&quot;'/>
+        <b:loop values='data:posts' var='post'><b:include data='post' name='page'/></b:loop>
+      <b:elseif cond='data:blog.pageType == &quot;error_page&quot;'/>
+        <div class='tile' style='padding:60px 30px;text-align:center;max-width:560px;margin:20px auto'>
+          <h1 style='font-size:26px'>404 &#8212; Page Not Found</h1>
+          <p style='color:var(--ink-soft)'>The page you&#8217;re looking for doesn&#8217;t exist or hasn&#8217;t been created yet.</p>
+          <a class='btn btn-solid' expr:href='data:blog.homepageUrl' style='margin-top:10px'>Go to Homepage</a>
+        </div>
+      <b:else/>
+        <b:include name='archiveToolbar'/>
+        <div class='archive-grid' id='archive-grid'>
+          <b:loop values='data:posts' var='post'><b:include data='post' name='postCard'/></b:loop>
+        </div>
+        <b:if cond='data:posts.size == 0'>
+          <div class='tile' style='padding:40px;text-align:center'>
+            <h2 style='font-size:19px'>No notes found</h2>
+            <p style='color:var(--ink-soft)'>Try a different search term or browse a label from the menu.</p>
+          </div>
+        </b:if>
+        <div id='blog-pager' style='margin-top:28px;text-align:center'/>
+        <b:include name='nextprev'/>
+      </b:if>
+    </b:includable>
+        <b:includable id='aboutPostAuthor'>
+  <div class='author-name'>
+    <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+      <span>
+        <data:post.author.name/>
+      </span>
+    </a>
+  </div>
+  <div>
+    <span class='author-desc'>
+      <data:post.author.aboutMe/>
+    </span>
+  </div>
+</b:includable>
+        <b:includable id='addComments'>
+  <a expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:message name='messages.postAComment'/>
+  </a>
+</b:includable>
+        <b:includable id='archiveToolbar'>
+      <div class='breadcrumbs'>
+        <a expr:href='data:blog.homepageUrl'>Home</a><span>/</span>
+        <b:if cond='data:blog.searchLabel'><span><data:blog.searchLabel/></span>
+        <b:elseif cond='data:blog.searchQuery'/><span>Search results for &#8220;<data:blog.searchQuery/>&#8221;</span>
+        <b:else/><span>All Notes &amp; Articles</span></b:if>
+      </div>
+      <div class='archive-toolbar'>
+        <h1 style='font-size:clamp(20px,3vw,28px);margin:0'>
+          <b:if cond='data:blog.searchLabel'><data:blog.searchLabel/>
+          <b:elseif cond='data:blog.searchQuery'/>Search results for &#8220;<data:blog.searchQuery/>&#8221;
+          <b:else/>All Notes &amp; Blog Posts</b:if>
+        </h1>
+        <div aria-label='Toggle view' class='view-toggle' role='group'>
+          <button aria-label='Grid view' class='is-active' data-view='grid' type='button'>&#9638;</button>
+          <button aria-label='List view' data-view='list' type='button'>&#9776;</button>
+        </div>
+      </div>
+    </b:includable>
+        <b:includable id='blogThisShare'>
+  <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=270,width=475\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+        <b:includable id='bylineByName' var='byline'>
+  <b:switch var='data:byline.name'>
+  <b:case value='share'/>
+    <b:include cond='data:post.shareUrl' name='postShareButtons'/>
+  <b:case value='comments'/>
+    <b:include cond='data:post.allowComments' name='postCommentsLink'/>
+  <b:case value='location'/>
+    <b:include cond='data:post.location' name='postLocation'/>
+  <b:case value='timestamp'/>
+    <b:include cond='not data:view.isPage' name='postTimestamp'/>
+  <b:case value='author'/>
+    <b:include name='postAuthor'/>
+  <b:case value='labels'/>
+    <b:include cond='data:post.labels' name='postLabels'/>
+  <b:case value='icons'/>
+    <b:include cond='data:post.emailPostUrl' name='emailPostIcon'/>
+  </b:switch>
+</b:includable>
+        <b:includable id='bylineRegion' var='regionItems'>
+  <b:loop values='data:regionItems' var='byline'>
+    <b:include data='byline' name='bylineByName'/>
+  </b:loop>
+</b:includable>
+        <b:includable id='commentAuthorAvatar'>
+  <div class='avatar-image-container'>
+    <img class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='35' width='35'/>
+  </div>
+</b:includable>
+        <b:includable id='commentDeleteIcon' var='comment'>
+  <span expr:class='&quot;item-control &quot; + data:comment.adminClass'>
+    <b:if cond='data:showCmtPopup'>
+      <div class='goog-toggle-button'>
+        <div class='goog-inline-block comment-action-icon'/>
+      </div>
+    <b:else/>
+      <a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:messages.deleteComment'>
+        <img src='https://resources.blogblog.com/img/icon_delete13.gif'/>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+        <b:includable id='commentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+        <b:includable id='commentFormIframeSrc' var='post'>
+  <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+</b:includable>
+        <b:includable id='commentItem' var='comment'>
+  <div class='comment' expr:id='&quot;c&quot; + data:comment.id'>
+    <b:include cond='data:blog.enabledCommentProfileImages' name='commentAuthorAvatar'/>
+
+    <div class='comment-block'>
+      <div class='comment-author'>
+        <b:if cond='data:comment.authorUrl'>
+          <b:message name='messages.authorSaidWithLink'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+            <b:param expr:value='data:comment.authorUrl' name='authorUrl'/>
+          </b:message>
+        <b:else/>
+          <b:message name='messages.authorSaid'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+          </b:message>
+        </b:if>
+      </div>
+      <div expr:class='&quot;comment-body&quot; + (data:comment.isDeleted ? &quot; deleted&quot; : &quot;&quot;)'>
+        <data:comment.body/>
+      </div>
+      <div class='comment-footer'>
+        <span class='comment-timestamp'>
+          <a expr:href='data:comment.url' title='comment permalink'>
+            <data:comment.timestamp/>
+          </a>
+          <b:include data='comment' name='commentDeleteIcon'/>
+        </span>
+      </div>
+    </div>
+  </div>
+</b:includable>
+        <b:includable id='commentList' var='comments'>
+  <div id='comments-block'>
+    <b:loop values='data:comments' var='comment'>
+      <b:include data='comment' name='commentItem'/>
+    </b:loop>
+  </div>
+</b:includable>
+        <b:includable id='commentPicker' var='post'>
+  <b:if cond='data:post.showThreadedComments'>
+    <b:include data='post' name='threadedComments'/>
+  <b:else/>
+    <b:include data='post' name='comments'/>
+  </b:if>
+</b:includable>
+        <b:includable id='comments' var='post'>
+      <section class='comments' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+        <a name='comments'/>
+        <b:if cond='data:post.allowComments'>
+          <h3 class='title'><data:messages.comments/></h3>
+          <div expr:id='data:widget.instanceId + &quot;_comments-block-wrapper&quot;'>
+            <div id='comments-block'>
+              <b:loop values='data:post.comments' var='comment'>
+                <div class='comment' expr:id='&quot;c&quot; + data:comment.id'>
+                  <div class='comment-block'>
+                    <div class='comment-author'>
+                      <b:if cond='data:comment.authorUrl'><b:message name='messages.authorSaidWithLink'><b:param expr:value='data:comment.author' name='authorName'/><b:param expr:value='data:comment.authorUrl' name='authorUrl'/></b:message>
+                      <b:else/><b:message name='messages.authorSaid'><b:param expr:value='data:comment.author' name='authorName'/></b:message></b:if>
+                    </div>
+                    <div class='comment-body'><data:comment.body/></div>
+                  </div>
+                </div>
+              </b:loop>
+            </div>
+          </div>
+          <div class='footer'>
+            <b:if cond='data:post.embedCommentForm'>
+              <b:if cond='data:post.allowNewComments'>
+                <div class='comment-form'>
+                  <a name='comment-form'/>
+                  <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+                  <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+                  <data:post.cmtfpIframe/>
+                  <script type='text/javascript'>BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);</script>
+                </div>
+              <b:else/><data:post.noNewCommentsText/></b:if>
+            </b:if>
+          </div>
+        </b:if>
+      </section>
+    </b:includable>
+        <b:includable id='commentsLink'>
+  <a class='comment-link' expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:if cond='data:post.numberOfComments &gt; 0'>
+      <b:message name='messages.numberOfComments'>
+        <b:param expr:value='data:post.numberOfComments' name='numComments'/>
+      </b:message>
+    <b:else/>
+      <data:messages.postAComment/>
+    </b:if>
+  </a>
+</b:includable>
+        <b:includable id='commentsLinkIframe'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+        <b:includable id='commentsTitle'>
+  <h3 class='title'><data:messages.comments/></h3>
+</b:includable>
+        <b:includable id='defaultAdUnit'>
+  <ins class='adsbygoogle' data-ad-format='auto' expr:data-ad-client='data:adClientId ?: data:blog.adsenseClientId' expr:data-ad-host='data:blog.adsenseHostId' expr:style='data:style ?: &quot;display: block;&quot;'>
+    <b:attr cond='not data:blog.analytics4' expr:value='data:blog.analyticsAccountNumber' name='data-analytics-uacct'/>
+  </ins>
+  <script>
+   (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+</b:includable>
+        <b:includable id='emailPostIcon'>
+  <span class='byline post-icons'>
+    <!-- email post links -->
+    <span class='item-action'>
+      <a expr:href='data:post.emailPostUrl' expr:title='data:messages.emailPost'>
+        <b:include data='{ iconClass: &quot;touch-icon sharing-icon&quot; }' name='emailIcon'/>
+      </a>
+    </span>
+  </span>
+</b:includable>
+        <b:includable id='facebookShare'>
+  <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=430,width=640\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+        <b:includable id='feedLinks'>
+  <b:if cond='!data:view.isPost'> <!-- Blog feed links -->
+    <b:if cond='data:feedLinks'>
+      <div class='blog-feeds'>
+        <b:include data='feedLinks' name='feedLinksBody'/>
+      </div>
+    </b:if>
+  <b:else/> <!--Post feed links -->
+    <div class='post-feeds'>
+      <b:loop values='data:posts' var='post'>
+        <b:if cond='data:post.allowComments and data:post.feedLinks'>
+          <b:include data='post.feedLinks' name='feedLinksBody'/>
+        </b:if>
+      </b:loop>
+    </div>
+  </b:if>
+</b:includable>
+        <b:includable id='feedLinksBody' var='links'>
+  <div class='feed-links'>
+  <data:messages.subscribeTo/>
+  <b:loop values='data:links' var='f'>
+     <a class='feed-link' expr:href='data:f.url' expr:type='data:f.mimeType' target='_blank'><data:f.name/> (<data:f.feedType/>)</a>
+  </b:loop>
+  </div>
+</b:includable>
+        <b:includable id='footerBylines'>
+  <b:if cond='data:widgets.Blog.first.footerBylines'>
+    <b:loop index='i' values='data:widgets.Blog.first.footerBylines' var='region'>
+      <b:if cond='not data:region.items.empty'>
+        <div expr:class='&quot;post-footer-line post-footer-line-&quot; + (data:i + 1)'>
+          <b:with value='&quot;footer-&quot; + (data:i + 1)' var='regionName'>
+            <b:include data='region.items' name='bylineRegion'/>
+          </b:with>
+        </div>
+      </b:if>
+    </b:loop>
+  </b:if>
+</b:includable>
+        <b:includable id='googlePlusShare'>
+</b:includable>
+        <b:includable id='headerByline'>
+  <b:if cond='data:widgets.Blog.first.headerByline'>
+    <div class='post-header'>
+      <div class='post-header-line-1'>
+        <b:with value='&quot;header-1&quot;' var='regionName'>
+          <b:include data='data:widgets.Blog.first.headerByline.items' name='bylineRegion'/>
+        </b:with>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+        <b:includable id='homePageLink'>
+  <a class='home-link' expr:href='data:blog.homepageUrl'>
+    <data:messages.home/>
+  </a>
+</b:includable>
+        <b:includable id='iframeComments' var='post'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+        <b:includable id='inlineAd' var='post'>
+  <b:if cond='!data:view.isPreview'>
+    <b:if cond='data:this.adCode or data:this.adClientId or data:blog.adsenseClientId'>
+      <!-- Ad -->
+      <div class='inline-ad'>
+        <b:if cond='data:this.adCode != &quot;&quot;'>
+          <data:this.adCode/>
+        <b:else/>
+          <b:include cond='data:this.adClientId or data:blog.adsenseClientId' name='defaultAdUnit'/>
+        </b:if>
+      </div>
+    </b:if>
+  <b:else/>
+    <div class='inline-ad'>
+      <div class='inline-ad-placeholder'>
+        <span><b:message name='messages.adsGoHere'/></span>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+        <b:includable id='linkShare'>
+  <b:with value='&quot;window.prompt(\&quot;Copy to clipboard: Ctrl+C, Enter\&quot;, \&quot;&quot; + data:originalUrl + &quot;\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+        <b:includable id='nextPageLink'>
+  <a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' expr:title='data:messages.olderPosts'>
+    <data:messages.olderPosts/>
+  </a>
+</b:includable>
+        <b:includable id='nextprev'>
+      <div class='prevnext'>
+        <b:if cond='data:olderPageUrl'><a expr:href='data:olderPageUrl'><small>&#8592; Older</small><span><data:olderPageTitle/></span></a></b:if>
+        <b:if cond='data:newerPageUrl'><a expr:href='data:newerPageUrl' style='text-align:right'><small>Newer &#8594;</small><span><data:newerPageTitle/></span></a></b:if>
+      </div>
+    </b:includable>
+        <b:includable id='otherSharingButton'>
+  <span class='sharing-platform-button sharing-element-other' expr:aria-label='data:messages.shareToOtherApps.escaped' expr:data-url='data:originalUrl' expr:title='data:messages.shareToOtherApps.escaped' role='menuitem' tabindex='-1'>
+    <b:with value='{key: &quot;sharingOther&quot;}' var='platform'>
+      <b:include name='sharingPlatformIcon'/>
+    </b:with>
+    <span class='platform-sharing-text'><data:messages.shareOtherApps.escaped/></span>
+  </span>
+</b:includable>
+        <b:includable id='page' var='post'>
+      <div class='static-page'>
+        <div class='breadcrumbs'><a expr:href='data:blog.homepageUrl'>Home</a><span>/</span><span><data:post.title/></span></div>
+        <h1 class='post-title'><data:post.title/></h1>
+        <div class='post-body'><data:post.body/></div>
+      </div>
+    </b:includable>
+        <b:includable id='platformShare'>
+  <a expr:class='&quot;goog-inline-block sharing-&quot; + data:platform.key' expr:data-url='data:originalUrl' expr:href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:onclick='data:onclick ? data:onclick : &quot;&quot;' expr:title='data:platform.shareMessage' target='_blank'>
+    <span class='share-button-link-text'>
+      <data:platform.shareMessage/>
+    </span>
+  </a>
+</b:includable>
+        <b:includable id='post' var='post'>
+      <article class='single-post'>
+        <div class='breadcrumbs'>
+          <a expr:href='data:blog.homepageUrl'>Home</a><span>/</span>
+          <b:if cond='data:post.labels'><a expr:href='data:post.labels.first.url'><data:post.labels.first.name/></a><span>/</span></b:if>
+          <span><data:post.title/></span>
+        </div>
+        <h1 class='post-title'><data:post.title/></h1>
+        <div class='post-head-meta' style='display:flex;gap:14px;flex-wrap:wrap;color:var(--ink-soft);font-size:13px;margin:14px 0'>
+          <span>👤 <data:post.author.name/></span>
+          <span>📅 <data:post.date/></span>
+          <span expr:data-body-words='data:post.body' id='reading-time'>&#9203; Calculating&#8230;</span>
+        </div>
+        <b:if cond='data:post.featuredImage'>
+          <img alt='' class='post-cover' expr:src='resizeImage(data:post.featuredImage,1200,&quot;16:9&quot;)' loading='eager'/>
+        </b:if>
+        <details class='post-toc' id='post-toc'><summary>Table of Contents</summary><ol id='toc-list'/></details>
+        <div class='post-body' id='post-body-content'><data:post.body/></div>
+        <div class='share-row'>
+          <a aria-label='WhatsApp' class='share-btn' expr:href='&quot;https://wa.me/?text=&quot; + data:post.title + &quot; &quot; + data:post.url' target='_blank'>💬</a>
+          <a aria-label='Twitter' class='share-btn' expr:href='&quot;https://twitter.com/intent/tweet?url=&quot; + data:post.url + &quot;&amp;text=&quot; + data:post.title' target='_blank'>🐦</a>
+          <a aria-label='Facebook' class='share-btn' expr:href='&quot;https://www.facebook.com/sharer/sharer.php?u=&quot; + data:post.url' target='_blank'>📱</a>
+          <button aria-label='Copy link' class='share-btn' data-copy-link='' expr:data-url='data:post.url' type='button'>🔗</button>
+        </div>
+        <b:if cond='data:post.labels'>
+          <div class='post-labels'><b:loop values='data:post.labels' var='label'><a class='chip chip-brand' expr:href='data:label.url'><data:label.name/></a></b:loop></div>
+        </b:if>
+        <div class='author-box'>
+          <div class='author-avatar author-initial' expr:data-name='data:post.author.name'>👤</div>
+          <div><strong><data:post.author.name/></strong><p style='margin:4px 0 0;font-size:13px;color:var(--ink-soft)'>Contributor at <data:blog.title/>.</p></div>
+        </div>
+        <h2 style='font-size:19px'>Related Notes</h2>
+        <div id='related-posts'>
+          <b:if cond='data:post.labels'><span class='visually-hidden' expr:data-related-label='data:post.labels.first.name' style='display:none'/></b:if>
+        </div>
+        <div expr:data-current-date='data:post.date.iso8601' expr:data-current-url='data:post.url' id='post-prevnext'/>
+        <b:include data='post' name='comments'/>
+      </article>
+    </b:includable>
+        <b:includable id='postAuthor'>
+  <span class='byline post-author vcard'>
+    <span class='post-author-label'>
+      <data:byline.label/>
+    </span>
+    <span class='fn'>
+      <b:if cond='data:post.author.profileUrl'>
+        <meta expr:content='data:post.author.profileUrl'/>
+        <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+          <span><data:post.author.name/></span>
+        </a>
+      <b:else/>
+        <span><data:post.author.name/></span>
+      </b:if>
+    </span>
+  </span>
+</b:includable>
+        <b:includable id='postBody' var='post'>
+  <!-- If metaDescription is empty, use the post body as the schema.org description too, for G+/FB snippeting. -->
+  <div class='post-body entry-content float-container' expr:id='&quot;post-body-&quot; + data:post.id'>
+    <data:post.body/>
+  </div>
+</b:includable>
+        <b:includable id='postBodySnippet' var='post'>
+  <b:include data='post' name='postBody'/>
+</b:includable>
+        <b:includable id='postCard' var='post'>
+      <article class='note-card'>
+        <b:if cond='data:post.featuredImage'>
+        <a class='note-thumb' expr:href='data:post.url' expr:style='&quot;background-image:url(&quot; + resizeImage(data:post.featuredImage,600,&quot;16:9&quot;) + &quot;)&quot;'>
+          <b:if cond='data:post.labels'><span class='chip chip-brand'><data:post.labels.first.name/></span></b:if>
+        </a>
+        <b:else/>
+        <a class='note-thumb' expr:href='data:post.url' style='background-image:url(https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&amp;w=600&amp;auto=format&amp;fit=crop)'>
+          <b:if cond='data:post.labels'><span class='chip chip-brand'><data:post.labels.first.name/></span></b:if>
+        </a>
+        </b:if>
+        <div class='note-body'>
+          <b:if cond='data:post.labels'><span class='note-cat'><data:post.labels.first.name/></span></b:if>
+          <h2 class='note-title'><a expr:href='data:post.url'><data:post.title/></a></h2>
+          <p class='note-excerpt'><data:post.snippet/></p>
+          <div class='note-meta'><span>📅 <data:post.date/></span><span>👤 <data:post.author.name/></span></div>
+        </div>
+      </article>
+    </b:includable>
+        <b:includable id='postCommentsAndAd' var='post'>
+  <article class='post-outer-container'>
+    <!-- Post title and body -->
+    <div class='post-outer'>
+      <b:include data='post' name='post'/>
+    </div>
+
+    <!-- Comments -->
+    <b:include cond='data:view.isSingleItem' data='post' name='commentPicker'/>
+
+    <!-- Show ad inside post container, after comments, if single item. -->
+    <b:include cond='data:view.isSingleItem and data:post.includeAd' data='post' name='inlineAd'/>
+  </article>
+
+  <!-- Show ad outside post container (between posts) for feed pages. -->
+  <b:include cond='data:view.isMultipleItems and data:post.includeAd' data='post' name='inlineAd'/>
+</b:includable>
+        <b:includable id='postCommentsLink'>
+  <b:if cond='data:view.isMultipleItems'>
+    <span class='byline post-comment-link container'>
+      <b:include cond='data:post.commentSource != 1' name='commentsLink'/>
+    </span>
+  </b:if>
+</b:includable>
+        <b:includable id='postFooter' var='post'>
+  <div class='post-footer'>
+    <b:include name='footerBylines'/>
+    <b:include data='post' name='postFooterAuthorProfile'/>
+  </div>
+</b:includable>
+        <b:includable id='postFooterAuthorProfile' var='post'>
+  <b:if cond='data:post.author.aboutMe and data:view.isPost'>
+    <div class='author-profile'>
+      <b:if cond='data:post.author.authorPhoto.url'>
+        <img class='author-image' expr:src='data:post.author.authorPhoto.url' width='50px'/>
+        <div class='author-about'>
+          <b:include data='post' name='aboutPostAuthor'/>
+        </div>
+      <b:else/>
+        <b:include data='post' name='aboutPostAuthor'/>
+      </b:if>
+    </div>
+  </b:if>
+</b:includable>
+        <b:includable id='postHeader' var='post'>
+  <b:include name='headerByline'/>
+</b:includable>
+        <b:includable id='postJumpLink' var='post'>
+  <div class='jump-link flat-button'>
+    <a expr:href='data:post.url fragment &quot;more&quot;' expr:title='data:post.title'>
+      <b:eval expr='data:blog.jumpLinkMessage'/>
+    </a>
+  </div>
+</b:includable>
+        <b:includable id='postLabels'>
+  <span class='byline post-labels'>
+    <span class='byline-label'><data:byline.label/></span>
+    <b:loop index='i' values='data:post.labels' var='label'>
+      <a expr:href='data:label.url' rel='tag'>
+        <data:label.name/>
+      </a>
+    </b:loop>
+  </span>
+</b:includable>
+        <b:includable id='postLocation'>
+  <span class='byline post-location'>
+    <data:byline.label/>
+    <a expr:href='data:post.location.mapsUrl' target='_blank'><data:post.location.name/></a>
+  </span>
+</b:includable>
+        <b:includable id='postMeta' var='post'>
+  <b:include data='post' name='postMetadataJSON'/>
+</b:includable>
+        <b:includable id='postMetadataJSONImage'>
+  &quot;image&quot;: {
+    &quot;@type&quot;: &quot;ImageObject&quot;,
+    <b:if cond='data:post.featuredImage.isResizable'>
+    &quot;url&quot;: &quot;<b:eval expr='resizeImage(data:post.featuredImage, 1200, &quot;1200:630&quot;)'/>&quot;,
+    &quot;height&quot;: 630,
+    &quot;width&quot;: 1200
+    <b:else/>
+    &quot;url&quot;: &quot;https://blogger.googleusercontent.com/img/b/U2hvZWJveA/AVvXsEgfMvYAhAbdHksiBA24JKmb2Tav6K0GviwztID3Cq4VpV96HaJfy0viIu8z1SSw_G9n5FQHZWSRao61M3e58ImahqBtr7LiOUS6m_w59IvDYwjmMcbq3fKW4JSbacqkbxTo8B90dWp0Cese92xfLMPe_tg11g/w1200/&quot;,
+    &quot;height&quot;: 348,
+    &quot;width&quot;: 1200
+    </b:if>
+  },
+</b:includable>
+        <b:includable id='postMetadataJSONPublisher'>
+ &quot;publisher&quot;: {
+    &quot;@type&quot;: &quot;Organization&quot;,
+    &quot;name&quot;: &quot;Blogger&quot;,
+    &quot;logo&quot;: {
+      &quot;@type&quot;: &quot;ImageObject&quot;,
+      &quot;url&quot;: &quot;https://blogger.googleusercontent.com/img/b/U2hvZWJveA/AVvXsEgfMvYAhAbdHksiBA24JKmb2Tav6K0GviwztID3Cq4VpV96HaJfy0viIu8z1SSw_G9n5FQHZWSRao61M3e58ImahqBtr7LiOUS6m_w59IvDYwjmMcbq3fKW4JSbacqkbxTo8B90dWp0Cese92xfLMPe_tg11g/h60/&quot;,
+      &quot;width&quot;: 206,
+      &quot;height&quot;: 60
+    }
+  },
+</b:includable>
+        <b:includable id='postPagination'>
+  <div class='blog-pager container' id='blog-pager'>
+    <b:include cond='data:newerPageUrl' name='previousPageLink'/>
+    <b:include cond='data:olderPageUrl' name='nextPageLink'/>
+    <b:include cond='data:view.url != data:blog.homepageUrl' name='homePageLink'/>
+  </div>
+</b:includable>
+        <b:includable id='postReactions'>
+  <!-- Reaction feature no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+        <b:includable id='postShareButtons'>
+  <div class='byline post-share-buttons goog-inline-block'>
+    <b:with value='data:sharingId ?: ((data:widget.instanceId ?: &quot;sharing&quot;) + &quot;-&quot; + (data:regionName ?: &quot;byline&quot;) + &quot;-&quot; + data:post.id)' var='sharingId'>
+      <!-- Note: 'sharingButtons' includable is from the default Sharing widget markup. -->
+      <b:include data='{                                                sharingId: data:sharingId,                                                originalUrl: data:post.url,                                                platforms: data:this.sharing.platforms,                                                shareUrl: data:post.shareUrl,                                                shareTitle: data:post.title,                                              }' name='sharingButtons'/>
+    </b:with>
+  </div>
+</b:includable>
+        <b:includable id='postTimestamp'>
+  <span class='byline post-timestamp'>
+    <data:byline.label/>
+    <b:if cond='data:post.url'>
+      <meta expr:content='data:post.url.canonical'/>
+      <a class='timestamp-link' expr:href='data:post.url' rel='bookmark' title='permanent link'>
+        <time class='published' expr:datetime='data:post.date.iso8601' expr:title='data:post.date.iso8601'>
+          <data:post.date/>
+        </time>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+        <b:includable id='postTitle' var='post'>
+  <a expr:name='data:post.id'/>
+  <b:if cond='data:post.title != &quot;&quot;'>
+    <h3 class='post-title entry-title'>
+      <b:if cond='data:post.link or (data:post.url and data:view.url != data:post.url)'>
+        <a expr:href='data:post.link ?: data:post.url'><data:post.title/></a>
+      <b:else/>
+        <data:post.title/>
+      </b:if>
+    </h3>
+  </b:if>
+</b:includable>
+        <b:includable id='previousPageLink'>
+  <a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' expr:title='data:messages.newerPosts'>
+    <data:messages.newerPosts/>
+  </a>
+</b:includable>
+        <b:includable id='sharingButton'>
+  <span expr:aria-label='data:platform.shareMessage' expr:class='&quot;sharing-platform-button sharing-element-&quot; + data:platform.key' expr:data-href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:data-url='data:originalUrl' expr:title='data:platform.shareMessage' role='menuitem' tabindex='-1'>
+    <b:include name='sharingPlatformIcon'/>
+    <span class='platform-sharing-text'><data:platform.name/></span>
+  </span>
+</b:includable>
+        <b:includable id='sharingButtonContent'>
+  <div class='flat-icon-button ripple'>
+    <b:include name='shareIcon'/>
+  </div>
+</b:includable>
+        <b:includable id='sharingButtons'>
+  <div class='sharing' expr:aria-owns='&quot;sharing-popup-&quot; + data:sharingId' expr:data-title='data:shareTitle'>
+    <button class='sharing-button touch-icon-button' expr:aria-controls='&quot;sharing-popup-&quot; + data:sharingId' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-button-&quot; + data:sharingId' role='button'>
+      <b:include name='sharingButtonContent'/>
+    </button>
+    <b:include name='sharingButtonsMenu'/>
+  </div>
+</b:includable>
+        <b:includable id='sharingButtonsMenu'>
+  <div class='share-buttons-container'>
+    <ul aria-hidden='true' class='share-buttons hidden' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-popup-&quot; + data:sharingId' role='menu'>
+      <b:loop values='(data:platforms ?: data:blog.sharing.platforms) filter (p =&gt; p.key not in {&quot;blogThis&quot;})' var='platform'>
+        <li>
+          <b:include name='sharingButton'/>
+        </li>
+      </b:loop>
+      <li aria-hidden='true' class='hidden'>
+        <b:include name='otherSharingButton'/>
+      </li>
+    </ul>
+  </div>
+</b:includable>
+        <b:includable id='sharingPlatformIcon'>
+  <b:include data='{ iconClass: (&quot;touch-icon sharing-&quot; + data:platform.key) }' expr:name='data:platform.key + &quot;Icon&quot;'/>
+</b:includable>
+        <b:includable id='threadedCommentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+        <b:includable id='threadedCommentJs' var='post'>
+  <script async='async' expr:src='data:post.commentSrc' type='text/javascript'/>
+  <b:template-script inline='true' name='threaded_comments'/>
+  <script type='text/javascript'>
+    blogger.widgets.blog.initThreadedComments(
+        <data:post.commentJso/>,
+        <data:post.commentMsgs/>,
+        <data:post.commentConfig/>);
+  </script>
+</b:includable>
+        <b:includable id='threadedComments' var='post'>
+  <section class='comments threaded' expr:data-embed='data:post.embedCommentForm' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+    <a name='comments'/>
+
+    <b:include name='commentsTitle'/>
+
+    <div class='comments-content'>
+      <b:if cond='data:post.embedCommentForm'>
+        <b:include data='post' name='threadedCommentJs'/>
+      </b:if>
+      <div id='comment-holder'>
+         <data:post.commentHtml/>
+      </div>
+    </div>
+
+    <p class='comment-footer'>
+      <b:if cond='data:post.allowNewComments'>
+        <b:include data='post' name='threadedCommentForm'/>
+      <b:else/>
+        <data:post.noNewCommentsText/>
+      </b:if>
+      <b:if cond='data:post.showManageComments'>
+        <b:include data='post' name='manageComments'/>
+      </b:if>
+    </p>
+
+    <b:if cond='data:showCmtPopup'>
+      <div id='comment-popup'>
+        <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+        </iframe>
+      </div>
+    </b:if>
+  </section>
+</b:includable>
+        <b:includable id='tooltipCss'>
+  <!-- LINT.IfChange -->
+  <style>
+    .post-body a.b-tooltip-container {
+      position: relative;
+      display: inline-block;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip {
+      display: block !important;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translate(-20%, 1px);
+      visibility: hidden;
+      opacity: 0;
+      z-index: 1;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip iframe {
+      width: 200px;
+      height: 198px;
+      max-width: none;
+      border: none;
+      border-radius: 20px;
+      box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.2);
+    }
+
+    @media (hover: hover) {
+      .post-body a.b-tooltip-container:hover .b-tooltip {
+        visibility: visible;
+        opacity: 1;
+      }
+    }
+  </style>
+  <!-- LINT.ThenChange(//depot/google3/java/com/google/blogger/b2/layouts/widgets/v2-style.css) -->
+</b:includable>
+      </b:widget>
+    </b:section>
+    </div>
+    <aside class='sidebar'>
+      <b:section class='sidebar-section' id='sidebar' showaddelement='yes'>
+        <b:widget id='PopularPosts1' locked='false' title='Popular Posts' type='PopularPosts' version='2' visible='true'>
+          <b:widget-settings>
+            <b:widget-setting name='numItemsToShow'>3</b:widget-setting>
+            <b:widget-setting name='showThumbnails'>true</b:widget-setting>
+            <b:widget-setting name='showSnippets'>true</b:widget-setting>
+            <b:widget-setting name='timeRange'>LAST_YEAR</b:widget-setting>
+          </b:widget-settings>
+          <b:includable id='main'>
+        <div class='widget-box'><h3><data:title/></h3><ul class='widget-list'><b:loop values='data:posts' var='post'><li><a expr:href='data:post.href'><data:post.title/></a></li></b:loop></ul></div>
+      </b:includable>
+          <b:includable id='blogThisShare'>
+  <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=270,width=475\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+          <b:includable id='bylineByName' var='byline'>
+  <b:switch var='data:byline.name'>
+  <b:case value='share'/>
+    <b:include cond='data:post.shareUrl' name='postShareButtons'/>
+  <b:case value='comments'/>
+    <b:include cond='data:post.allowComments' name='postCommentsLink'/>
+  <b:case value='location'/>
+    <b:include cond='data:post.location' name='postLocation'/>
+  <b:case value='timestamp'/>
+    <b:include cond='not data:view.isPage' name='postTimestamp'/>
+  <b:case value='author'/>
+    <b:include name='postAuthor'/>
+  <b:case value='labels'/>
+    <b:include cond='data:post.labels' name='postLabels'/>
+  <b:case value='icons'/>
+    <b:include cond='data:post.emailPostUrl' name='emailPostIcon'/>
+  </b:switch>
+</b:includable>
+          <b:includable id='bylineRegion' var='regionItems'>
+  <b:loop values='data:regionItems' var='byline'>
+    <b:include data='byline' name='bylineByName'/>
+  </b:loop>
+</b:includable>
+          <b:includable id='commentsLink'>
+  <a class='comment-link' expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:if cond='data:post.numberOfComments &gt; 0'>
+      <b:message name='messages.numberOfComments'>
+        <b:param expr:value='data:post.numberOfComments' name='numComments'/>
+      </b:message>
+    <b:else/>
+      <data:messages.postAComment/>
+    </b:if>
+  </a>
+</b:includable>
+          <b:includable id='commentsLinkIframe'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+          <b:includable id='emailPostIcon'>
+  <span class='byline post-icons'>
+    <!-- email post links -->
+    <span class='item-action'>
+      <a expr:href='data:post.emailPostUrl' expr:title='data:messages.emailPost'>
+        <b:include data='{ iconClass: &quot;touch-icon sharing-icon&quot; }' name='emailIcon'/>
+      </a>
+    </span>
+  </span>
+</b:includable>
+          <b:includable id='facebookShare'>
+  <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=430,width=640\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+          <b:includable id='footerBylines'>
+  <b:if cond='data:widgets.Blog.first.footerBylines'>
+    <b:loop index='i' values='data:widgets.Blog.first.footerBylines' var='region'>
+      <b:if cond='not data:region.items.empty'>
+        <div expr:class='&quot;post-footer-line post-footer-line-&quot; + (data:i + 1)'>
+          <b:with value='&quot;footer-&quot; + (data:i + 1)' var='regionName'>
+            <b:include data='region.items' name='bylineRegion'/>
+          </b:with>
+        </div>
+      </b:if>
+    </b:loop>
+  </b:if>
+</b:includable>
+          <b:includable id='googlePlusShare'>
+</b:includable>
+          <b:includable id='headerByline'>
+  <b:if cond='data:widgets.Blog.first.headerByline'>
+    <div class='post-header'>
+      <div class='post-header-line-1'>
+        <b:with value='&quot;header-1&quot;' var='regionName'>
+          <b:include data='data:widgets.Blog.first.headerByline.items' name='bylineRegion'/>
+        </b:with>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+          <b:includable id='linkShare'>
+  <b:with value='&quot;window.prompt(\&quot;Copy to clipboard: Ctrl+C, Enter\&quot;, \&quot;&quot; + data:originalUrl + &quot;\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+          <b:includable id='otherSharingButton'>
+  <span class='sharing-platform-button sharing-element-other' expr:aria-label='data:messages.shareToOtherApps.escaped' expr:data-url='data:originalUrl' expr:title='data:messages.shareToOtherApps.escaped' role='menuitem' tabindex='-1'>
+    <b:with value='{key: &quot;sharingOther&quot;}' var='platform'>
+      <b:include name='sharingPlatformIcon'/>
+    </b:with>
+    <span class='platform-sharing-text'><data:messages.shareOtherApps.escaped/></span>
+  </span>
+</b:includable>
+          <b:includable id='platformShare'>
+  <a expr:class='&quot;goog-inline-block sharing-&quot; + data:platform.key' expr:data-url='data:originalUrl' expr:href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:onclick='data:onclick ? data:onclick : &quot;&quot;' expr:title='data:platform.shareMessage' target='_blank'>
+    <span class='share-button-link-text'>
+      <data:platform.shareMessage/>
+    </span>
+  </a>
+</b:includable>
+          <b:includable id='postAuthor'>
+  <span class='byline post-author vcard'>
+    <span class='post-author-label'>
+      <data:byline.label/>
+    </span>
+    <span class='fn'>
+      <b:if cond='data:post.author.profileUrl'>
+        <meta expr:content='data:post.author.profileUrl'/>
+        <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+          <span><data:post.author.name/></span>
+        </a>
+      <b:else/>
+        <span><data:post.author.name/></span>
+      </b:if>
+    </span>
+  </span>
+</b:includable>
+          <b:includable id='postCommentsLink'>
+  <span class='byline post-comment-link container'>
+    <b:include cond='data:post.commentSource != 1' name='commentsLink'/>
+  </span>
+</b:includable>
+          <b:includable id='postJumpLink' var='post'>
+  <div class='jump-link flat-button'>
+    <a expr:href='data:post.url fragment &quot;more&quot;' expr:title='data:post.title'>
+      <b:eval expr='data:blog.jumpLinkMessage'/>
+    </a>
+  </div>
+</b:includable>
+          <b:includable id='postLabels'>
+  <span class='byline post-labels'>
+    <span class='byline-label'><data:byline.label/></span>
+    <b:loop index='i' values='data:post.labels' var='label'>
+      <a expr:href='data:label.url' rel='tag'>
+        <data:label.name/>
+      </a>
+    </b:loop>
+  </span>
+</b:includable>
+          <b:includable id='postLocation'>
+  <span class='byline post-location'>
+    <data:byline.label/>
+    <a expr:href='data:post.location.mapsUrl' target='_blank'><data:post.location.name/></a>
+  </span>
+</b:includable>
+          <b:includable id='postReactions'>
+  <!-- Reaction feature no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+          <b:includable id='postShareButtons'>
+  <div class='byline post-share-buttons goog-inline-block'>
+    <b:with value='data:sharingId ?: ((data:widget.instanceId ?: &quot;sharing&quot;) + &quot;-&quot; + (data:regionName ?: &quot;byline&quot;) + &quot;-&quot; + data:post.id)' var='sharingId'>
+      <!-- Note: 'sharingButtons' includable is from the default Sharing widget markup. -->
+      <b:include data='{                                                sharingId: data:sharingId,                                                originalUrl: data:post.url,                                                platforms: data:this.sharing.platforms,                                                shareUrl: data:post.shareUrl,                                                shareTitle: data:post.title,                                              }' name='sharingButtons'/>
+    </b:with>
+  </div>
+</b:includable>
+          <b:includable id='postTimestamp'>
+  <span class='byline post-timestamp'>
+    <data:byline.label/>
+    <b:if cond='data:post.url'>
+      <meta expr:content='data:post.url.canonical'/>
+      <a class='timestamp-link' expr:href='data:post.url' rel='bookmark' title='permanent link'>
+        <time class='published' expr:datetime='data:post.date.iso8601' expr:title='data:post.date.iso8601'>
+          <data:post.date/>
+        </time>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+          <b:includable id='sharingButton'>
+  <span expr:aria-label='data:platform.shareMessage' expr:class='&quot;sharing-platform-button sharing-element-&quot; + data:platform.key' expr:data-href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:data-url='data:originalUrl' expr:title='data:platform.shareMessage' role='menuitem' tabindex='-1'>
+    <b:include name='sharingPlatformIcon'/>
+    <span class='platform-sharing-text'><data:platform.name/></span>
+  </span>
+</b:includable>
+          <b:includable id='sharingButtonContent'>
+  <div class='flat-icon-button ripple'>
+    <b:include name='shareIcon'/>
+  </div>
+</b:includable>
+          <b:includable id='sharingButtons'>
+  <div class='sharing' expr:aria-owns='&quot;sharing-popup-&quot; + data:sharingId' expr:data-title='data:shareTitle'>
+    <button class='sharing-button touch-icon-button' expr:aria-controls='&quot;sharing-popup-&quot; + data:sharingId' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-button-&quot; + data:sharingId' role='button'>
+      <b:include name='sharingButtonContent'/>
+    </button>
+    <b:include name='sharingButtonsMenu'/>
+  </div>
+</b:includable>
+          <b:includable id='sharingButtonsMenu'>
+  <div class='share-buttons-container'>
+    <ul aria-hidden='true' class='share-buttons hidden' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-popup-&quot; + data:sharingId' role='menu'>
+      <b:loop values='(data:platforms ?: data:blog.sharing.platforms) filter (p =&gt; p.key not in {&quot;blogThis&quot;})' var='platform'>
+        <li>
+          <b:include name='sharingButton'/>
+        </li>
+      </b:loop>
+      <li aria-hidden='true' class='hidden'>
+        <b:include name='otherSharingButton'/>
+      </li>
+    </ul>
+  </div>
+</b:includable>
+          <b:includable id='sharingPlatformIcon'>
+  <b:include data='{ iconClass: (&quot;touch-icon sharing-&quot; + data:platform.key) }' expr:name='data:platform.key + &quot;Icon&quot;'/>
+</b:includable>
+          <b:includable id='snippetedPostByline'>
+  <b:with value='(data:widgets first (w =&gt; w.type == &quot;Blog&quot;)).allBylineItems' var='blogBylines'>
+    <div class='item-byline'>
+      <b:with value='data:blogBylines first (i =&gt; i.name == &quot;author&quot;)' var='byline'>
+        <b:include cond='data:byline and data:this.postDisplay.showAuthor' data='post' name='postAuthor'/>
+      </b:with>
+      <b:with value='data:blogBylines first (i =&gt; i.name == &quot;timestamp&quot;)' var='byline'>
+        <b:include cond='data:byline and data:this.postDisplay.showDate' data='post' name='postTimestamp'/>
+      </b:with>
+    </div>
+  </b:with>
+</b:includable>
+          <b:includable id='snippetedPostContent'>
+  <div class='post-content'>
+    <b:include cond='data:this.postDisplay.showTitle' name='snippetedPostTitle'/>
+    <b:include cond='data:this.postDisplay.showDate or data:this.postDisplay.showAuthor' name='snippetedPostByline'/>
+    <b:include cond='data:this.postDisplay.showSnippet' data='post' name='postSnippet'/>
+    <b:include cond='data:this.postDisplay.showFeaturedImage and data:post.featuredImage' name='snippetedPostThumbnail'/>
+  </div>
+</b:includable>
+          <b:includable id='snippetedPostThumbnail'>
+  <div class='item-thumbnail'>
+    <a expr:href='data:post.url'>
+      <b:include data='{                         image: data:post.featuredImage,                         imageSizes: [72, 144],                         imageRatio: &quot;1:1&quot;,                         sourceSizes: &quot;72px&quot;                        }' name='responsiveImage'/>
+    </a>
+  </div>
+</b:includable>
+          <b:includable id='snippetedPostTitle'>
+  <b:if cond='data:post.title != &quot;&quot;'>
+    <h3 class='post-title'><a expr:href='data:post.url'><data:post.title/></a></h3>
+  </b:if>
+</b:includable>
+          <b:includable id='snippetedPosts'>
+  <div role='feed'>
+    <!-- Don't render the post that we're currently already looking at. -->
+    <b:loop values='data:posts filter (p =&gt; p.id != data:view.postId)' var='post'>
+      <article class='post' role='article'>
+        <b:include name='snippetedPostContent'/>
+      </article>
+    </b:loop>
+  </div>
+</b:includable>
+        </b:widget>
+        <b:widget id='Label1' locked='false' title='Browse by Subject / Exam' type='Label' version='2' visible='true'>
+          <b:widget-settings>
+            <b:widget-setting name='sorting'>ALPHA</b:widget-setting>
+            <b:widget-setting name='display'>LIST</b:widget-setting>
+            <b:widget-setting name='selectedLabelsList'/>
+            <b:widget-setting name='showType'>ALL</b:widget-setting>
+            <b:widget-setting name='showFreqNumbers'>false</b:widget-setting>
+          </b:widget-settings>
+          <b:includable id='main'>
+        <div class='widget-box'><h3><data:title/></h3><div class='label-cloud'><b:loop values='data:labels' var='label'><a expr:href='data:label.url'><data:label.name/> (<data:label.count/>)</a></b:loop></div></div>
+      </b:includable>
+          <b:includable id='cloud'>
+  <b:loop values='data:labels' var='label'>
+    <span class='label-size'>
+      <b:class expr:name='&quot;label-size-&quot; + data:label.cssSize'/>
+      <a class='label-name' expr:href='data:label.url'>
+        <data:label.name/>
+        <b:if cond='data:this.showFreqNumbers'>
+          <span class='label-count'><data:label.count/></span>
+        </b:if>
+      </a>
+    </span>
+  </b:loop>
+</b:includable>
+          <b:includable id='content'>
+  <div class='widget-content'>
+    <b:class expr:name='data:this.display + &quot;-label-widget-content&quot;'/>
+    <b:include cond='data:this.display == &quot;list&quot;' name='list'/>
+    <b:include cond='data:this.display == &quot;cloud&quot;' name='cloud'/>
+  </div>
+</b:includable>
+          <b:includable id='list'>
+  <ul>
+    <b:loop values='data:labels' var='label'>
+      <li>
+        <a class='label-name' expr:href='data:label.url'>
+          <data:label.name/>
+          <b:if cond='data:this.showFreqNumbers'>
+            <span class='label-count'><data:label.count/></span>
+          </b:if>
+        </a>
+      </li>
+    </b:loop>
+  </ul>
+</b:includable>
+        </b:widget>
+        <b:widget id='BlogArchive1' locked='false' title='Archive' type='BlogArchive' version='2' visible='true'>
+          <b:widget-settings>
+            <b:widget-setting name='showStyle'>HIERARCHY</b:widget-setting>
+            <b:widget-setting name='yearPattern'>yyyy</b:widget-setting>
+            <b:widget-setting name='showWeekEnd'>true</b:widget-setting>
+            <b:widget-setting name='monthPattern'>MMMM yyyy</b:widget-setting>
+            <b:widget-setting name='dayPattern'>MMM dd</b:widget-setting>
+            <b:widget-setting name='weekPattern'>MM/dd</b:widget-setting>
+            <b:widget-setting name='chronological'>false</b:widget-setting>
+            <b:widget-setting name='showPosts'>true</b:widget-setting>
+            <b:widget-setting name='frequency'>MONTHLY</b:widget-setting>
+          </b:widget-settings>
+          <b:includable id='main'>
+        <div class='widget-box'><h3><data:title/></h3><ul class='widget-list'><b:loop values='data:data' var='i'><li><a expr:href='data:i.url'><data:i.name/></a><span><data:i.post-count/></span></li></b:loop></ul></div>
+      </b:includable>
+          <b:includable id='content'>
+  <div class='widget-content'>
+    <div id='ArchiveList'>
+      <div expr:id='data:widget.instanceId + &quot;_ArchiveList&quot;'>
+        <b:include cond='data:this.style == &quot;HIERARCHY&quot;' name='hierarchy'/>
+        <b:include cond='data:this.style in {&quot;FLAT&quot;, &quot;MENU&quot;}' name='flat'/>
+      </div>
+    </div>
+  </div>
+</b:includable>
+          <b:includable id='flat'>
+  <ul class='flat'>
+    <b:loop values='data:data' var='i'>
+      <li class='archivedate'>
+        <a expr:href='data:i.url'>
+          <data:i.name/><span class='post-count'><data:i.post-count/></span>
+        </a>
+      </li>
+    </b:loop>
+  </ul>
+</b:includable>
+          <b:includable id='hierarchy'>
+  <b:include data='data' name='interval'/>
+</b:includable>
+          <b:includable id='interval' var='intervals'>
+  <ul class='hierarchy'><b:loop values='data:intervals' var='interval'><li class='archivedate'><div class='hierarchy-title'><a class='post-count-link' expr:href='data:interval.url'><data:interval.name/><span class='post-count'><data:interval.post-count/></span></a></div><div class='hierarchy-content'><b:include cond='data:interval.data' data='interval.data' name='interval'/><b:include cond='data:interval.posts' data='interval.posts' name='posts'/></div></li></b:loop></ul>
+</b:includable>
+          <b:includable id='posts' var='posts'>
+  <ul class='posts hierarchy'><b:loop values='data:posts' var='post'><li><a expr:href='data:post.url'><data:post.title/></a></li></b:loop></ul>
+</b:includable>
+        </b:widget>
+        <b:widget id='HTML8' locked='false' title='Notes Library' type='HTML' version='2' visible='true'>
+          <b:widget-settings>
+            <b:widget-setting name='content'/>
+          </b:widget-settings>
+          <b:includable id='main'>
+        <div class='widget-box' style='background:var(--ink);color:#fff;border:none'>
+          <h3 style='color:#fff'><data:title/></h3>
+          <p style='font-size:13px;opacity:.85'>Browse all GATE ECE subject notes in one place.</p>
+          <a class='btn btn-amber' expr:href='data:blog.homepageUrl + &quot;#notes-library&quot;' style='margin-top:10px;width:100%'>Open Library</a>
+        </div>
+      </b:includable>
+        </b:widget>
+      </b:section>
+    </aside>
+  </div>
+</main>
+</b:if>
+
+<footer class='site-footer'>
+  <div class='wrap footer-top'>
+    <b:section class='footer-section' id='footer-1' maxwidgets='1' showaddelement='yes'>
+      <b:widget id='HTML11' locked='false' title='About' type='HTML' version='2' visible='true'>
+        <b:widget-settings>
+          <b:widget-setting name='content'/>
+        </b:widget-settings>
+        <b:includable id='main'>
+      <div style='display:flex;align-items:center;gap:10px;margin-bottom:12px'><img alt='Edutube Education' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6gMtfYnZxPDiMYjr0aKw457QDuAY-9ox7x2YLiILojvW7RDHlXiVRrMlp1yN3Pzns3ajl2btdngpZgloHg88bwD-BeEue1PWgHmUSMA24hBHed6uuFLjef-4sazzgNC9xvUHr9NFEHss/s60/Edutube.gif' style='width:34px;height:34px;border-radius:8px'/><strong style='color:#fff'><data:blog.title/></strong></div>
+      <p style='font-size:13px;opacity:.8'>Free GATE ECE handwritten notes, PYQs and exam guides for GATE, ESE, JEE and NEET.</p>
+      <div class='footer-social'>
+        <a aria-label='Facebook' href='#'>📱</a>
+        <a aria-label='Instagram' href='#'>📷</a>
+        <a aria-label='YouTube' href='#'>&#9654;</a>
+      </div>
+    </b:includable>
+      </b:widget>
+    </b:section>
+    <b:section class='footer-section' id='footer-2' maxwidgets='1' showaddelement='yes'>
+      <b:widget id='HTML14' locked='false' title='Quick Links' type='HTML' version='2' visible='true'>
+        <b:widget-settings>
+          <b:widget-setting name='content'/>
+        </b:widget-settings>
+        <b:includable id='main'>
+      <h4><data:title/></h4>
+      <ul>
+        <li><a expr:href='data:blog.homepageUrl'>Home</a></li>
+        <li><a expr:href='data:blog.homepageUrl + &quot;#notes-library&quot;'>Notes Library</a></li>
+        <li><a href='/search/label/Featured'>Featured Notes</a></li>
+        <li><a href='/search/label/PYQ'>PYQs</a></li>
+      </ul>
+    </b:includable>
+      </b:widget>
+    </b:section>
+    <b:section class='footer-section' id='footer-3' maxwidgets='1' showaddelement='yes'>
+      <b:widget id='HTML15' locked='false' title='Subjects' type='HTML' version='2' visible='true'>
+        <b:widget-settings>
+          <b:widget-setting name='content'/>
+        </b:widget-settings>
+        <b:includable id='main'>
+      <h4><data:title/></h4>
+      <ul>
+        <li><a href='/search/label/Network-Theory'>Network Theory</a></li>
+        <li><a href='/search/label/EMT'>Electromagnetic Theory</a></li>
+        <li><a href='/search/label/Control-Systems'>Control Systems</a></li>
+        <li><a href='/search/label/Analog-Electronics'>Analog Electronics</a></li>
+      </ul>
+    </b:includable>
+      </b:widget>
+    </b:section>
+    <b:section class='footer-section' id='footer-4' maxwidgets='1' showaddelement='yes'>
+      <b:widget id='HTML12' locked='false' title='Exams' type='HTML' version='2' visible='true'>
+        <b:widget-settings>
+          <b:widget-setting name='content'/>
+        </b:widget-settings>
+        <b:includable id='main'>
+      <h4><data:title/></h4>
+      <ul>
+        <li><a href='/search/label/GATE'>GATE</a></li>
+        <li><a href='/search/label/ESE'>ESE / IES</a></li>
+        <li><a href='/search/label/JEE'>JEE</a></li>
+        <li><a href='/search/label/NEET'>NEET</a></li>
+      </ul>
+    </b:includable>
+      </b:widget>
+    </b:section>
+    <b:section class='footer-section' id='footer-5' maxwidgets='1' showaddelement='yes'>
+      <b:widget id='HTML13' locked='false' title='Contact' type='HTML' version='2' visible='true'>
+        <b:widget-settings>
+          <b:widget-setting name='content'/>
+        </b:widget-settings>
+        <b:includable id='main'>
+      <h4><data:title/></h4>
+      <ul>
+        <li><a href='/p/about-us.html'>About Us</a></li>
+        <li><a href='/p/contact-us.html'>Contact</a></li>
+        <li><a href='/p/sitemap.html'>Sitemap</a></li>
+      </ul>
+    </b:includable>
+      </b:widget>
+    </b:section>
+  </div>
+  <div class='wrap footer-bottom'>
+    <span>&#169; <script>document.write(new Date().getFullYear())</script> <data:blog.title/>. All Rights Reserved.</span>
+    <span>Made for GATE, ESE, JEE &amp; NEET aspirants.</span>
+  </div>
+</footer>
+
+<button aria-label='Back to top' id='back-to-top' type='button'>&#8593;</button>
+
+<script src='https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js' type='text/javascript'/>
+
+<script type='text/javascript'>
+//<![CDATA[
+var HOME_URL = "<data:blog.homepageUrl/>";
+var NO_THUMB = "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&amp;w=600&amp;auto=format&amp;fit=crop";
+var CURRENT_POST_URL = "<b:if cond='data:blog.pageType == &quot;item&quot;'><data:blog.url/></b:if>";
+
+document.addEventListener("DOMContentLoaded", function () {
+  var root = document.documentElement;
+  var saved = localStorage.getItem("theme-pref");
+  if (saved === "dark") root.setAttribute("data-theme", "dark");
+  var themeBtn = document.getElementById("theme-toggle");
+  if (themeBtn) {
+    themeBtn.addEventListener("click", function () {
+      var isDark = root.getAttribute("data-theme") === "dark";
+      if (isDark) { root.removeAttribute("data-theme"); localStorage.setItem("theme-pref", "light"); }
+      else { root.setAttribute("data-theme", "dark"); localStorage.setItem("theme-pref", "dark"); }
+    });
+  }
+
+  var navToggle = document.getElementById("mobile-nav-toggle");
+  var mobileNav = document.getElementById("mobile-nav");
+  var scrim = document.getElementById("nav-scrim");
+  function closeNav() { mobileNav.classList.remove("is-active"); scrim.classList.remove("is-active"); }
+  if (navToggle && mobileNav) {
+    navToggle.addEventListener("click", function () {
+      mobileNav.classList.toggle("is-active");
+      scrim.classList.toggle("is-active");
+    });
+    scrim.addEventListener("click", closeNav);
+    mobileNav.querySelectorAll("a").forEach(function (link) { link.addEventListener("click", closeNav); });
+  }
+
+  var backTop = document.getElementById("back-to-top");
+  var progress = document.getElementById("reading-progress");
+  window.addEventListener("scroll", function () {
+    var scrollTop = window.scrollY || document.documentElement.scrollTop;
+    if (backTop) backTop.classList.toggle("is-visible", scrollTop > 500);
+    if (progress) {
+      var docH = document.documentElement.scrollHeight - window.innerHeight;
+      progress.style.width = docH > 0 ? Math.min(100, (scrollTop / docH) * 100) + "%" : "0%";
+    }
+  });
+  if (backTop) backTop.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+
+  document.querySelectorAll(".lib-q").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var item = btn.parentElement;
+      var wasOpen = item.classList.contains("is-open");
+      document.querySelectorAll(".lib-item").forEach(function (i) { i.classList.remove("is-open"); });
+      if (!wasOpen) item.classList.add("is-open");
+    });
+  });
+
+  document.querySelectorAll(".faq-item").forEach(function (item) {
+    var q = item.querySelector(".faq-q");
+    var a = item.querySelector(".faq-a");
+    q.addEventListener("click", function () {
+      var isOpen = item.classList.contains("is-open");
+      document.querySelectorAll(".faq-item").forEach(function (i) { i.classList.remove("is-open"); i.querySelector(".faq-a").style.maxHeight = null; });
+      if (!isOpen) { item.classList.add("is-open"); a.style.maxHeight = a.scrollHeight + "px"; }
+    });
+  });
+
+  var counters = document.querySelectorAll(".stat-counter");
+  function animateCounter(el) {
+    if (el.getAttribute("data-counted")) return;
+    el.setAttribute("data-counted", "1");
+    var target = parseInt(el.getAttribute("data-target"), 10), current = 0;
+    var step = Math.max(1, Math.ceil(target / 60));
+    var timer = setInterval(function () {
+      current += step;
+      if (current >= target) { current = target; clearInterval(timer); }
+      el.textContent = current.toLocaleString("en-IN");
+    }, 20);
+  }
+  if (counters.length && "IntersectionObserver" in window) {
+    var obs = new IntersectionObserver(function (entries, o) {
+      entries.forEach(function (entry) { if (!entry.isIntersecting) return; animateCounter(entry.target); o.unobserve(entry.target); });
+    }, { threshold: 0.2 });
+    counters.forEach(function (c) {
+      var rect = c.getBoundingClientRect();
+      if (rect.top < window.innerHeight && rect.bottom > 0) { animateCounter(c); } else { obs.observe(c); }
+    });
+  } else { counters.forEach(function (c) { animateCounter(c); }); }
+
+  var archiveGrid = document.getElementById("archive-grid");
+  if (archiveGrid) {
+    var savedView = localStorage.getItem("archive-view") || "grid";
+    archiveGrid.classList.toggle("is-list", savedView === "list");
+    document.querySelectorAll(".view-toggle button").forEach(function (btn) {
+      btn.classList.toggle("is-active", btn.getAttribute("data-view") === savedView);
+      btn.addEventListener("click", function () {
+        var view = btn.getAttribute("data-view");
+        archiveGrid.classList.toggle("is-list", view === "list");
+        document.querySelectorAll(".view-toggle button").forEach(function (b) { b.classList.remove("is-active"); });
+        btn.classList.add("is-active");
+        localStorage.setItem("archive-view", view);
+      });
+    });
+  }
+
+  var postBody = document.getElementById("post-body-content");
+  if (postBody) {
+    var words = postBody.innerText.trim().split(/\s+/).length;
+    var minutes = Math.max(1, Math.round(words / 200));
+    var rtEl = document.getElementById("reading-time");
+    if (rtEl) rtEl.innerHTML = "&#9203; " + minutes + " min read";
+    var headings = postBody.querySelectorAll("h2, h3");
+    var tocList = document.getElementById("toc-list");
+    var tocBox = document.getElementById("post-toc");
+    if (headings.length > 1 && tocList) {
+      headings.forEach(function (h, i) {
+        var id = "toc-heading-" + i; h.id = id;
+        var li = document.createElement("li"); var a = document.createElement("a");
+        a.href = "#" + id; a.textContent = h.textContent;
+        if (h.tagName === "H3") a.style.marginLeft = "14px";
+        li.appendChild(a); tocList.appendChild(li);
+      });
+    } else if (tocBox) { tocBox.style.display = "none"; }
+  }
+
+  document.querySelectorAll(".author-initial").forEach(function (el) {
+    var name = el.getAttribute("data-name") || "";
+    if (name.trim()) el.textContent = name.trim().charAt(0).toUpperCase();
+  });
+
+  document.querySelectorAll("[data-copy-link]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var url = btn.getAttribute("data-url") || window.location.href;
+      if (navigator.clipboard) navigator.clipboard.writeText(url);
+      var original = btn.textContent;
+      btn.textContent = "\u2713";
+      setTimeout(function () { btn.textContent = original; }, 1500);
+    });
+  });
+
+  var jsonpSeq = 0;
+  function loadJsonp(url, cb) {
+    jsonpSeq++;
+    var cbName = "etjsonp" + jsonpSeq + "_" + Date.now();
+    var timeoutId, called = false;
+    var cleanup = function () { delete window[cbName]; if (script && script.parentNode) script.parentNode.removeChild(script); };
+    window[cbName] = function (data) { if (called) return; called = true; clearTimeout(timeoutId); cb(data); cleanup(); };
+    var script = document.createElement("script");
+    script.src = url + (url.indexOf("?") > -1 ? "&" : "?") + "callback=" + cbName;
+    script.onerror = function () { if (called) return; called = true; clearTimeout(timeoutId); cb(null); cleanup(); };
+    timeoutId = setTimeout(function () { if (called) return; called = true; cb(null); cleanup(); }, 8000);
+    document.body.appendChild(script);
+  }
+
+  function firstImageFrom(entry) {
+    if (entry.media$thumbnail && entry.media$thumbnail.url) return entry.media$thumbnail.url.replace("/s72-c/", "/s600/");
+    var content = (entry.content && entry.content.$t) || (entry.summary && entry.summary.$t) || "";
+    var m = content.match(/<img[^>]+src=["']([^"']+)["']/i);
+    return m ? m[1] : NO_THUMB;
+  }
+  function entryUrl(entry) { var link = (entry.link || []).filter(function (l) { return l.rel === "alternate"; })[0]; return link ? link.href : "#"; }
+  function stripHtml(html) { var d = document.createElement("div"); d.innerHTML = html || ""; return (d.textContent || "").trim(); }
+  function wordCount(html) { return stripHtml(html).split(/\s+/).filter(Boolean).length; }
+  function formatDate(iso) { var d = new Date(iso); return d.toLocaleDateString("en-IN", { year: "numeric", month: "short", day: "numeric" }); }
+
+  function renderNoteCards(container, entries, label, failed) {
+    if (!entries.length) {
+      var placeholderLabels = ["Notes", "Guides", "Key Points", "Summary", "Quick Review"];
+      var html = "";
+      for (var i = 0; i < 3; i++) {
+        html += '<article class="note-card" style="opacity:.5"><div class="note-thumb" style="background:linear-gradient(90deg,var(--brand-tint),var(--line),var(--brand-tint));background-size:200% 100%;animation:shimmer 2s infinite"/>' +
+          '<div class="note-body"><span class="note-cat">' + placeholderLabels[i % placeholderLabels.length] + '</span>' +
+          '<div style="height:16px;background:linear-gradient(90deg,var(--brand-tint),var(--line),var(--brand-tint));background-size:200% 100%;animation:shimmer 2s infinite;border-radius:4px;margin:8px 0"/></div></article>';
+      }
+      html += '<div style="grid-column:1/-1;padding:16px;text-align:center;background:var(--brand-tint);border-radius:var(--radius);border-left:3px solid var(--brand)"><p style="color:var(--ink-soft);font-size:13px;margin:0;font-weight:500">';
+      if (failed) html += 'Posts couldn\'t load. <a href="/search" style="color:var(--brand);text-decoration:none;font-weight:600">View all &#8594;</a>';
+      else if (label) html += 'No notes with label "' + label + '" yet.';
+      else html += 'Blog posts couldn\'t load. <a href="/search" style="color:var(--brand);text-decoration:none;font-weight:600">View all &#8594;</a>';
+      html += "</p></div>";
+      container.innerHTML = html;
+      return;
+    }
+    var html = "";
+    entries.forEach(function (entry) {
+      var title = entry.title.$t;
+      var url = entryUrl(entry);
+      var img = firstImageFrom(entry);
+      var cat = (entry.category && entry.category[0]) ? entry.category[0].term : "Notes";
+      var excerpt = stripHtml(entry.summary ? entry.summary.$t : (entry.content ? entry.content.$t : "")).substring(0, 100);
+      var minutes = Math.max(1, Math.round(wordCount(entry.content ? entry.content.$t : "") / 200));
+      html += '<article class="note-card"><a class="note-thumb" href="' + url + '" style="background-image:url(' + img + ')"><span class="chip chip-brand">' + cat + "</span></a>" +
+        '<div class="note-body"><span class="note-cat">' + cat + "</span>" +
+        '<h3 class="note-title"><a href="' + url + '">' + title + "</a></h3>" +
+        '<p class="note-excerpt">' + excerpt + "&#8230;</p>" +
+        '<div class="note-meta"><span>&#128197; ' + formatDate(entry.published.$t) + "</span><span>&#9203; " + minutes + " min</span></div></div></article>";
+    });
+    container.innerHTML = html;
+  }
+
+  document.querySelectorAll("[data-fetch-label]").forEach(function (container, idx) {
+    var label = container.getAttribute("data-fetch-label");
+    var max = container.getAttribute("data-max") || "4";
+    var feedUrl = HOME_URL + "feeds/posts/summary" + (label ? "/-/" + encodeURIComponent(label) : "") + "?alt=json-in-script&max-results=" + max;
+    function attempt(retriesLeft) {
+      loadJsonp(feedUrl, function (data) {
+        if (data === null && retriesLeft > 0) { setTimeout(function () { attempt(retriesLeft - 1); }, 600); return; }
+        var entries = (data && data.feed && data.feed.entry) || [];
+        renderNoteCards(container, entries, label, data === null);
+      });
+    }
+    setTimeout(function () { attempt(1); }, idx * 150);
+  });
+
+  var relatedBox = document.getElementById("related-posts");
+  if (relatedBox) {
+    var labelHolder = relatedBox.querySelector("[data-related-label]");
+    var relLabel = labelHolder ? labelHolder.getAttribute("data-related-label") : "";
+    if (relLabel) {
+      relatedBox.innerHTML = '<div class="related"></div>';
+      var relatedGrid = relatedBox.querySelector(".related");
+      loadJsonp(HOME_URL + "feeds/posts/summary/-/" + encodeURIComponent(relLabel) + "?alt=json-in-script&max-results=7", function (data) {
+        var entries = ((data && data.feed && data.feed.entry) || []).filter(function (e) { return entryUrl(e) !== CURRENT_POST_URL; }).slice(0, 6);
+        renderNoteCards(relatedGrid, entries, relLabel, data === null);
+      });
+    } else {
+      relatedBox.innerHTML = '<p style="color:var(--ink-soft);font-size:14px">Add a label to this post to show related notes here.</p>';
+    }
+  }
+
+  var pnBox = document.getElementById("post-prevnext");
+  if (pnBox) {
+    var curDate = pnBox.getAttribute("data-current-date");
+    if (curDate) {
+      var pnResults = { older: null, newer: null, done: 0 };
+      function renderPrevNext() {
+        pnResults.done++;
+        if (pnResults.done < 2) return;
+        var html = "";
+        if (pnResults.older) html += '<a href="' + entryUrl(pnResults.older) + '"><small>&#8592; Older</small><span>' + pnResults.older.title.$t + "</span></a>";
+        if (pnResults.newer) html += '<a href="' + entryUrl(pnResults.newer) + '" style="text-align:right"><small>Newer &#8594;</small><span>' + pnResults.newer.title.$t + "</span></a>";
+        pnBox.innerHTML = html ? '<div class="prevnext">' + html + "</div>" : "";
+      }
+      loadJsonp(HOME_URL + "feeds/posts/summary?alt=json-in-script&max-results=1&orderby=published&published-max=" + encodeURIComponent(curDate), function (data) {
+        pnResults.older = data && data.feed && data.feed.entry && data.feed.entry[0];
+        renderPrevNext();
+      });
+      loadJsonp(HOME_URL + "feeds/posts/summary?alt=json-in-script&max-results=1&orderby=published&published-min=" + encodeURIComponent(curDate) + "&start-index=2", function (data) {
+        pnResults.newer = data && data.feed && data.feed.entry && data.feed.entry[0];
+        renderPrevNext();
+      });
+    }
+  }
+});
+//]]>
+</script>
+
+<b:if cond='data:view.isMultipleItems'>
+<script type='text/javascript'>
+//<![CDATA[
+var postResults = postPerPage || 7;
+var numOfPages = 5;
+var currentPage, currentPageNo, postLabel;
+var locationUrl = location.href;
+var home_page = "/";
+
+function startPagination(totalResults) {
+  var html = '';
+  var pageNumber = parseInt(numOfPages / 2);
+  if (pageNumber == numOfPages - pageNumber) numOfPages = pageNumber * 2 + 1;
+  var pageStart = currentPageNo - pageNumber;
+  if (pageStart < 1) pageStart = 1;
+  var lastPageNo = parseInt(totalResults / postResults) + 1;
+  if (lastPageNo - 1 == totalResults / postResults) lastPageNo = lastPageNo - 1;
+  var pageEnd = pageStart + numOfPages - 1;
+  if (pageEnd > lastPageNo) pageEnd = lastPageNo;
+  html += '<span class="showpageOf">Page ' + currentPageNo + ' of ' + lastPageNo + '</span>';
+  var prevNo = parseInt(currentPageNo) - 1;
+  if (currentPageNo > 1) {
+    html += currentPage == 'page'
+      ? '<a class="showpageNum" href="#" onclick="getPage(' + prevNo + ');return false">&#8592; Prev</a>'
+      : '<a class="showpageNum" href="#" onclick="getLabelPage(' + prevNo + ');return false">&#8592; Prev</a>';
+  }
+  for (var i = pageStart; i <= pageEnd; i++) {
+    if (currentPageNo == i) { html += '<span class="showpagePoint">' + i + '</span>'; }
+    else {
+      html += currentPage == 'page'
+        ? '<a class="showpageNum" href="#" onclick="getPage(' + i + ');return false">' + i + '</a>'
+        : '<a class="showpageNum" href="#" onclick="getLabelPage(' + i + ');return false">' + i + '</a>';
+    }
+  }
+  var nextNo = parseInt(currentPageNo) + 1;
+  if (currentPageNo < lastPageNo) {
+    html += currentPage == 'page'
+      ? '<a class="showpageNum" href="#" onclick="getPage(' + nextNo + ');return false">Next &#8594;</a>'
+      : '<a class="showpageNum" href="#" onclick="getLabelPage(' + nextNo + ');return false">Next &#8594;</a>';
+  }
+  var pager = document.getElementById('blog-pager');
+  if (pager) pager.innerHTML = html;
+}
+
+function dataFeed(root) { startPagination(parseInt(root.feed.openSearch$totalResults.$t, 10)); }
+
+function pageCurrentBlogger() {
+  var url = locationUrl;
+  if (url.indexOf('/search/label/') != -1) {
+    postLabel = url.indexOf('?updated-max') != -1
+      ? url.substring(url.indexOf('/search/label/') + 14, url.indexOf('?updated-max'))
+      : url.substring(url.indexOf('/search/label/') + 14).split('?')[0];
+  }
+  if (url.indexOf('?q=') == -1 && url.indexOf('.html') == -1) {
+    if (url.indexOf('/search/label/') == -1) {
+      currentPage = 'page';
+      currentPageNo = url.indexOf('#PageNo=') != -1 ? url.substring(url.indexOf('#PageNo=') + 8) : 1;
+      var s = document.createElement('script');
+      s.src = home_page + 'feeds/posts/summary?max-results=1&alt=json-in-script&callback=dataFeed';
+      document.head.appendChild(s);
+    } else {
+      currentPage = 'label';
+      currentPageNo = url.indexOf('#PageNo=') != -1 ? url.substring(url.indexOf('#PageNo=') + 8) : 1;
+      var s2 = document.createElement('script');
+      s2.src = home_page + 'feeds/posts/summary/-/' + postLabel + '?alt=json-in-script&callback=dataFeed&max-results=1';
+      document.head.appendChild(s2);
+    }
+  }
+}
+
+function getPage(pageNumber) {
+  var start = (pageNumber - 1) * postResults;
+  currentPageNo = pageNumber;
+  var s = document.createElement('script');
+  s.src = home_page + 'feeds/posts/summary?start-index=' + start + '&max-results=1&alt=json-in-script&callback=findPostDate';
+  document.head.appendChild(s);
+}
+function getLabelPage(pageNumber) {
+  var start = (pageNumber - 1) * postResults;
+  currentPageNo = pageNumber;
+  var s = document.createElement('script');
+  s.src = home_page + 'feeds/posts/summary/-/' + postLabel + '?start-index=' + start + '&max-results=1&alt=json-in-script&callback=findPostDate';
+  document.head.appendChild(s);
+}
+function findPostDate(root) {
+  var entry = root.feed.entry[0];
+  var ts = encodeURIComponent(entry.published.$t.substring(0, 19) + entry.published.$t.substring(23, 29));
+  location.href = currentPage == 'page'
+    ? '/search?updated-max=' + ts + '&max-results=' + postResults + '#PageNo=' + currentPageNo
+    : '/search/label/' + postLabel + '?updated-max=' + ts + '&max-results=' + postResults + '#PageNo=' + currentPageNo;
+}
+
+pageCurrentBlogger();
+//]]>
+</script>
+</b:if>
+
+</body>
+</html>

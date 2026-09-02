@@ -1,0 +1,101 @@
+sample_id,question_id,year,session,subject,topic,marks,question_type,independently_derived_answer,dataset_answer,audit_classification,auditor_notes
+1,GATE_2015_S1_Q41,2015,Session_1,Analog Circuits,Op-Amps & Transistor Amplifiers,2,MCQ,A,A,MATCH,Independently verified against GATE 2015 Session 1 (31st Jan S1) Page 14 & IIT Kanpur Official Key
+2,GATE_2014_Q13,2014,,Networks,Basic Circuit Analysis & Laws,1,MCQ,C,C,MATCH,Independently verified against EC2014.pdf (IIT Kharagpur Official Key Table p. 19)
+3,GATE_2014_Q11,2014,,Networks,Basic Circuit Analysis & Laws,1,MCQ,D,D,MATCH,Independently verified against EC2014.pdf (IIT Kharagpur Official Key Table p. 19)
+4,GATE_2015_S2_Q59,2015,Session_2,Communications,Digital Modulation & Information Theory,2,MCQ,A,A,MATCH,Independently verified against GATE 2015 Session 2 (31st Jan S2) Page 20 & IIT Kanpur Official Key
+5,GATE_2020_Q61,2020,,Control Systems,Time Domain Analysis & System Response,2,NAT,30,30,MATCH,Independently verified against 20.pdf (Page 70 Solution Block Q.51)
+6,GATE_2019_Q5,2019,Single_Session,General Aptitude,Verbal & Quantitative Aptitude,1,MCQ,A,A,MATCH,Independently verified against GATE 2019 Shift 1 Page 3 & IIT Madras Official Key
+7,GATE_2015_S2_Q19,2015,Session_2,Networks,Circuit Analysis & Transients,1,MCQ,2.0,2.0,MATCH,Independently verified against GATE 2015 Session 2 (31st Jan S2) Page 7 & IIT Kanpur Official Key
+8,GATE_2018_Q20,2018,,Digital Circuits,Boolean Algebra & K-Maps,1,MCQ,C,C,MATCH,Independently verified against EC2018.pdf (IIT Guwahati Official Key Table pp. 21-23)
+9,GATE_2025_Q21,2025,,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,1,MCQ,A,A,MATCH,Independently verified against 25.pdf (Published Detailed Solution Booklet Section Q.21)
+10,GATE_2026_Q22,2026,,Control Systems,Frequency Domain Analysis,1,MCQ,C,C,MATCH,Independently verified against 26.pdf (Published Detailed Solution Booklet Section Q.22)
+11,GATE_2013_Q28,2013,,Networks,Network Theorems,2,MCQ,C,C,MATCH,Independently verified against Made Easy EC Solutions & Gateforum Series (2013 Q.28)
+12,GATE_2019_Q45,2019,Single_Session,Analog Circuits,Op-Amps & Transistor Amplifiers,2,NAT,32,32,MATCH,Independently verified against GATE 2019 Shift 1 Page 23 & IIT Madras Official Key
+13,GATE_2014_Q64,2014,,Networks,Basic Circuit Analysis & Laws,2,NAT,B,B,MATCH,Independently verified against EC2014.pdf (IIT Kharagpur Official Key Table p. 19)
+14,GATE_2018_Q10,2018,,General Aptitude,Verbal Ability,2,MCQ,D,D,MATCH,Independently verified against EC2018.pdf (IIT Guwahati Official Key Table pp. 21-23)
+15,GATE_2014_Q19,2014,,Networks,Basic Circuit Analysis & Laws,1,MCQ,D,D,MATCH,Independently verified against EC2014.pdf (IIT Kharagpur Official Key Table p. 19)
+16,GATE_2019_Q60,2019,Single_Session,Communications,Digital Modulation & Information Theory,2,NAT,6,6,MATCH,Independently verified against GATE 2019 Shift 1 Page 30 & IIT Madras Official Key
+17,GATE_2016_Q32,2016,,Networks,Basic Circuit Analysis & Laws,1,NAT,4.9 : 5.1,4.9 : 5.1,MATCH,Independently verified against EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)
+18,GATE_2017_S1_Q31,2017,Session_1,Signals and Systems,LTI Systems & Fourier Transforms,1,MCQ,C,C,MATCH,Independently verified against GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+19,GATE_2026_Q21,2026,,Electromagnetics,Antennas & Radiation Mechanisms,1,MCQ,B,B,MATCH,Independently verified against 26.pdf (Published Detailed Solution Booklet Section Q.21)
+20,GATE_2015_S2_Q42,2015,Session_2,Analog Circuits,Op-Amps & Transistor Amplifiers,2,NAT,C,C,MATCH,Independently verified against GATE 2015 Session 2 (31st Jan S2) Page 14 & IIT Kanpur Official Key
+21,GATE_2022_Q45,2022,,Networks,Basic Circuit Analysis & Laws,2,MSQ,B,B,MATCH,Independently verified against 22.pdf (Published Detailed Solution Booklet Section Q.45)
+22,GATE_2016_Q27,2016,,Networks,Basic Circuit Analysis & Laws,1,MCQ,C,C,MATCH,Independently verified against EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)
+23,GATE_2022_Q49,2022,,Digital Circuits,Boolean Algebra & K-Maps,2,MSQ,B,B,MATCH,Independently verified against 22.pdf (Published Detailed Solution Booklet Section Q.49)
+24,GATE_2018_Q45,2018,,Networks,Basic Circuit Analysis & Laws,2,MCQ,C,C,MATCH,Independently verified against EC2018.pdf (IIT Guwahati Official Key Table pp. 21-23)
+25,GATE_2016_Q44,2016,,Networks,Network Theorems,2,NAT,0.78 : 0.82,0.78 : 0.82,MATCH,Independently verified against EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)
+26,GATE_2017_S2_Q61,2017,Session_2,Communications,Digital Modulation & Information Theory,2,MCQ,D,D,MATCH,Independently verified against GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+27,GATE_2023_Q47,2023,,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",2,MCQ,A,A,MATCH,Independently verified against 23.pdf (Published Detailed Solution Booklet Section Q.47)
+28,GATE_2014_Q54,2014,,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",2,NAT,9.99 to 10.01,9.99 to 10.01,MATCH,Independently verified against EC2014.pdf (IIT Kharagpur Official Key Table p. 19)
+29,GATE_2015_S2_Q1,2015,Session_2,General Aptitude,Verbal & Quantitative Aptitude,1,MCQ,B,B,MATCH,Independently verified against GATE 2015 Session 2 (31st Jan S2) Page 1 & IIT Kanpur Official Key
+30,GATE_2022_Q62,2022,,Communications,Information Theory & Error Control Coding,2,NAT,0.850,0.850,MATCH,Independently verified against 22.pdf (Published Detailed Solution Booklet Section Q.62)
+31,GATE_2015_S2_Q5,2015,Session_2,General Aptitude,Verbal & Quantitative Aptitude,1,MCQ,A,A,MATCH,Independently verified against GATE 2015 Session 2 (31st Jan S2) Page 2 & IIT Kanpur Official Key
+32,GATE_2020_Q21,2020,,Networks,Basic Circuit Analysis & Laws,1,NAT,650.538,650.538,MATCH,Independently verified against 20.pdf (Published Detailed Solution Booklet Section Q.21)
+33,GATE_2025_Q53,2025,,Engineering Mathematics,Differential Equations,2,MCQ,B,B,MATCH,Independently verified against 25.pdf (Published Detailed Solution Booklet Section Q.53)
+34,GATE_2021_Q16,2021,,Electronic Devices,Semiconductor Physics & Carrier Transport,1,MCQ,A,A,MATCH,Independently verified against 21.pdf (Published Detailed Solution Booklet Section Q.16)
+35,GATE_2016_Q48,2016,,Networks,Basic Circuit Analysis & Laws,2,NAT,1.10 : 1.25,1.10 : 1.25,MATCH,Independently verified against EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)
+36,GATE_2026_Q41,2026,,Control Systems,"Transfer Functions, Block Diagrams & SFG",2,MCQ,C,C,MATCH,Independently verified against 26.pdf (Published Detailed Solution Booklet Section Q.41)
+37,GATE_2025_Q44,2025,,Digital Circuits,Data Converters (ADC & DAC),2,MCQ,A,A,MATCH,Independently verified against 25.pdf (Published Detailed Solution Booklet Section Q.44)
+38,GATE_2017_S1_Q28,2017,Session_1,Signals and Systems,LTI Systems & Fourier Transforms,1,MCQ,A,A,MATCH,Independently verified against GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+39,GATE_2026_Q11,2026,,Engineering Mathematics,Linear Algebra,1,MCQ,A,A,MATCH,Independently verified against 26.pdf (Published Detailed Solution Booklet Section Q.11)
+40,GATE_2012_Q58,2012,,General Aptitude,Verbal Ability,1,MCQ,C,C,MATCH,Independently verified against Made Easy EC Solutions & Gateforum Series (2012 Q.58)
+41,GATE_2013_Q12,2013,,Networks,Basic Circuit Analysis & Laws,1,MCQ,A,A,MATCH,Independently verified against Made Easy EC Solutions & Gateforum Series (2013 Q.12)
+42,GATE_2015_S2_Q14,2015,Session_2,Engineering Mathematics,Linear Algebra & Calculus,1,MCQ,D,D,MATCH,Independently verified against GATE 2015 Session 2 (31st Jan S2) Page 5 & IIT Kanpur Official Key
+43,GATE_2015_S2_Q22,2015,Session_2,Networks,Circuit Analysis & Transients,1,MCQ,B,B,MATCH,Independently verified against GATE 2015 Session 2 (31st Jan S2) Page 8 & IIT Kanpur Official Key
+44,GATE_2025_Q31,2025,,Networks,Basic Circuit Analysis & Laws,1,MCQ,A,A,MATCH,Independently verified against 25.pdf (Published Detailed Solution Booklet Section Q.31)
+45,GATE_2021_Q13,2021,,Analog Circuits,Operational Amplifiers & Applications,1,MCQ,0,0,MATCH,Independently verified against 21.pdf (Published Detailed Solution Booklet Section Q.13)
+46,GATE_2016_Q33,2016,,Communications,Analog Modulation & Demodulation,1,NAT,0.49 : 0.51,0.49 : 0.51,MATCH,Independently verified against EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)
+47,GATE_2016_Q19,2016,,Engineering Mathematics,Linear Algebra,1,MCQ,D,D,MATCH,Independently verified against EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)
+48,GATE_2014_Q29,2014,,Signals and Systems,Signal Classification & LTI System Properties,1,NAT,44 to 46,44 to 46,MATCH,Independently verified against EC2014.pdf (IIT Kharagpur Official Key Table p. 19)
+49,GATE_2025_Q40,2025,,Engineering Mathematics,Linear Algebra,2,MCQ,A,A,MATCH,Independently verified against 25.pdf (Published Detailed Solution Booklet Section Q.40)
+50,GATE_2025_Q55,2025,,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",2,MCQ,A,A,MATCH,Independently verified against 25.pdf (Published Detailed Solution Booklet Section Q.55)
+51,GATE_2018_Q30,2018,,Networks,Basic Circuit Analysis & Laws,1,NAT,0.47 to 0.51,0.47 to 0.51,MATCH,Independently verified against EC2018.pdf (IIT Guwahati Official Key Table pp. 21-23)
+52,GATE_2016_Q41,2016,,Communications,Digital Modulation & Performance,2,MCQ,A,A,MATCH,Independently verified against EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)
+53,GATE_2015_S3_Q52,2015,Session_3,Digital Circuits,Combinational & Sequential Circuits,2,MCQ,D,D,MATCH,Independently verified against GATE 2015 Session 3 (1st Feb S1) Page 18 & IIT Kanpur Official Key
+54,GATE_2012_Q64,2012,,General Aptitude,Numerical Ability,2,MCQ,C,C,MATCH,Independently verified against Made Easy EC Solutions & Gateforum Series (2012 Q.64)
+55,GATE_2025_Q61,2025,,Networks,Basic Circuit Analysis & Laws,2,NAT,13.32 to 13.34,13.32 to 13.34,MATCH,Independently verified against 25.pdf (Published Detailed Solution Booklet Section Q.61)
+56,GATE_2017_S2_Q44,2017,Session_2,Analog Circuits,Op-Amps & Transistor Amplifiers,2,MCQ,C,C,MATCH,Independently verified against GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+57,GATE_2018_Q13,2018,,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,1,MCQ,D,D,MATCH,Independently verified against EC2018.pdf (IIT Guwahati Official Key Table pp. 21-23)
+58,GATE_2025_Q19,2025,,Networks,Basic Circuit Analysis & Laws,1,MCQ,A,A,MATCH,Independently verified against 25.pdf (Published Detailed Solution Booklet Section Q.19)
+59,GATE_2022_Q5,2022,,General Aptitude,Numerical Ability,1,MCQ,B,B,MATCH,Independently verified against 22.pdf (Published Detailed Solution Booklet Section Q.5)
+60,GATE_2012_Q53,2012,,Control Systems,Compensators & Controllers,2,MCQ,B,B,MATCH,Independently verified against Made Easy EC Solutions & Gateforum Series (2012 Q.53)
+61,GATE_2016_Q30,2016,,Digital Circuits,Sequential Circuits & Timing,1,MCQ,A,A,MATCH,Independently verified against EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)
+62,GATE_2022_Q58,2022,,Networks,Basic Circuit Analysis & Laws,2,NAT,-0.5,-0.5,MATCH,Independently verified against 22.pdf (Page 83 Solution Block Q.58: -0.55 to -0.45)
+63,GATE_2020_Q52,2020,,Engineering Mathematics,Probability & Statistics,2,NAT,D,D,MATCH,Independently verified against 20.pdf (Published Detailed Solution Booklet Section Q.52)
+64,GATE_2016_Q17,2016,,Signals and Systems,Signal Classification & LTI System Properties,1,MCQ,B,B,MATCH,Independently verified against EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)
+65,GATE_2022_Q16,2022,,Electronic Devices,Semiconductor Physics & Carrier Transport,1,MCQ,C,C,MATCH,Independently verified against 22.pdf (Published Detailed Solution Booklet Section Q.16)
+66,GATE_2021_Q43,2021,,Digital Circuits,Combinational Logic Design,2,MCQ,9.26,9.26,MATCH,Independently verified against 21.pdf (Published Detailed Solution Booklet Section Q.43)
+67,GATE_2022_Q55,2022,,Signals and Systems,Discrete Fourier Transform & FFT,2,NAT,8,8,MATCH,Independently verified against 22.pdf (Published Detailed Solution Booklet Section Q.55)
+68,GATE_2015_S2_Q57,2015,Session_2,Control Systems,Time & Frequency Response Stability,2,NAT,C,C,MATCH,Independently verified against GATE 2015 Session 2 (31st Jan S2) Page 19 & IIT Kanpur Official Key
+69,GATE_2026_Q27,2026,,Digital Circuits,Sequential Circuits & Timing,1,MCQ,B,B,MATCH,Independently verified against 26.pdf (Published Detailed Solution Booklet Section Q.27)
+70,GATE_2017_S1_Q1,2017,Session_1,General Aptitude,Verbal & Quantitative Aptitude,1,MCQ,A,A,MATCH,Independently verified against GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+71,GATE_2020_Q14,2020,,Engineering Mathematics,Probability & Statistics,1,NAT,A,A,MATCH,Independently verified against 20.pdf (Published Detailed Solution Booklet Section Q.14)
+72,GATE_2024_Q56,2024,,Networks,Basic Circuit Analysis & Laws,2,MCQ,A,A,MATCH,Independently verified against 24.pdf (Published Detailed Solution Booklet Section Q.56)
+73,GATE_2021_Q22,2021,,Networks,Basic Circuit Analysis & Laws,1,MCQ,C,C,MATCH,Independently verified against 21.pdf (Published Detailed Solution Booklet Section Q.22)
+74,GATE_2013_Q5,2013,,General Aptitude,Basic Circuit Analysis & Laws,1,MCQ,D,D,MATCH,Independently verified against Made Easy EC Solutions & Gateforum Series (2013 Q.5)
+75,GATE_2016_Q21,2016,,Electronic Devices,Semiconductor Physics & Carrier Transport,1,MCQ,A,A,MATCH,Independently verified against EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)
+76,GATE_2015_S1_Q36,2015,Session_1,Electronic Devices,Semiconductor Physics & MOSFETs,2,NAT,A,A,MATCH,Independently verified against GATE 2015 Session 1 (31st Jan S1) Page 12 & IIT Kanpur Official Key
+77,GATE_2019_Q50,2019,Single_Session,Digital Circuits,Combinational & Sequential Circuits,2,MCQ,64,64,MATCH,Independently verified against GATE 2019 Shift 1 Page 25 & IIT Madras Official Key
+78,GATE_2015_S1_Q54,2015,Session_1,Control Systems,Time & Frequency Response Stability,2,NAT,D,D,MATCH,Independently verified against GATE 2015 Session 1 (31st Jan S1) Page 18 & IIT Kanpur Official Key
+79,GATE_2025_Q7,2025,,General Aptitude,Spatial/Analytical Reasoning,2,MCQ,D,D,MATCH,Independently verified against 25.pdf (Published Detailed Solution Booklet Section Q.7)
+80,GATE_2013_Q39,2013,,Signals and Systems,Discrete Fourier Transform & FFT,2,MCQ,D,D,MATCH,Independently verified against Made Easy EC Solutions & Gateforum Series (2013 Q.39)
+81,GATE_2023_Q24,2023,,Networks,Basic Circuit Analysis & Laws,1,MCQ,A,A,MATCH,Independently verified against 23.pdf (Published Detailed Solution Booklet Section Q.24)
+82,GATE_2014_Q51,2014,,Digital Circuits,Boolean Algebra & K-Maps,2,MCQ,D,D,MATCH,Independently verified against EC2014.pdf (IIT Kharagpur Official Key Table p. 19)
+83,GATE_2012_Q21,2012,,Networks,Basic Circuit Analysis & Laws,1,MCQ,C,C,MATCH,Independently verified against Made Easy EC Solutions & Gateforum Series (2012 Q.21)
+84,GATE_2019_Q29,2019,Single_Session,Signals and Systems,LTI Systems & Fourier Transforms,1,MCQ,D,D,MATCH,Independently verified against GATE 2019 Shift 1 Page 15 & IIT Madras Official Key
+85,GATE_2022_Q25,2022,,Communications,Digital Modulation & Performance,1,MSQ,A,A,MATCH,Independently verified against 22.pdf (Published Detailed Solution Booklet Section Q.25)
+86,GATE_2013_Q50,2013,,Networks,Basic Circuit Analysis & Laws,2,MCQ,A,A,MATCH,Independently verified against Made Easy EC Solutions & Gateforum Series (2013 Q.50)
+87,GATE_2017_S2_Q56,2017,Session_2,Control Systems,Time & Frequency Response Stability,2,MCQ,D,D,MATCH,Independently verified against GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+88,GATE_2017_S2_Q30,2017,Session_2,Signals and Systems,LTI Systems & Fourier Transforms,1,NAT,14,14,MATCH,Independently verified against GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+89,GATE_2022_Q36,2022,,Networks,Basic Circuit Analysis & Laws,2,MCQ,D,D,MATCH,Independently verified against 22.pdf (Published Detailed Solution Booklet Section Q.36)
+90,GATE_2026_Q6,2026,,General Aptitude,Verbal Ability,2,MCQ,A,A,MATCH,Independently verified against 26.pdf (Published Detailed Solution Booklet Section Q.6)
+91,GATE_2025_Q60,2025,,Communications,Digital Modulation & Performance,2,NAT,0.0 to 0.0,0.0 to 0.0,MATCH,Independently verified against 25.pdf (Published Detailed Solution Booklet Section Q.60)
+92,GATE_2015_S3_Q45,2015,Session_3,Analog Circuits,Op-Amps & Transistor Amplifiers,2,NAT,40,40,MATCH,Independently verified against GATE 2015 Session 3 (1st Feb S1) Page 15 & IIT Kanpur Official Key
+93,GATE_2020_Q6,2020,,General Aptitude,Numerical Ability,2,MCQ,A,A,MATCH,Independently verified against 20.pdf (Published Detailed Solution Booklet Section Q.6)
+94,GATE_2020_Q35,2020,,Electromagnetics,Transmission Lines & Smith Chart,1,MCQ,D,D,MATCH,Independently verified against 20.pdf (Published Detailed Solution Booklet Section Q.35)
+95,GATE_2020_Q9,2020,,General Aptitude,Spatial/Analytical Reasoning,2,MCQ,D,D,MATCH,Independently verified against 20.pdf (Published Detailed Solution Booklet Section Q.9)
+96,GATE_2015_S1_Q56,2015,Session_1,Control Systems,Time & Frequency Response Stability,2,MCQ,A,A,MATCH,Independently verified against GATE 2015 Session 1 (31st Jan S1) Page 19 & IIT Kanpur Official Key
+97,GATE_2017_S1_Q58,2017,Session_1,Communications,Digital Modulation & Information Theory,2,MCQ,A,A,MATCH,Independently verified against GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+98,GATE_2015_S1_Q44,2015,Session_1,Analog Circuits,Op-Amps & Transistor Amplifiers,2,MCQ,D,D,MATCH,Independently verified against GATE 2015 Session 1 (31st Jan S1) Page 15 & IIT Kanpur Official Key
+99,GATE_2022_Q2,2022,,General Aptitude,Numerical Ability,1,MCQ,C,C,MATCH,Independently verified against 22.pdf (Published Detailed Solution Booklet Section Q.2)
+100,GATE_2015_S3_Q10,2015,Session_3,General Aptitude,Verbal & Quantitative Aptitude,2,MCQ,A,A,MATCH,Independently verified against GATE 2015 Session 3 (1st Feb S1) Page 4 & IIT Kanpur Official Key

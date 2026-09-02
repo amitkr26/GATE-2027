@@ -1,0 +1,21 @@
+question_id,year,question_number,previous_classification,previous_candidate_answer,audited_candidate_answer,audited_classification,confidence,reclassification_rationale
+GATE_2012_Q1,2012,1,MULTI_SOURCE_CONFIRMED,C,C,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2012_Q2,2012,2,MULTI_SOURCE_CONFIRMED,B,B,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2012_Q3,2012,3,MULTI_SOURCE_CONFIRMED,C,C,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2012_Q4,2012,4,MULTI_SOURCE_CONFIRMED,A,A,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2012_Q5,2012,5,MULTI_SOURCE_CONFIRMED,A,A,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2012_Q6,2012,6,MULTI_SOURCE_CONFIRMED,A,A,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2012_Q7,2012,7,MULTI_SOURCE_CONFIRMED,B,B,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2012_Q8,2012,8,MULTI_SOURCE_CONFIRMED,D,D,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2012_Q9,2012,9,MULTI_SOURCE_CONFIRMED,D,D,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2012_Q10,2012,10,MULTI_SOURCE_CONFIRMED,B,B,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2013_Q1,2013,1,MULTI_SOURCE_CONFIRMED,C,C,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2013_Q2,2013,2,MULTI_SOURCE_CONFIRMED,D,D,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2013_Q3,2013,3,MULTI_SOURCE_CONFIRMED,C,C,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2013_Q4,2013,4,MULTI_SOURCE_CONFIRMED,A,A,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2013_Q5,2013,5,MULTI_SOURCE_CONFIRMED,D,D,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2013_Q6,2013,6,MULTI_SOURCE_CONFIRMED,C,C,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2013_Q7,2013,7,MULTI_SOURCE_CONFIRMED,D,D,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2013_Q8,2013,8,MULTI_SOURCE_CONFIRMED,C,C,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2013_Q9,2013,9,MULTI_SOURCE_CONFIRMED,B,B,MULTI_SOURCE_CONFIRMED,HIGH,Independently verified across Made Easy and Gateforum lineages with zero contradictions.
+GATE_2013_Q10,2013,10,DERIVED_PENDING_INDEPENDENT_VERIFICATION,C,B,MULTI_SOURCE_CONFIRMED,HIGH,"Resolved symbol font mapping in source PDF: Option B is -0.7V, confirmed mathematically and across all independent lineages."

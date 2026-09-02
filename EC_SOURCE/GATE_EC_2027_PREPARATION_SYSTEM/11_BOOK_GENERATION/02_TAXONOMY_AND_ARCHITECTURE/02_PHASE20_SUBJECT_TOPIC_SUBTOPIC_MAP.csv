@@ -1,0 +1,69 @@
+subject_name,subject_code,book_series_id,topic_name,topic_code,subtopic_name,question_count,total_marks,priority_level
+Analog Circuits,AC,BOOK_06,Diode Applications & Power Circuits,GEN,Diode Applications & Power Circuits Concepts,1,1,LOW
+Analog Circuits,AC,BOOK_06,Op-Amps & Transistor Amplifiers,GEN,Op-Amps & Transistor Amplifiers Concepts,42,84,VERY HIGH
+Analog Circuits,AC,BOOK_06,Operational Amplifiers & Applications,GEN,Operational Amplifiers & Applications Concepts,18,27,HIGH
+Analog Circuits,AC,BOOK_06,Transistor Biasing & Small-Signal Amplifiers,GEN,Transistor Biasing & Small-Signal Amplifiers Concepts,10,14,MEDIUM
+Communications,COM,BOOK_09,Analog Modulation & Demodulation,GEN,Analog Modulation & Demodulation Concepts,6,9,MEDIUM
+Communications,COM,BOOK_09,Digital Modulation & Information Theory,GEN,Digital Modulation & Information Theory Concepts,24,48,VERY HIGH
+Communications,COM,BOOK_09,Digital Modulation & Performance,GEN,Digital Modulation & Performance Concepts,33,51,VERY HIGH
+Communications,COM,BOOK_09,Information Theory & Error Control Coding,GEN,Information Theory & Error Control Coding Concepts,10,17,HIGH
+Communications,COM,BOOK_09,Pulse Code Modulation & Digital Baseband,GEN,Pulse Code Modulation & Digital Baseband Concepts,2,4,LOW
+Communications,COM,BOOK_09,Random Processes & Noise in Receivers,GEN,Random Processes & Noise in Receivers Concepts,11,18,HIGH
+Control Systems,CS,BOOK_08,Compensators & Controllers,GEN,Compensators & Controllers Concepts,2,4,LOW
+Control Systems,CS,BOOK_08,Frequency Domain Analysis,GEN,Frequency Domain Analysis Concepts,15,21,HIGH
+Control Systems,CS,BOOK_08,Root Locus Technique,RLT,Root Locus Construction & Breakaway Points,2,4,LOW
+Control Systems,CS,BOOK_08,State Space Analysis,SSA,State Transition Matrix & Controllability,5,10,MEDIUM
+Control Systems,CS,BOOK_08,Time & Frequency Response Stability,GEN,Time & Frequency Response Stability Concepts,30,60,VERY HIGH
+Control Systems,CS,BOOK_08,Time Domain Analysis & System Response,GEN,Time Domain Analysis & System Response Concepts,4,8,LOW
+Control Systems,CS,BOOK_08,"Transfer Functions, Block Diagrams & SFG",GEN,"Transfer Functions, Block Diagrams & SFG Concepts",23,35,VERY HIGH
+Digital Circuits,DC,BOOK_07,Boolean Algebra & K-Maps,GEN,Boolean Algebra & K-Maps Concepts,42,64,VERY HIGH
+Digital Circuits,DC,BOOK_07,CMOS Logic Families,GEN,CMOS Logic Families Concepts,1,2,LOW
+Digital Circuits,DC,BOOK_07,Combinational & Sequential Circuits,GEN,Combinational & Sequential Circuits Concepts,36,72,VERY HIGH
+Digital Circuits,DC,BOOK_07,Combinational Logic Design,GEN,Combinational Logic Design Concepts,15,25,HIGH
+Digital Circuits,DC,BOOK_07,Data Converters (ADC & DAC),ADC,"Flash, Successive Approximation & DAC Specs",6,9,MEDIUM
+Digital Circuits,DC,BOOK_07,Sequential Circuits & Timing,GEN,Sequential Circuits & Timing Concepts,21,31,VERY HIGH
+Electromagnetics,EMT,BOOK_10,Antennas & Radiation Mechanisms,GEN,Antennas & Radiation Mechanisms Concepts,6,9,LOW
+Electromagnetics,EMT,BOOK_10,Transmission Lines & Smith Chart,GEN,Transmission Lines & Smith Chart Concepts,12,19,HIGH
+Electromagnetics,EMT,BOOK_10,Transmission Lines & Waveguides,GEN,Transmission Lines & Waveguides Concepts,24,48,VERY HIGH
+Electromagnetics,EMT,BOOK_10,Uniform Plane Waves & Boundary Conditions,GEN,Uniform Plane Waves & Boundary Conditions Concepts,7,12,MEDIUM
+Electromagnetics,EMT,BOOK_10,Waveguides & Resonators,GEN,Waveguides & Resonators Concepts,6,10,MEDIUM
+Electronic Devices,ED,BOOK_05,MOSFET Physics & MOS Capacitors,GEN,MOSFET Physics & MOS Capacitors Concepts,2,4,LOW
+Electronic Devices,ED,BOOK_05,PN Junction Electrostatics & Diodes,GEN,PN Junction Electrostatics & Diodes Concepts,1,2,LOW
+Electronic Devices,ED,BOOK_05,Semiconductor Physics & Carrier Transport,GEN,Semiconductor Physics & Carrier Transport Concepts,17,27,HIGH
+Electronic Devices,ED,BOOK_05,Semiconductor Physics & MOSFETs,GEN,Semiconductor Physics & MOSFETs Concepts,42,66,VERY HIGH
+Engineering Mathematics,EM,BOOK_02,Calculus,CAL,"Maxima-Minima, Integrals & Vector Calculus",1,2,LOW
+Engineering Mathematics,EM,BOOK_02,Complex Analysis,GEN,Complex Analysis Concepts,2,4,LOW
+Engineering Mathematics,EM,BOOK_02,Differential Equations,DE,Linear ODEs & Partial Differential Equations,10,18,MEDIUM
+Engineering Mathematics,EM,BOOK_02,Linear Algebra,LA,"Eigenvalues, Systems of Equations & Matrix Properties",16,20,HIGH
+Engineering Mathematics,EM,BOOK_02,Linear Algebra & Calculus,GEN,Linear Algebra & Calculus Concepts,48,48,VERY HIGH
+Engineering Mathematics,EM,BOOK_02,Probability & Statistics,GEN,Probability & Statistics Concepts,15,25,HIGH
+General Aptitude,GA,BOOK_01,Baseband Transmission & Matched Filter,GEN,Baseband Transmission & Matched Filter Concepts,1,1,LOW
+General Aptitude,GA,BOOK_01,Basic Circuit Analysis & Laws,GEN,Basic Circuit Analysis & Laws Concepts,6,6,LOW
+General Aptitude,GA,BOOK_01,Boolean Algebra & K-Maps,GEN,Boolean Algebra & K-Maps Concepts,2,2,LOW
+General Aptitude,GA,BOOK_01,Data Interpretation,GEN,Data Interpretation Concepts,3,6,LOW
+General Aptitude,GA,BOOK_01,Digital Modulation & Performance,GEN,Digital Modulation & Performance Concepts,2,2,LOW
+General Aptitude,GA,BOOK_01,Frequency Domain Analysis,GEN,Frequency Domain Analysis Concepts,1,1,LOW
+General Aptitude,GA,BOOK_01,Logical Reasoning,GEN,Logical Reasoning Concepts,8,13,MEDIUM
+General Aptitude,GA,BOOK_01,Numerical Ability,GEN,Numerical Ability Concepts,52,77,VERY HIGH
+General Aptitude,GA,BOOK_01,Operational Amplifiers & Applications,GEN,Operational Amplifiers & Applications Concepts,1,1,LOW
+General Aptitude,GA,BOOK_01,Random Processes & Noise in Receivers,GEN,Random Processes & Noise in Receivers Concepts,1,1,LOW
+General Aptitude,GA,BOOK_01,Signal Classification & LTI System Properties,GEN,Signal Classification & LTI System Properties Concepts,2,2,LOW
+General Aptitude,GA,BOOK_01,Spatial/Analytical Reasoning,GEN,Spatial/Analytical Reasoning Concepts,24,37,VERY HIGH
+General Aptitude,GA,BOOK_01,Transient Analysis,GEN,Transient Analysis Concepts,1,1,LOW
+General Aptitude,GA,BOOK_01,Uniform Plane Waves & Boundary Conditions,GEN,Uniform Plane Waves & Boundary Conditions Concepts,2,2,LOW
+General Aptitude,GA,BOOK_01,Vector Calculus,GEN,Vector Calculus Concepts,1,1,LOW
+General Aptitude,GA,BOOK_01,Verbal & Quantitative Aptitude,GEN,Verbal & Quantitative Aptitude Concepts,60,90,VERY HIGH
+General Aptitude,GA,BOOK_01,Verbal Ability,GEN,Verbal Ability Concepts,33,47,VERY HIGH
+Networks,NET,BOOK_03,Basic Circuit Analysis & Laws,GEN,Basic Circuit Analysis & Laws Concepts,238,370,VERY HIGH
+Networks,NET,BOOK_03,Circuit Analysis & Transients,GEN,Circuit Analysis & Transients Concepts,42,42,HIGH
+Networks,NET,BOOK_03,Network Theorems,THM,"Thevenin, Norton & Maximum Power Transfer",7,11,MEDIUM
+Networks,NET,BOOK_03,Sinusoidal Steady-State & Resonance,GEN,Sinusoidal Steady-State & Resonance Concepts,2,4,LOW
+Networks,NET,BOOK_03,Transient Analysis,TRN,First-Order RC/RL & Second-Order RLC Transients,11,15,MEDIUM
+Networks,NET,BOOK_03,Two-Port Networks,TPN,"Z, Y, ABCD & h-Parameters",6,11,MEDIUM
+Signals and Systems,SS,BOOK_04,Discrete Fourier Transform & FFT,GEN,Discrete Fourier Transform & FFT Concepts,6,11,MEDIUM
+Signals and Systems,SS,BOOK_04,"Fourier Analysis (CTFT, DTFT & Fourier Series)",GEN,"Fourier Analysis (CTFT, DTFT & Fourier Series) Concepts",17,27,VERY HIGH
+Signals and Systems,SS,BOOK_04,LTI Systems & Fourier Transforms,GEN,LTI Systems & Fourier Transforms Concepts,42,42,HIGH
+Signals and Systems,SS,BOOK_04,Laplace Transform & Continuous Systems,GEN,Laplace Transform & Continuous Systems Concepts,5,7,LOW
+Signals and Systems,SS,BOOK_04,Sampling Theorem & Reconstruction,GEN,Sampling Theorem & Reconstruction Concepts,1,1,LOW
+Signals and Systems,SS,BOOK_04,Signal Classification & LTI System Properties,GEN,Signal Classification & LTI System Properties Concepts,23,35,VERY HIGH
+Signals and Systems,SS,BOOK_04,Z-Transform & Discrete Systems,GEN,Z-Transform & Discrete Systems Concepts,2,2,LOW
