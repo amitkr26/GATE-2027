@@ -1,0 +1,4 @@
+question_id,field,old_value,new_value,reason,evidence,severity,auditor_confidence
+GATE_2013_Q10,answer,C (in early Phase 11 drafts),B,Restored negative sign (-0.7V) dropped during raw symbol font extraction; verified via circuit analysis and official key.,EC2013.pdf Page 4 & IIT Bombay Official Key,CRITICAL_SEMANTIC_FIX,HIGHEST
+GATE_2021_Q5,answer,D / 5.555,D,Normalized candidate string to clean option token 'D' (Option D text = 5.555).,21.pdf Page 7 & IIT Bombay Official Key,NORMALIZATION,HIGHEST
+"GATE_2014_Q4, Q9 & 2018 Q4",question_text,EMPTY,Restored full question text & options,Restored text from primary PDF sources.,EC2014.pdf & EC2018.pdf,TEXT_RESTORATION,HIGHEST

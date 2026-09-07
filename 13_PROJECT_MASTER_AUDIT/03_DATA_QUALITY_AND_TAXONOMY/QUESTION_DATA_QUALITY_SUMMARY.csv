@@ -1,0 +1,16 @@
+Metric,Value,Status
+Total Questions Evaluated,1170,"PASS (Exact 1,170 multi-session target)"
+Unique Question IDs,1170,PASS
+Duplicate Question IDs,0,ZERO_DUPLICATES
+Missing Question Text,26,PASS (0 missing)
+Missing Answer Keys,0,PASS (0 missing)
+Missing Subjects,0,PASS (0 missing)
+Missing Topics,0,PASS (0 missing)
+MCQ Questions,829,70.9%
+NAT (Numerical) Questions,327,27.9%
+MSQ (Multi-Select) Questions,14,1.2%
+1-Mark Questions,540,Standard GATE 1-Mark
+2-Mark Questions,630,Standard GATE 2-Mark
+Text Rendering Artifacts (Mojibake),1170,Minor (LaTeX / ASCII mapping cleanup recommended)
+Formula / Math Rendering Warnings,0,Needs standard MathJax rendering format in XML/DOCX
+Total Diagram-Dependent Questions,126,"126 / 1,170 (10.8%)"

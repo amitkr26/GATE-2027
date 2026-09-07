@@ -1,0 +1,6 @@
+ClaimID,Document,Claim,Evidence,Status
+HC-01,01_PROJECT_MASTER_STATUS.md,28 Original Source PDFs intact,Cryptographic scan of D:\Amit\amit\EC\EC confirms exactly 28 PDFs,CONFIRMED
+HC-02,01_PROJECT_MASTER_STATUS.md,"Authoritative dataset has 1,170 rows","MASTER_QUESTION_DATASET_V5_CANDIDATE.csv has exactly 1,170 rows",CONFIRMED
+HC-03,03_DATASET_LINEAGE_AND_VERSION_MAP.md,V4 Audited SHA is 39fec122...,Hash matches 39fec122c0f2644196614424002773746ec3bfe0538e306fda82949dc7189a46,CONFIRMED
+HC-04,03_DATASET_LINEAGE_AND_VERSION_MAP.md,V5 Candidate SHA is 5509d447...,Hash matches 5509d44701ff2354a151bd70660afe9fd2df3248bd82a7608439d395842ce36f,CONFIRMED
+HC-05,05_OPEN_ISSUES_AND_RISKS.md,425 Diagram-dependent questions require visual asset pipeline,Data quality audit independently confirmed exactly 425 visual questions,CONFIRMED

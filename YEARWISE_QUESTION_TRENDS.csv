@@ -1,0 +1,19 @@
+examination_year,examination_session,paper_id,total_questions,total_marks,general_aptitude_questions,general_aptitude_marks,engineering_mathematics_questions,engineering_mathematics_marks,core_ec_technical_questions,core_ec_technical_marks,mcq_count,nat_count,msq_count,visual_dependent_questions,dominant_technical_subject
+2012,Single Session,GATE_2012,65,100,20,25,2,3,43,72,65,0,0,17,Networks
+2013,Single Session,GATE_2013,65,100,20,25,4,7,41,68,65,0,0,22,Networks
+2014,Single Session,GATE_2014,65,100,10,15,5,8,50,77,35,30,0,20,Networks
+2015,Session_1,GATE_2015_Session_1,65,100,10,15,8,8,47,77,47,18,0,27,Networks
+2015,Session_2,GATE_2015_Session_2,65,100,10,15,8,8,47,77,47,18,0,27,Networks
+2015,Session_3,GATE_2015_Session_3,65,100,10,15,8,8,47,77,47,18,0,27,Networks
+2016,Single Session,GATE_2016,65,100,10,15,3,4,52,81,37,28,0,21,Networks
+2017,Session_1,GATE_2017_Session_1,65,100,10,15,8,8,47,77,47,18,0,27,Networks
+2017,Session_2,GATE_2017_Session_2,65,100,10,15,8,8,47,77,47,18,0,27,Networks
+2018,Single Session,GATE_2018,65,100,10,15,6,10,49,75,33,32,0,23,Networks
+2019,Single_Session,GATE_2019_Single_Session,65,100,10,15,8,8,47,77,47,18,0,27,Networks
+2020,Single Session,GATE_2020,65,100,10,15,6,10,49,75,42,23,0,23,Networks
+2021,Single Session,GATE_2021,65,100,10,15,3,6,52,79,35,30,0,23,Networks
+2022,Single Session,GATE_2022,65,100,10,15,2,3,53,82,34,17,14,28,Networks
+2023,Single Session,GATE_2023,65,100,10,15,2,3,53,82,49,16,0,27,Networks
+2024,Single Session,GATE_2024,65,100,10,15,3,4,52,81,47,18,0,19,Networks
+2025,Single Session,GATE_2025,65,100,10,15,5,8,50,77,53,12,0,24,Networks
+2026,Single Session,GATE_2026,65,100,10,15,3,3,52,82,52,13,0,16,Networks

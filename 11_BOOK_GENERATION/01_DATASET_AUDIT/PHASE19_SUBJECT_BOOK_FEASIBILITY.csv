@@ -1,0 +1,11 @@
+Subject,Question_Count,Topic_Count,Subtopic_Readiness,Answer_Readiness,Solution_Readiness,Diagram_Risk,Formatting_Risk,Overall_Book_Readiness
+Analog Circuits,71,8,TAXONOMY_PROPOSED,100.0% VERIFIED,HIGH,HIGH (Heavy circuit schematic dependencies),LOW,NEEDS_FIGURE_EXTRACTION
+Communications,86,6,TAXONOMY_PROPOSED,100.0% VERIFIED,HIGH,"MEDIUM (Constellations, Waveguides)",LOW,READY_WITH_MINOR_WORK
+Control Systems,81,7,TAXONOMY_PROPOSED,100.0% VERIFIED,HIGH,"MEDIUM (Logic diagrams, Block diagrams)",LOW,READY_WITH_MINOR_WORK
+Digital Circuits,121,7,TAXONOMY_PROPOSED,100.0% VERIFIED,HIGH,"MEDIUM (Logic diagrams, Block diagrams)",LOW,READY_WITH_MINOR_WORK
+Electromagnetics,55,6,TAXONOMY_PROPOSED,100.0% VERIFIED,HIGH,"MEDIUM (Constellations, Waveguides)",LOW,READY_WITH_MINOR_WORK
+Electronic Devices,62,8,TAXONOMY_PROPOSED,100.0% VERIFIED,HIGH,HIGH (Heavy circuit schematic dependencies),LOW,NEEDS_FIGURE_EXTRACTION
+Engineering Mathematics,92,6,TAXONOMY_PROPOSED,100.0% VERIFIED,HIGH,LOW (Purely analytical & matrix equations),MEDIUM (LaTeX/Math equation rendering),READY (Excellent Pilot Candidate)
+General Aptitude,200,8,TAXONOMY_PROPOSED,100.0% VERIFIED,HIGH,LOW (Mostly text & numerical computation),LOW,READY (Ideal Pilot Candidate)
+Networks,306,8,TAXONOMY_PROPOSED,100.0% VERIFIED,HIGH,HIGH (Heavy circuit schematic dependencies),LOW,NEEDS_FIGURE_EXTRACTION
+Signals and Systems,96,6,TAXONOMY_PROPOSED,100.0% VERIFIED,HIGH,"MEDIUM (Constellations, Waveguides)",LOW,READY_WITH_MINOR_WORK

@@ -1,0 +1,5 @@
+question_id,field_changed,old_value,new_value,reason,evidence_source,evidence_page,audit_status
+GATE_2021_Q5,answer,D / 5.555,D,Normalized candidate string to clean option token 'D' (Option D text is 5.555; question_type is MCQ).,21.pdf,7,AUDITED_CORRECTED
+GATE_2014_Q4,question_text,EMPTY,The statistics of runs scored in a series by four batsmen...,Restored question text from EC2014.pdf Page 6.,EC2014.pdf,6,AUDITED_CORRECTED
+GATE_2014_Q9,question_text,EMPTY,The exports and imports (in crores of Rs.) of a country from 2000 to 2007...,Restored question text from EC2014.pdf Page 7.,EC2014.pdf,7,AUDITED_CORRECTED
+GATE_2018_Q4,question_text,EMPTY,What is the value of 1 + 1/4 + 1/16 + 1/64 + 1/256 + ...?,Restored question text from EC2018.pdf Page 1.,EC2018.pdf,1,AUDITED_CORRECTED

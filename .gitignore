@@ -1,0 +1,24 @@
+# Scratch/temp images
+scratch_*.png
+
+# Generated documents (large binary files)
+*.pdf
+*.docx
+*.xlsx
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak

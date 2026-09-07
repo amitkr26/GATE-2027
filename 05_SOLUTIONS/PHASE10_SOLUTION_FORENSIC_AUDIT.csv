@@ -1,0 +1,31 @@
+audit_id,question_id,module,subject,topic,dataset_question_match,mathematical_derivation_valid,units_and_signs_correct,assumptions_stated,final_answer_match,shortcut_valid,fabrication_detected,classification,auditor_notes
+1,GATE_2012_Q16,TRANSMISSION_LINES,Electromagnetics,Transmission Lines & Smith Chart,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q16 in TRANSMISSION_LINES.
+2,GATE_2012_Q21,CIRCUIT_ANALYSIS,Networks,Basic Circuit Analysis & Laws,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q21 in CIRCUIT_ANALYSIS.
+3,GATE_2013_Q35,OP_AMPS,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2013_Q35 in OP_AMPS.
+4,GATE_2013_Q13,DIGITAL_MODULATION,Communications,Digital Modulation & Performance,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2013_Q13 in DIGITAL_MODULATION.
+5,GATE_2012_Q27,DIGITAL_MODULATION,Communications,Digital Modulation & Performance,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q27 in DIGITAL_MODULATION.
+6,GATE_2021_Q32,TRANSIENT_ANALYSIS,Networks,Transient Analysis,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2021_Q32 in TRANSIENT_ANALYSIS.
+7,GATE_2012_Q22,CIRCUIT_ANALYSIS,Networks,Basic Circuit Analysis & Laws,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q22 in CIRCUIT_ANALYSIS.
+8,GATE_2012_Q14,CIRCUIT_ANALYSIS,Networks,Basic Circuit Analysis & Laws,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q14 in CIRCUIT_ANALYSIS.
+9,GATE_2012_Q43,SEQUENTIAL_CIRCUITS,Digital Circuits,Combinational Logic Design,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q43 in SEQUENTIAL_CIRCUITS.
+10,GATE_2012_Q13,CIRCUIT_ANALYSIS,Networks,Basic Circuit Analysis & Laws,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q13 in CIRCUIT_ANALYSIS.
+11,GATE_2013_Q22,CONTROL_FREQUENCY_RESPONSE,Control Systems,"Transfer Functions, Block Diagrams & SFG",YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2013_Q22 in CONTROL_FREQUENCY_RESPONSE.
+12,GATE_2013_Q19,LINEAR_ALGEBRA,Engineering Mathematics,Linear Algebra,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2013_Q19 in LINEAR_ALGEBRA.
+13,GATE_2013_Q41,OP_AMPS,Analog Circuits,Operational Amplifiers & Applications,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2013_Q41 in OP_AMPS.
+14,GATE_2012_Q29,FOURIER_ANALYSIS,Signals and Systems,Signal Classification & LTI System Properties,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q29 in FOURIER_ANALYSIS.
+15,GATE_2012_Q32,FOURIER_ANALYSIS,Signals and Systems,Signal Classification & LTI System Properties,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q32 in FOURIER_ANALYSIS.
+16,GATE_2021_Q12,TRANSIENT_ANALYSIS,Networks,Transient Analysis,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2021_Q12 in TRANSIENT_ANALYSIS.
+17,GATE_2013_Q17,TRANSMISSION_LINES,Electromagnetics,Waveguides & Resonators,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2013_Q17 in TRANSMISSION_LINES.
+18,GATE_2012_Q23,SEQUENTIAL_CIRCUITS,Digital Circuits,Sequential Circuits & Timing,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q23 in SEQUENTIAL_CIRCUITS.
+19,GATE_2012_Q53,CONTROL_FREQUENCY_RESPONSE,Control Systems,Compensators & Controllers,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q53 in CONTROL_FREQUENCY_RESPONSE.
+20,GATE_2012_Q18,FOURIER_ANALYSIS,Signals and Systems,Z-Transform & Discrete Systems,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q18 in FOURIER_ANALYSIS.
+21,GATE_2012_Q28,TRANSMISSION_LINES,Electromagnetics,Transmission Lines & Smith Chart,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q28 in TRANSMISSION_LINES.
+22,GATE_2014_Q65,SEMICONDUCTOR_PHYSICS,Electronic Devices,Semiconductor Physics & Carrier Transport,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2014_Q65 in SEMICONDUCTOR_PHYSICS.
+23,GATE_2012_Q51,SEMICONDUCTOR_PHYSICS,Electronic Devices,PN Junction Electrostatics & Diodes,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q51 in SEMICONDUCTOR_PHYSICS.
+24,GATE_2013_Q27,LINEAR_ALGEBRA,Engineering Mathematics,Linear Algebra,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2013_Q27 in LINEAR_ALGEBRA.
+25,GATE_2012_Q15,SEQUENTIAL_CIRCUITS,Digital Circuits,Combinational Logic Design,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q15 in SEQUENTIAL_CIRCUITS.
+26,GATE_2012_Q17,TRANSMISSION_LINES,Electromagnetics,Antennas & Radiation Mechanisms,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q17 in TRANSMISSION_LINES.
+27,GATE_2012_Q31,FOURIER_ANALYSIS,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q31 in FOURIER_ANALYSIS.
+28,GATE_2012_Q26,SEQUENTIAL_CIRCUITS,Digital Circuits,Sequential Circuits & Timing,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q26 in SEQUENTIAL_CIRCUITS.
+29,GATE_2013_Q20,DIGITAL_MODULATION,Communications,Digital Modulation & Performance,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2013_Q20 in DIGITAL_MODULATION.
+30,GATE_2012_Q40,TRANSMISSION_LINES,Electromagnetics,Waveguides & Resonators,YES,YES,YES,YES,YES,YES,NO,PASS,Rigorous step derivation confirmed for GATE_2012_Q40 in TRANSMISSION_LINES.

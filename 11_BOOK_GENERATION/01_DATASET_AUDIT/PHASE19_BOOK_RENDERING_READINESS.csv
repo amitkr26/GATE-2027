@@ -1,0 +1,1171 @@
+Question_ID,Year,Subject,Topic,Readiness_Classification,Text_Length_Chars,Formatting_Notes
+GATE_2012_Q1,2012,General Aptitude,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,2012,Text and multiple choice options fully structured.
+GATE_2012_Q2,2012,General Aptitude,Random Processes & Noise in Receivers,B — MINOR_FORMATTING_REQUIRED,289,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q3,2012,General Aptitude,Baseband Transmission & Matched Filter,A — READY_FOR_DIRECT_BOOK_RENDERING,287,Text and multiple choice options fully structured.
+GATE_2012_Q4,2012,General Aptitude,Uniform Plane Waves & Boundary Conditions,A — READY_FOR_DIRECT_BOOK_RENDERING,495,Text and multiple choice options fully structured.
+GATE_2012_Q5,2012,General Aptitude,Uniform Plane Waves & Boundary Conditions,A — READY_FOR_DIRECT_BOOK_RENDERING,558,Text and multiple choice options fully structured.
+GATE_2012_Q6,2012,General Aptitude,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,203,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q7,2012,General Aptitude,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,211,Text and multiple choice options fully structured.
+GATE_2012_Q8,2012,General Aptitude,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,285,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q9,2012,General Aptitude,Transient Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,288,Text and multiple choice options fully structured.
+GATE_2012_Q10,2012,General Aptitude,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,155,Text and multiple choice options fully structured.
+GATE_2012_Q11,2012,Signals and Systems,Laplace Transform & Continuous Systems,A — READY_FOR_DIRECT_BOOK_RENDERING,445,Text and multiple choice options fully structured.
+GATE_2012_Q12,2012,Engineering Mathematics,Differential Equations,A — READY_FOR_DIRECT_BOOK_RENDERING,179,Text and multiple choice options fully structured.
+GATE_2012_Q13,2012,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,266,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q14,2012,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,135,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q15,2012,Digital Circuits,Combinational Logic Design,A — READY_FOR_DIRECT_BOOK_RENDERING,358,Text and multiple choice options fully structured.
+GATE_2012_Q16,2012,Electromagnetics,Transmission Lines & Smith Chart,A — READY_FOR_DIRECT_BOOK_RENDERING,296,Text and multiple choice options fully structured.
+GATE_2012_Q17,2012,Electromagnetics,Antennas & Radiation Mechanisms,A — READY_FOR_DIRECT_BOOK_RENDERING,411,Text and multiple choice options fully structured.
+GATE_2012_Q18,2012,Signals and Systems,Z-Transform & Discrete Systems,A — READY_FOR_DIRECT_BOOK_RENDERING,207,Text and multiple choice options fully structured.
+GATE_2012_Q19,2012,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,213,Text and multiple choice options fully structured.
+GATE_2012_Q20,2012,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,312,Text and multiple choice options fully structured.
+GATE_2012_Q21,2012,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,144,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q22,2012,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,208,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q23,2012,Digital Circuits,Sequential Circuits & Timing,A — READY_FOR_DIRECT_BOOK_RENDERING,394,Text and multiple choice options fully structured.
+GATE_2012_Q24,2012,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2012_Q25,2012,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,33,Clean standard text stem.
+GATE_2012_Q26,2012,Digital Circuits,Sequential Circuits & Timing,B — MINOR_FORMATTING_REQUIRED,9028,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q27,2012,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,516,Text and multiple choice options fully structured.
+GATE_2012_Q28,2012,Electromagnetics,Transmission Lines & Smith Chart,A — READY_FOR_DIRECT_BOOK_RENDERING,288,Text and multiple choice options fully structured.
+GATE_2012_Q29,2012,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,270,Text and multiple choice options fully structured.
+GATE_2012_Q30,2012,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,215,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q31,2012,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,347,Text and multiple choice options fully structured.
+GATE_2012_Q32,2012,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,487,Text and multiple choice options fully structured.
+GATE_2012_Q33,2012,Networks,Network Theorems,B — MINOR_FORMATTING_REQUIRED,241,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q34,2012,Engineering Mathematics,Differential Equations,A — READY_FOR_DIRECT_BOOK_RENDERING,235,Text and multiple choice options fully structured.
+GATE_2012_Q35,2012,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,213,Text and multiple choice options fully structured.
+GATE_2012_Q36,2012,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,379,Text and multiple choice options fully structured.
+GATE_2012_Q37,2012,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,269,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q38,2012,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,244,Text and multiple choice options fully structured.
+GATE_2012_Q39,2012,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,355,Text and multiple choice options fully structured.
+GATE_2012_Q40,2012,Electromagnetics,Waveguides & Resonators,A — READY_FOR_DIRECT_BOOK_RENDERING,582,Text and multiple choice options fully structured.
+GATE_2012_Q41,2012,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,289,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q42,2012,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,206,Text and multiple choice options fully structured.
+GATE_2012_Q43,2012,Digital Circuits,Combinational Logic Design,B — MINOR_FORMATTING_REQUIRED,442,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q44,2012,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,171,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q45,2012,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,155,Text and multiple choice options fully structured.
+GATE_2012_Q46,2012,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,123,Text and multiple choice options fully structured.
+GATE_2012_Q47,2012,Networks,Two-Port Networks,B — MINOR_FORMATTING_REQUIRED,727,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q48,2012,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,135,Text and multiple choice options fully structured.
+GATE_2012_Q49,2012,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,623,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q50,2012,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2012_Q51,2012,Electronic Devices,PN Junction Electrostatics & Diodes,A — READY_FOR_DIRECT_BOOK_RENDERING,485,Text and multiple choice options fully structured.
+GATE_2012_Q52,2012,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,251,Text and multiple choice options fully structured.
+GATE_2012_Q53,2012,Control Systems,Compensators & Controllers,B — MINOR_FORMATTING_REQUIRED,456,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q54,2012,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2012_Q55,2012,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,427,Text and multiple choice options fully structured.
+GATE_2012_Q56,2012,General Aptitude,Spatial/Analytical Reasoning,B — MINOR_FORMATTING_REQUIRED,18169,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q57,2012,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,271,Text and multiple choice options fully structured.
+GATE_2012_Q58,2012,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,256,Text and multiple choice options fully structured.
+GATE_2012_Q59,2012,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2012_Q60,2012,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,37,Clean standard text stem.
+GATE_2012_Q61,2012,General Aptitude,Spatial/Analytical Reasoning,B — MINOR_FORMATTING_REQUIRED,20004,Text complete; diagram insertion / cross-referencing required.
+GATE_2012_Q62,2012,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,220,Text and multiple choice options fully structured.
+GATE_2012_Q63,2012,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,283,Text and multiple choice options fully structured.
+GATE_2012_Q64,2012,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2012_Q65,2012,General Aptitude,Spatial/Analytical Reasoning,B — MINOR_FORMATTING_REQUIRED,21256,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q1,2013,General Aptitude,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,2127,Text and multiple choice options fully structured.
+GATE_2013_Q2,2013,General Aptitude,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,394,Text and multiple choice options fully structured.
+GATE_2013_Q3,2013,General Aptitude,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,325,Text and multiple choice options fully structured.
+GATE_2013_Q4,2013,General Aptitude,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,435,Text and multiple choice options fully structured.
+GATE_2013_Q5,2013,General Aptitude,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,344,Text and multiple choice options fully structured.
+GATE_2013_Q6,2013,General Aptitude,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,331,Text and multiple choice options fully structured.
+GATE_2013_Q7,2013,General Aptitude,Vector Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,104,Text and multiple choice options fully structured.
+GATE_2013_Q8,2013,General Aptitude,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,213,Text and multiple choice options fully structured.
+GATE_2013_Q9,2013,General Aptitude,Frequency Domain Analysis,B — MINOR_FORMATTING_REQUIRED,294,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q10,2013,General Aptitude,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,407,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q11,2013,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,301,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q12,2013,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,283,Text and multiple choice options fully structured.
+GATE_2013_Q13,2013,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,212,Text and multiple choice options fully structured.
+GATE_2013_Q14,2013,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,373,Text and multiple choice options fully structured.
+GATE_2013_Q15,2013,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,409,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q16,2013,Signals and Systems,Sampling Theorem & Reconstruction,A — READY_FOR_DIRECT_BOOK_RENDERING,209,Text and multiple choice options fully structured.
+GATE_2013_Q17,2013,Electromagnetics,Waveguides & Resonators,A — READY_FOR_DIRECT_BOOK_RENDERING,285,Text and multiple choice options fully structured.
+GATE_2013_Q18,2013,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,384,Text and multiple choice options fully structured.
+GATE_2013_Q19,2013,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,327,Text and multiple choice options fully structured.
+GATE_2013_Q20,2013,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,235,Text and multiple choice options fully structured.
+GATE_2013_Q21,2013,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,191,Text and multiple choice options fully structured.
+GATE_2013_Q22,2013,Control Systems,"Transfer Functions, Block Diagrams & SFG",B — MINOR_FORMATTING_REQUIRED,165,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q23,2013,Networks,Network Theorems,A — READY_FOR_DIRECT_BOOK_RENDERING,241,Text and multiple choice options fully structured.
+GATE_2013_Q24,2013,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2013_Q25,2013,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,33,Clean standard text stem.
+GATE_2013_Q26,2013,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,9526,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q27,2013,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,323,Text and multiple choice options fully structured.
+GATE_2013_Q28,2013,Networks,Network Theorems,B — MINOR_FORMATTING_REQUIRED,285,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q29,2013,Control Systems,"Transfer Functions, Block Diagrams & SFG",B — MINOR_FORMATTING_REQUIRED,536,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q30,2013,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,283,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q31,2013,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,503,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q32,2013,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,376,Text and multiple choice options fully structured.
+GATE_2013_Q33,2013,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,382,Text and multiple choice options fully structured.
+GATE_2013_Q34,2013,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,380,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q35,2013,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,B — MINOR_FORMATTING_REQUIRED,632,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q36,2013,Signals and Systems,Laplace Transform & Continuous Systems,A — READY_FOR_DIRECT_BOOK_RENDERING,420,Text and multiple choice options fully structured.
+GATE_2013_Q37,2013,Engineering Mathematics,Differential Equations,A — READY_FOR_DIRECT_BOOK_RENDERING,678,Text and multiple choice options fully structured.
+GATE_2013_Q38,2013,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,323,Text and multiple choice options fully structured.
+GATE_2013_Q39,2013,Signals and Systems,Discrete Fourier Transform & FFT,A — READY_FOR_DIRECT_BOOK_RENDERING,534,Text and multiple choice options fully structured.
+GATE_2013_Q40,2013,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,224,Text and multiple choice options fully structured.
+GATE_2013_Q41,2013,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,111,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q42,2013,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,524,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q43,2013,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,241,Text and multiple choice options fully structured.
+GATE_2013_Q44,2013,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,647,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q45,2013,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,609,Text and multiple choice options fully structured.
+GATE_2013_Q46,2013,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,223,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q47,2013,Communications,Information Theory & Error Control Coding,B — MINOR_FORMATTING_REQUIRED,499,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q48,2013,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,93,Text and multiple choice options fully structured.
+GATE_2013_Q49,2013,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,404,Text and multiple choice options fully structured.
+GATE_2013_Q50,2013,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,170,Text and multiple choice options fully structured.
+GATE_2013_Q51,2013,Electromagnetics,Uniform Plane Waves & Boundary Conditions,B — MINOR_FORMATTING_REQUIRED,464,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q52,2013,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,540,Text and multiple choice options fully structured.
+GATE_2013_Q53,2013,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,501,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q54,2013,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2013_Q55,2013,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,427,Text and multiple choice options fully structured.
+GATE_2013_Q56,2013,General Aptitude,Spatial/Analytical Reasoning,B — MINOR_FORMATTING_REQUIRED,21180,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q57,2013,General Aptitude,Logical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,362,Text and multiple choice options fully structured.
+GATE_2013_Q58,2013,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,275,Text and multiple choice options fully structured.
+GATE_2013_Q59,2013,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2013_Q60,2013,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,37,Clean standard text stem.
+GATE_2013_Q61,2013,General Aptitude,Spatial/Analytical Reasoning,B — MINOR_FORMATTING_REQUIRED,22268,Text complete; diagram insertion / cross-referencing required.
+GATE_2013_Q62,2013,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,367,Text and multiple choice options fully structured.
+GATE_2013_Q63,2013,General Aptitude,Logical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,460,Text and multiple choice options fully structured.
+GATE_2013_Q64,2013,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2013_Q65,2013,General Aptitude,Spatial/Analytical Reasoning,B — MINOR_FORMATTING_REQUIRED,23523,Text complete; diagram insertion / cross-referencing required.
+GATE_2014_Q1,2014,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,318,Text and multiple choice options fully structured.
+GATE_2014_Q2,2014,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,307,Text and multiple choice options fully structured.
+GATE_2014_Q3,2014,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,288,Text and multiple choice options fully structured.
+GATE_2014_Q4,2014,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,321,Text and multiple choice options fully structured.
+GATE_2014_Q5,2014,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,1317,Text and multiple choice options fully structured.
+GATE_2014_Q6,2014,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,363,Text and multiple choice options fully structured.
+GATE_2014_Q7,2014,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,629,Text and multiple choice options fully structured.
+GATE_2014_Q8,2014,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,205,Text and multiple choice options fully structured.
+GATE_2014_Q9,2014,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,274,Text and multiple choice options fully structured.
+GATE_2014_Q10,2014,General Aptitude,Data Interpretation,A — READY_FOR_DIRECT_BOOK_RENDERING,1800,Text and multiple choice options fully structured.
+GATE_2014_Q11,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,233,Text and multiple choice options fully structured.
+GATE_2014_Q12,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,205,Text and multiple choice options fully structured.
+GATE_2014_Q13,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,192,Text and multiple choice options fully structured.
+GATE_2014_Q14,2014,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,149,Text and multiple choice options fully structured.
+GATE_2014_Q15,2014,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,174,Text and multiple choice options fully structured.
+GATE_2014_Q16,2014,Networks,Network Theorems,A — READY_FOR_DIRECT_BOOK_RENDERING,278,Text and multiple choice options fully structured.
+GATE_2014_Q17,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,387,Text and multiple choice options fully structured.
+GATE_2014_Q18,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,280,Text and multiple choice options fully structured.
+GATE_2014_Q19,2014,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,396,Text complete; diagram insertion / cross-referencing required.
+GATE_2014_Q20,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,282,Text and multiple choice options fully structured.
+GATE_2014_Q21,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,239,Text and multiple choice options fully structured.
+GATE_2014_Q22,2014,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,465,Text complete; diagram insertion / cross-referencing required.
+GATE_2014_Q23,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,127,Text and multiple choice options fully structured.
+GATE_2014_Q24,2014,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,280,Text complete; diagram insertion / cross-referencing required.
+GATE_2014_Q25,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,121,Text and multiple choice options fully structured.
+GATE_2014_Q26,2014,Digital Circuits,Sequential Circuits & Timing,B — MINOR_FORMATTING_REQUIRED,291,Text complete; diagram insertion / cross-referencing required.
+GATE_2014_Q27,2014,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,186,Text and multiple choice options fully structured.
+GATE_2014_Q28,2014,Control Systems,Frequency Domain Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,346,Text and multiple choice options fully structured.
+GATE_2014_Q29,2014,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,247,Text and multiple choice options fully structured.
+GATE_2014_Q30,2014,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,236,Text and multiple choice options fully structured.
+GATE_2014_Q31,2014,Control Systems,Frequency Domain Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,419,Text and multiple choice options fully structured.
+GATE_2014_Q32,2014,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,173,Text and multiple choice options fully structured.
+GATE_2014_Q33,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,98,Text and multiple choice options fully structured.
+GATE_2014_Q34,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2014_Q35,2014,Digital Circuits,Sequential Circuits & Timing,B — MINOR_FORMATTING_REQUIRED,6669,Text complete; diagram insertion / cross-referencing required.
+GATE_2014_Q36,2014,Engineering Mathematics,Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,259,Text and multiple choice options fully structured.
+GATE_2014_Q37,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,217,Text and multiple choice options fully structured.
+GATE_2014_Q38,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,147,Text and multiple choice options fully structured.
+GATE_2014_Q39,2014,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,392,Text and multiple choice options fully structured.
+GATE_2014_Q40,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,205,Text and multiple choice options fully structured.
+GATE_2014_Q41,2014,Networks,Sinusoidal Steady-State & Resonance,A — READY_FOR_DIRECT_BOOK_RENDERING,449,Text and multiple choice options fully structured.
+GATE_2014_Q42,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,126,Text and multiple choice options fully structured.
+GATE_2014_Q43,2014,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,161,Text complete; diagram insertion / cross-referencing required.
+GATE_2014_Q44,2014,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,182,Text and multiple choice options fully structured.
+GATE_2014_Q45,2014,Electronic Devices,Semiconductor Physics & Carrier Transport,A — READY_FOR_DIRECT_BOOK_RENDERING,470,Text and multiple choice options fully structured.
+GATE_2014_Q46,2014,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,451,Text and multiple choice options fully structured.
+GATE_2014_Q47,2014,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,278,Text complete; diagram insertion / cross-referencing required.
+GATE_2014_Q48,2014,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,385,Text complete; diagram insertion / cross-referencing required.
+GATE_2014_Q49,2014,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,278,Text and multiple choice options fully structured.
+GATE_2014_Q50,2014,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,190,Text complete; diagram insertion / cross-referencing required.
+GATE_2014_Q51,2014,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,411,Text and multiple choice options fully structured.
+GATE_2014_Q52,2014,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,420,Text complete; diagram insertion / cross-referencing required.
+GATE_2014_Q53,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,213,Text and multiple choice options fully structured.
+GATE_2014_Q54,2014,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,246,Text and multiple choice options fully structured.
+GATE_2014_Q55,2014,Engineering Mathematics,Differential Equations,A — READY_FOR_DIRECT_BOOK_RENDERING,324,Text and multiple choice options fully structured.
+GATE_2014_Q56,2014,Control Systems,State Space Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,513,Text and multiple choice options fully structured.
+GATE_2014_Q57,2014,Control Systems,Frequency Domain Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,130,Text and multiple choice options fully structured.
+GATE_2014_Q58,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,292,Text and multiple choice options fully structured.
+GATE_2014_Q59,2014,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,271,Text and multiple choice options fully structured.
+GATE_2014_Q60,2014,Communications,Random Processes & Noise in Receivers,A — READY_FOR_DIRECT_BOOK_RENDERING,404,Text and multiple choice options fully structured.
+GATE_2014_Q61,2014,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,554,Text and multiple choice options fully structured.
+GATE_2014_Q62,2014,Communications,Information Theory & Error Control Coding,A — READY_FOR_DIRECT_BOOK_RENDERING,176,Text and multiple choice options fully structured.
+GATE_2014_Q63,2014,Electromagnetics,Antennas & Radiation Mechanisms,A — READY_FOR_DIRECT_BOOK_RENDERING,428,Text and multiple choice options fully structured.
+GATE_2014_Q64,2014,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2014_Q65,2014,Electronic Devices,Semiconductor Physics & Carrier Transport,B — MINOR_FORMATTING_REQUIRED,9309,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q1,2016,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,301,Text and multiple choice options fully structured.
+GATE_2016_Q2,2016,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,125,Text and multiple choice options fully structured.
+GATE_2016_Q3,2016,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,224,Text and multiple choice options fully structured.
+GATE_2016_Q4,2016,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2016_Q5,2016,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,1337,Text and multiple choice options fully structured.
+GATE_2016_Q6,2016,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,416,Text and multiple choice options fully structured.
+GATE_2016_Q7,2016,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,653,Text and multiple choice options fully structured.
+GATE_2016_Q8,2016,General Aptitude,Logical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,492,Text and multiple choice options fully structured.
+GATE_2016_Q9,2016,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2016_Q10,2016,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,1705,Text and multiple choice options fully structured.
+GATE_2016_Q11,2016,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,216,Text and multiple choice options fully structured.
+GATE_2016_Q12,2016,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2016_Q13,2016,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,477,Text and multiple choice options fully structured.
+GATE_2016_Q14,2016,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,426,Text and multiple choice options fully structured.
+GATE_2016_Q15,2016,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,166,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q16,2016,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,216,Text and multiple choice options fully structured.
+GATE_2016_Q17,2016,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,247,Text and multiple choice options fully structured.
+GATE_2016_Q18,2016,Signals and Systems,Z-Transform & Discrete Systems,A — READY_FOR_DIRECT_BOOK_RENDERING,331,Text and multiple choice options fully structured.
+GATE_2016_Q19,2016,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,187,Text and multiple choice options fully structured.
+GATE_2016_Q20,2016,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,289,Text and multiple choice options fully structured.
+GATE_2016_Q21,2016,Electronic Devices,Semiconductor Physics & Carrier Transport,B — MINOR_FORMATTING_REQUIRED,541,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q22,2016,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,530,Text and multiple choice options fully structured.
+GATE_2016_Q23,2016,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,350,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q24,2016,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,332,Text and multiple choice options fully structured.
+GATE_2016_Q25,2016,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,790,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q26,2016,Digital Circuits,Sequential Circuits & Timing,B — MINOR_FORMATTING_REQUIRED,574,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q27,2016,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,197,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q28,2016,Networks,Transient Analysis,B — MINOR_FORMATTING_REQUIRED,157,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q29,2016,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,479,Text and multiple choice options fully structured.
+GATE_2016_Q30,2016,Digital Circuits,Sequential Circuits & Timing,A — READY_FOR_DIRECT_BOOK_RENDERING,645,Text and multiple choice options fully structured.
+GATE_2016_Q31,2016,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,341,Text and multiple choice options fully structured.
+GATE_2016_Q32,2016,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,314,Text and multiple choice options fully structured.
+GATE_2016_Q33,2016,Communications,Analog Modulation & Demodulation,A — READY_FOR_DIRECT_BOOK_RENDERING,219,Text and multiple choice options fully structured.
+GATE_2016_Q34,2016,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2016_Q35,2016,Electronic Devices,Semiconductor Physics & Carrier Transport,B — MINOR_FORMATTING_REQUIRED,8953,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q36,2016,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,140,Text and multiple choice options fully structured.
+GATE_2016_Q37,2016,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,187,Text and multiple choice options fully structured.
+GATE_2016_Q38,2016,Engineering Mathematics,Complex Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,147,Text and multiple choice options fully structured.
+GATE_2016_Q39,2016,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,205,Text and multiple choice options fully structured.
+GATE_2016_Q40,2016,Signals and Systems,Laplace Transform & Continuous Systems,B — MINOR_FORMATTING_REQUIRED,211,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q41,2016,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,538,Text and multiple choice options fully structured.
+GATE_2016_Q42,2016,Networks,Transient Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,470,Text and multiple choice options fully structured.
+GATE_2016_Q43,2016,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,230,Text and multiple choice options fully structured.
+GATE_2016_Q44,2016,Networks,Network Theorems,B — MINOR_FORMATTING_REQUIRED,152,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q45,2016,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,292,Text and multiple choice options fully structured.
+GATE_2016_Q46,2016,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,426,Text and multiple choice options fully structured.
+GATE_2016_Q47,2016,Electronic Devices,MOSFET Physics & MOS Capacitors,A — READY_FOR_DIRECT_BOOK_RENDERING,340,Text and multiple choice options fully structured.
+GATE_2016_Q48,2016,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,208,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q49,2016,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,731,Text and multiple choice options fully structured.
+GATE_2016_Q50,2016,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,392,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q51,2016,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,390,Text and multiple choice options fully structured.
+GATE_2016_Q52,2016,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,163,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q53,2016,Digital Circuits,Combinational Logic Design,B — MINOR_FORMATTING_REQUIRED,250,Text complete; diagram insertion / cross-referencing required.
+GATE_2016_Q54,2016,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,686,Text and multiple choice options fully structured.
+GATE_2016_Q55,2016,Control Systems,Root Locus Technique,A — READY_FOR_DIRECT_BOOK_RENDERING,197,Text and multiple choice options fully structured.
+GATE_2016_Q56,2016,Control Systems,Time Domain Analysis & System Response,A — READY_FOR_DIRECT_BOOK_RENDERING,222,Text and multiple choice options fully structured.
+GATE_2016_Q57,2016,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,169,Text and multiple choice options fully structured.
+GATE_2016_Q58,2016,Communications,Information Theory & Error Control Coding,A — READY_FOR_DIRECT_BOOK_RENDERING,219,Text and multiple choice options fully structured.
+GATE_2016_Q59,2016,Digital Circuits,Combinational Logic Design,A — READY_FOR_DIRECT_BOOK_RENDERING,745,Text and multiple choice options fully structured.
+GATE_2016_Q60,2016,Communications,Random Processes & Noise in Receivers,A — READY_FOR_DIRECT_BOOK_RENDERING,627,Text and multiple choice options fully structured.
+GATE_2016_Q61,2016,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,351,Text and multiple choice options fully structured.
+GATE_2016_Q62,2016,Communications,Random Processes & Noise in Receivers,A — READY_FOR_DIRECT_BOOK_RENDERING,566,Text and multiple choice options fully structured.
+GATE_2016_Q63,2016,Electromagnetics,Antennas & Radiation Mechanisms,A — READY_FOR_DIRECT_BOOK_RENDERING,667,Text and multiple choice options fully structured.
+GATE_2016_Q64,2016,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2016_Q65,2016,Electronic Devices,Semiconductor Physics & Carrier Transport,B — MINOR_FORMATTING_REQUIRED,11191,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q1,2018,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,271,Text and multiple choice options fully structured.
+GATE_2018_Q2,2018,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,266,Text and multiple choice options fully structured.
+GATE_2018_Q3,2018,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,194,Text and multiple choice options fully structured.
+GATE_2018_Q4,2018,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,90,Text and multiple choice options fully structured.
+GATE_2018_Q5,2018,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,1117,Text and multiple choice options fully structured.
+GATE_2018_Q6,2018,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,463,Text and multiple choice options fully structured.
+GATE_2018_Q7,2018,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,255,Text and multiple choice options fully structured.
+GATE_2018_Q8,2018,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,1077,Text and multiple choice options fully structured.
+GATE_2018_Q9,2018,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2018_Q10,2018,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,3417,Text and multiple choice options fully structured.
+GATE_2018_Q11,2018,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,844,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q12,2018,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,362,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q13,2018,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,476,Text and multiple choice options fully structured.
+GATE_2018_Q14,2018,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,397,Text and multiple choice options fully structured.
+GATE_2018_Q15,2018,Control Systems,Frequency Domain Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,668,Text and multiple choice options fully structured.
+GATE_2018_Q16,2018,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,195,Text and multiple choice options fully structured.
+GATE_2018_Q17,2018,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,615,Text and multiple choice options fully structured.
+GATE_2018_Q18,2018,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,137,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q19,2018,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,754,Text and multiple choice options fully structured.
+GATE_2018_Q20,2018,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,375,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q21,2018,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,323,Text and multiple choice options fully structured.
+GATE_2018_Q22,2018,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,215,Text and multiple choice options fully structured.
+GATE_2018_Q23,2018,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,611,Text and multiple choice options fully structured.
+GATE_2018_Q24,2018,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,414,Text and multiple choice options fully structured.
+GATE_2018_Q25,2018,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,245,Text and multiple choice options fully structured.
+GATE_2018_Q26,2018,Communications,Information Theory & Error Control Coding,A — READY_FOR_DIRECT_BOOK_RENDERING,248,Text and multiple choice options fully structured.
+GATE_2018_Q27,2018,Engineering Mathematics,Probability & Statistics,B — MINOR_FORMATTING_REQUIRED,376,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q28,2018,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,464,Text and multiple choice options fully structured.
+GATE_2018_Q29,2018,Digital Circuits,Sequential Circuits & Timing,A — READY_FOR_DIRECT_BOOK_RENDERING,439,Text and multiple choice options fully structured.
+GATE_2018_Q30,2018,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,410,Text and multiple choice options fully structured.
+GATE_2018_Q31,2018,Electromagnetics,Transmission Lines & Smith Chart,A — READY_FOR_DIRECT_BOOK_RENDERING,240,Text and multiple choice options fully structured.
+GATE_2018_Q32,2018,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,206,Text and multiple choice options fully structured.
+GATE_2018_Q33,2018,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,176,Text and multiple choice options fully structured.
+GATE_2018_Q34,2018,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2018_Q35,2018,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,10159,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q36,2018,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,673,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q37,2018,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,636,Text and multiple choice options fully structured.
+GATE_2018_Q38,2018,Communications,Random Processes & Noise in Receivers,A — READY_FOR_DIRECT_BOOK_RENDERING,492,Text and multiple choice options fully structured.
+GATE_2018_Q39,2018,Control Systems,State Space Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,355,Text and multiple choice options fully structured.
+GATE_2018_Q40,2018,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,540,Text and multiple choice options fully structured.
+GATE_2018_Q41,2018,Digital Circuits,Combinational Logic Design,A — READY_FOR_DIRECT_BOOK_RENDERING,587,Text and multiple choice options fully structured.
+GATE_2018_Q42,2018,Engineering Mathematics,Differential Equations,B — MINOR_FORMATTING_REQUIRED,984,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q43,2018,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2018_Q44,2018,Electromagnetics,Uniform Plane Waves & Boundary Conditions,A — READY_FOR_DIRECT_BOOK_RENDERING,871,Text and multiple choice options fully structured.
+GATE_2018_Q45,2018,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,229,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q46,2018,Networks,Transient Analysis,B — MINOR_FORMATTING_REQUIRED,185,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q47,2018,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,718,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q48,2018,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,274,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q49,2018,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,221,Text and multiple choice options fully structured.
+GATE_2018_Q50,2018,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,643,Text and multiple choice options fully structured.
+GATE_2018_Q51,2018,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,272,Text and multiple choice options fully structured.
+GATE_2018_Q52,2018,Control Systems,Frequency Domain Analysis,B — MINOR_FORMATTING_REQUIRED,296,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q53,2018,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,697,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q54,2018,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,323,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q55,2018,Electronic Devices,Semiconductor Physics & Carrier Transport,A — READY_FOR_DIRECT_BOOK_RENDERING,411,Text and multiple choice options fully structured.
+GATE_2018_Q56,2018,Digital Circuits,Sequential Circuits & Timing,B — MINOR_FORMATTING_REQUIRED,800,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q57,2018,Digital Circuits,CMOS Logic Families,B — MINOR_FORMATTING_REQUIRED,541,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q58,2018,Electromagnetics,Waveguides & Resonators,A — READY_FOR_DIRECT_BOOK_RENDERING,395,Text and multiple choice options fully structured.
+GATE_2018_Q59,2018,Electromagnetics,Uniform Plane Waves & Boundary Conditions,A — READY_FOR_DIRECT_BOOK_RENDERING,670,Text and multiple choice options fully structured.
+GATE_2018_Q60,2018,Engineering Mathematics,Differential Equations,A — READY_FOR_DIRECT_BOOK_RENDERING,253,Text and multiple choice options fully structured.
+GATE_2018_Q61,2018,Engineering Mathematics,Complex Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,164,Text and multiple choice options fully structured.
+GATE_2018_Q62,2018,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,187,Text and multiple choice options fully structured.
+GATE_2018_Q63,2018,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,467,Text complete; diagram insertion / cross-referencing required.
+GATE_2018_Q64,2018,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2018_Q65,2018,Electronic Devices,Semiconductor Physics & Carrier Transport,B — MINOR_FORMATTING_REQUIRED,13086,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q1,2020,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,139,Text and multiple choice options fully structured.
+GATE_2020_Q2,2020,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,657,Text and multiple choice options fully structured.
+GATE_2020_Q3,2020,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,153,Text and multiple choice options fully structured.
+GATE_2020_Q4,2020,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,280,Text and multiple choice options fully structured.
+GATE_2020_Q5,2020,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,328,Text and multiple choice options fully structured.
+GATE_2020_Q6,2020,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,276,Text and multiple choice options fully structured.
+GATE_2020_Q7,2020,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,959,Text and multiple choice options fully structured.
+GATE_2020_Q8,2020,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,358,Text and multiple choice options fully structured.
+GATE_2020_Q9,2020,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,296,Text and multiple choice options fully structured.
+GATE_2020_Q10,2020,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,165,Text and multiple choice options fully structured.
+GATE_2020_Q11,2020,Digital Circuits,Sequential Circuits & Timing,B — MINOR_FORMATTING_REQUIRED,467,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q12,2020,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,338,Text and multiple choice options fully structured.
+GATE_2020_Q13,2020,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,278,Text and multiple choice options fully structured.
+GATE_2020_Q14,2020,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,411,Text and multiple choice options fully structured.
+GATE_2020_Q15,2020,Digital Circuits,Combinational Logic Design,B — MINOR_FORMATTING_REQUIRED,252,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q16,2020,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,203,Text and multiple choice options fully structured.
+GATE_2020_Q17,2020,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,208,Text and multiple choice options fully structured.
+GATE_2020_Q18,2020,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,366,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q19,2020,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,254,Text and multiple choice options fully structured.
+GATE_2020_Q20,2020,Electromagnetics,Transmission Lines & Smith Chart,A — READY_FOR_DIRECT_BOOK_RENDERING,252,Text and multiple choice options fully structured.
+GATE_2020_Q21,2020,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,198,Text and multiple choice options fully structured.
+GATE_2020_Q22,2020,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,126,Text and multiple choice options fully structured.
+GATE_2020_Q23,2020,Engineering Mathematics,Linear Algebra,B — MINOR_FORMATTING_REQUIRED,288,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q24,2020,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,598,Text and multiple choice options fully structured.
+GATE_2020_Q25,2020,Networks,Network Theorems,B — MINOR_FORMATTING_REQUIRED,247,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q26,2020,Electronic Devices,Semiconductor Physics & Carrier Transport,A — READY_FOR_DIRECT_BOOK_RENDERING,315,Text and multiple choice options fully structured.
+GATE_2020_Q27,2020,Communications,Random Processes & Noise in Receivers,A — READY_FOR_DIRECT_BOOK_RENDERING,280,Text and multiple choice options fully structured.
+GATE_2020_Q28,2020,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,414,Text and multiple choice options fully structured.
+GATE_2020_Q29,2020,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,144,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q30,2020,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,171,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q31,2020,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,205,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q32,2020,Analog Circuits,Diode Applications & Power Circuits,A — READY_FOR_DIRECT_BOOK_RENDERING,476,Text and multiple choice options fully structured.
+GATE_2020_Q33,2020,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,195,Text and multiple choice options fully structured.
+GATE_2020_Q34,2020,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,248,Text and multiple choice options fully structured.
+GATE_2020_Q35,2020,Electromagnetics,Transmission Lines & Smith Chart,A — READY_FOR_DIRECT_BOOK_RENDERING,300,Text and multiple choice options fully structured.
+GATE_2020_Q36,2020,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,263,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q37,2020,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,526,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q38,2020,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",B — MINOR_FORMATTING_REQUIRED,156,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q39,2020,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,441,Text and multiple choice options fully structured.
+GATE_2020_Q40,2020,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,233,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q41,2020,Control Systems,State Space Analysis,B — MINOR_FORMATTING_REQUIRED,791,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q42,2020,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,199,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q43,2020,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,300,Text and multiple choice options fully structured.
+GATE_2020_Q44,2020,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,615,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q45,2020,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,154,Text and multiple choice options fully structured.
+GATE_2020_Q46,2020,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,548,Text and multiple choice options fully structured.
+GATE_2020_Q47,2020,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,332,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q48,2020,Control Systems,Root Locus Technique,A — READY_FOR_DIRECT_BOOK_RENDERING,279,Text and multiple choice options fully structured.
+GATE_2020_Q49,2020,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,212,Text and multiple choice options fully structured.
+GATE_2020_Q50,2020,Electromagnetics,Uniform Plane Waves & Boundary Conditions,A — READY_FOR_DIRECT_BOOK_RENDERING,199,Text and multiple choice options fully structured.
+GATE_2020_Q51,2020,Digital Circuits,Sequential Circuits & Timing,B — MINOR_FORMATTING_REQUIRED,301,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q52,2020,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,226,Text and multiple choice options fully structured.
+GATE_2020_Q53,2020,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,742,Text and multiple choice options fully structured.
+GATE_2020_Q54,2020,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,419,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q55,2020,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,434,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q56,2020,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,392,Text and multiple choice options fully structured.
+GATE_2020_Q57,2020,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,523,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q58,2020,Electromagnetics,Antennas & Radiation Mechanisms,A — READY_FOR_DIRECT_BOOK_RENDERING,478,Text and multiple choice options fully structured.
+GATE_2020_Q59,2020,Engineering Mathematics,Differential Equations,A — READY_FOR_DIRECT_BOOK_RENDERING,282,Text and multiple choice options fully structured.
+GATE_2020_Q60,2020,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,408,Text and multiple choice options fully structured.
+GATE_2020_Q61,2020,Control Systems,Time Domain Analysis & System Response,A — READY_FOR_DIRECT_BOOK_RENDERING,218,Text and multiple choice options fully structured.
+GATE_2020_Q62,2020,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,588,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q63,2020,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,496,Text complete; diagram insertion / cross-referencing required.
+GATE_2020_Q64,2020,Signals and Systems,Discrete Fourier Transform & FFT,A — READY_FOR_DIRECT_BOOK_RENDERING,950,Text and multiple choice options fully structured.
+GATE_2020_Q65,2020,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,356,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q1,2021,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,160,Text and multiple choice options fully structured.
+GATE_2021_Q2,2021,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,254,Text and multiple choice options fully structured.
+GATE_2021_Q3,2021,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,313,Text and multiple choice options fully structured.
+GATE_2021_Q4,2021,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,362,Text and multiple choice options fully structured.
+GATE_2021_Q5,2021,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,277,Text and multiple choice options fully structured.
+GATE_2021_Q6,2021,General Aptitude,Data Interpretation,A — READY_FOR_DIRECT_BOOK_RENDERING,489,Text and multiple choice options fully structured.
+GATE_2021_Q7,2021,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,183,Text and multiple choice options fully structured.
+GATE_2021_Q8,2021,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,900,Text and multiple choice options fully structured.
+GATE_2021_Q9,2021,General Aptitude,Logical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,556,Text and multiple choice options fully structured.
+GATE_2021_Q10,2021,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,352,Text and multiple choice options fully structured.
+GATE_2021_Q11,2021,Control Systems,"Transfer Functions, Block Diagrams & SFG",B — MINOR_FORMATTING_REQUIRED,338,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q12,2021,Networks,Transient Analysis,B — MINOR_FORMATTING_REQUIRED,306,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q13,2021,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,295,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q14,2021,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,287,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q15,2021,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,636,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q16,2021,Electronic Devices,Semiconductor Physics & Carrier Transport,B — MINOR_FORMATTING_REQUIRED,648,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q17,2021,Electronic Devices,Semiconductor Physics & Carrier Transport,A — READY_FOR_DIRECT_BOOK_RENDERING,740,Text and multiple choice options fully structured.
+GATE_2021_Q18,2021,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,588,Text and multiple choice options fully structured.
+GATE_2021_Q19,2021,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,606,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q20,2021,Electromagnetics,Antennas & Radiation Mechanisms,A — READY_FOR_DIRECT_BOOK_RENDERING,293,Text and multiple choice options fully structured.
+GATE_2021_Q21,2021,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,333,Text and multiple choice options fully structured.
+GATE_2021_Q22,2021,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,232,Text and multiple choice options fully structured.
+GATE_2021_Q23,2021,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,463,Text and multiple choice options fully structured.
+GATE_2021_Q24,2021,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,378,Text and multiple choice options fully structured.
+GATE_2021_Q25,2021,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,862,Text and multiple choice options fully structured.
+GATE_2021_Q26,2021,Electromagnetics,Transmission Lines & Smith Chart,B — MINOR_FORMATTING_REQUIRED,673,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q27,2021,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,195,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q28,2021,Control Systems,Frequency Domain Analysis,B — MINOR_FORMATTING_REQUIRED,569,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q29,2021,Digital Circuits,Data Converters (ADC & DAC),A — READY_FOR_DIRECT_BOOK_RENDERING,352,Text and multiple choice options fully structured.
+GATE_2021_Q30,2021,Digital Circuits,Combinational Logic Design,B — MINOR_FORMATTING_REQUIRED,371,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q31,2021,Digital Circuits,Sequential Circuits & Timing,B — MINOR_FORMATTING_REQUIRED,646,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q32,2021,Networks,Transient Analysis,B — MINOR_FORMATTING_REQUIRED,272,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q33,2021,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,538,Text and multiple choice options fully structured.
+GATE_2021_Q34,2021,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,596,Text and multiple choice options fully structured.
+GATE_2021_Q35,2021,Control Systems,Frequency Domain Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,248,Text and multiple choice options fully structured.
+GATE_2021_Q36,2021,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,310,Text and multiple choice options fully structured.
+GATE_2021_Q37,2021,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,531,Text and multiple choice options fully structured.
+GATE_2021_Q38,2021,Signals and Systems,Discrete Fourier Transform & FFT,A — READY_FOR_DIRECT_BOOK_RENDERING,439,Text and multiple choice options fully structured.
+GATE_2021_Q39,2021,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,527,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q40,2021,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,621,Text and multiple choice options fully structured.
+GATE_2021_Q41,2021,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,518,Text and multiple choice options fully structured.
+GATE_2021_Q42,2021,Engineering Mathematics,Differential Equations,A — READY_FOR_DIRECT_BOOK_RENDERING,303,Text and multiple choice options fully structured.
+GATE_2021_Q43,2021,Digital Circuits,Combinational Logic Design,A — READY_FOR_DIRECT_BOOK_RENDERING,311,Text and multiple choice options fully structured.
+GATE_2021_Q44,2021,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,267,Text and multiple choice options fully structured.
+GATE_2021_Q45,2021,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,314,Text and multiple choice options fully structured.
+GATE_2021_Q46,2021,Digital Circuits,Sequential Circuits & Timing,A — READY_FOR_DIRECT_BOOK_RENDERING,299,Text and multiple choice options fully structured.
+GATE_2021_Q47,2021,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,223,Text and multiple choice options fully structured.
+GATE_2021_Q48,2021,Communications,Random Processes & Noise in Receivers,A — READY_FOR_DIRECT_BOOK_RENDERING,213,Text and multiple choice options fully structured.
+GATE_2021_Q49,2021,Communications,Pulse Code Modulation & Digital Baseband,A — READY_FOR_DIRECT_BOOK_RENDERING,549,Text and multiple choice options fully structured.
+GATE_2021_Q50,2021,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,466,Text and multiple choice options fully structured.
+GATE_2021_Q51,2021,Communications,Information Theory & Error Control Coding,A — READY_FOR_DIRECT_BOOK_RENDERING,499,Text and multiple choice options fully structured.
+GATE_2021_Q52,2021,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,301,Text and multiple choice options fully structured.
+GATE_2021_Q53,2021,Control Systems,Frequency Domain Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,642,Text and multiple choice options fully structured.
+GATE_2021_Q54,2021,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,382,Text and multiple choice options fully structured.
+GATE_2021_Q55,2021,Communications,Analog Modulation & Demodulation,A — READY_FOR_DIRECT_BOOK_RENDERING,340,Text and multiple choice options fully structured.
+GATE_2021_Q56,2021,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,218,Text and multiple choice options fully structured.
+GATE_2021_Q57,2021,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,436,Text and multiple choice options fully structured.
+GATE_2021_Q58,2021,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,353,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q59,2021,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,172,Text and multiple choice options fully structured.
+GATE_2021_Q60,2021,Electronic Devices,Semiconductor Physics & Carrier Transport,A — READY_FOR_DIRECT_BOOK_RENDERING,787,Text and multiple choice options fully structured.
+GATE_2021_Q61,2021,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,683,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q62,2021,Networks,Transient Analysis,B — MINOR_FORMATTING_REQUIRED,868,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q63,2021,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,156,Text complete; diagram insertion / cross-referencing required.
+GATE_2021_Q64,2021,Electromagnetics,Waveguides & Resonators,A — READY_FOR_DIRECT_BOOK_RENDERING,353,Text and multiple choice options fully structured.
+GATE_2021_Q65,2021,Networks,Two-Port Networks,A — READY_FOR_DIRECT_BOOK_RENDERING,347,Text and multiple choice options fully structured.
+GATE_2022_Q1,2022,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,133,Text and multiple choice options fully structured.
+GATE_2022_Q2,2022,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,226,Text and multiple choice options fully structured.
+GATE_2022_Q3,2022,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,306,Text and multiple choice options fully structured.
+GATE_2022_Q4,2022,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,336,Text and multiple choice options fully structured.
+GATE_2022_Q5,2022,General Aptitude,Numerical Ability,B — MINOR_FORMATTING_REQUIRED,724,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q6,2022,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,1088,Text and multiple choice options fully structured.
+GATE_2022_Q7,2022,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,233,Text and multiple choice options fully structured.
+GATE_2022_Q8,2022,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,199,Text and multiple choice options fully structured.
+GATE_2022_Q9,2022,General Aptitude,Logical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,661,Text and multiple choice options fully structured.
+GATE_2022_Q10,2022,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,944,Text and multiple choice options fully structured.
+GATE_2022_Q11,2022,Digital Circuits,Sequential Circuits & Timing,A — READY_FOR_DIRECT_BOOK_RENDERING,529,Text and multiple choice options fully structured.
+GATE_2022_Q12,2022,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,309,Text and multiple choice options fully structured.
+GATE_2022_Q13,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,173,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q14,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,177,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q15,2022,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,202,Text and multiple choice options fully structured.
+GATE_2022_Q16,2022,Electronic Devices,Semiconductor Physics & Carrier Transport,A — READY_FOR_DIRECT_BOOK_RENDERING,1005,Text and multiple choice options fully structured.
+GATE_2022_Q17,2022,Electronic Devices,Semiconductor Physics & Carrier Transport,A — READY_FOR_DIRECT_BOOK_RENDERING,541,Text and multiple choice options fully structured.
+GATE_2022_Q18,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,620,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q19,2022,Digital Circuits,Combinational Logic Design,A — READY_FOR_DIRECT_BOOK_RENDERING,475,Text and multiple choice options fully structured.
+GATE_2022_Q20,2022,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,489,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q21,2022,Control Systems,Frequency Domain Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,627,Text and multiple choice options fully structured.
+GATE_2022_Q22,2022,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,676,Text and multiple choice options fully structured.
+GATE_2022_Q23,2022,Communications,Random Processes & Noise in Receivers,A — READY_FOR_DIRECT_BOOK_RENDERING,908,Text and multiple choice options fully structured.
+GATE_2022_Q24,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,359,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q25,2022,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,443,Text and multiple choice options fully structured.
+GATE_2022_Q26,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,437,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q27,2022,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,261,Text and multiple choice options fully structured.
+GATE_2022_Q28,2022,Networks,Transient Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,495,Text and multiple choice options fully structured.
+GATE_2022_Q29,2022,Communications,Information Theory & Error Control Coding,A — READY_FOR_DIRECT_BOOK_RENDERING,316,Text and multiple choice options fully structured.
+GATE_2022_Q30,2022,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,488,Text and multiple choice options fully structured.
+GATE_2022_Q31,2022,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,360,Text and multiple choice options fully structured.
+GATE_2022_Q32,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,349,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q33,2022,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,290,Text and multiple choice options fully structured.
+GATE_2022_Q34,2022,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,405,Text and multiple choice options fully structured.
+GATE_2022_Q35,2022,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,284,Text and multiple choice options fully structured.
+GATE_2022_Q36,2022,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,222,Text and multiple choice options fully structured.
+GATE_2022_Q37,2022,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,376,Text and multiple choice options fully structured.
+GATE_2022_Q38,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,308,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q39,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,365,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q40,2022,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,539,Text and multiple choice options fully structured.
+GATE_2022_Q41,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,241,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q42,2022,Control Systems,Frequency Domain Analysis,B — MINOR_FORMATTING_REQUIRED,427,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q43,2022,Digital Circuits,Sequential Circuits & Timing,B — MINOR_FORMATTING_REQUIRED,375,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q44,2022,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,337,Text and multiple choice options fully structured.
+GATE_2022_Q45,2022,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,277,Text and multiple choice options fully structured.
+GATE_2022_Q46,2022,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,366,Text and multiple choice options fully structured.
+GATE_2022_Q47,2022,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,492,Text and multiple choice options fully structured.
+GATE_2022_Q48,2022,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,433,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q49,2022,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,481,Text and multiple choice options fully structured.
+GATE_2022_Q50,2022,Control Systems,Time Domain Analysis & System Response,A — READY_FOR_DIRECT_BOOK_RENDERING,563,Text and multiple choice options fully structured.
+GATE_2022_Q51,2022,Digital Circuits,Data Converters (ADC & DAC),A — READY_FOR_DIRECT_BOOK_RENDERING,443,Text and multiple choice options fully structured.
+GATE_2022_Q52,2022,Electromagnetics,Waveguides & Resonators,A — READY_FOR_DIRECT_BOOK_RENDERING,406,Text and multiple choice options fully structured.
+GATE_2022_Q53,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,205,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q54,2022,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,627,Text and multiple choice options fully structured.
+GATE_2022_Q55,2022,Signals and Systems,Discrete Fourier Transform & FFT,A — READY_FOR_DIRECT_BOOK_RENDERING,421,Text and multiple choice options fully structured.
+GATE_2022_Q56,2022,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,619,Text and multiple choice options fully structured.
+GATE_2022_Q57,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,236,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q58,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,169,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q59,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,485,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q60,2022,Control Systems,"Transfer Functions, Block Diagrams & SFG",B — MINOR_FORMATTING_REQUIRED,466,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q61,2022,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,373,Text complete; diagram insertion / cross-referencing required.
+GATE_2022_Q62,2022,Communications,Information Theory & Error Control Coding,A — READY_FOR_DIRECT_BOOK_RENDERING,550,Text and multiple choice options fully structured.
+GATE_2022_Q63,2022,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,633,Text and multiple choice options fully structured.
+GATE_2022_Q64,2022,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,476,Text and multiple choice options fully structured.
+GATE_2022_Q65,2022,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,491,Text and multiple choice options fully structured.
+GATE_2023_Q1,2023,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,179,Text and multiple choice options fully structured.
+GATE_2023_Q2,2023,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,184,Text and multiple choice options fully structured.
+GATE_2023_Q3,2023,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,192,Text and multiple choice options fully structured.
+GATE_2023_Q4,2023,General Aptitude,Logical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,459,Text and multiple choice options fully structured.
+GATE_2023_Q5,2023,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,141,Text and multiple choice options fully structured.
+GATE_2023_Q6,2023,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,637,Text and multiple choice options fully structured.
+GATE_2023_Q7,2023,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,349,Text and multiple choice options fully structured.
+GATE_2023_Q8,2023,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,703,Text and multiple choice options fully structured.
+GATE_2023_Q9,2023,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,1019,Text and multiple choice options fully structured.
+GATE_2023_Q10,2023,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,372,Text and multiple choice options fully structured.
+GATE_2023_Q11,2023,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,296,Text and multiple choice options fully structured.
+GATE_2023_Q12,2023,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,207,Text and multiple choice options fully structured.
+GATE_2023_Q13,2023,Signals and Systems,Discrete Fourier Transform & FFT,A — READY_FOR_DIRECT_BOOK_RENDERING,189,Text and multiple choice options fully structured.
+GATE_2023_Q14,2023,Digital Circuits,Sequential Circuits & Timing,A — READY_FOR_DIRECT_BOOK_RENDERING,301,Text and multiple choice options fully structured.
+GATE_2023_Q15,2023,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,503,Text and multiple choice options fully structured.
+GATE_2023_Q16,2023,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,325,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q17,2023,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,646,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q18,2023,Networks,Transient Analysis,B — MINOR_FORMATTING_REQUIRED,336,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q19,2023,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,353,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q20,2023,Electromagnetics,Uniform Plane Waves & Boundary Conditions,A — READY_FOR_DIRECT_BOOK_RENDERING,396,Text and multiple choice options fully structured.
+GATE_2023_Q21,2023,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,B — MINOR_FORMATTING_REQUIRED,364,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q22,2023,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,614,Text and multiple choice options fully structured.
+GATE_2023_Q23,2023,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,247,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q24,2023,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,286,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q25,2023,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,330,Text and multiple choice options fully structured.
+GATE_2023_Q26,2023,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,277,Text and multiple choice options fully structured.
+GATE_2023_Q27,2023,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,263,Text and multiple choice options fully structured.
+GATE_2023_Q28,2023,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,240,Text and multiple choice options fully structured.
+GATE_2023_Q29,2023,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",B — MINOR_FORMATTING_REQUIRED,605,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q30,2023,Communications,Random Processes & Noise in Receivers,A — READY_FOR_DIRECT_BOOK_RENDERING,241,Text and multiple choice options fully structured.
+GATE_2023_Q31,2023,Digital Circuits,Data Converters (ADC & DAC),A — READY_FOR_DIRECT_BOOK_RENDERING,362,Text and multiple choice options fully structured.
+GATE_2023_Q32,2023,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,194,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q33,2023,Networks,Two-Port Networks,A — READY_FOR_DIRECT_BOOK_RENDERING,299,Text and multiple choice options fully structured.
+GATE_2023_Q34,2023,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,362,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q35,2023,Networks,Transient Analysis,B — MINOR_FORMATTING_REQUIRED,412,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q36,2023,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,739,Text and multiple choice options fully structured.
+GATE_2023_Q37,2023,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,247,Text and multiple choice options fully structured.
+GATE_2023_Q38,2023,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,202,Text and multiple choice options fully structured.
+GATE_2023_Q39,2023,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,355,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q40,2023,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,498,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q41,2023,Control Systems,Time Domain Analysis & System Response,A — READY_FOR_DIRECT_BOOK_RENDERING,271,Text and multiple choice options fully structured.
+GATE_2023_Q42,2023,Control Systems,"Transfer Functions, Block Diagrams & SFG",B — MINOR_FORMATTING_REQUIRED,823,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q43,2023,Control Systems,State Space Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,482,Text and multiple choice options fully structured.
+GATE_2023_Q44,2023,Networks,Transient Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,396,Text and multiple choice options fully structured.
+GATE_2023_Q45,2023,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,663,Text and multiple choice options fully structured.
+GATE_2023_Q46,2023,Networks,Two-Port Networks,B — MINOR_FORMATTING_REQUIRED,457,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q47,2023,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,407,Text and multiple choice options fully structured.
+GATE_2023_Q48,2023,Signals and Systems,Discrete Fourier Transform & FFT,A — READY_FOR_DIRECT_BOOK_RENDERING,700,Text and multiple choice options fully structured.
+GATE_2023_Q49,2023,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,390,Text and multiple choice options fully structured.
+GATE_2023_Q50,2023,Control Systems,Frequency Domain Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,340,Text and multiple choice options fully structured.
+GATE_2023_Q51,2023,Electromagnetics,Transmission Lines & Smith Chart,A — READY_FOR_DIRECT_BOOK_RENDERING,799,Text and multiple choice options fully structured.
+GATE_2023_Q52,2023,Electromagnetics,Transmission Lines & Smith Chart,A — READY_FOR_DIRECT_BOOK_RENDERING,570,Text and multiple choice options fully structured.
+GATE_2023_Q53,2023,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,447,Text and multiple choice options fully structured.
+GATE_2023_Q54,2023,Electromagnetics,Transmission Lines & Smith Chart,B — MINOR_FORMATTING_REQUIRED,315,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q55,2023,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,205,Text and multiple choice options fully structured.
+GATE_2023_Q56,2023,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,363,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q57,2023,Control Systems,Frequency Domain Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,476,Text and multiple choice options fully structured.
+GATE_2023_Q58,2023,Signals and Systems,Signal Classification & LTI System Properties,B — MINOR_FORMATTING_REQUIRED,271,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q59,2023,Communications,Random Processes & Noise in Receivers,A — READY_FOR_DIRECT_BOOK_RENDERING,325,Text and multiple choice options fully structured.
+GATE_2023_Q60,2023,Electromagnetics,Uniform Plane Waves & Boundary Conditions,A — READY_FOR_DIRECT_BOOK_RENDERING,326,Text and multiple choice options fully structured.
+GATE_2023_Q61,2023,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,424,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q62,2023,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,366,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q63,2023,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,265,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q64,2023,Digital Circuits,Sequential Circuits & Timing,B — MINOR_FORMATTING_REQUIRED,294,Text complete; diagram insertion / cross-referencing required.
+GATE_2023_Q65,2023,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,545,Text and multiple choice options fully structured.
+GATE_2024_Q1,2024,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,465,Text and multiple choice options fully structured.
+GATE_2024_Q2,2024,General Aptitude,Numerical Ability,B — MINOR_FORMATTING_REQUIRED,584,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q3,2024,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,232,Text and multiple choice options fully structured.
+GATE_2024_Q4,2024,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2024_Q5,2024,General Aptitude,Verbal Ability,B — MINOR_FORMATTING_REQUIRED,1817,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q6,2024,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,594,Text and multiple choice options fully structured.
+GATE_2024_Q7,2024,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,562,Text and multiple choice options fully structured.
+GATE_2024_Q8,2024,General Aptitude,Data Interpretation,A — READY_FOR_DIRECT_BOOK_RENDERING,1095,Text and multiple choice options fully structured.
+GATE_2024_Q9,2024,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2024_Q10,2024,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,3286,Text and multiple choice options fully structured.
+GATE_2024_Q11,2024,Engineering Mathematics,Differential Equations,A — READY_FOR_DIRECT_BOOK_RENDERING,455,Text and multiple choice options fully structured.
+GATE_2024_Q12,2024,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,299,Text and multiple choice options fully structured.
+GATE_2024_Q13,2024,Signals and Systems,Laplace Transform & Continuous Systems,B — MINOR_FORMATTING_REQUIRED,630,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q14,2024,Control Systems,Frequency Domain Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,827,Text and multiple choice options fully structured.
+GATE_2024_Q15,2024,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,730,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q16,2024,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,602,Text and multiple choice options fully structured.
+GATE_2024_Q17,2024,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,648,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q18,2024,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,625,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q19,2024,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,200,Text and multiple choice options fully structured.
+GATE_2024_Q20,2024,Communications,Random Processes & Noise in Receivers,A — READY_FOR_DIRECT_BOOK_RENDERING,442,Text and multiple choice options fully structured.
+GATE_2024_Q21,2024,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,492,Text and multiple choice options fully structured.
+GATE_2024_Q22,2024,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,330,Text and multiple choice options fully structured.
+GATE_2024_Q23,2024,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,488,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q24,2024,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,550,Text and multiple choice options fully structured.
+GATE_2024_Q25,2024,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,703,Text and multiple choice options fully structured.
+GATE_2024_Q26,2024,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,541,Text and multiple choice options fully structured.
+GATE_2024_Q27,2024,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,538,Text and multiple choice options fully structured.
+GATE_2024_Q28,2024,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,319,Text and multiple choice options fully structured.
+GATE_2024_Q29,2024,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,126,Text and multiple choice options fully structured.
+GATE_2024_Q30,2024,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,407,Text and multiple choice options fully structured.
+GATE_2024_Q31,2024,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,117,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q32,2024,Networks,Transient Analysis,B — MINOR_FORMATTING_REQUIRED,216,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q33,2024,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,322,Text and multiple choice options fully structured.
+GATE_2024_Q34,2024,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2024_Q35,2024,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,11326,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q36,2024,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,486,Text and multiple choice options fully structured.
+GATE_2024_Q37,2024,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,479,Text and multiple choice options fully structured.
+GATE_2024_Q38,2024,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,552,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q39,2024,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,531,Text and multiple choice options fully structured.
+GATE_2024_Q40,2024,Digital Circuits,Combinational Logic Design,A — READY_FOR_DIRECT_BOOK_RENDERING,498,Text and multiple choice options fully structured.
+GATE_2024_Q41,2024,Digital Circuits,Combinational Logic Design,B — MINOR_FORMATTING_REQUIRED,486,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q42,2024,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,386,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q43,2024,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,427,Text and multiple choice options fully structured.
+GATE_2024_Q44,2024,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",B — MINOR_FORMATTING_REQUIRED,471,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q45,2024,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,417,Text and multiple choice options fully structured.
+GATE_2024_Q46,2024,Digital Circuits,Data Converters (ADC & DAC),A — READY_FOR_DIRECT_BOOK_RENDERING,471,Text and multiple choice options fully structured.
+GATE_2024_Q47,2024,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,373,Text and multiple choice options fully structured.
+GATE_2024_Q48,2024,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,534,Text and multiple choice options fully structured.
+GATE_2024_Q49,2024,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,755,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q50,2024,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,474,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q51,2024,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,765,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q52,2024,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,853,Text and multiple choice options fully structured.
+GATE_2024_Q53,2024,Control Systems,State Space Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,708,Text and multiple choice options fully structured.
+GATE_2024_Q54,2024,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,806,Text and multiple choice options fully structured.
+GATE_2024_Q55,2024,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,266,Text and multiple choice options fully structured.
+GATE_2024_Q56,2024,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,327,Text and multiple choice options fully structured.
+GATE_2024_Q57,2024,Communications,Pulse Code Modulation & Digital Baseband,A — READY_FOR_DIRECT_BOOK_RENDERING,487,Text and multiple choice options fully structured.
+GATE_2024_Q58,2024,Electromagnetics,Transmission Lines & Smith Chart,A — READY_FOR_DIRECT_BOOK_RENDERING,319,Text and multiple choice options fully structured.
+GATE_2024_Q59,2024,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,519,Text and multiple choice options fully structured.
+GATE_2024_Q60,2024,Networks,Two-Port Networks,B — MINOR_FORMATTING_REQUIRED,153,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q61,2024,Electronic Devices,MOSFET Physics & MOS Capacitors,A — READY_FOR_DIRECT_BOOK_RENDERING,460,Text and multiple choice options fully structured.
+GATE_2024_Q62,2024,Networks,Network Theorems,B — MINOR_FORMATTING_REQUIRED,301,Text complete; diagram insertion / cross-referencing required.
+GATE_2024_Q63,2024,Electronic Devices,Semiconductor Physics & Carrier Transport,A — READY_FOR_DIRECT_BOOK_RENDERING,335,Text and multiple choice options fully structured.
+GATE_2024_Q64,2024,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2024_Q65,2024,Electronic Devices,Semiconductor Physics & Carrier Transport,B — MINOR_FORMATTING_REQUIRED,14282,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q1,2025,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,332,Text and multiple choice options fully structured.
+GATE_2025_Q2,2025,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,235,Text and multiple choice options fully structured.
+GATE_2025_Q3,2025,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,337,Text and multiple choice options fully structured.
+GATE_2025_Q4,2025,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,529,Text and multiple choice options fully structured.
+GATE_2025_Q5,2025,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,217,Text and multiple choice options fully structured.
+GATE_2025_Q6,2025,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,931,Text and multiple choice options fully structured.
+GATE_2025_Q7,2025,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,445,Text and multiple choice options fully structured.
+GATE_2025_Q8,2025,General Aptitude,Spatial/Analytical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,635,Text and multiple choice options fully structured.
+GATE_2025_Q9,2025,General Aptitude,Logical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,920,Text and multiple choice options fully structured.
+GATE_2025_Q10,2025,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,771,Text and multiple choice options fully structured.
+GATE_2025_Q11,2025,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,502,Text and multiple choice options fully structured.
+GATE_2025_Q12,2025,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,288,Text and multiple choice options fully structured.
+GATE_2025_Q13,2025,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,257,Text and multiple choice options fully structured.
+GATE_2025_Q14,2025,Communications,Analog Modulation & Demodulation,A — READY_FOR_DIRECT_BOOK_RENDERING,450,Text and multiple choice options fully structured.
+GATE_2025_Q15,2025,Communications,Information Theory & Error Control Coding,A — READY_FOR_DIRECT_BOOK_RENDERING,367,Text and multiple choice options fully structured.
+GATE_2025_Q16,2025,Control Systems,Frequency Domain Analysis,B — MINOR_FORMATTING_REQUIRED,776,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q17,2025,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,514,Text and multiple choice options fully structured.
+GATE_2025_Q18,2025,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,360,Text and multiple choice options fully structured.
+GATE_2025_Q19,2025,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,426,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q20,2025,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,516,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q21,2025,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,B — MINOR_FORMATTING_REQUIRED,425,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q22,2025,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,250,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q23,2025,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,404,Text and multiple choice options fully structured.
+GATE_2025_Q24,2025,Digital Circuits,Combinational Logic Design,B — MINOR_FORMATTING_REQUIRED,544,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q25,2025,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,369,Text and multiple choice options fully structured.
+GATE_2025_Q26,2025,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,475,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q27,2025,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,570,Text and multiple choice options fully structured.
+GATE_2025_Q28,2025,Communications,Analog Modulation & Demodulation,A — READY_FOR_DIRECT_BOOK_RENDERING,1118,Text and multiple choice options fully structured.
+GATE_2025_Q29,2025,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,319,Text and multiple choice options fully structured.
+GATE_2025_Q30,2025,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,465,Text and multiple choice options fully structured.
+GATE_2025_Q31,2025,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,220,Text and multiple choice options fully structured.
+GATE_2025_Q32,2025,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,356,Text and multiple choice options fully structured.
+GATE_2025_Q33,2025,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,329,Text and multiple choice options fully structured.
+GATE_2025_Q34,2025,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,261,Text and multiple choice options fully structured.
+GATE_2025_Q35,2025,Digital Circuits,Data Converters (ADC & DAC),B — MINOR_FORMATTING_REQUIRED,427,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q36,2025,Control Systems,"Transfer Functions, Block Diagrams & SFG",B — MINOR_FORMATTING_REQUIRED,902,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q37,2025,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,517,Text and multiple choice options fully structured.
+GATE_2025_Q38,2025,Communications,Analog Modulation & Demodulation,A — READY_FOR_DIRECT_BOOK_RENDERING,851,Text and multiple choice options fully structured.
+GATE_2025_Q39,2025,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,419,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q40,2025,Engineering Mathematics,Linear Algebra,B — MINOR_FORMATTING_REQUIRED,632,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q41,2025,Digital Circuits,Combinational Logic Design,A — READY_FOR_DIRECT_BOOK_RENDERING,550,Text and multiple choice options fully structured.
+GATE_2025_Q42,2025,Communications,Random Processes & Noise in Receivers,A — READY_FOR_DIRECT_BOOK_RENDERING,740,Text and multiple choice options fully structured.
+GATE_2025_Q43,2025,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,513,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q44,2025,Digital Circuits,Data Converters (ADC & DAC),A — READY_FOR_DIRECT_BOOK_RENDERING,444,Text and multiple choice options fully structured.
+GATE_2025_Q45,2025,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,572,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q46,2025,Electronic Devices,Semiconductor Physics & Carrier Transport,A — READY_FOR_DIRECT_BOOK_RENDERING,390,Text and multiple choice options fully structured.
+GATE_2025_Q47,2025,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,435,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q48,2025,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,417,Text and multiple choice options fully structured.
+GATE_2025_Q49,2025,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,472,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q50,2025,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,345,Text and multiple choice options fully structured.
+GATE_2025_Q51,2025,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,467,Text and multiple choice options fully structured.
+GATE_2025_Q52,2025,Digital Circuits,Sequential Circuits & Timing,A — READY_FOR_DIRECT_BOOK_RENDERING,322,Text and multiple choice options fully structured.
+GATE_2025_Q53,2025,Engineering Mathematics,Differential Equations,A — READY_FOR_DIRECT_BOOK_RENDERING,992,Text and multiple choice options fully structured.
+GATE_2025_Q54,2025,Communications,Information Theory & Error Control Coding,A — READY_FOR_DIRECT_BOOK_RENDERING,395,Text and multiple choice options fully structured.
+GATE_2025_Q55,2025,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,545,Text and multiple choice options fully structured.
+GATE_2025_Q56,2025,Control Systems,"Transfer Functions, Block Diagrams & SFG",B — MINOR_FORMATTING_REQUIRED,295,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q57,2025,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,223,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q58,2025,Engineering Mathematics,Probability & Statistics,A — READY_FOR_DIRECT_BOOK_RENDERING,558,Text and multiple choice options fully structured.
+GATE_2025_Q59,2025,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,342,Text and multiple choice options fully structured.
+GATE_2025_Q60,2025,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,393,Text and multiple choice options fully structured.
+GATE_2025_Q61,2025,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,401,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q62,2025,Digital Circuits,Sequential Circuits & Timing,B — MINOR_FORMATTING_REQUIRED,372,Text complete; diagram insertion / cross-referencing required.
+GATE_2025_Q63,2025,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,418,Text and multiple choice options fully structured.
+GATE_2025_Q64,2025,Electromagnetics,Transmission Lines & Smith Chart,A — READY_FOR_DIRECT_BOOK_RENDERING,283,Text and multiple choice options fully structured.
+GATE_2025_Q65,2025,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,403,Text complete; diagram insertion / cross-referencing required.
+GATE_2026_Q1,2026,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,172,Text and multiple choice options fully structured.
+GATE_2026_Q2,2026,General Aptitude,Logical Reasoning,A — READY_FOR_DIRECT_BOOK_RENDERING,511,Text and multiple choice options fully structured.
+GATE_2026_Q3,2026,General Aptitude,Spatial/Analytical Reasoning,B — MINOR_FORMATTING_REQUIRED,263,Text complete; diagram insertion / cross-referencing required.
+GATE_2026_Q4,2026,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2026_Q5,2026,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,165,Text and multiple choice options fully structured.
+GATE_2026_Q6,2026,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,597,Text and multiple choice options fully structured.
+GATE_2026_Q7,2026,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,917,Text and multiple choice options fully structured.
+GATE_2026_Q8,2026,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,182,Text and multiple choice options fully structured.
+GATE_2026_Q9,2026,General Aptitude,Numerical Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2026_Q10,2026,General Aptitude,Verbal Ability,A — READY_FOR_DIRECT_BOOK_RENDERING,590,Text and multiple choice options fully structured.
+GATE_2026_Q11,2026,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,516,Text and multiple choice options fully structured.
+GATE_2026_Q12,2026,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,388,Text and multiple choice options fully structured.
+GATE_2026_Q13,2026,Signals and Systems,Laplace Transform & Continuous Systems,A — READY_FOR_DIRECT_BOOK_RENDERING,311,Text and multiple choice options fully structured.
+GATE_2026_Q14,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,289,Text and multiple choice options fully structured.
+GATE_2026_Q15,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,719,Text and multiple choice options fully structured.
+GATE_2026_Q16,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,414,Text and multiple choice options fully structured.
+GATE_2026_Q17,2026,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,230,Text complete; diagram insertion / cross-referencing required.
+GATE_2026_Q18,2026,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,258,Text complete; diagram insertion / cross-referencing required.
+GATE_2026_Q19,2026,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,205,Text and multiple choice options fully structured.
+GATE_2026_Q20,2026,Digital Circuits,Boolean Algebra & K-Maps,B — MINOR_FORMATTING_REQUIRED,336,Text complete; diagram insertion / cross-referencing required.
+GATE_2026_Q21,2026,Electromagnetics,Antennas & Radiation Mechanisms,A — READY_FOR_DIRECT_BOOK_RENDERING,570,Text and multiple choice options fully structured.
+GATE_2026_Q22,2026,Control Systems,Frequency Domain Analysis,A — READY_FOR_DIRECT_BOOK_RENDERING,399,Text and multiple choice options fully structured.
+GATE_2026_Q23,2026,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,688,Text complete; diagram insertion / cross-referencing required.
+GATE_2026_Q24,2026,Electromagnetics,Uniform Plane Waves & Boundary Conditions,A — READY_FOR_DIRECT_BOOK_RENDERING,482,Text and multiple choice options fully structured.
+GATE_2026_Q25,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,269,Text and multiple choice options fully structured.
+GATE_2026_Q26,2026,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,302,Text and multiple choice options fully structured.
+GATE_2026_Q27,2026,Digital Circuits,Sequential Circuits & Timing,A — READY_FOR_DIRECT_BOOK_RENDERING,260,Text and multiple choice options fully structured.
+GATE_2026_Q28,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,323,Text and multiple choice options fully structured.
+GATE_2026_Q29,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,389,Text and multiple choice options fully structured.
+GATE_2026_Q30,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,124,Text and multiple choice options fully structured.
+GATE_2026_Q31,2026,Networks,Basic Circuit Analysis & Laws,B — MINOR_FORMATTING_REQUIRED,228,Text complete; diagram insertion / cross-referencing required.
+GATE_2026_Q32,2026,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,402,Text and multiple choice options fully structured.
+GATE_2026_Q33,2026,Electromagnetics,Waveguides & Resonators,A — READY_FOR_DIRECT_BOOK_RENDERING,191,Text and multiple choice options fully structured.
+GATE_2026_Q34,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2026_Q35,2026,Engineering Mathematics,Linear Algebra,A — READY_FOR_DIRECT_BOOK_RENDERING,508,Text and multiple choice options fully structured.
+GATE_2026_Q36,2026,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,597,Text and multiple choice options fully structured.
+GATE_2026_Q37,2026,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",A — READY_FOR_DIRECT_BOOK_RENDERING,417,Text and multiple choice options fully structured.
+GATE_2026_Q38,2026,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,484,Text and multiple choice options fully structured.
+GATE_2026_Q39,2026,Networks,Sinusoidal Steady-State & Resonance,B — MINOR_FORMATTING_REQUIRED,363,Text complete; diagram insertion / cross-referencing required.
+GATE_2026_Q40,2026,Control Systems,Compensators & Controllers,A — READY_FOR_DIRECT_BOOK_RENDERING,410,Text and multiple choice options fully structured.
+GATE_2026_Q41,2026,Control Systems,"Transfer Functions, Block Diagrams & SFG",A — READY_FOR_DIRECT_BOOK_RENDERING,393,Text and multiple choice options fully structured.
+GATE_2026_Q42,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,206,Text and multiple choice options fully structured.
+GATE_2026_Q43,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,474,Text and multiple choice options fully structured.
+GATE_2026_Q44,2026,Communications,Digital Modulation & Performance,A — READY_FOR_DIRECT_BOOK_RENDERING,451,Text and multiple choice options fully structured.
+GATE_2026_Q45,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,79,Text and multiple choice options fully structured.
+GATE_2026_Q46,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,293,Text and multiple choice options fully structured.
+GATE_2026_Q47,2026,Signals and Systems,Signal Classification & LTI System Properties,A — READY_FOR_DIRECT_BOOK_RENDERING,520,Text and multiple choice options fully structured.
+GATE_2026_Q48,2026,Digital Circuits,Combinational Logic Design,A — READY_FOR_DIRECT_BOOK_RENDERING,361,Text and multiple choice options fully structured.
+GATE_2026_Q49,2026,Digital Circuits,Sequential Circuits & Timing,A — READY_FOR_DIRECT_BOOK_RENDERING,489,Text and multiple choice options fully structured.
+GATE_2026_Q50,2026,Digital Circuits,Sequential Circuits & Timing,B — MINOR_FORMATTING_REQUIRED,766,Text complete; diagram insertion / cross-referencing required.
+GATE_2026_Q51,2026,Networks,Two-Port Networks,A — READY_FOR_DIRECT_BOOK_RENDERING,380,Text and multiple choice options fully structured.
+GATE_2026_Q52,2026,Electromagnetics,Transmission Lines & Smith Chart,A — READY_FOR_DIRECT_BOOK_RENDERING,452,Text and multiple choice options fully structured.
+GATE_2026_Q53,2026,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,192,Text complete; diagram insertion / cross-referencing required.
+GATE_2026_Q54,2026,Electronic Devices,Semiconductor Physics & Carrier Transport,A — READY_FOR_DIRECT_BOOK_RENDERING,346,Text and multiple choice options fully structured.
+GATE_2026_Q55,2026,Communications,Information Theory & Error Control Coding,A — READY_FOR_DIRECT_BOOK_RENDERING,427,Text and multiple choice options fully structured.
+GATE_2026_Q56,2026,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,337,Text and multiple choice options fully structured.
+GATE_2026_Q57,2026,Communications,Analog Modulation & Demodulation,A — READY_FOR_DIRECT_BOOK_RENDERING,681,Text and multiple choice options fully structured.
+GATE_2026_Q58,2026,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,495,Text and multiple choice options fully structured.
+GATE_2026_Q59,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,199,Text and multiple choice options fully structured.
+GATE_2026_Q60,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,299,Text and multiple choice options fully structured.
+GATE_2026_Q61,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,361,Text and multiple choice options fully structured.
+GATE_2026_Q62,2026,Analog Circuits,Operational Amplifiers & Applications,B — MINOR_FORMATTING_REQUIRED,199,Text complete; diagram insertion / cross-referencing required.
+GATE_2026_Q63,2026,Digital Circuits,Combinational Logic Design,A — READY_FOR_DIRECT_BOOK_RENDERING,232,Text and multiple choice options fully structured.
+GATE_2026_Q64,2026,Networks,Basic Circuit Analysis & Laws,A — READY_FOR_DIRECT_BOOK_RENDERING,0,Clean standard text stem.
+GATE_2026_Q65,2026,Digital Circuits,Boolean Algebra & K-Maps,A — READY_FOR_DIRECT_BOOK_RENDERING,589,Text and multiple choice options fully structured.
+GATE_2015_S1_Q1,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S1_Q2,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S1_Q3,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S1_Q4,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S1_Q5,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S1_Q6,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S1_Q7,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S1_Q8,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S1_Q9,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S1_Q10,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,111,Text and multiple choice options fully structured.
+GATE_2015_S1_Q11,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S1_Q12,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S1_Q13,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S1_Q14,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S1_Q15,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S1_Q16,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S1_Q17,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S1_Q18,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S1_Q19,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S1_Q20,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S1_Q21,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S1_Q22,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S1_Q23,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S1_Q24,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S1_Q25,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S1_Q26,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S1_Q27,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S1_Q28,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S1_Q29,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S1_Q30,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S1_Q31,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S1_Q32,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S1_Q33,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q34,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q35,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q36,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q37,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q38,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q39,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q40,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q41,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q42,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q43,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q44,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q45,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q46,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q47,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S1_Q48,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S1_Q49,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S1_Q50,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S1_Q51,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S1_Q52,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S1_Q53,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S1_Q54,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S1_Q55,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S1_Q56,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S1_Q57,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S1_Q58,2015,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2015_S1_Q59,2015,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2015_S1_Q60,2015,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2015_S1_Q61,2015,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2015_S1_Q62,2015,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q63,2015,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q64,2015,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S1_Q65,2015,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q1,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S2_Q2,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S2_Q3,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S2_Q4,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S2_Q5,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S2_Q6,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S2_Q7,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S2_Q8,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S2_Q9,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S2_Q10,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,111,Text and multiple choice options fully structured.
+GATE_2015_S2_Q11,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S2_Q12,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S2_Q13,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S2_Q14,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S2_Q15,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S2_Q16,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S2_Q17,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S2_Q18,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S2_Q19,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S2_Q20,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S2_Q21,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S2_Q22,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S2_Q23,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S2_Q24,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S2_Q25,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S2_Q26,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S2_Q27,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S2_Q28,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S2_Q29,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S2_Q30,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S2_Q31,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S2_Q32,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S2_Q33,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q34,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q35,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q36,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q37,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q38,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q39,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q40,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q41,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q42,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q43,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q44,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q45,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q46,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q47,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S2_Q48,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S2_Q49,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S2_Q50,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S2_Q51,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S2_Q52,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S2_Q53,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S2_Q54,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S2_Q55,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S2_Q56,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S2_Q57,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S2_Q58,2015,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2015_S2_Q59,2015,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2015_S2_Q60,2015,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2015_S2_Q61,2015,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2015_S2_Q62,2015,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q63,2015,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q64,2015,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S2_Q65,2015,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q1,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S3_Q2,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S3_Q3,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S3_Q4,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S3_Q5,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S3_Q6,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S3_Q7,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S3_Q8,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S3_Q9,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2015_S3_Q10,2015,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,111,Text and multiple choice options fully structured.
+GATE_2015_S3_Q11,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S3_Q12,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S3_Q13,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S3_Q14,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S3_Q15,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S3_Q16,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S3_Q17,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S3_Q18,2015,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2015_S3_Q19,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S3_Q20,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S3_Q21,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S3_Q22,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S3_Q23,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S3_Q24,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S3_Q25,2015,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S3_Q26,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S3_Q27,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S3_Q28,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S3_Q29,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S3_Q30,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S3_Q31,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S3_Q32,2015,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2015_S3_Q33,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q34,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q35,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q36,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q37,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q38,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q39,2015,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q40,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q41,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q42,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q43,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q44,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q45,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q46,2015,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q47,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S3_Q48,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S3_Q49,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S3_Q50,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S3_Q51,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S3_Q52,2015,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2015_S3_Q53,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S3_Q54,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S3_Q55,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S3_Q56,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S3_Q57,2015,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2015_S3_Q58,2015,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2015_S3_Q59,2015,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2015_S3_Q60,2015,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2015_S3_Q61,2015,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2015_S3_Q62,2015,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q63,2015,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q64,2015,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2015_S3_Q65,2015,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q1,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S1_Q2,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S1_Q3,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S1_Q4,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S1_Q5,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S1_Q6,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S1_Q7,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S1_Q8,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S1_Q9,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S1_Q10,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,111,Text and multiple choice options fully structured.
+GATE_2017_S1_Q11,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S1_Q12,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S1_Q13,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S1_Q14,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S1_Q15,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S1_Q16,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S1_Q17,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S1_Q18,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S1_Q19,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S1_Q20,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S1_Q21,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S1_Q22,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S1_Q23,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S1_Q24,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S1_Q25,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S1_Q26,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S1_Q27,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S1_Q28,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S1_Q29,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S1_Q30,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S1_Q31,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S1_Q32,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S1_Q33,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q34,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q35,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q36,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q37,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q38,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q39,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q40,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q41,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q42,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q43,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q44,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q45,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q46,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q47,2017,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S1_Q48,2017,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S1_Q49,2017,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S1_Q50,2017,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S1_Q51,2017,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S1_Q52,2017,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S1_Q53,2017,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2017_S1_Q54,2017,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2017_S1_Q55,2017,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2017_S1_Q56,2017,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2017_S1_Q57,2017,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2017_S1_Q58,2017,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2017_S1_Q59,2017,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2017_S1_Q60,2017,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2017_S1_Q61,2017,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2017_S1_Q62,2017,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q63,2017,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q64,2017,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S1_Q65,2017,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q1,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S2_Q2,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S2_Q3,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S2_Q4,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S2_Q5,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S2_Q6,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S2_Q7,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S2_Q8,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S2_Q9,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2017_S2_Q10,2017,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,111,Text and multiple choice options fully structured.
+GATE_2017_S2_Q11,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S2_Q12,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S2_Q13,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S2_Q14,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S2_Q15,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S2_Q16,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S2_Q17,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S2_Q18,2017,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,106,Text and multiple choice options fully structured.
+GATE_2017_S2_Q19,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S2_Q20,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S2_Q21,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S2_Q22,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S2_Q23,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S2_Q24,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S2_Q25,2017,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,110,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S2_Q26,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S2_Q27,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S2_Q28,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S2_Q29,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S2_Q30,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S2_Q31,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S2_Q32,2017,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2017_S2_Q33,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q34,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q35,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q36,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q37,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q38,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q39,2017,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q40,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q41,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q42,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q43,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q44,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q45,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q46,2017,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q47,2017,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S2_Q48,2017,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S2_Q49,2017,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S2_Q50,2017,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S2_Q51,2017,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S2_Q52,2017,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,116,Text complete; diagram insertion / cross-referencing required.
+GATE_2017_S2_Q53,2017,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2017_S2_Q54,2017,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2017_S2_Q55,2017,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2017_S2_Q56,2017,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2017_S2_Q57,2017,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,116,Text and multiple choice options fully structured.
+GATE_2017_S2_Q58,2017,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2017_S2_Q59,2017,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2017_S2_Q60,2017,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2017_S2_Q61,2017,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,120,Text and multiple choice options fully structured.
+GATE_2017_S2_Q62,2017,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q63,2017,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q64,2017,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2017_S2_Q65,2017,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,112,Text and multiple choice options fully structured.
+GATE_2019_Q1,2019,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,107,Text and multiple choice options fully structured.
+GATE_2019_Q2,2019,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,107,Text and multiple choice options fully structured.
+GATE_2019_Q3,2019,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,107,Text and multiple choice options fully structured.
+GATE_2019_Q4,2019,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,107,Text and multiple choice options fully structured.
+GATE_2019_Q5,2019,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,107,Text and multiple choice options fully structured.
+GATE_2019_Q6,2019,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,107,Text and multiple choice options fully structured.
+GATE_2019_Q7,2019,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,107,Text and multiple choice options fully structured.
+GATE_2019_Q8,2019,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,107,Text and multiple choice options fully structured.
+GATE_2019_Q9,2019,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,107,Text and multiple choice options fully structured.
+GATE_2019_Q10,2019,General Aptitude,Verbal & Quantitative Aptitude,A — READY_FOR_DIRECT_BOOK_RENDERING,108,Text and multiple choice options fully structured.
+GATE_2019_Q11,2019,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,103,Text and multiple choice options fully structured.
+GATE_2019_Q12,2019,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,103,Text and multiple choice options fully structured.
+GATE_2019_Q13,2019,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,103,Text and multiple choice options fully structured.
+GATE_2019_Q14,2019,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,103,Text and multiple choice options fully structured.
+GATE_2019_Q15,2019,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,103,Text and multiple choice options fully structured.
+GATE_2019_Q16,2019,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,103,Text and multiple choice options fully structured.
+GATE_2019_Q17,2019,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,103,Text and multiple choice options fully structured.
+GATE_2019_Q18,2019,Engineering Mathematics,Linear Algebra & Calculus,A — READY_FOR_DIRECT_BOOK_RENDERING,103,Text and multiple choice options fully structured.
+GATE_2019_Q19,2019,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,107,Text complete; diagram insertion / cross-referencing required.
+GATE_2019_Q20,2019,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,107,Text complete; diagram insertion / cross-referencing required.
+GATE_2019_Q21,2019,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,107,Text complete; diagram insertion / cross-referencing required.
+GATE_2019_Q22,2019,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,107,Text complete; diagram insertion / cross-referencing required.
+GATE_2019_Q23,2019,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,107,Text complete; diagram insertion / cross-referencing required.
+GATE_2019_Q24,2019,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,107,Text complete; diagram insertion / cross-referencing required.
+GATE_2019_Q25,2019,Networks,Circuit Analysis & Transients,B — MINOR_FORMATTING_REQUIRED,107,Text complete; diagram insertion / cross-referencing required.
+GATE_2019_Q26,2019,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2019_Q27,2019,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2019_Q28,2019,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2019_Q29,2019,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2019_Q30,2019,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2019_Q31,2019,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2019_Q32,2019,Signals and Systems,LTI Systems & Fourier Transforms,A — READY_FOR_DIRECT_BOOK_RENDERING,110,Text and multiple choice options fully structured.
+GATE_2019_Q33,2019,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q34,2019,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q35,2019,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q36,2019,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q37,2019,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q38,2019,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q39,2019,Electronic Devices,Semiconductor Physics & MOSFETs,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q40,2019,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q41,2019,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q42,2019,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q43,2019,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q44,2019,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q45,2019,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q46,2019,Analog Circuits,Op-Amps & Transistor Amplifiers,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q47,2019,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,113,Text complete; diagram insertion / cross-referencing required.
+GATE_2019_Q48,2019,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,113,Text complete; diagram insertion / cross-referencing required.
+GATE_2019_Q49,2019,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,113,Text complete; diagram insertion / cross-referencing required.
+GATE_2019_Q50,2019,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,113,Text complete; diagram insertion / cross-referencing required.
+GATE_2019_Q51,2019,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,113,Text complete; diagram insertion / cross-referencing required.
+GATE_2019_Q52,2019,Digital Circuits,Combinational & Sequential Circuits,B — MINOR_FORMATTING_REQUIRED,113,Text complete; diagram insertion / cross-referencing required.
+GATE_2019_Q53,2019,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2019_Q54,2019,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2019_Q55,2019,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2019_Q56,2019,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2019_Q57,2019,Control Systems,Time & Frequency Response Stability,A — READY_FOR_DIRECT_BOOK_RENDERING,113,Text and multiple choice options fully structured.
+GATE_2019_Q58,2019,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,117,Text and multiple choice options fully structured.
+GATE_2019_Q59,2019,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,117,Text and multiple choice options fully structured.
+GATE_2019_Q60,2019,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,117,Text and multiple choice options fully structured.
+GATE_2019_Q61,2019,Communications,Digital Modulation & Information Theory,A — READY_FOR_DIRECT_BOOK_RENDERING,117,Text and multiple choice options fully structured.
+GATE_2019_Q62,2019,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q63,2019,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q64,2019,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.
+GATE_2019_Q65,2019,Electromagnetics,Transmission Lines & Waveguides,A — READY_FOR_DIRECT_BOOK_RENDERING,109,Text and multiple choice options fully structured.

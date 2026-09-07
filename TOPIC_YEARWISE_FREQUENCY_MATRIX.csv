@@ -1,0 +1,54 @@
+subject,topic,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,total_questions
+Analog Circuits,Diode Applications & Power Circuits,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+Analog Circuits,Diode Circuits & Power Supplies,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,3
+Analog Circuits,Op-Amps & Transistor Amplifiers,2,5,5,21,4,14,3,7,3,3,5,1,3,5,4,85
+Analog Circuits,Operational Amplifiers & Applications,0,0,0,0,0,0,0,0,0,0,0,2,1,0,0,3
+Analog Circuits,Transistor Amplifiers & Biasing,1,0,1,0,0,0,1,0,0,0,1,2,0,2,0,8
+Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,2
+Communications,Digital Modulation & Information Theory,0,0,0,12,0,8,0,4,0,0,0,0,0,0,0,24
+Communications,Digital Modulation & Performance,8,4,3,0,6,0,4,0,1,7,5,6,5,9,4,62
+Communications,Information Theory & Digital Baseband,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1
+Communications,Information Theory & Error Control Coding,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,3
+Communications,Pulse Code Modulation & Digital Baseband,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+Communications,Random Processes & Noise in Receivers,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,2
+Control Systems,Compensators & Controllers,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+Control Systems,Frequency Domain Analysis,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,2
+Control Systems,State Space Analysis,0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,3
+Control Systems,Time & Frequency Response Stability,2,4,5,15,3,10,2,5,2,2,2,4,3,1,1,61
+Control Systems,Transfer Functions & Block Diagrams,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,3
+Control Systems,"Transfer Functions, Block Diagrams & SFG",1,1,0,0,1,0,0,0,2,0,1,0,0,1,2,9
+Digital Circuits,Boolean Algebra & K-Maps,1,0,1,0,1,0,3,0,0,1,2,2,4,1,2,18
+Digital Circuits,Combinational & Sequential Circuits,1,4,3,18,3,12,5,6,5,4,4,1,3,5,7,81
+Digital Circuits,Microprocessors & Logic Families,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,2
+Digital Circuits,Sequential Circuits & Timing,2,0,0,0,1,0,0,0,1,0,0,3,0,0,0,7
+Electromagnetics,Antennas & Radiation Mechanisms,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+Electromagnetics,Maxwell Equations & Plane Waves,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Electromagnetics,Transmission Lines & Waveguides,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1
+Electromagnetics,Uniform Plane Waves & Boundary Conditions,8,3,3,12,4,8,4,4,4,8,4,6,2,2,4,76
+Electronic Devices,MOSFET & BJT Physics,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Electronic Devices,PN Junction Electrostatics & Diodes,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Electronic Devices,Semiconductor Physics & Carrier Transport,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,2
+Electronic Devices,Semiconductor Physics & MOSFETs,0,0,0,21,0,14,0,7,0,0,0,0,0,0,0,42
+Electronic Devices,Semiconductor Physics & PN Junctions,1,4,6,0,6,0,5,0,5,6,6,5,9,4,5,62
+Engineering Mathematics,Calculus & Differential Equations,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+Engineering Mathematics,Complex Analysis,0,0,0,0,1,0,1,0,0,0,0,0,1,1,0,4
+Engineering Mathematics,Complex Analysis & Vector Calculus,0,0,0,0,0,0,0,0,0,1,0,5,0,0,2,8
+Engineering Mathematics,Differential Equations,2,2,1,0,0,0,4,0,2,0,1,0,1,1,0,14
+Engineering Mathematics,Linear Algebra,0,2,2,0,1,0,1,0,1,1,2,0,1,2,1,14
+Engineering Mathematics,Linear Algebra & Calculus,1,3,1,24,0,16,2,8,2,3,2,3,2,1,3,71
+Engineering Mathematics,Probability & Statistics,2,2,3,0,1,0,2,0,4,3,1,0,2,2,1,23
+General Aptitude,Numerical Ability,5,6,7,30,7,20,8,10,6,5,8,7,4,4,5,132
+General Aptitude,Spatial/Analytical Reasoning,0,0,1,0,0,0,0,0,3,3,2,2,4,4,2,21
+General Aptitude,Verbal Ability,5,4,2,0,3,0,2,0,1,2,0,1,2,2,3,27
+Networks,Basic Circuit Analysis & Laws,8,11,12,0,12,0,12,0,13,8,12,4,7,11,12,122
+Networks,Circuit Analysis & Transients,0,0,0,21,0,14,0,7,0,0,0,0,0,0,0,42
+Networks,Network Theorems,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,3
+Networks,Sinusoidal Steady-State & Resonance,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2
+Networks,Transient Analysis,1,0,0,0,1,0,0,0,0,2,1,1,0,0,0,6
+Networks,Two-Port Networks,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+Signals and Systems,Discrete Fourier Transform & FFT,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",1,0,0,0,1,0,1,0,1,0,1,0,1,1,1,8
+Signals and Systems,LTI Systems & Fourier Transforms,1,2,1,21,0,14,1,7,2,2,1,0,2,1,0,55
+Signals and Systems,Laplace Transform & Continuous Systems,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,2
+Signals and Systems,Sampling Theorem & Reconstruction,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Signals and Systems,Signal Classification & LTI System Properties,3,3,4,0,6,0,2,0,2,4,3,9,2,2,3,43

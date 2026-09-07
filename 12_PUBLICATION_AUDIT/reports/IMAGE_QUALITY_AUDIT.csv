@@ -1,0 +1,401 @@
+Filename,Width_PX,Height_PX,Aspect_Ratio,Color_Mode,File_Size_Bytes,Severity,Issue_Type,Description
+GATE_2014_Q57.png,2481,229,10.834,RGB,41363,HIGH,EXTREME_ASPECT_RATIO,Extreme aspect ratio (10.834): potential stretching/slicing issue
+GATE_2014_Q65.png,2481,900,2.757,RGB,79881,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q1.png,2413,899,2.684,RGB,382125,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q10.png,2413,1588,1.52,RGB,765924,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q11.png,2413,936,2.578,RGB,298866,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q12.png,2413,1105,2.184,RGB,364613,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q13.png,2413,873,2.764,RGB,504769,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q14.png,2413,1316,1.834,RGB,583826,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q15.png,2413,1159,2.082,RGB,208051,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q16.png,2413,1139,2.119,RGB,298422,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q17.png,2413,1398,1.726,RGB,593079,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q18.png,2413,1459,1.654,RGB,372979,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q19.png,2413,994,2.428,RGB,638314,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q2.png,2413,899,2.684,RGB,277227,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q20.png,2413,812,2.972,RGB,522698,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q21.png,2413,2124,1.136,RGB,568691,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q22.png,2413,1347,1.791,RGB,324640,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q23.png,2413,1723,1.4,RGB,506661,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q24.png,2413,988,2.442,RGB,316891,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q25.png,2413,784,3.078,RGB,354196,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q26.png,2413,1064,2.268,RGB,376881,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q27.png,2413,809,2.983,RGB,205638,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q28.png,2413,1242,1.943,RGB,382971,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q29.png,2413,929,2.597,RGB,369350,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q3.png,2413,928,2.6,RGB,218561,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q30.png,2413,729,3.31,RGB,314764,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q31.png,2413,1045,2.309,RGB,315789,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q32.png,2413,1118,2.158,RGB,533831,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q33.png,2413,1350,1.787,RGB,533596,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q34.png,2413,2226,1.084,RGB,724644,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q35.png,2413,1160,2.08,RGB,325894,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q36.png,2413,994,2.428,RGB,292325,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q37.png,2413,1061,2.274,RGB,485026,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q38.png,2413,2074,1.163,RGB,337960,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q39.png,2413,726,3.324,RGB,187491,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q4.png,2413,861,2.803,RGB,245135,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q40.png,2413,893,2.702,RGB,247445,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q41.png,2413,1519,1.589,RGB,392645,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q42.png,2413,1263,1.911,RGB,279597,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q43.png,2413,720,3.351,RGB,305705,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q44.png,2413,859,2.809,RGB,314390,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q45.png,2413,923,2.614,RGB,855896,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q46.png,2413,966,2.498,RGB,562836,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q47.png,2413,1031,2.34,RGB,447240,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q48.png,2413,903,2.672,RGB,493637,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q49.png,2413,2559,0.943,RGB,668249,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q5.png,2413,1121,2.153,RGB,177803,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q50.png,2413,1678,1.438,RGB,556707,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q51.png,2413,1716,1.406,RGB,526430,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q52.png,2413,1537,1.57,RGB,451060,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q53.png,2413,1780,1.356,RGB,778186,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q54.png,2413,1477,1.634,RGB,371077,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q55.png,2413,2003,1.205,RGB,764985,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q56.png,2413,938,2.572,RGB,344110,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q57.png,2413,796,3.031,RGB,318989,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q58.png,2413,1001,2.411,RGB,473088,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q59.png,2413,2080,1.16,RGB,526242,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q6.png,2413,1150,2.098,RGB,789937,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q60.png,2413,771,3.13,RGB,436672,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q61.png,2413,1836,1.314,RGB,740238,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q62.png,2413,1389,1.737,RGB,745472,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q63.png,2413,1242,1.943,RGB,740183,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q64.png,2413,1377,1.752,RGB,513303,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q65.png,2413,2546,0.948,RGB,820666,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q7.png,2413,1293,1.866,RGB,1236638,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q8.png,2413,1439,1.677,RGB,393047,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S1_Q9.png,2413,1011,2.387,RGB,340354,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q1.png,2413,899,2.684,RGB,370882,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q10.png,2413,1963,1.229,RGB,1269726,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q11.png,2413,1041,2.318,RGB,275848,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q12.png,2413,1016,2.375,RGB,285035,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q13.png,2413,726,3.324,RGB,194170,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q14.png,2413,947,2.548,RGB,386204,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q15.png,2413,2395,1.008,RGB,880466,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q16.png,2413,1111,2.172,RGB,241746,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q17.png,2413,1442,1.673,RGB,362197,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q18.png,2413,1628,1.482,RGB,364232,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q19.png,2413,818,2.95,RGB,476441,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q2.png,2413,836,2.886,RGB,225782,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q20.png,2413,2203,1.095,RGB,1318927,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q21.png,2413,1417,1.703,RGB,427110,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q22.png,2413,1508,1.6,RGB,466071,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q23.png,2413,1286,1.876,RGB,358685,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q24.png,2413,1754,1.376,RGB,410654,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q25.png,2413,832,2.9,RGB,303677,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q26.png,2413,1152,2.095,RGB,370115,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q27.png,2413,1107,2.18,RGB,578458,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q28.png,2413,815,2.961,RGB,264602,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q29.png,2413,1144,2.109,RGB,501181,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q3.png,2413,1005,2.401,RGB,247302,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q30.png,2413,2927,0.824,RGB,917028,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q31.png,2413,755,3.196,RGB,277308,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q32.png,2413,1079,2.236,RGB,405865,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q33.png,2413,1392,1.733,RGB,675457,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q34.png,2413,714,3.38,RGB,217770,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q35.png,2413,1872,1.289,RGB,448493,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q36.png,2413,954,2.529,RGB,314185,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q37.png,2413,761,3.171,RGB,141676,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q38.png,2413,891,2.708,RGB,210687,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q39.png,2413,736,3.279,RGB,285833,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q4.png,2413,1389,1.737,RGB,834823,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q40.png,2413,1135,2.126,RGB,515835,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q41.png,2413,1241,1.944,RGB,277095,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q42.png,2413,1136,2.124,RGB,445914,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q43.png,2413,1334,1.809,RGB,625475,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q44.png,2413,872,2.767,RGB,518730,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q45.png,2413,1906,1.266,RGB,733546,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q46.png,2413,1389,1.737,RGB,750501,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q47.png,2413,1662,1.452,RGB,450903,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q48.png,2413,1800,1.341,RGB,1055337,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q49.png,2413,1603,1.505,RGB,404460,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q5.png,2413,1278,1.888,RGB,411745,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q50.png,2413,1413,1.708,RGB,314724,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q51.png,2413,2159,1.118,RGB,564299,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q52.png,2413,1474,1.637,RGB,363084,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q53.png,2413,1647,1.465,RGB,579715,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q54.png,2413,996,2.423,RGB,527041,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q55.png,2413,936,2.578,RGB,341992,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q56.png,2413,1598,1.51,RGB,322475,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q57.png,2413,1030,2.343,RGB,406918,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q58.png,2413,1714,1.408,RGB,734493,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q59.png,2413,1835,1.315,RGB,528251,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q6.png,2413,1016,2.375,RGB,580664,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q60.png,2413,3256,0.741,RGB,869706,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q61.png,2413,3425,0.705,RGB,650885,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q62.png,2413,931,2.592,RGB,346029,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q63.png,2413,866,2.786,RGB,484267,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q64.png,2413,1611,1.498,RGB,737250,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q65.png,2413,1484,1.626,RGB,553774,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q7.png,2413,1395,1.73,RGB,696662,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q8.png,2413,739,3.265,RGB,358448,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S2_Q9.png,2413,1169,2.064,RGB,185312,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q1.png,2413,969,2.49,RGB,431543,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q10.png,2413,1992,1.211,RGB,772327,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q11.png,2413,899,2.684,RGB,183361,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q12.png,2413,819,2.946,RGB,343734,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q13.png,2413,1002,2.408,RGB,293782,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q14.png,2413,704,3.428,RGB,211830,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q15.png,2413,729,3.31,RGB,90428,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q16.png,2413,1076,2.243,RGB,274947,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q17.png,2413,1513,1.595,RGB,316035,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q18.png,2413,1725,1.399,RGB,441984,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q19.png,2413,836,2.886,RGB,342150,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q2.png,2413,848,2.846,RGB,292559,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q20.png,2413,969,2.49,RGB,475838,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q21.png,2413,1321,1.827,RGB,355639,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q22.png,2413,1154,2.091,RGB,312634,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q23.png,2413,1379,1.75,RGB,472184,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q24.png,2413,1589,1.519,RGB,636534,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q25.png,2413,1890,1.277,RGB,583507,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q26.png,2413,1471,1.64,RGB,687309,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q27.png,2413,1073,2.249,RGB,412145,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q28.png,2413,988,2.442,RGB,471260,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q29.png,2413,1296,1.862,RGB,446394,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q3.png,2413,909,2.655,RGB,207131,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q30.png,2413,963,2.506,RGB,152491,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q31.png,2413,1137,2.122,RGB,426620,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q32.png,2413,921,2.62,RGB,374859,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q33.png,2413,1051,2.296,RGB,534062,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q34.png,2413,994,2.428,RGB,521534,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q35.png,2413,2161,1.117,RGB,837487,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q36.png,2413,694,3.477,RGB,308912,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q37.png,2413,681,3.543,RGB,296657,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q38.png,2413,895,2.696,RGB,281360,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q39.png,2413,800,3.016,RGB,395652,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q4.png,2413,794,3.039,RGB,225318,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q40.png,2413,1657,1.456,RGB,455104,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q41.png,2413,1746,1.382,RGB,409359,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q42.png,2413,1857,1.299,RGB,406803,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q43.png,2413,1644,1.468,RGB,953484,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q44.png,2413,1240,1.946,RGB,690728,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q45.png,2413,806,2.994,RGB,475211,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q46.png,2413,1551,1.556,RGB,458532,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q47.png,2413,1712,1.409,RGB,704068,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q48.png,2413,1675,1.441,RGB,771266,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q49.png,2413,1711,1.41,RGB,360290,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q5.png,2413,1109,2.176,RGB,278959,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q50.png,2413,1687,1.43,RGB,673290,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q51.png,2413,1856,1.3,RGB,466476,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q52.png,2413,1068,2.259,RGB,558960,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q53.png,2413,2748,0.878,RGB,735880,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q54.png,2413,816,2.957,RGB,334579,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q55.png,2413,1124,2.147,RGB,418734,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q56.png,2413,1414,1.707,RGB,595450,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q57.png,2413,1325,1.821,RGB,253226,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q58.png,2413,733,3.292,RGB,266092,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q59.png,2413,917,2.631,RGB,393627,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q6.png,2413,1091,2.212,RGB,572435,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q60.png,2413,761,3.171,RGB,192758,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q61.png,2413,1284,1.879,RGB,499608,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q62.png,2413,1557,1.55,RGB,743254,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q63.png,2413,1402,1.721,RGB,557228,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q64.png,2413,2470,0.977,RGB,769349,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q65.png,2413,1751,1.378,RGB,368413,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q7.png,2413,1287,1.875,RGB,1142293,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q8.png,2413,707,3.413,RGB,288768,PASS,NONE,Normal dimensions and clarity
+GATE_2015_S3_Q9.png,2413,736,3.279,RGB,144012,PASS,NONE,Normal dimensions and clarity
+GATE_2016_Q65.png,2481,2153,1.152,RGB,130394,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S1_Q1.png,753,269,2.799,L,792,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (792 bytes)
+GATE_2017_S1_Q10.png,864,185,4.67,L,594,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (594 bytes)
+GATE_2017_S1_Q11.png,863,467,1.848,L,1371,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1371 bytes)
+GATE_2017_S1_Q12.png,857,377,2.273,L,1124,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1124 bytes)
+GATE_2017_S1_Q13.png,753,149,5.054,L,477,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (477 bytes)
+GATE_2017_S1_Q14.png,753,151,4.987,L,482,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (482 bytes)
+GATE_2017_S1_Q15.png,823,438,1.879,L,1236,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1236 bytes)
+GATE_2017_S1_Q16.png,858,126,6.81,L,433,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (433 bytes)
+GATE_2017_S1_Q17.png,866,303,2.858,L,920,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (920 bytes)
+GATE_2017_S1_Q18.png,850,336,2.53,L,1010,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1010 bytes)
+GATE_2017_S1_Q19.png,856,215,3.981,L,679,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (679 bytes)
+GATE_2017_S1_Q2.png,753,198,3.803,L,605,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (605 bytes)
+GATE_2017_S1_Q20.png,860,564,1.525,L,1637,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1637 bytes)
+GATE_2017_S1_Q21.png,838,70,11.971,L,269,HIGH,EXTREME_ASPECT_RATIO,Extreme aspect ratio (11.971): potential stretching/slicing issue
+GATE_2017_S1_Q22.png,835,148,5.642,L,473,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (473 bytes)
+GATE_2017_S1_Q23.png,862,535,1.611,L,1558,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1558 bytes)
+GATE_2017_S1_Q24.png,862,121,7.124,L,419,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (419 bytes)
+GATE_2017_S1_Q25.png,863,228,3.785,L,712,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (712 bytes)
+GATE_2017_S1_Q26.png,846,155,5.458,L,513,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (513 bytes)
+GATE_2017_S1_Q27.png,753,96,7.844,L,338,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (338 bytes)
+GATE_2017_S1_Q28.png,840,85,9.882,L,321,HIGH,EXTREME_ASPECT_RATIO,Extreme aspect ratio (9.882): potential stretching/slicing issue
+GATE_2017_S1_Q29.png,761,225,3.382,L,676,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (676 bytes)
+GATE_2017_S1_Q3.png,781,323,2.418,L,817,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (817 bytes)
+GATE_2017_S1_Q30.png,861,68,12.662,L,272,HIGH,EXTREME_ASPECT_RATIO,Extreme aspect ratio (12.662): potential stretching/slicing issue
+GATE_2017_S1_Q31.png,848,296,2.865,L,900,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (900 bytes)
+GATE_2017_S1_Q32.png,843,139,6.065,L,468,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (468 bytes)
+GATE_2017_S1_Q33.png,867,187,4.636,L,601,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (601 bytes)
+GATE_2017_S1_Q34.png,850,248,3.427,L,768,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (768 bytes)
+GATE_2017_S1_Q35.png,856,329,2.602,L,992,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (992 bytes)
+GATE_2017_S1_Q36.png,858,396,2.167,L,1176,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1176 bytes)
+GATE_2017_S1_Q37.png,860,374,2.299,L,1115,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1115 bytes)
+GATE_2017_S1_Q38.png,862,360,2.394,L,1076,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1076 bytes)
+GATE_2017_S1_Q39.png,866,487,1.778,L,1425,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1425 bytes)
+GATE_2017_S1_Q4.png,861,68,12.662,L,272,HIGH,EXTREME_ASPECT_RATIO,Extreme aspect ratio (12.662): potential stretching/slicing issue
+GATE_2017_S1_Q40.png,867,424,2.045,L,1252,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1252 bytes)
+GATE_2017_S1_Q41.png,866,408,2.123,L,1208,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1208 bytes)
+GATE_2017_S1_Q42.png,860,341,2.522,L,1024,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1024 bytes)
+GATE_2017_S1_Q43.png,859,205,4.19,L,650,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (650 bytes)
+GATE_2017_S1_Q44.png,859,272,3.158,L,835,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (835 bytes)
+GATE_2017_S1_Q45.png,753,271,2.779,L,797,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (797 bytes)
+GATE_2017_S1_Q46.png,864,523,1.652,L,1524,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1524 bytes)
+GATE_2017_S1_Q47.png,837,411,2.036,L,1165,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1165 bytes)
+GATE_2017_S1_Q48.png,829,180,4.606,L,558,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (558 bytes)
+GATE_2017_S1_Q49.png,789,259,3.046,L,702,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (702 bytes)
+GATE_2017_S1_Q5.png,860,307,2.801,L,931,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (931 bytes)
+GATE_2017_S1_Q50.png,851,203,4.192,L,645,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (645 bytes)
+GATE_2017_S1_Q51.png,861,622,1.384,L,1793,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1793 bytes)
+GATE_2017_S1_Q52.png,858,150,5.72,L,499,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (499 bytes)
+GATE_2017_S1_Q53.png,858,179,4.793,L,578,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (578 bytes)
+GATE_2017_S1_Q54.png,858,156,5.5,L,515,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (515 bytes)
+GATE_2017_S1_Q55.png,857,174,4.925,L,565,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (565 bytes)
+GATE_2017_S1_Q56.png,753,76,9.908,L,285,HIGH,EXTREME_ASPECT_RATIO,Extreme aspect ratio (9.908): potential stretching/slicing issue
+GATE_2017_S1_Q57.png,753,99,7.606,L,346,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (346 bytes)
+GATE_2017_S1_Q58.png,789,233,3.386,L,640,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (640 bytes)
+GATE_2017_S1_Q59.png,811,101,8.03,L,350,HIGH,EXTREME_ASPECT_RATIO,Extreme aspect ratio (8.03): potential stretching/slicing issue
+GATE_2017_S1_Q6.png,859,291,2.952,L,887,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (887 bytes)
+GATE_2017_S1_Q60.png,788,214,3.682,L,596,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (596 bytes)
+GATE_2017_S1_Q61.png,810,243,3.333,L,724,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (724 bytes)
+GATE_2017_S1_Q62.png,795,130,6.115,L,411,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (411 bytes)
+GATE_2017_S1_Q63.png,810,144,5.625,L,464,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (464 bytes)
+GATE_2017_S1_Q64.png,796,102,7.804,L,342,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (342 bytes)
+GATE_2017_S1_Q65.png,803,465,1.727,L,1249,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (1249 bytes)
+GATE_2017_S1_Q7.png,860,273,3.15,L,837,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (837 bytes)
+GATE_2017_S1_Q8.png,753,297,2.535,L,865,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (865 bytes)
+GATE_2017_S1_Q9.png,857,176,4.869,L,570,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (570 bytes)
+GATE_2017_S2_Q1.png,2397,1245,1.925,RGB,441298,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q10.png,2397,1295,1.851,RGB,1491510,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q11.png,2397,817,2.934,RGB,1149795,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q12.png,2397,1217,1.97,RGB,788862,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q13.png,2397,3301,0.726,RGB,2116233,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q14.png,2397,3281,0.731,RGB,1211449,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q15.png,2397,3212,0.746,RGB,1188035,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q16.png,2397,2166,1.107,RGB,1303230,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q17.png,2397,1207,1.986,RGB,471547,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q18.png,2397,1572,1.525,RGB,488506,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q19.png,2397,1725,1.39,RGB,612304,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q2.png,2397,1539,1.558,RGB,1413811,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q20.png,2397,1317,1.82,RGB,668734,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q21.png,2397,2036,1.177,RGB,1125292,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q22.png,2397,744,3.222,RGB,423590,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q23.png,2397,644,3.722,RGB,882474,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q24.png,2397,1829,1.311,RGB,1878563,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q25.png,2397,594,4.035,RGB,513197,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q26.png,2397,2663,0.9,RGB,1284426,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q27.png,2397,1118,2.144,RGB,859710,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q28.png,2397,938,2.555,RGB,949439,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q29.png,2397,726,3.302,RGB,900701,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q3.png,2397,574,4.176,RGB,278649,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q30.png,2397,545,4.398,RGB,336342,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q31.png,2397,1721,1.393,RGB,952250,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q32.png,2397,1658,1.446,RGB,906051,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q33.png,2397,1931,1.241,RGB,1467773,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q34.png,2397,1351,1.774,RGB,646155,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q35.png,2397,1900,1.262,RGB,1383584,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q36.png,2397,752,3.188,RGB,1632545,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q37.png,2397,686,3.494,RGB,1045066,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q38.png,2397,1073,2.234,RGB,1741243,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q39.png,2397,2256,1.062,RGB,1851675,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q4.png,2397,1340,1.789,RGB,655249,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q40.png,2397,1701,1.409,RGB,1046463,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q41.png,2397,1677,1.429,RGB,1400973,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q42.png,2397,3248,0.738,RGB,2187572,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q43.png,2397,3235,0.741,RGB,1866426,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q44.png,2397,3136,0.764,RGB,2385245,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q45.png,2397,3273,0.732,RGB,1745015,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q46.png,2397,1325,1.809,RGB,805260,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q47.png,2397,1973,1.215,RGB,804706,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q48.png,2397,2258,1.062,RGB,1450715,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q49.png,2397,1148,2.088,RGB,755673,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q5.png,2397,1284,1.867,RGB,936881,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q50.png,2397,784,3.057,RGB,452961,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q51.png,2397,797,3.008,RGB,510313,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q52.png,2397,1760,1.362,RGB,674367,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q53.png,2397,729,3.288,RGB,1094264,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q54.png,2397,1035,2.316,RGB,1747064,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q55.png,2397,1633,1.468,RGB,1315038,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q56.png,2397,715,3.352,RGB,524356,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q57.png,2397,709,3.381,RGB,547297,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q58.png,2397,1015,2.362,RGB,1293162,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q59.png,2397,929,2.58,RGB,1077269,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q6.png,2397,759,3.158,RGB,1396984,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q60.png,2397,761,3.15,RGB,1246592,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q61.png,2397,1217,1.97,RGB,2707577,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q62.png,2397,755,3.175,RGB,1314639,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q63.png,2397,618,3.879,RGB,787856,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q64.png,2397,644,3.722,RGB,493310,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q65.png,2397,2716,0.883,RGB,2022660,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q7.png,2397,940,2.55,RGB,597652,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q8.png,2397,1189,2.016,RGB,1224239,PASS,NONE,Normal dimensions and clarity
+GATE_2017_S2_Q9.png,2397,1243,1.928,RGB,1498259,PASS,NONE,Normal dimensions and clarity
+GATE_2018_Q56.png,2481,2172,1.142,RGB,174602,PASS,NONE,Normal dimensions and clarity
+GATE_2018_Q57.png,2481,1199,2.069,RGB,133244,PASS,NONE,Normal dimensions and clarity
+GATE_2018_Q65.png,2481,2077,1.195,RGB,83041,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q1.png,1530,990,1.545,RGB,517907,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q10.png,1530,990,1.545,RGB,55667,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q11.png,1530,990,1.545,RGB,346996,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q12.png,1530,990,1.545,RGB,157923,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q13.png,1530,990,1.545,RGB,365391,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q14.png,1530,990,1.545,RGB,257424,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q15.png,1530,990,1.545,RGB,287704,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q16.png,1530,990,1.545,RGB,118914,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q17.png,1530,990,1.545,RGB,249962,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q18.png,1530,990,1.545,RGB,49637,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q19.png,1530,990,1.545,RGB,153391,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q2.png,1530,990,1.545,RGB,82398,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q20.png,1530,990,1.545,RGB,23743,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q21.png,1530,990,1.545,RGB,289618,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q22.png,1530,990,1.545,RGB,87805,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q23.png,1530,990,1.545,RGB,436079,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q24.png,1530,990,1.545,RGB,124501,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q25.png,1530,990,1.545,RGB,159674,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q26.png,1530,990,1.545,RGB,167017,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q27.png,1530,990,1.545,RGB,466834,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q28.png,1530,990,1.545,RGB,367636,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q29.png,1530,990,1.545,RGB,414646,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q3.png,1530,990,1.545,RGB,437164,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q30.png,1530,990,1.545,RGB,160203,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q31.png,1530,990,1.545,RGB,483755,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q32.png,1530,990,1.545,RGB,36556,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q33.png,1530,990,1.545,RGB,438822,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q34.png,1530,990,1.545,RGB,138077,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q35.png,1530,990,1.545,RGB,296117,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q36.png,1530,990,1.545,RGB,167577,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q37.png,1530,990,1.545,RGB,514577,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q38.png,1530,990,1.545,RGB,199855,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q39.png,1530,990,1.545,RGB,420364,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q4.png,1530,990,1.545,RGB,9134,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q40.png,1530,990,1.545,RGB,337982,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q41.png,1530,990,1.545,RGB,107836,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q42.png,1530,990,1.545,RGB,76969,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q43.png,1530,990,1.545,RGB,254458,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q44.png,1530,990,1.545,RGB,313014,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q45.png,1530,990,1.545,RGB,322792,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q46.png,1530,990,1.545,RGB,297392,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q47.png,1530,990,1.545,RGB,727755,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q48.png,1530,990,1.545,RGB,203755,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q49.png,1530,990,1.545,RGB,670271,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q5.png,1530,990,1.545,RGB,402612,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q50.png,1530,990,1.545,RGB,338596,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q51.png,1530,990,1.545,RGB,345477,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q52.png,1530,990,1.545,RGB,77338,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q53.png,1530,990,1.545,RGB,431670,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q54.png,1530,990,1.545,RGB,9846,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q55.png,1530,990,1.545,RGB,248705,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q56.png,1530,990,1.545,RGB,9845,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q57.png,1530,990,1.545,RGB,171968,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q58.png,1530,990,1.545,RGB,96163,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q59.png,1530,990,1.545,RGB,231741,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q6.png,1530,990,1.545,RGB,47675,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q60.png,1530,990,1.545,RGB,104284,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q61.png,1530,396,3.864,RGB,109645,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q62.png,1530,396,3.864,RGB,77811,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q63.png,1530,396,3.864,RGB,75206,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q64.png,1530,396,3.864,RGB,67338,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q65.png,1530,396,3.864,RGB,2778,MEDIUM,SUSPICIOUS_FILE_SIZE,File size unusually small (2778 bytes)
+GATE_2019_Single_Session_Q7.png,1530,990,1.545,RGB,642481,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q8.png,1530,990,1.545,RGB,28039,PASS,NONE,Normal dimensions and clarity
+GATE_2019_Single_Session_Q9.png,1530,990,1.545,RGB,458164,PASS,NONE,Normal dimensions and clarity
+GATE_2020_Q57.png,2550,1126,2.265,RGB,109408,PASS,NONE,Normal dimensions and clarity
+GATE_2020_Q62.png,2550,584,4.366,RGB,117388,PASS,NONE,Normal dimensions and clarity
+GATE_2020_Q63.png,2550,397,6.423,RGB,78900,PASS,NONE,Normal dimensions and clarity
+GATE_2020_Q65.png,2550,1459,1.748,RGB,313918,PASS,NONE,Normal dimensions and clarity

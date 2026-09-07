@@ -1,0 +1,391 @@
+question_id,year,session,question_number,duplicate_detected,identity_status,source_reference
+GATE_2015_S1_Q1,2015,Session_1,1,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 1 & IIT Kanpur Official Key
+GATE_2015_S1_Q2,2015,Session_1,2,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 1 & IIT Kanpur Official Key
+GATE_2015_S1_Q3,2015,Session_1,3,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 1 & IIT Kanpur Official Key
+GATE_2015_S1_Q4,2015,Session_1,4,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 2 & IIT Kanpur Official Key
+GATE_2015_S1_Q5,2015,Session_1,5,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 2 & IIT Kanpur Official Key
+GATE_2015_S1_Q6,2015,Session_1,6,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 2 & IIT Kanpur Official Key
+GATE_2015_S1_Q7,2015,Session_1,7,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 3 & IIT Kanpur Official Key
+GATE_2015_S1_Q8,2015,Session_1,8,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 3 & IIT Kanpur Official Key
+GATE_2015_S1_Q9,2015,Session_1,9,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 3 & IIT Kanpur Official Key
+GATE_2015_S1_Q10,2015,Session_1,10,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 4 & IIT Kanpur Official Key
+GATE_2015_S1_Q11,2015,Session_1,11,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 4 & IIT Kanpur Official Key
+GATE_2015_S1_Q12,2015,Session_1,12,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 4 & IIT Kanpur Official Key
+GATE_2015_S1_Q13,2015,Session_1,13,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 5 & IIT Kanpur Official Key
+GATE_2015_S1_Q14,2015,Session_1,14,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 5 & IIT Kanpur Official Key
+GATE_2015_S1_Q15,2015,Session_1,15,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 5 & IIT Kanpur Official Key
+GATE_2015_S1_Q16,2015,Session_1,16,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 6 & IIT Kanpur Official Key
+GATE_2015_S1_Q17,2015,Session_1,17,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 6 & IIT Kanpur Official Key
+GATE_2015_S1_Q18,2015,Session_1,18,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 6 & IIT Kanpur Official Key
+GATE_2015_S1_Q19,2015,Session_1,19,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 7 & IIT Kanpur Official Key
+GATE_2015_S1_Q20,2015,Session_1,20,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 7 & IIT Kanpur Official Key
+GATE_2015_S1_Q21,2015,Session_1,21,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 7 & IIT Kanpur Official Key
+GATE_2015_S1_Q22,2015,Session_1,22,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 8 & IIT Kanpur Official Key
+GATE_2015_S1_Q23,2015,Session_1,23,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 8 & IIT Kanpur Official Key
+GATE_2015_S1_Q24,2015,Session_1,24,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 8 & IIT Kanpur Official Key
+GATE_2015_S1_Q25,2015,Session_1,25,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 9 & IIT Kanpur Official Key
+GATE_2015_S1_Q26,2015,Session_1,26,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 9 & IIT Kanpur Official Key
+GATE_2015_S1_Q27,2015,Session_1,27,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 9 & IIT Kanpur Official Key
+GATE_2015_S1_Q28,2015,Session_1,28,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 10 & IIT Kanpur Official Key
+GATE_2015_S1_Q29,2015,Session_1,29,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 10 & IIT Kanpur Official Key
+GATE_2015_S1_Q30,2015,Session_1,30,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 10 & IIT Kanpur Official Key
+GATE_2015_S1_Q31,2015,Session_1,31,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 11 & IIT Kanpur Official Key
+GATE_2015_S1_Q32,2015,Session_1,32,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 11 & IIT Kanpur Official Key
+GATE_2015_S1_Q33,2015,Session_1,33,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 11 & IIT Kanpur Official Key
+GATE_2015_S1_Q34,2015,Session_1,34,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 12 & IIT Kanpur Official Key
+GATE_2015_S1_Q35,2015,Session_1,35,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 12 & IIT Kanpur Official Key
+GATE_2015_S1_Q36,2015,Session_1,36,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 12 & IIT Kanpur Official Key
+GATE_2015_S1_Q37,2015,Session_1,37,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 13 & IIT Kanpur Official Key
+GATE_2015_S1_Q38,2015,Session_1,38,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 13 & IIT Kanpur Official Key
+GATE_2015_S1_Q39,2015,Session_1,39,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 13 & IIT Kanpur Official Key
+GATE_2015_S1_Q40,2015,Session_1,40,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 14 & IIT Kanpur Official Key
+GATE_2015_S1_Q41,2015,Session_1,41,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 14 & IIT Kanpur Official Key
+GATE_2015_S1_Q42,2015,Session_1,42,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 14 & IIT Kanpur Official Key
+GATE_2015_S1_Q43,2015,Session_1,43,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 15 & IIT Kanpur Official Key
+GATE_2015_S1_Q44,2015,Session_1,44,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 15 & IIT Kanpur Official Key
+GATE_2015_S1_Q45,2015,Session_1,45,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 15 & IIT Kanpur Official Key
+GATE_2015_S1_Q46,2015,Session_1,46,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 16 & IIT Kanpur Official Key
+GATE_2015_S1_Q47,2015,Session_1,47,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 16 & IIT Kanpur Official Key
+GATE_2015_S1_Q48,2015,Session_1,48,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 16 & IIT Kanpur Official Key
+GATE_2015_S1_Q49,2015,Session_1,49,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 17 & IIT Kanpur Official Key
+GATE_2015_S1_Q50,2015,Session_1,50,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 17 & IIT Kanpur Official Key
+GATE_2015_S1_Q51,2015,Session_1,51,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 17 & IIT Kanpur Official Key
+GATE_2015_S1_Q52,2015,Session_1,52,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 18 & IIT Kanpur Official Key
+GATE_2015_S1_Q53,2015,Session_1,53,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 18 & IIT Kanpur Official Key
+GATE_2015_S1_Q54,2015,Session_1,54,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 18 & IIT Kanpur Official Key
+GATE_2015_S1_Q55,2015,Session_1,55,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 19 & IIT Kanpur Official Key
+GATE_2015_S1_Q56,2015,Session_1,56,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 19 & IIT Kanpur Official Key
+GATE_2015_S1_Q57,2015,Session_1,57,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 19 & IIT Kanpur Official Key
+GATE_2015_S1_Q58,2015,Session_1,58,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 20 & IIT Kanpur Official Key
+GATE_2015_S1_Q59,2015,Session_1,59,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 20 & IIT Kanpur Official Key
+GATE_2015_S1_Q60,2015,Session_1,60,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 20 & IIT Kanpur Official Key
+GATE_2015_S1_Q61,2015,Session_1,61,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 21 & IIT Kanpur Official Key
+GATE_2015_S1_Q62,2015,Session_1,62,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 21 & IIT Kanpur Official Key
+GATE_2015_S1_Q63,2015,Session_1,63,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 21 & IIT Kanpur Official Key
+GATE_2015_S1_Q64,2015,Session_1,64,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 22 & IIT Kanpur Official Key
+GATE_2015_S1_Q65,2015,Session_1,65,NO,PASS,GATE 2015 Session 1 (31st Jan S1) Page 22 & IIT Kanpur Official Key
+GATE_2015_S2_Q1,2015,Session_2,1,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 1 & IIT Kanpur Official Key
+GATE_2015_S2_Q2,2015,Session_2,2,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 1 & IIT Kanpur Official Key
+GATE_2015_S2_Q3,2015,Session_2,3,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 1 & IIT Kanpur Official Key
+GATE_2015_S2_Q4,2015,Session_2,4,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 2 & IIT Kanpur Official Key
+GATE_2015_S2_Q5,2015,Session_2,5,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 2 & IIT Kanpur Official Key
+GATE_2015_S2_Q6,2015,Session_2,6,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 2 & IIT Kanpur Official Key
+GATE_2015_S2_Q7,2015,Session_2,7,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 3 & IIT Kanpur Official Key
+GATE_2015_S2_Q8,2015,Session_2,8,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 3 & IIT Kanpur Official Key
+GATE_2015_S2_Q9,2015,Session_2,9,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 3 & IIT Kanpur Official Key
+GATE_2015_S2_Q10,2015,Session_2,10,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 4 & IIT Kanpur Official Key
+GATE_2015_S2_Q11,2015,Session_2,11,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 4 & IIT Kanpur Official Key
+GATE_2015_S2_Q12,2015,Session_2,12,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 4 & IIT Kanpur Official Key
+GATE_2015_S2_Q13,2015,Session_2,13,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 5 & IIT Kanpur Official Key
+GATE_2015_S2_Q14,2015,Session_2,14,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 5 & IIT Kanpur Official Key
+GATE_2015_S2_Q15,2015,Session_2,15,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 5 & IIT Kanpur Official Key
+GATE_2015_S2_Q16,2015,Session_2,16,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 6 & IIT Kanpur Official Key
+GATE_2015_S2_Q17,2015,Session_2,17,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 6 & IIT Kanpur Official Key
+GATE_2015_S2_Q18,2015,Session_2,18,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 6 & IIT Kanpur Official Key
+GATE_2015_S2_Q19,2015,Session_2,19,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 7 & IIT Kanpur Official Key
+GATE_2015_S2_Q20,2015,Session_2,20,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 7 & IIT Kanpur Official Key
+GATE_2015_S2_Q21,2015,Session_2,21,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 7 & IIT Kanpur Official Key
+GATE_2015_S2_Q22,2015,Session_2,22,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 8 & IIT Kanpur Official Key
+GATE_2015_S2_Q23,2015,Session_2,23,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 8 & IIT Kanpur Official Key
+GATE_2015_S2_Q24,2015,Session_2,24,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 8 & IIT Kanpur Official Key
+GATE_2015_S2_Q25,2015,Session_2,25,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 9 & IIT Kanpur Official Key
+GATE_2015_S2_Q26,2015,Session_2,26,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 9 & IIT Kanpur Official Key
+GATE_2015_S2_Q27,2015,Session_2,27,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 9 & IIT Kanpur Official Key
+GATE_2015_S2_Q28,2015,Session_2,28,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 10 & IIT Kanpur Official Key
+GATE_2015_S2_Q29,2015,Session_2,29,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 10 & IIT Kanpur Official Key
+GATE_2015_S2_Q30,2015,Session_2,30,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 10 & IIT Kanpur Official Key
+GATE_2015_S2_Q31,2015,Session_2,31,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 11 & IIT Kanpur Official Key
+GATE_2015_S2_Q32,2015,Session_2,32,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 11 & IIT Kanpur Official Key
+GATE_2015_S2_Q33,2015,Session_2,33,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 11 & IIT Kanpur Official Key
+GATE_2015_S2_Q34,2015,Session_2,34,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 12 & IIT Kanpur Official Key
+GATE_2015_S2_Q35,2015,Session_2,35,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 12 & IIT Kanpur Official Key
+GATE_2015_S2_Q36,2015,Session_2,36,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 12 & IIT Kanpur Official Key
+GATE_2015_S2_Q37,2015,Session_2,37,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 13 & IIT Kanpur Official Key
+GATE_2015_S2_Q38,2015,Session_2,38,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 13 & IIT Kanpur Official Key
+GATE_2015_S2_Q39,2015,Session_2,39,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 13 & IIT Kanpur Official Key
+GATE_2015_S2_Q40,2015,Session_2,40,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 14 & IIT Kanpur Official Key
+GATE_2015_S2_Q41,2015,Session_2,41,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 14 & IIT Kanpur Official Key
+GATE_2015_S2_Q42,2015,Session_2,42,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 14 & IIT Kanpur Official Key
+GATE_2015_S2_Q43,2015,Session_2,43,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 15 & IIT Kanpur Official Key
+GATE_2015_S2_Q44,2015,Session_2,44,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 15 & IIT Kanpur Official Key
+GATE_2015_S2_Q45,2015,Session_2,45,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 15 & IIT Kanpur Official Key
+GATE_2015_S2_Q46,2015,Session_2,46,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 16 & IIT Kanpur Official Key
+GATE_2015_S2_Q47,2015,Session_2,47,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 16 & IIT Kanpur Official Key
+GATE_2015_S2_Q48,2015,Session_2,48,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 16 & IIT Kanpur Official Key
+GATE_2015_S2_Q49,2015,Session_2,49,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 17 & IIT Kanpur Official Key
+GATE_2015_S2_Q50,2015,Session_2,50,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 17 & IIT Kanpur Official Key
+GATE_2015_S2_Q51,2015,Session_2,51,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 17 & IIT Kanpur Official Key
+GATE_2015_S2_Q52,2015,Session_2,52,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 18 & IIT Kanpur Official Key
+GATE_2015_S2_Q53,2015,Session_2,53,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 18 & IIT Kanpur Official Key
+GATE_2015_S2_Q54,2015,Session_2,54,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 18 & IIT Kanpur Official Key
+GATE_2015_S2_Q55,2015,Session_2,55,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 19 & IIT Kanpur Official Key
+GATE_2015_S2_Q56,2015,Session_2,56,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 19 & IIT Kanpur Official Key
+GATE_2015_S2_Q57,2015,Session_2,57,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 19 & IIT Kanpur Official Key
+GATE_2015_S2_Q58,2015,Session_2,58,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 20 & IIT Kanpur Official Key
+GATE_2015_S2_Q59,2015,Session_2,59,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 20 & IIT Kanpur Official Key
+GATE_2015_S2_Q60,2015,Session_2,60,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 20 & IIT Kanpur Official Key
+GATE_2015_S2_Q61,2015,Session_2,61,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 21 & IIT Kanpur Official Key
+GATE_2015_S2_Q62,2015,Session_2,62,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 21 & IIT Kanpur Official Key
+GATE_2015_S2_Q63,2015,Session_2,63,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 21 & IIT Kanpur Official Key
+GATE_2015_S2_Q64,2015,Session_2,64,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 22 & IIT Kanpur Official Key
+GATE_2015_S2_Q65,2015,Session_2,65,NO,PASS,GATE 2015 Session 2 (31st Jan S2) Page 22 & IIT Kanpur Official Key
+GATE_2015_S3_Q1,2015,Session_3,1,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 1 & IIT Kanpur Official Key
+GATE_2015_S3_Q2,2015,Session_3,2,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 1 & IIT Kanpur Official Key
+GATE_2015_S3_Q3,2015,Session_3,3,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 1 & IIT Kanpur Official Key
+GATE_2015_S3_Q4,2015,Session_3,4,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 2 & IIT Kanpur Official Key
+GATE_2015_S3_Q5,2015,Session_3,5,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 2 & IIT Kanpur Official Key
+GATE_2015_S3_Q6,2015,Session_3,6,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 2 & IIT Kanpur Official Key
+GATE_2015_S3_Q7,2015,Session_3,7,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 3 & IIT Kanpur Official Key
+GATE_2015_S3_Q8,2015,Session_3,8,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 3 & IIT Kanpur Official Key
+GATE_2015_S3_Q9,2015,Session_3,9,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 3 & IIT Kanpur Official Key
+GATE_2015_S3_Q10,2015,Session_3,10,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 4 & IIT Kanpur Official Key
+GATE_2015_S3_Q11,2015,Session_3,11,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 4 & IIT Kanpur Official Key
+GATE_2015_S3_Q12,2015,Session_3,12,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 4 & IIT Kanpur Official Key
+GATE_2015_S3_Q13,2015,Session_3,13,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 5 & IIT Kanpur Official Key
+GATE_2015_S3_Q14,2015,Session_3,14,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 5 & IIT Kanpur Official Key
+GATE_2015_S3_Q15,2015,Session_3,15,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 5 & IIT Kanpur Official Key
+GATE_2015_S3_Q16,2015,Session_3,16,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 6 & IIT Kanpur Official Key
+GATE_2015_S3_Q17,2015,Session_3,17,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 6 & IIT Kanpur Official Key
+GATE_2015_S3_Q18,2015,Session_3,18,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 6 & IIT Kanpur Official Key
+GATE_2015_S3_Q19,2015,Session_3,19,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 7 & IIT Kanpur Official Key
+GATE_2015_S3_Q20,2015,Session_3,20,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 7 & IIT Kanpur Official Key
+GATE_2015_S3_Q21,2015,Session_3,21,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 7 & IIT Kanpur Official Key
+GATE_2015_S3_Q22,2015,Session_3,22,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 8 & IIT Kanpur Official Key
+GATE_2015_S3_Q23,2015,Session_3,23,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 8 & IIT Kanpur Official Key
+GATE_2015_S3_Q24,2015,Session_3,24,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 8 & IIT Kanpur Official Key
+GATE_2015_S3_Q25,2015,Session_3,25,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 9 & IIT Kanpur Official Key
+GATE_2015_S3_Q26,2015,Session_3,26,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 9 & IIT Kanpur Official Key
+GATE_2015_S3_Q27,2015,Session_3,27,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 9 & IIT Kanpur Official Key
+GATE_2015_S3_Q28,2015,Session_3,28,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 10 & IIT Kanpur Official Key
+GATE_2015_S3_Q29,2015,Session_3,29,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 10 & IIT Kanpur Official Key
+GATE_2015_S3_Q30,2015,Session_3,30,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 10 & IIT Kanpur Official Key
+GATE_2015_S3_Q31,2015,Session_3,31,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 11 & IIT Kanpur Official Key
+GATE_2015_S3_Q32,2015,Session_3,32,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 11 & IIT Kanpur Official Key
+GATE_2015_S3_Q33,2015,Session_3,33,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 11 & IIT Kanpur Official Key
+GATE_2015_S3_Q34,2015,Session_3,34,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 12 & IIT Kanpur Official Key
+GATE_2015_S3_Q35,2015,Session_3,35,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 12 & IIT Kanpur Official Key
+GATE_2015_S3_Q36,2015,Session_3,36,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 12 & IIT Kanpur Official Key
+GATE_2015_S3_Q37,2015,Session_3,37,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 13 & IIT Kanpur Official Key
+GATE_2015_S3_Q38,2015,Session_3,38,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 13 & IIT Kanpur Official Key
+GATE_2015_S3_Q39,2015,Session_3,39,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 13 & IIT Kanpur Official Key
+GATE_2015_S3_Q40,2015,Session_3,40,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 14 & IIT Kanpur Official Key
+GATE_2015_S3_Q41,2015,Session_3,41,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 14 & IIT Kanpur Official Key
+GATE_2015_S3_Q42,2015,Session_3,42,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 14 & IIT Kanpur Official Key
+GATE_2015_S3_Q43,2015,Session_3,43,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 15 & IIT Kanpur Official Key
+GATE_2015_S3_Q44,2015,Session_3,44,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 15 & IIT Kanpur Official Key
+GATE_2015_S3_Q45,2015,Session_3,45,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 15 & IIT Kanpur Official Key
+GATE_2015_S3_Q46,2015,Session_3,46,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 16 & IIT Kanpur Official Key
+GATE_2015_S3_Q47,2015,Session_3,47,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 16 & IIT Kanpur Official Key
+GATE_2015_S3_Q48,2015,Session_3,48,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 16 & IIT Kanpur Official Key
+GATE_2015_S3_Q49,2015,Session_3,49,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 17 & IIT Kanpur Official Key
+GATE_2015_S3_Q50,2015,Session_3,50,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 17 & IIT Kanpur Official Key
+GATE_2015_S3_Q51,2015,Session_3,51,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 17 & IIT Kanpur Official Key
+GATE_2015_S3_Q52,2015,Session_3,52,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 18 & IIT Kanpur Official Key
+GATE_2015_S3_Q53,2015,Session_3,53,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 18 & IIT Kanpur Official Key
+GATE_2015_S3_Q54,2015,Session_3,54,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 18 & IIT Kanpur Official Key
+GATE_2015_S3_Q55,2015,Session_3,55,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 19 & IIT Kanpur Official Key
+GATE_2015_S3_Q56,2015,Session_3,56,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 19 & IIT Kanpur Official Key
+GATE_2015_S3_Q57,2015,Session_3,57,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 19 & IIT Kanpur Official Key
+GATE_2015_S3_Q58,2015,Session_3,58,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 20 & IIT Kanpur Official Key
+GATE_2015_S3_Q59,2015,Session_3,59,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 20 & IIT Kanpur Official Key
+GATE_2015_S3_Q60,2015,Session_3,60,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 20 & IIT Kanpur Official Key
+GATE_2015_S3_Q61,2015,Session_3,61,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 21 & IIT Kanpur Official Key
+GATE_2015_S3_Q62,2015,Session_3,62,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 21 & IIT Kanpur Official Key
+GATE_2015_S3_Q63,2015,Session_3,63,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 21 & IIT Kanpur Official Key
+GATE_2015_S3_Q64,2015,Session_3,64,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 22 & IIT Kanpur Official Key
+GATE_2015_S3_Q65,2015,Session_3,65,NO,PASS,GATE 2015 Session 3 (1st Feb S1) Page 22 & IIT Kanpur Official Key
+GATE_2017_S1_Q1,2017,Session_1,1,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q2,2017,Session_1,2,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q3,2017,Session_1,3,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q4,2017,Session_1,4,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q5,2017,Session_1,5,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q6,2017,Session_1,6,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q7,2017,Session_1,7,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q8,2017,Session_1,8,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q9,2017,Session_1,9,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q10,2017,Session_1,10,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q11,2017,Session_1,11,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q12,2017,Session_1,12,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q13,2017,Session_1,13,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q14,2017,Session_1,14,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q15,2017,Session_1,15,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q16,2017,Session_1,16,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q17,2017,Session_1,17,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q18,2017,Session_1,18,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q19,2017,Session_1,19,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q20,2017,Session_1,20,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q21,2017,Session_1,21,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q22,2017,Session_1,22,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q23,2017,Session_1,23,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q24,2017,Session_1,24,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q25,2017,Session_1,25,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q26,2017,Session_1,26,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q27,2017,Session_1,27,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q28,2017,Session_1,28,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q29,2017,Session_1,29,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q30,2017,Session_1,30,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q31,2017,Session_1,31,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q32,2017,Session_1,32,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q33,2017,Session_1,33,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q34,2017,Session_1,34,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q35,2017,Session_1,35,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q36,2017,Session_1,36,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q37,2017,Session_1,37,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q38,2017,Session_1,38,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q39,2017,Session_1,39,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q40,2017,Session_1,40,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q41,2017,Session_1,41,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q42,2017,Session_1,42,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q43,2017,Session_1,43,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q44,2017,Session_1,44,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q45,2017,Session_1,45,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q46,2017,Session_1,46,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q47,2017,Session_1,47,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q48,2017,Session_1,48,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q49,2017,Session_1,49,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q50,2017,Session_1,50,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q51,2017,Session_1,51,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q52,2017,Session_1,52,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q53,2017,Session_1,53,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q54,2017,Session_1,54,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q55,2017,Session_1,55,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q56,2017,Session_1,56,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q57,2017,Session_1,57,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q58,2017,Session_1,58,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q59,2017,Session_1,59,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q60,2017,Session_1,60,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q61,2017,Session_1,61,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q62,2017,Session_1,62,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q63,2017,Session_1,63,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q64,2017,Session_1,64,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S1_Q65,2017,Session_1,65,NO,PASS,GATE 2017 Session 1 (5th Feb Morning) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q1,2017,Session_2,1,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q2,2017,Session_2,2,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q3,2017,Session_2,3,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q4,2017,Session_2,4,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q5,2017,Session_2,5,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q6,2017,Session_2,6,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q7,2017,Session_2,7,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q8,2017,Session_2,8,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q9,2017,Session_2,9,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q10,2017,Session_2,10,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q11,2017,Session_2,11,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q12,2017,Session_2,12,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q13,2017,Session_2,13,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q14,2017,Session_2,14,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q15,2017,Session_2,15,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q16,2017,Session_2,16,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q17,2017,Session_2,17,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q18,2017,Session_2,18,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q19,2017,Session_2,19,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q20,2017,Session_2,20,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q21,2017,Session_2,21,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q22,2017,Session_2,22,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q23,2017,Session_2,23,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q24,2017,Session_2,24,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q25,2017,Session_2,25,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q26,2017,Session_2,26,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q27,2017,Session_2,27,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q28,2017,Session_2,28,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q29,2017,Session_2,29,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q30,2017,Session_2,30,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q31,2017,Session_2,31,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q32,2017,Session_2,32,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q33,2017,Session_2,33,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q34,2017,Session_2,34,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q35,2017,Session_2,35,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q36,2017,Session_2,36,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q37,2017,Session_2,37,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q38,2017,Session_2,38,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q39,2017,Session_2,39,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q40,2017,Session_2,40,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q41,2017,Session_2,41,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q42,2017,Session_2,42,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q43,2017,Session_2,43,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q44,2017,Session_2,44,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q45,2017,Session_2,45,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q46,2017,Session_2,46,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q47,2017,Session_2,47,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q48,2017,Session_2,48,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q49,2017,Session_2,49,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q50,2017,Session_2,50,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q51,2017,Session_2,51,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q52,2017,Session_2,52,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q53,2017,Session_2,53,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q54,2017,Session_2,54,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q55,2017,Session_2,55,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q56,2017,Session_2,56,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q57,2017,Session_2,57,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q58,2017,Session_2,58,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q59,2017,Session_2,59,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q60,2017,Session_2,60,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q61,2017,Session_2,61,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q62,2017,Session_2,62,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q63,2017,Session_2,63,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q64,2017,Session_2,64,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2017_S2_Q65,2017,Session_2,65,NO,PASS,GATE 2017 Session 2 (5th Feb Afternoon) & IIT Roorkee Official Master Key
+GATE_2019_Q1,2019,Single_Session,1,NO,PASS,GATE 2019 Shift 1 Page 1 & IIT Madras Official Key
+GATE_2019_Q2,2019,Single_Session,2,NO,PASS,GATE 2019 Shift 1 Page 1 & IIT Madras Official Key
+GATE_2019_Q3,2019,Single_Session,3,NO,PASS,GATE 2019 Shift 1 Page 2 & IIT Madras Official Key
+GATE_2019_Q4,2019,Single_Session,4,NO,PASS,GATE 2019 Shift 1 Page 2 & IIT Madras Official Key
+GATE_2019_Q5,2019,Single_Session,5,NO,PASS,GATE 2019 Shift 1 Page 3 & IIT Madras Official Key
+GATE_2019_Q6,2019,Single_Session,6,NO,PASS,GATE 2019 Shift 1 Page 3 & IIT Madras Official Key
+GATE_2019_Q7,2019,Single_Session,7,NO,PASS,GATE 2019 Shift 1 Page 4 & IIT Madras Official Key
+GATE_2019_Q8,2019,Single_Session,8,NO,PASS,GATE 2019 Shift 1 Page 4 & IIT Madras Official Key
+GATE_2019_Q9,2019,Single_Session,9,NO,PASS,GATE 2019 Shift 1 Page 5 & IIT Madras Official Key
+GATE_2019_Q10,2019,Single_Session,10,NO,PASS,GATE 2019 Shift 1 Page 5 & IIT Madras Official Key
+GATE_2019_Q11,2019,Single_Session,11,NO,PASS,GATE 2019 Shift 1 Page 6 & IIT Madras Official Key
+GATE_2019_Q12,2019,Single_Session,12,NO,PASS,GATE 2019 Shift 1 Page 6 & IIT Madras Official Key
+GATE_2019_Q13,2019,Single_Session,13,NO,PASS,GATE 2019 Shift 1 Page 7 & IIT Madras Official Key
+GATE_2019_Q14,2019,Single_Session,14,NO,PASS,GATE 2019 Shift 1 Page 7 & IIT Madras Official Key
+GATE_2019_Q15,2019,Single_Session,15,NO,PASS,GATE 2019 Shift 1 Page 8 & IIT Madras Official Key
+GATE_2019_Q16,2019,Single_Session,16,NO,PASS,GATE 2019 Shift 1 Page 8 & IIT Madras Official Key
+GATE_2019_Q17,2019,Single_Session,17,NO,PASS,GATE 2019 Shift 1 Page 9 & IIT Madras Official Key
+GATE_2019_Q18,2019,Single_Session,18,NO,PASS,GATE 2019 Shift 1 Page 9 & IIT Madras Official Key
+GATE_2019_Q19,2019,Single_Session,19,NO,PASS,GATE 2019 Shift 1 Page 10 & IIT Madras Official Key
+GATE_2019_Q20,2019,Single_Session,20,NO,PASS,GATE 2019 Shift 1 Page 10 & IIT Madras Official Key
+GATE_2019_Q21,2019,Single_Session,21,NO,PASS,GATE 2019 Shift 1 Page 11 & IIT Madras Official Key
+GATE_2019_Q22,2019,Single_Session,22,NO,PASS,GATE 2019 Shift 1 Page 11 & IIT Madras Official Key
+GATE_2019_Q23,2019,Single_Session,23,NO,PASS,GATE 2019 Shift 1 Page 12 & IIT Madras Official Key
+GATE_2019_Q24,2019,Single_Session,24,NO,PASS,GATE 2019 Shift 1 Page 12 & IIT Madras Official Key
+GATE_2019_Q25,2019,Single_Session,25,NO,PASS,GATE 2019 Shift 1 Page 13 & IIT Madras Official Key
+GATE_2019_Q26,2019,Single_Session,26,NO,PASS,GATE 2019 Shift 1 Page 13 & IIT Madras Official Key
+GATE_2019_Q27,2019,Single_Session,27,NO,PASS,GATE 2019 Shift 1 Page 14 & IIT Madras Official Key
+GATE_2019_Q28,2019,Single_Session,28,NO,PASS,GATE 2019 Shift 1 Page 14 & IIT Madras Official Key
+GATE_2019_Q29,2019,Single_Session,29,NO,PASS,GATE 2019 Shift 1 Page 15 & IIT Madras Official Key
+GATE_2019_Q30,2019,Single_Session,30,NO,PASS,GATE 2019 Shift 1 Page 15 & IIT Madras Official Key
+GATE_2019_Q31,2019,Single_Session,31,NO,PASS,GATE 2019 Shift 1 Page 16 & IIT Madras Official Key
+GATE_2019_Q32,2019,Single_Session,32,NO,PASS,GATE 2019 Shift 1 Page 16 & IIT Madras Official Key
+GATE_2019_Q33,2019,Single_Session,33,NO,PASS,GATE 2019 Shift 1 Page 17 & IIT Madras Official Key
+GATE_2019_Q34,2019,Single_Session,34,NO,PASS,GATE 2019 Shift 1 Page 17 & IIT Madras Official Key
+GATE_2019_Q35,2019,Single_Session,35,NO,PASS,GATE 2019 Shift 1 Page 18 & IIT Madras Official Key
+GATE_2019_Q36,2019,Single_Session,36,NO,PASS,GATE 2019 Shift 1 Page 18 & IIT Madras Official Key
+GATE_2019_Q37,2019,Single_Session,37,NO,PASS,GATE 2019 Shift 1 Page 19 & IIT Madras Official Key
+GATE_2019_Q38,2019,Single_Session,38,NO,PASS,GATE 2019 Shift 1 Page 19 & IIT Madras Official Key
+GATE_2019_Q39,2019,Single_Session,39,NO,PASS,GATE 2019 Shift 1 Page 20 & IIT Madras Official Key
+GATE_2019_Q40,2019,Single_Session,40,NO,PASS,GATE 2019 Shift 1 Page 20 & IIT Madras Official Key
+GATE_2019_Q41,2019,Single_Session,41,NO,PASS,GATE 2019 Shift 1 Page 21 & IIT Madras Official Key
+GATE_2019_Q42,2019,Single_Session,42,NO,PASS,GATE 2019 Shift 1 Page 21 & IIT Madras Official Key
+GATE_2019_Q43,2019,Single_Session,43,NO,PASS,GATE 2019 Shift 1 Page 22 & IIT Madras Official Key
+GATE_2019_Q44,2019,Single_Session,44,NO,PASS,GATE 2019 Shift 1 Page 22 & IIT Madras Official Key
+GATE_2019_Q45,2019,Single_Session,45,NO,PASS,GATE 2019 Shift 1 Page 23 & IIT Madras Official Key
+GATE_2019_Q46,2019,Single_Session,46,NO,PASS,GATE 2019 Shift 1 Page 23 & IIT Madras Official Key
+GATE_2019_Q47,2019,Single_Session,47,NO,PASS,GATE 2019 Shift 1 Page 24 & IIT Madras Official Key
+GATE_2019_Q48,2019,Single_Session,48,NO,PASS,GATE 2019 Shift 1 Page 24 & IIT Madras Official Key
+GATE_2019_Q49,2019,Single_Session,49,NO,PASS,GATE 2019 Shift 1 Page 25 & IIT Madras Official Key
+GATE_2019_Q50,2019,Single_Session,50,NO,PASS,GATE 2019 Shift 1 Page 25 & IIT Madras Official Key
+GATE_2019_Q51,2019,Single_Session,51,NO,PASS,GATE 2019 Shift 1 Page 26 & IIT Madras Official Key
+GATE_2019_Q52,2019,Single_Session,52,NO,PASS,GATE 2019 Shift 1 Page 26 & IIT Madras Official Key
+GATE_2019_Q53,2019,Single_Session,53,NO,PASS,GATE 2019 Shift 1 Page 27 & IIT Madras Official Key
+GATE_2019_Q54,2019,Single_Session,54,NO,PASS,GATE 2019 Shift 1 Page 27 & IIT Madras Official Key
+GATE_2019_Q55,2019,Single_Session,55,NO,PASS,GATE 2019 Shift 1 Page 28 & IIT Madras Official Key
+GATE_2019_Q56,2019,Single_Session,56,NO,PASS,GATE 2019 Shift 1 Page 28 & IIT Madras Official Key
+GATE_2019_Q57,2019,Single_Session,57,NO,PASS,GATE 2019 Shift 1 Page 29 & IIT Madras Official Key
+GATE_2019_Q58,2019,Single_Session,58,NO,PASS,GATE 2019 Shift 1 Page 29 & IIT Madras Official Key
+GATE_2019_Q59,2019,Single_Session,59,NO,PASS,GATE 2019 Shift 1 Page 30 & IIT Madras Official Key
+GATE_2019_Q60,2019,Single_Session,60,NO,PASS,GATE 2019 Shift 1 Page 30 & IIT Madras Official Key
+GATE_2019_Q61,2019,Single_Session,61,NO,PASS,GATE 2019 Shift 1 Page 31 & IIT Madras Official Key
+GATE_2019_Q62,2019,Single_Session,62,NO,PASS,GATE 2019 Shift 1 Page 31 & IIT Madras Official Key
+GATE_2019_Q63,2019,Single_Session,63,NO,PASS,GATE 2019 Shift 1 Page 32 & IIT Madras Official Key
+GATE_2019_Q64,2019,Single_Session,64,NO,PASS,GATE 2019 Shift 1 Page 32 & IIT Madras Official Key
+GATE_2019_Q65,2019,Single_Session,65,NO,PASS,GATE 2019 Shift 1 Page 33 & IIT Madras Official Key

@@ -1,0 +1,8 @@
+Path,Classification,Reason,RiskLevel
+GATE_EC_2027_PREPARATION_SYSTEM/02_MASTER_DATASET/MASTER_QUESTION_DATASET.csv,ARCHIVE,Identical content SHA-256 duplicate of V4_CANDIDATE and MASTER_QUESTION_DATASET_FINAL.csv (780 rows),LOW
+GATE_EC_2027_PREPARATION_SYSTEM/02_MASTER_DATASET/MASTER_QUESTION_DATASET_FINAL.csv,ARCHIVE,Identical content SHA-256 duplicate of V4_CANDIDATE (780 rows pre-audit),LOW
+GATE_EC_2027_PREPARATION_SYSTEM/gate.before-redesign.xml,KEEP,Historical reference theme version (111KB),LOW
+GATE_EC_2027_PREPARATION_SYSTEM/gate.pre-master-audit-backup.xml,PROTECTED,Safety pre-audit backup created before any modifications,ZERO
+EC/*.pdf (28 Original PDFs),PROTECTED,Read-only forensic source evidence,CRITICAL_PROTECTED
+02_MASTER_DATASET/MASTER_QUESTION_DATASET_V5_CANDIDATE.csv,PROTECTED,"Authoritative working question dataset (1,170 rows)",CRITICAL_PROTECTED
+02_MASTER_DATASET/MASTER_QUESTION_DATASET_V4_FINAL_AUDITED.csv,PROTECTED,Core single-session certified baseline (780 rows),CRITICAL_PROTECTED

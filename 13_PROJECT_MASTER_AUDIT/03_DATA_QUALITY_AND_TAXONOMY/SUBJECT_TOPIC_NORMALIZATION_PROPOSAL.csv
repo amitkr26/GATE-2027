@@ -1,0 +1,75 @@
+Subject,Topic,Subtopic
+Analog Circuits,Diode Applications & Power Circuits,"Clippers, Clampers & Voltage Regulators"
+Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps
+Analog Circuits,Operational Amplifiers & Applications,Linear & Non-Linear Op-Amp Circuits
+Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,BJT & MOSFET Small-Signal Amplifiers
+Communications,Analog Modulation & Demodulation,"AM, FM, PM & Carson's Bandwidth"
+Communications,Digital Modulation & Information Theory,Digital Modulation
+Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation
+Communications,Information Theory & Error Control Coding,"Entropy, Channel Capacity & Block Codes"
+Communications,Pulse Code Modulation & Digital Baseband,"PCM, Quantization Noise & SQNR"
+Communications,Random Processes & Noise in Receivers,"AWGN, Random Processes & Noise Figure"
+Control Systems,Compensators & Controllers,Lead/Lag Compensation & PID Tuning
+Control Systems,Frequency Domain Analysis,"Bode Plots, Nyquist Stability & Margins"
+Control Systems,Root Locus Technique,Root Locus Construction & Stability
+Control Systems,State Space Analysis,"State Space Modeling, STM & Controllability"
+Control Systems,Time & Frequency Response Stability,Time
+Control Systems,Time Domain Analysis & System Response,Transient Specs & Error Constants
+Control Systems,"Transfer Functions, Block Diagrams & SFG",Mason's Gain Formula & Block Diagrams
+Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates
+Digital Circuits,CMOS Logic Families,Static CMOS Gates & Duality
+Digital Circuits,Combinational & Sequential Circuits,Combinational
+Digital Circuits,Combinational Logic Design,"Multiplexers, Decoders & Arithmetic Units"
+Digital Circuits,Data Converters (ADC & DAC),ADC Architectures & DAC Ladders
+Digital Circuits,Sequential Circuits & Timing,"Counters, Flip-Flops & Timing Constraints"
+Electromagnetics,Antennas & Radiation Mechanisms,"Dipole Radiation, Directivity & Friis Formula"
+Electromagnetics,Transmission Lines & Smith Chart,"Line Theory, Reflection & Matching"
+Electromagnetics,Transmission Lines & Waveguides,Transmission Lines
+Electromagnetics,Uniform Plane Waves & Boundary Conditions,Plane Wave Propagation & Polarization
+Electromagnetics,Waveguides & Resonators,Rectangular Waveguides & TE/TM Modes
+Electronic Devices,MOSFET Physics & MOS Capacitors,MOS Capacitor C-V & Threshold Physics
+Electronic Devices,PN Junction Electrostatics & Diodes,Built-in Potential & Depletion Electrostatics
+Electronic Devices,Semiconductor Physics & Carrier Transport,Energy Bands & Carrier Transport
+Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics
+Engineering Mathematics,Calculus,"Limits, Continuity & Maxima-Minima"
+Engineering Mathematics,Complex Analysis,Cauchy-Riemann & Contour Integration
+Engineering Mathematics,Differential Equations,First & Higher-Order Differential Equations
+Engineering Mathematics,Linear Algebra,"Matrices, Determinants & Eigenvalues"
+Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra
+Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation
+General Aptitude,Baseband Transmission & Matched Filter,Matched Filter & Nyquist Pulse Shaping
+General Aptitude,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis"
+General Aptitude,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates
+General Aptitude,Data Interpretation,"Charts, Graphs & Tables"
+General Aptitude,Digital Modulation & Performance,Coherent Detection & BER Formulation
+General Aptitude,Frequency Domain Analysis,"Bode Plots, Nyquist Stability & Margins"
+General Aptitude,Logical Reasoning,Deductive Logic & Syllogisms
+General Aptitude,Numerical Ability,Arithmetic & Number Theory
+General Aptitude,Numerical Ability,Elementary Algebra
+General Aptitude,Numerical Ability,"Percentages, Ratios & Mixtures"
+General Aptitude,Numerical Ability,Probability & Combinatorics
+General Aptitude,Numerical Ability,"Time, Speed & Work"
+General Aptitude,Operational Amplifiers & Applications,Linear & Non-Linear Op-Amp Circuits
+General Aptitude,Random Processes & Noise in Receivers,"AWGN, Random Processes & Noise Figure"
+General Aptitude,Signal Classification & LTI System Properties,Convolution & LTI System Properties
+General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations"
+General Aptitude,Transient Analysis,First & Second Order Transients
+General Aptitude,Uniform Plane Waves & Boundary Conditions,Plane Wave Propagation & Polarization
+General Aptitude,Vector Calculus,Vector Differentials & Integral Theorems
+General Aptitude,Verbal & Quantitative Aptitude,Verbal
+General Aptitude,Verbal Ability,English Grammar
+General Aptitude,Verbal Ability,Reading Comprehension
+General Aptitude,Verbal Ability,Vocabulary
+Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis"
+Networks,Circuit Analysis & Transients,Circuit Analysis
+Networks,Network Theorems,"Thevenin, Norton & Maximum Power"
+Networks,Sinusoidal Steady-State & Resonance,AC Circuit Phasors & Resonance
+Networks,Transient Analysis,First & Second Order Transients
+Networks,Two-Port Networks,"Z, Y, h & ABCD Parameters"
+Signals and Systems,Discrete Fourier Transform & FFT,N-Point DFT & Circular Convolution
+Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",Continuous/Discrete Fourier Transforms
+Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems
+Signals and Systems,Laplace Transform & Continuous Systems,Laplace Transform Properties & ROC
+Signals and Systems,Sampling Theorem & Reconstruction,Nyquist Sampling Rate & Aliasing
+Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties
+Signals and Systems,Z-Transform & Discrete Systems,Z-Transform Properties & ROC Analysis

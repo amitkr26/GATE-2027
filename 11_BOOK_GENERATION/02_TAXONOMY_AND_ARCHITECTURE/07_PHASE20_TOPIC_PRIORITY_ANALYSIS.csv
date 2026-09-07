@@ -1,0 +1,69 @@
+subject_name,topic_name,subtopic_name,total_questions,total_marks,dataset_proportion_pct,years_represented_count,first_appearance_year,latest_appearance_year,recent_5yr_questions,recent_5yr_marks,calculated_priority_score,priority_classification
+Analog Circuits,Diode Applications & Power Circuits,Diode Applications & Power Circuits Concepts,1,1,0.09%,1,2020,2020,0,0,0.70,LOW
+Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps & Transistor Amplifiers Concepts,42,84,3.59%,3,2015,2019,0,0,34.50,VERY HIGH
+Analog Circuits,Operational Amplifiers & Applications,Operational Amplifiers & Applications Concepts,18,27,1.54%,9,2013,2026,7,11,16.80,HIGH
+Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,Transistor Biasing & Small-Signal Amplifiers Concepts,10,14,0.85%,6,2013,2025,4,4,8.60,MEDIUM
+Communications,Analog Modulation & Demodulation,Analog Modulation & Demodulation Concepts,6,9,0.51%,4,2016,2026,4,6,6.60,MEDIUM
+Communications,Digital Modulation & Information Theory,Digital Modulation & Information Theory Concepts,24,48,2.05%,3,2015,2019,0,0,20.10,VERY HIGH
+Communications,Digital Modulation & Performance,Digital Modulation & Performance Concepts,33,51,2.82%,12,2012,2026,13,19,29.70,VERY HIGH
+Communications,Information Theory & Error Control Coding,Information Theory & Error Control Coding Concepts,10,17,0.85%,8,2013,2026,5,8,11.60,HIGH
+Communications,Pulse Code Modulation & Digital Baseband,Pulse Code Modulation & Digital Baseband Concepts,2,4,0.17%,2,2021,2024,1,2,2.80,LOW
+Communications,Random Processes & Noise in Receivers,Random Processes & Noise in Receivers Concepts,11,18,0.94%,9,2014,2025,5,7,12.00,HIGH
+Control Systems,Compensators & Controllers,Compensators & Controllers Concepts,2,4,0.17%,2,2012,2026,1,2,2.80,LOW
+Control Systems,Frequency Domain Analysis,Frequency Domain Analysis Concepts,15,21,1.28%,8,2014,2026,7,10,13.80,HIGH
+Control Systems,Root Locus Technique,Root Locus Construction & Breakaway Points,2,4,0.17%,2,2016,2020,0,0,2.20,LOW
+Control Systems,State Space Analysis,State Transition Matrix & Controllability,5,10,0.43%,5,2014,2024,2,4,6.70,MEDIUM
+Control Systems,Time & Frequency Response Stability,Time & Frequency Response Stability Concepts,30,60,2.56%,3,2015,2019,0,0,24.90,VERY HIGH
+Control Systems,Time Domain Analysis & System Response,Time Domain Analysis & System Response Concepts,4,8,0.34%,4,2016,2023,2,4,5.60,LOW
+Control Systems,"Transfer Functions, Block Diagrams & SFG","Transfer Functions, Block Diagrams & SFG Concepts",23,35,1.97%,12,2012,2026,9,14,21.80,VERY HIGH
+Digital Circuits,Boolean Algebra & K-Maps,Boolean Algebra & K-Maps Concepts,42,64,3.59%,12,2012,2026,24,36,40.00,VERY HIGH
+Digital Circuits,CMOS Logic Families,CMOS Logic Families Concepts,1,2,0.09%,1,2018,2018,0,0,1.10,LOW
+Digital Circuits,Combinational & Sequential Circuits,Combinational & Sequential Circuits Concepts,36,72,3.08%,3,2015,2019,0,0,29.70,VERY HIGH
+Digital Circuits,Combinational Logic Design,Combinational Logic Design Concepts,15,25,1.28%,9,2012,2026,7,12,16.30,HIGH
+Digital Circuits,Data Converters (ADC & DAC),"Flash, Successive Approximation & DAC Specs",6,9,0.51%,5,2021,2025,5,8,7.50,MEDIUM
+Digital Circuits,Sequential Circuits & Timing,Sequential Circuits & Timing Concepts,21,31,1.79%,10,2012,2026,9,15,19.90,VERY HIGH
+Electromagnetics,Antennas & Radiation Mechanisms,Antennas & Radiation Mechanisms Concepts,6,9,0.51%,6,2012,2026,1,1,5.70,LOW
+Electromagnetics,Transmission Lines & Smith Chart,Transmission Lines & Smith Chart Concepts,12,19,1.03%,8,2012,2026,6,12,13.60,HIGH
+Electromagnetics,Transmission Lines & Waveguides,Transmission Lines & Waveguides Concepts,24,48,2.05%,3,2015,2019,0,0,20.10,VERY HIGH
+Electromagnetics,Uniform Plane Waves & Boundary Conditions,Uniform Plane Waves & Boundary Conditions Concepts,7,12,0.60%,5,2013,2026,3,4,7.50,MEDIUM
+Electromagnetics,Waveguides & Resonators,Waveguides & Resonators Concepts,6,10,0.51%,6,2012,2026,2,3,6.70,MEDIUM
+Electronic Devices,MOSFET Physics & MOS Capacitors,MOSFET Physics & MOS Capacitors Concepts,2,4,0.17%,2,2016,2024,1,2,2.80,LOW
+Electronic Devices,PN Junction Electrostatics & Diodes,PN Junction Electrostatics & Diodes Concepts,1,2,0.09%,1,2012,2012,0,0,1.10,LOW
+Electronic Devices,Semiconductor Physics & Carrier Transport,Semiconductor Physics & Carrier Transport Concepts,17,27,1.45%,9,2014,2026,6,10,16.50,HIGH
+Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics & MOSFETs Concepts,42,66,3.59%,3,2015,2019,0,0,27.30,VERY HIGH
+Engineering Mathematics,Calculus,"Maxima-Minima, Integrals & Vector Calculus",1,2,0.09%,1,2014,2014,0,0,1.10,LOW
+Engineering Mathematics,Complex Analysis,Complex Analysis Concepts,2,4,0.17%,2,2016,2018,0,0,2.20,LOW
+Engineering Mathematics,Differential Equations,Linear ODEs & Partial Differential Equations,10,18,0.85%,8,2012,2025,2,3,10.50,MEDIUM
+Engineering Mathematics,Linear Algebra,"Eigenvalues, Systems of Equations & Matrix Properties",16,20,1.37%,9,2013,2026,9,11,14.00,HIGH
+Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra & Calculus Concepts,48,48,4.10%,3,2015,2019,0,0,20.10,VERY HIGH
+Engineering Mathematics,Probability & Statistics,Probability & Statistics Concepts,15,25,1.28%,9,2013,2025,4,7,14.80,HIGH
+General Aptitude,Baseband Transmission & Matched Filter,Baseband Transmission & Matched Filter Concepts,1,1,0.09%,1,2012,2012,0,0,0.70,LOW
+General Aptitude,Basic Circuit Analysis & Laws,Basic Circuit Analysis & Laws Concepts,6,6,0.51%,2,2012,2013,0,0,3.00,LOW
+General Aptitude,Boolean Algebra & K-Maps,Boolean Algebra & K-Maps Concepts,2,2,0.17%,1,2013,2013,0,0,1.10,LOW
+General Aptitude,Data Interpretation,Data Interpretation Concepts,3,6,0.26%,3,2014,2024,1,2,3.90,LOW
+General Aptitude,Digital Modulation & Performance,Digital Modulation & Performance Concepts,2,2,0.17%,1,2012,2012,0,0,1.10,LOW
+General Aptitude,Frequency Domain Analysis,Frequency Domain Analysis Concepts,1,1,0.09%,1,2013,2013,0,0,0.70,LOW
+General Aptitude,Logical Reasoning,Logical Reasoning Concepts,8,13,0.68%,7,2013,2026,4,6,9.10,MEDIUM
+General Aptitude,Numerical Ability,Numerical Ability Concepts,52,77,4.44%,12,2012,2026,19,27,42.50,VERY HIGH
+General Aptitude,Operational Amplifiers & Applications,Operational Amplifiers & Applications Concepts,1,1,0.09%,1,2013,2013,0,0,0.70,LOW
+General Aptitude,Random Processes & Noise in Receivers,Random Processes & Noise in Receivers Concepts,1,1,0.09%,1,2012,2012,0,0,0.70,LOW
+General Aptitude,Signal Classification & LTI System Properties,Signal Classification & LTI System Properties Concepts,2,2,0.17%,1,2013,2013,0,0,1.10,LOW
+General Aptitude,Spatial/Analytical Reasoning,Spatial/Analytical Reasoning Concepts,24,37,2.05%,9,2012,2026,13,20,23.50,VERY HIGH
+General Aptitude,Transient Analysis,Transient Analysis Concepts,1,1,0.09%,1,2012,2012,0,0,0.70,LOW
+General Aptitude,Uniform Plane Waves & Boundary Conditions,Uniform Plane Waves & Boundary Conditions Concepts,2,2,0.17%,1,2012,2012,0,0,1.10,LOW
+General Aptitude,Vector Calculus,Vector Calculus Concepts,1,1,0.09%,1,2013,2013,0,0,0.70,LOW
+General Aptitude,Verbal & Quantitative Aptitude,Verbal & Quantitative Aptitude Concepts,60,90,5.13%,3,2015,2019,0,0,36.90,VERY HIGH
+General Aptitude,Verbal Ability,Verbal Ability Concepts,33,47,2.82%,11,2012,2026,13,20,28.10,VERY HIGH
+Networks,Basic Circuit Analysis & Laws,Basic Circuit Analysis & Laws Concepts,238,370,20.34%,12,2012,2026,101,156,198.40,VERY HIGH
+Networks,Circuit Analysis & Transients,Circuit Analysis & Transients Concepts,42,42,3.59%,3,2015,2019,0,0,17.70,HIGH
+Networks,Network Theorems,"Thevenin, Norton & Maximum Power Transfer",7,11,0.60%,6,2012,2024,1,2,6.80,MEDIUM
+Networks,Sinusoidal Steady-State & Resonance,Sinusoidal Steady-State & Resonance Concepts,2,4,0.17%,2,2014,2026,1,2,2.80,LOW
+Networks,Transient Analysis,First-Order RC/RL & Second-Order RLC Transients,11,15,0.94%,6,2016,2024,5,6,9.60,MEDIUM
+Networks,Two-Port Networks,"Z, Y, ABCD & h-Parameters",6,11,0.51%,5,2012,2026,4,7,8.00,MEDIUM
+Signals and Systems,Discrete Fourier Transform & FFT,Discrete Fourier Transform & FFT Concepts,6,11,0.51%,5,2013,2023,3,5,7.40,MEDIUM
+Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)","Fourier Analysis (CTFT, DTFT & Fourier Series) Concepts",17,27,1.45%,11,2012,2026,10,15,18.60,VERY HIGH
+Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems & Fourier Transforms Concepts,42,42,3.59%,3,2015,2019,0,0,17.70,HIGH
+Signals and Systems,Laplace Transform & Continuous Systems,Laplace Transform & Continuous Systems Concepts,5,7,0.43%,5,2012,2026,2,2,4.90,LOW
+Signals and Systems,Sampling Theorem & Reconstruction,Sampling Theorem & Reconstruction Concepts,1,1,0.09%,1,2013,2013,0,0,0.70,LOW
+Signals and Systems,Signal Classification & LTI System Properties,Signal Classification & LTI System Properties Concepts,23,35,1.97%,12,2012,2026,9,15,22.10,VERY HIGH
+Signals and Systems,Z-Transform & Discrete Systems,Z-Transform & Discrete Systems Concepts,2,2,0.17%,2,2012,2016,0,0,1.40,LOW

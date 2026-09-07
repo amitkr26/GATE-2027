@@ -1,0 +1,1171 @@
+question_id,year,question_number,marks,question_type,subject,topic,subtopic,concept,difficulty,visual_required,answer
+GATE_2012_Q1,2012,1,1,MCQ,Analog Circuits,Transistor Amplifiers & Biasing,Coherent Detection & BER Formulation,BJT Small Signal Model,Medium,,C
+GATE_2012_Q2,2012,2,1,MCQ,Communications,Digital Modulation & Performance,"AWGN, Random Processes & Noise Figure",Communications,Medium,,B
+GATE_2012_Q3,2012,3,1,MCQ,Communications,Digital Modulation & Performance,Matched Filter & Nyquist Pulse Shaping,Pulse Shaping & Raised Cosine,Medium,,C
+GATE_2012_Q4,2012,4,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Plane Wave Propagation & Polarization,Electromagnetics,Medium,,A
+GATE_2012_Q5,2012,5,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Plane Wave Propagation & Polarization,Electromagnetics,Easy,,A
+GATE_2012_Q6,2012,6,1,MCQ,Digital Circuits,Sequential Circuits & Timing,"KCL, KVL, Nodal & Mesh Analysis",Race Around Condition & Latches,Medium,,A
+GATE_2012_Q7,2012,7,1,MCQ,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,B
+GATE_2012_Q8,2012,8,1,MCQ,Analog Circuits,Diode Circuits & Power Supplies,"KCL, KVL, Nodal & Mesh Analysis",Diode Piecewise Linear Model,Medium,,D
+GATE_2012_Q9,2012,9,1,MCQ,Networks,Transient Analysis,First & Second Order Transients,Capacitor Charge Sharing,Medium,,D
+GATE_2012_Q10,2012,10,1,MCQ,Networks,Sinusoidal Steady-State & Resonance,"KCL, KVL, Nodal & Mesh Analysis",AC Power & Impedance,Medium,,B
+GATE_2012_Q11,2012,11,1,MCQ,Signals and Systems,Laplace Transform & Continuous Systems,Laplace Transform Properties & ROC,Fallback,Medium,,A
+GATE_2012_Q12,2012,12,1,MCQ,Engineering Mathematics,Differential Equations,First & Higher-Order Differential Equations,Differential Equations,Easy,,C
+GATE_2012_Q13,2012,13,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,B
+GATE_2012_Q14,2012,14,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,C
+GATE_2012_Q15,2012,15,1,MCQ,Communications,Digital Modulation & Performance,"Multiplexers, Decoders & Arithmetic Units",Communications,Medium,,B
+GATE_2012_Q16,2012,16,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Line Theory, Reflection & Matching",Electromagnetics,Medium,,A
+GATE_2012_Q17,2012,17,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Dipole Radiation, Directivity & Friis Formula",Electromagnetics,Easy,,D
+GATE_2012_Q18,2012,18,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Z-Transform Properties & ROC Analysis,Sampling & Transforms,Medium,,C
+GATE_2012_Q19,2012,19,1,MCQ,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,D
+GATE_2012_Q20,2012,20,1,MCQ,Control Systems,"Transfer Functions, Block Diagrams & SFG",Mason's Gain Formula & Block Diagrams,Fallback,Medium,,C
+GATE_2012_Q21,2012,21,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,C
+GATE_2012_Q22,2012,22,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,B
+GATE_2012_Q23,2012,23,1,MCQ,Digital Circuits,Sequential Circuits & Timing,"Counters, Flip-Flops & Timing Constraints",Fallback,Medium,,C
+GATE_2012_Q24,2012,24,1,MCQ,Engineering Mathematics,Probability & Statistics,"KCL, KVL, Nodal & Mesh Analysis",Probability & Statistics,Medium,,C
+GATE_2012_Q25,2012,25,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2012_Q26,2012,26,2,MCQ,Communications,Digital Modulation & Performance,"Counters, Flip-Flops & Timing Constraints",Communications,Medium,,B
+GATE_2012_Q27,2012,27,2,MCQ,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,C
+GATE_2012_Q28,2012,28,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Line Theory, Reflection & Matching",Electromagnetics,Medium,,C
+GATE_2012_Q29,2012,29,2,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Fallback,Medium,,C
+GATE_2012_Q30,2012,30,2,MCQ,Control Systems,Transfer Functions & Block Diagrams,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2012_Q31,2012,31,2,MCQ,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",Continuous/Discrete Fourier Transforms,Fallback,Medium,,A
+GATE_2012_Q32,2012,32,2,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,Convolution & LTI System Properties,LTI Systems,Medium,,D
+GATE_2012_Q33,2012,33,2,MCQ,Networks,Network Theorems,"Thevenin, Norton & Maximum Power",Fallback,Medium,,D
+GATE_2012_Q34,2012,34,2,MCQ,Engineering Mathematics,Differential Equations,First & Higher-Order Differential Equations,Differential Equations,Medium,,B
+GATE_2012_Q35,2012,35,2,MCQ,Electromagnetics,Maxwell Equations & Plane Waves,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2012_Q36,2012,36,2,MCQ,Engineering Mathematics,Probability & Statistics,Coherent Detection & BER Formulation,Probability & Statistics,Medium,,C
+GATE_2012_Q37,2012,37,2,MCQ,Digital Circuits,Microprocessors & Logic Families,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,D
+GATE_2012_Q38,2012,38,2,MCQ,Communications,Digital Modulation & Performance,"KCL, KVL, Nodal & Mesh Analysis",Communications,Medium,,B
+GATE_2012_Q39,2012,39,2,MCQ,Communications,Digital Modulation & Performance,"KCL, KVL, Nodal & Mesh Analysis",Communications,Medium,,C
+GATE_2012_Q40,2012,40,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Rectangular Waveguides & TE/TM Modes,Electromagnetics,Hard,,A
+GATE_2012_Q41,2012,41,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,D
+GATE_2012_Q42,2012,42,2,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Sampling & Transforms,Medium,,B
+GATE_2012_Q43,2012,43,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Hard,,B
+GATE_2012_Q44,2012,44,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,A
+GATE_2012_Q45,2012,45,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2012_Q46,2012,46,2,MCQ,Engineering Mathematics,Linear Algebra & Calculus,"KCL, KVL, Nodal & Mesh Analysis",Calculus & Numerical Methods,Medium,,D
+GATE_2012_Q47,2012,47,2,MCQ,Networks,Basic Circuit Analysis & Laws,"Z, Y, h & ABCD Parameters",Circuit Analysis,Medium,,C
+GATE_2012_Q48,2012,48,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2012_Q49,2012,49,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,B
+GATE_2012_Q50,2012,50,2,MCQ,Electronic Devices,MOSFET & BJT Physics,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2012_Q51,2012,51,2,MCQ,Electronic Devices,PN Junction Electrostatics & Diodes,Built-in Potential & Depletion Electrostatics,Fallback,Medium,,B
+GATE_2012_Q52,2012,52,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetics,Medium,,C
+GATE_2012_Q53,2012,53,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Lead/Lag Compensation & PID Tuning,Electromagnetics,Medium,,B
+GATE_2012_Q54,2012,54,2,MCQ,Control Systems,Time & Frequency Response Stability,"KCL, KVL, Nodal & Mesh Analysis",Control Systems,Medium,,C
+GATE_2012_Q55,2012,55,2,MCQ,Control Systems,Time & Frequency Response Stability,"KCL, KVL, Nodal & Mesh Analysis",Control Systems,Medium,,B
+GATE_2012_Q56,2012,56,1,MCQ,General Aptitude,Numerical Ability,"Geometric Shapes, Folding & Transformations",Quantitative Aptitude,Easy,,D
+GATE_2012_Q57,2012,57,1,MCQ,General Aptitude,Verbal Ability,English Grammar,Verbal Aptitude,Medium,,D
+GATE_2012_Q58,2012,58,1,MCQ,General Aptitude,Verbal Ability,English Grammar,Verbal Aptitude,Medium,,C
+GATE_2012_Q59,2012,59,1,MCQ,General Aptitude,Verbal Ability,Arithmetic & Number Theory,Verbal Aptitude,Medium,,A
+GATE_2012_Q60,2012,60,1,MCQ,General Aptitude,Verbal Ability,Arithmetic & Number Theory,Verbal Aptitude,Medium,,C
+GATE_2012_Q61,2012,61,2,MCQ,General Aptitude,Numerical Ability,"Geometric Shapes, Folding & Transformations",Quantitative Aptitude,Hard,,B
+GATE_2012_Q62,2012,62,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,B
+GATE_2012_Q63,2012,63,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,D
+GATE_2012_Q64,2012,64,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,C
+GATE_2012_Q65,2012,65,2,MCQ,General Aptitude,Verbal Ability,"Geometric Shapes, Folding & Transformations",Verbal Aptitude,Hard,,B
+GATE_2013_Q1,2013,1,1,MCQ,Digital Circuits,Combinational & Sequential Circuits,K-Map Minimization & Logic Gates,Digital Circuits,Medium,,C
+GATE_2013_Q2,2013,2,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,"KCL, KVL, Nodal & Mesh Analysis",Calculus & Numerical Methods,Easy,,D
+GATE_2013_Q3,2013,3,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Sampling & Transforms,Easy,,C
+GATE_2013_Q4,2013,4,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,K-Map Minimization & Logic Gates,Semiconductor Physics,Medium,,A
+GATE_2013_Q5,2013,5,1,MCQ,Electronic Devices,Semiconductor Physics & Carrier Transport,"KCL, KVL, Nodal & Mesh Analysis",IC Fabrication & Oxidation,Medium,,D
+GATE_2013_Q6,2013,6,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,"KCL, KVL, Nodal & Mesh Analysis",Calculus & Numerical Methods,Medium,,C
+GATE_2013_Q7,2013,7,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Vector Differentials & Integral Theorems,Calculus & Numerical Methods,Easy,,D
+GATE_2013_Q8,2013,8,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Impulse Response & Convolution,Medium,,C
+GATE_2013_Q9,2013,9,1,MCQ,Control Systems,Time & Frequency Response Stability,"Bode Plots, Nyquist Stability & Margins",Control Systems,Medium,,B
+GATE_2013_Q10,2013,10,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Linear & Non-Linear Op-Amp Circuits,Analog Circuits,Medium,,B
+GATE_2013_Q11,2013,11,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,A
+GATE_2013_Q12,2013,12,1,MCQ,Digital Circuits,Combinational & Sequential Circuits,"KCL, KVL, Nodal & Mesh Analysis",Digital Circuits,Medium,,A
+GATE_2013_Q13,2013,13,1,MCQ,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,B
+GATE_2013_Q14,2013,14,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,"KCL, KVL, Nodal & Mesh Analysis",LTI Systems,Medium,,C
+GATE_2013_Q15,2013,15,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Easy,,D
+GATE_2013_Q16,2013,16,1,MCQ,Signals and Systems,Sampling Theorem & Reconstruction,Nyquist Sampling Rate & Aliasing,Fallback,Medium,,B
+GATE_2013_Q17,2013,17,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,Rectangular Waveguides & TE/TM Modes,Semiconductor Physics,Medium,,D
+GATE_2013_Q18,2013,18,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,Convolution & LTI System Properties,LTI Systems,Easy,,C
+GATE_2013_Q19,2013,19,1,MCQ,Engineering Mathematics,Linear Algebra,"Matrices, Determinants & Eigenvalues",Linear Algebra,Easy,,C
+GATE_2013_Q20,2013,20,1,MCQ,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,C
+GATE_2013_Q21,2013,21,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2013_Q22,2013,22,1,MCQ,Control Systems,"Transfer Functions, Block Diagrams & SFG",Mason's Gain Formula & Block Diagrams,Fallback,Medium,,D
+GATE_2013_Q23,2013,23,1,MCQ,Networks,Network Theorems,"Thevenin, Norton & Maximum Power",Fallback,Medium,,A
+GATE_2013_Q24,2013,24,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetics,Medium,,C
+GATE_2013_Q25,2013,25,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2013_Q26,2013,26,2,MCQ,Engineering Mathematics,Probability & Statistics,Linear & Non-Linear Op-Amp Circuits,Probability & Statistics,Medium,,B
+GATE_2013_Q27,2013,27,2,MCQ,Engineering Mathematics,Linear Algebra,"Matrices, Determinants & Eigenvalues",Linear Algebra,Medium,,A
+GATE_2013_Q28,2013,28,2,MCQ,Networks,Basic Circuit Analysis & Laws,"Thevenin, Norton & Maximum Power",Circuit Analysis,Medium,,C
+GATE_2013_Q29,2013,29,2,MCQ,Control Systems,Time & Frequency Response Stability,Mason's Gain Formula & Block Diagrams,Control Systems,Hard,,B
+GATE_2013_Q30,2013,30,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,C
+GATE_2013_Q31,2013,31,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2013_Q32,2013,32,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2013_Q33,2013,33,2,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Fallback,Medium,,C
+GATE_2013_Q34,2013,34,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,C
+GATE_2013_Q35,2013,35,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,BJT & MOSFET Small-Signal Amplifiers,Semiconductor Physics,Medium,,B
+GATE_2013_Q36,2013,36,2,MCQ,Engineering Mathematics,Differential Equations,Laplace Transform Properties & ROC,Differential Equations,Medium,,A
+GATE_2013_Q37,2013,37,2,MCQ,Engineering Mathematics,Differential Equations,First & Higher-Order Differential Equations,Differential Equations,Medium,,C
+GATE_2013_Q38,2013,38,2,MCQ,Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation,Fallback,Medium,,C
+GATE_2013_Q39,2013,39,2,MCQ,Signals and Systems,Discrete Fourier Transform & FFT,N-Point DFT & Circular Convolution,Fallback,Medium,,D
+GATE_2013_Q40,2013,40,2,MCQ,Control Systems,Time & Frequency Response Stability,Mason's Gain Formula & Block Diagrams,Control Systems,Medium,,D
+GATE_2013_Q41,2013,41,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Linear & Non-Linear Op-Amp Circuits,Analog Circuits,Medium,,B
+GATE_2013_Q42,2013,42,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,B
+GATE_2013_Q43,2013,43,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,D
+GATE_2013_Q44,2013,44,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2013_Q45,2013,45,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"KCL, KVL, Nodal & Mesh Analysis",Digital Circuits,Medium,,B
+GATE_2013_Q46,2013,46,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,B
+GATE_2013_Q47,2013,47,2,MCQ,Communications,Information Theory & Error Control Coding,"Entropy, Channel Capacity & Block Codes",Fallback,Medium,,C
+GATE_2013_Q48,2013,48,2,MCQ,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,D
+GATE_2013_Q49,2013,49,2,MCQ,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,C
+GATE_2013_Q50,2013,50,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2013_Q51,2013,51,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Plane Wave Propagation & Polarization,Electromagnetics,Medium,,C
+GATE_2013_Q52,2013,52,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetics,Medium,,C
+GATE_2013_Q53,2013,53,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,K-Map Minimization & Logic Gates,Digital Circuits,Medium,,D
+GATE_2013_Q54,2013,54,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2013_Q55,2013,55,2,MCQ,Control Systems,Time & Frequency Response Stability,"KCL, KVL, Nodal & Mesh Analysis",Control Systems,Medium,,A
+GATE_2013_Q56,2013,56,1,MCQ,General Aptitude,Verbal Ability,"Geometric Shapes, Folding & Transformations",Verbal Aptitude,Medium,,C
+GATE_2013_Q57,2013,57,1,MCQ,General Aptitude,Verbal Ability,Deductive Logic & Syllogisms,Verbal Aptitude,Medium,,B
+GATE_2013_Q58,2013,58,1,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,B
+GATE_2013_Q59,2013,59,1,MCQ,General Aptitude,Verbal Ability,Arithmetic & Number Theory,Verbal Aptitude,Medium,,D
+GATE_2013_Q60,2013,60,1,MCQ,General Aptitude,Verbal Ability,Arithmetic & Number Theory,Verbal Aptitude,Medium,,B
+GATE_2013_Q61,2013,61,2,MCQ,General Aptitude,Numerical Ability,"Geometric Shapes, Folding & Transformations",Quantitative Aptitude,Hard,,B
+GATE_2013_Q62,2013,62,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,B
+GATE_2013_Q63,2013,63,2,MCQ,General Aptitude,Numerical Ability,Deductive Logic & Syllogisms,Quantitative Aptitude,Hard,,B
+GATE_2013_Q64,2013,64,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,D
+GATE_2013_Q65,2013,65,2,MCQ,General Aptitude,Numerical Ability,"Geometric Shapes, Folding & Transformations",Quantitative Aptitude,Hard,,D
+GATE_2014_Q1,2014,1,1,MCQ,General Aptitude,Verbal Ability,English Grammar,Verbal Aptitude,Medium,,C
+GATE_2014_Q2,2014,2,1,MCQ,General Aptitude,Numerical Ability,Reading Comprehension,Quantitative Aptitude,Medium,,D
+GATE_2014_Q3,2014,3,1,MCQ,General Aptitude,Verbal Ability,English Grammar,Verbal Aptitude,Medium,,B
+GATE_2014_Q4,2014,4,1,NAT,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,A
+GATE_2014_Q5,2014,5,1,MCQ,General Aptitude,Numerical Ability,Reading Comprehension,Quantitative Aptitude,Medium,,725 to 725
+GATE_2014_Q6,2014,6,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,D
+GATE_2014_Q7,2014,7,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Hard,,B
+GATE_2014_Q8,2014,8,2,NAT,General Aptitude,Numerical Ability,"Time, Speed & Work",Quantitative Aptitude,Medium,,560 to 560
+GATE_2014_Q9,2014,9,2,NAT,General Aptitude,Spatial/Analytical Reasoning,Arithmetic & Number Theory,Spatial Ability,Medium,,D
+GATE_2014_Q10,2014,10,2,MCQ,General Aptitude,Numerical Ability,"Charts, Graphs & Tables",Quantitative Aptitude,Hard,,B
+GATE_2014_Q11,2014,11,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Easy,,D
+GATE_2014_Q12,2014,12,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,0.65 to 0.68
+GATE_2014_Q13,2014,13,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2014_Q14,2014,14,1,NAT,Engineering Mathematics,Linear Algebra,"Matrices, Determinants & Eigenvalues",Fallback,Medium,,0.99 to 1.01
+GATE_2014_Q15,2014,15,1,NAT,Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation,Fallback,Medium,,0.32 to 0.34
+GATE_2014_Q16,2014,16,1,MCQ,Networks,Basic Circuit Analysis & Laws,"Thevenin, Norton & Maximum Power",Circuit Analysis,Medium,,C
+GATE_2014_Q17,2014,17,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Easy,,A
+GATE_2014_Q18,2014,18,1,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,7.99 to 8.01
+GATE_2014_Q19,2014,19,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,D
+GATE_2014_Q20,2014,20,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,A
+GATE_2014_Q21,2014,21,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,B
+GATE_2014_Q22,2014,22,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,B
+GATE_2014_Q23,2014,23,1,NAT,Electromagnetics,Transmission Lines & Waveguides,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,3.1 to 3.26
+GATE_2014_Q24,2014,24,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,K-Map Minimization & Logic Gates,Semiconductor Physics,Medium,,C
+GATE_2014_Q25,2014,25,1,MCQ,Digital Circuits,Combinational & Sequential Circuits,"KCL, KVL, Nodal & Mesh Analysis",Digital Circuits,Medium,,A
+GATE_2014_Q26,2014,26,1,NAT,Digital Circuits,Combinational & Sequential Circuits,"Counters, Flip-Flops & Timing Constraints",Digital Circuits,Medium,,62.4 to 62.6
+GATE_2014_Q27,2014,27,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Fallback,Medium,,D
+GATE_2014_Q28,2014,28,1,NAT,Signals and Systems,Signal Classification & LTI System Properties,"Bode Plots, Nyquist Stability & Margins",Sampling & Transforms,Medium,,2.99 to 3.01
+GATE_2014_Q29,2014,29,1,NAT,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Fallback,Medium,,44 to 46
+GATE_2014_Q30,2014,30,1,NAT,Control Systems,Time & Frequency Response Stability,Mason's Gain Formula & Block Diagrams,Control Systems,Medium,,2.24 to 2.26
+GATE_2014_Q31,2014,31,1,MCQ,Control Systems,Time & Frequency Response Stability,"Bode Plots, Nyquist Stability & Margins",Control Systems,Medium,,D
+GATE_2014_Q32,2014,32,1,NAT,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,7.99 to 8.01
+GATE_2014_Q33,2014,33,1,NAT,Communications,Information Theory & Digital Baseband,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,‐0.01 to 0.01
+GATE_2014_Q34,2014,34,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,B
+GATE_2014_Q35,2014,35,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Counters, Flip-Flops & Timing Constraints",Electromagnetics,Easy,,C
+GATE_2014_Q36,2014,36,2,MCQ,Engineering Mathematics,Linear Algebra & Calculus,"Limits, Continuity & Maxima-Minima",Calculus & Numerical Methods,Medium,,A
+GATE_2014_Q37,2014,37,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2014_Q38,2014,38,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,862 to 866
+GATE_2014_Q39,2014,39,2,NAT,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,0.99 to 1.01
+GATE_2014_Q40,2014,40,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,29.08 to 29.10
+GATE_2014_Q41,2014,41,2,MCQ,Networks,Sinusoidal Steady-State & Resonance,AC Circuit Phasors & Resonance,Fallback,Medium,,B
+GATE_2014_Q42,2014,42,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,0.39 to 0.42
+GATE_2014_Q43,2014,43,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,9.99 to 10.01
+GATE_2014_Q44,2014,44,2,NAT,Analog Circuits,Transistor Amplifiers & Biasing,BJT & MOSFET Small-Signal Amplifiers,BJT Amplifiers,Medium,,5.7 to 5.9
+GATE_2014_Q45,2014,45,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,Energy Bands & Carrier Transport,Semiconductor Physics,Medium,,A
+GATE_2014_Q46,2014,46,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,BJT & MOSFET Small-Signal Amplifiers,Semiconductor Physics,Medium,,499 to 501
+GATE_2014_Q47,2014,47,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Linear & Non-Linear Op-Amp Circuits,Analog Circuits,Medium,,1092 to 1094
+GATE_2014_Q48,2014,48,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Linear & Non-Linear Op-Amp Circuits,Analog Circuits,Medium,,C
+GATE_2014_Q49,2014,49,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,BJT & MOSFET Small-Signal Amplifiers,Analog Circuits,Medium,,‐240 to ‐230
+GATE_2014_Q50,2014,50,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2014_Q51,2014,51,2,MCQ,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,D
+GATE_2014_Q52,2014,52,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,K-Map Minimization & Logic Gates,Digital Circuits,Medium,,D
+GATE_2014_Q53,2014,53,2,MCQ,Signals and Systems,Signal Classification & LTI System Properties,"KCL, KVL, Nodal & Mesh Analysis",Sampling & Transforms,Medium,,C
+GATE_2014_Q54,2014,54,2,NAT,Signals and Systems,LTI Systems & Fourier Transforms,Continuous/Discrete Fourier Transforms,LTI Systems,Medium,,9.99 to 10.01
+GATE_2014_Q55,2014,55,2,MCQ,Engineering Mathematics,Differential Equations,First & Higher-Order Differential Equations,Differential Equations,Medium,,A
+GATE_2014_Q56,2014,56,2,MCQ,Control Systems,Time & Frequency Response Stability,"State Space Modeling, STM & Controllability",Control Systems,Medium,,B
+GATE_2014_Q57,2014,57,2,NAT,Control Systems,Time & Frequency Response Stability,"Bode Plots, Nyquist Stability & Margins",Control Systems,Medium,,42 to 48
+GATE_2014_Q58,2014,58,2,MCQ,Control Systems,Time & Frequency Response Stability,"KCL, KVL, Nodal & Mesh Analysis",Control Systems,Medium,,C
+GATE_2014_Q59,2014,59,2,MCQ,Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation,Fallback,Medium,,B
+GATE_2014_Q60,2014,60,2,MCQ,Communications,Random Processes & Noise in Receivers,"AWGN, Random Processes & Noise Figure",Fallback,Medium,,D
+GATE_2014_Q61,2014,61,2,NAT,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,1.4 to 1.42
+GATE_2014_Q62,2014,62,2,NAT,Engineering Mathematics,Probability & Statistics,"Entropy, Channel Capacity & Block Codes",Probability & Statistics,Medium,,1.99 to 2.01
+GATE_2014_Q63,2014,63,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Dipole Radiation, Directivity & Friis Formula",Electromagnetics,Medium,,55.4 to 55.6
+GATE_2014_Q64,2014,64,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetics,Medium,,B
+GATE_2014_Q65,2014,65,2,MCQ,Engineering Mathematics,Linear Algebra,Energy Bands & Carrier Transport,Linear Algebra,Medium,,39 to 41
+GATE_2016_Q1,2016,1,1,MCQ,General Aptitude,Verbal Ability,English Grammar,Verbal Aptitude,Medium,,A
+GATE_2016_Q2,2016,2,1,MCQ,General Aptitude,Numerical Ability,"Percentages, Ratios & Mixtures",Quantitative Aptitude,Medium,,B
+GATE_2016_Q3,2016,3,1,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,A
+GATE_2016_Q4,2016,4,1,NAT,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,A
+GATE_2016_Q5,2016,5,1,MCQ,General Aptitude,Numerical Ability,English Grammar,Quantitative Aptitude,Medium,,C
+GATE_2016_Q6,2016,6,2,MCQ,General Aptitude,Verbal Ability,Probability & Combinatorics,Verbal Aptitude,Medium,,C
+GATE_2016_Q7,2016,7,2,MCQ,General Aptitude,Verbal Ability,Reading Comprehension,Verbal Aptitude,Hard,,B
+GATE_2016_Q8,2016,8,2,MCQ,General Aptitude,Numerical Ability,Deductive Logic & Syllogisms,Quantitative Aptitude,Hard,,D
+GATE_2016_Q9,2016,9,2,NAT,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,C
+GATE_2016_Q10,2016,10,2,MCQ,General Aptitude,Numerical Ability,Reading Comprehension,Quantitative Aptitude,Hard,,C
+GATE_2016_Q11,2016,11,1,MCQ,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Fallback,Medium,,C
+GATE_2016_Q12,2016,12,1,NAT,Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation,Fallback,Medium,,0.9 : 1.1
+GATE_2016_Q13,2016,13,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2016_Q14,2016,14,1,MCQ,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Easy,,A
+GATE_2016_Q15,2016,15,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Easy,,C
+GATE_2016_Q16,2016,16,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Fallback,Easy,,C
+GATE_2016_Q17,2016,17,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Fallback,Easy,,B
+GATE_2016_Q18,2016,18,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Z-Transform Properties & ROC Analysis,Sampling & Transforms,Medium,,B
+GATE_2016_Q19,2016,19,1,MCQ,Networks,Basic Circuit Analysis & Laws,"Matrices, Determinants & Eigenvalues",Circuit Analysis,Medium,,D
+GATE_2016_Q20,2016,20,1,NAT,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Fallback,Medium,,12 : 14
+GATE_2016_Q21,2016,21,1,MCQ,Electronic Devices,Semiconductor Physics & Carrier Transport,Energy Bands & Carrier Transport,Fallback,Easy,,A
+GATE_2016_Q22,2016,22,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,C
+GATE_2016_Q23,2016,23,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,B
+GATE_2016_Q24,2016,24,1,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,BJT & MOSFET Small-Signal Amplifiers,Analog Circuits,Medium,,2.9 : 3.1
+GATE_2016_Q25,2016,25,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Linear & Non-Linear Op-Amp Circuits,Analog Circuits,Medium,,A
+GATE_2016_Q26,2016,26,1,MCQ,Digital Circuits,Sequential Circuits & Timing,"Counters, Flip-Flops & Timing Constraints",Fallback,Medium,,A
+GATE_2016_Q27,2016,27,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2016_Q28,2016,28,1,MCQ,Networks,Transient Analysis,First & Second Order Transients,Fallback,Medium,,C
+GATE_2016_Q29,2016,29,1,MCQ,Control Systems,"Transfer Functions, Block Diagrams & SFG",Mason's Gain Formula & Block Diagrams,Fallback,Medium,,D
+GATE_2016_Q30,2016,30,1,MCQ,Control Systems,Time & Frequency Response Stability,"Counters, Flip-Flops & Timing Constraints",Control Systems,Medium,,A
+GATE_2016_Q31,2016,31,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,34.5 : 35.5
+GATE_2016_Q32,2016,32,1,NAT,Communications,Digital Modulation & Performance,"KCL, KVL, Nodal & Mesh Analysis",Communications,Medium,,4.9 : 5.1
+GATE_2016_Q33,2016,33,1,NAT,Communications,Digital Modulation & Performance,"AM, FM, PM & Carson's Bandwidth",Communications,Medium,,0.49 : 0.51
+GATE_2016_Q34,2016,34,1,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetics,Medium,,-0.28 : -0.22
+GATE_2016_Q35,2016,35,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Energy Bands & Carrier Transport,Electromagnetics,Easy,,B
+GATE_2016_Q36,2016,36,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,18 : 22
+GATE_2016_Q37,2016,37,2,NAT,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Fallback,Medium,,230 : 240
+GATE_2016_Q38,2016,38,2,NAT,Engineering Mathematics,Complex Analysis,Cauchy-Riemann & Contour Integration,Fallback,Hard,,-136 : -132
+GATE_2016_Q39,2016,39,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,4.66 : 4.76
+GATE_2016_Q40,2016,40,2,MCQ,Signals and Systems,Laplace Transform & Continuous Systems,Laplace Transform Properties & ROC,Fallback,Medium,,MTA
+GATE_2016_Q41,2016,41,2,MCQ,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,A
+GATE_2016_Q42,2016,42,2,MCQ,Networks,Basic Circuit Analysis & Laws,First & Second Order Transients,Circuit Analysis,Medium,,C
+GATE_2016_Q43,2016,43,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,0.9 : 1.1
+GATE_2016_Q44,2016,44,2,NAT,Networks,Basic Circuit Analysis & Laws,"Thevenin, Norton & Maximum Power",Circuit Analysis,Medium,,0.78 : 0.82
+GATE_2016_Q45,2016,45,2,NAT,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",Continuous/Discrete Fourier Transforms,Fallback,Medium,,7.9 : 8.1
+GATE_2016_Q46,2016,46,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,K-Map Minimization & Logic Gates,Semiconductor Physics,Medium,,-5.0 : -4.6
+GATE_2016_Q47,2016,47,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,MOS Capacitor C-V & Threshold Physics,Semiconductor Physics,Medium,,28 : 29
+GATE_2016_Q48,2016,48,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,1.10 : 1.25
+GATE_2016_Q49,2016,49,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,K-Map Minimization & Logic Gates,Semiconductor Physics,Medium,,A
+GATE_2016_Q50,2016,50,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,14.9 : 15.5
+GATE_2016_Q51,2016,51,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,790 : 810 ; -810 : -790
+GATE_2016_Q52,2016,52,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,MTA
+GATE_2016_Q53,2016,53,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Medium,,B
+GATE_2016_Q54,2016,54,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"KCL, KVL, Nodal & Mesh Analysis",Digital Circuits,Medium,,C
+GATE_2016_Q55,2016,55,2,NAT,Control Systems,Time & Frequency Response Stability,Root Locus Construction & Stability,Control Systems,Medium,,1.2 : 1.3 ; -1.3 : -1.2
+GATE_2016_Q56,2016,56,2,NAT,Control Systems,Time & Frequency Response Stability,Transient Specs & Error Constants,Control Systems,Medium,,2.7 : 3.0
+GATE_2016_Q57,2016,57,2,NAT,Communications,Digital Modulation & Performance,Mason's Gain Formula & Block Diagrams,Communications,Medium,,3 : 3
+GATE_2016_Q58,2016,58,2,NAT,Communications,Digital Modulation & Performance,"Entropy, Channel Capacity & Block Codes",Communications,Medium,,1.8 : 2.2
+GATE_2016_Q59,2016,59,2,NAT,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Medium,,0.025 : 0.030
+GATE_2016_Q60,2016,60,2,MCQ,Signals and Systems,Signal Classification & LTI System Properties,"AWGN, Random Processes & Noise Figure",Sampling & Transforms,Medium,,A
+GATE_2016_Q61,2016,61,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,MTA
+GATE_2016_Q62,2016,62,2,MCQ,Communications,Random Processes & Noise in Receivers,"AWGN, Random Processes & Noise Figure",Fallback,Medium,,A
+GATE_2016_Q63,2016,63,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Dipole Radiation, Directivity & Friis Formula",Electromagnetics,Hard,,2.7 : 3.3
+GATE_2016_Q64,2016,64,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetics,Medium,,C ; D
+GATE_2016_Q65,2016,65,2,MCQ,Engineering Mathematics,Linear Algebra,Energy Bands & Carrier Transport,Linear Algebra,Hard,,B
+GATE_2018_Q1,2018,1,1,MCQ,General Aptitude,Verbal Ability,English Grammar,Verbal Aptitude,Easy,,B
+GATE_2018_Q2,2018,2,1,MCQ,General Aptitude,Verbal Ability,English Grammar,Verbal Aptitude,Easy,,A
+GATE_2018_Q3,2018,3,1,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,B
+GATE_2018_Q4,2018,4,1,NAT,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,D
+GATE_2018_Q5,2018,5,1,MCQ,General Aptitude,Numerical Ability,English Grammar,Quantitative Aptitude,Easy,,B
+GATE_2018_Q6,2018,6,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Hard,,B
+GATE_2018_Q7,2018,7,2,MCQ,General Aptitude,Numerical Ability,"Percentages, Ratios & Mixtures",Quantitative Aptitude,Medium,,B
+GATE_2018_Q8,2018,8,2,MCQ,General Aptitude,Numerical Ability,Reading Comprehension,Quantitative Aptitude,Hard,,C
+GATE_2018_Q9,2018,9,2,NAT,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,C
+GATE_2018_Q10,2018,10,2,MCQ,General Aptitude,Numerical Ability,Reading Comprehension,Quantitative Aptitude,Hard,,D
+GATE_2018_Q11,2018,11,1,MCQ,Analog Circuits,Transistor Amplifiers & Biasing,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2018_Q12,2018,12,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Linear & Non-Linear Op-Amp Circuits,Analog Circuits,Medium,,C
+GATE_2018_Q13,2018,13,1,MCQ,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,BJT & MOSFET Small-Signal Amplifiers,Fallback,Medium,,D
+GATE_2018_Q14,2018,14,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2018_Q15,2018,15,1,MCQ,Control Systems,Time & Frequency Response Stability,"Bode Plots, Nyquist Stability & Margins",Control Systems,Medium,,D
+GATE_2018_Q16,2018,16,1,MCQ,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,B
+GATE_2018_Q17,2018,17,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Easy,,D
+GATE_2018_Q18,2018,18,1,MCQ,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,D
+GATE_2018_Q19,2018,19,1,MCQ,Digital Circuits,Combinational & Sequential Circuits,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Easy,,C
+GATE_2018_Q20,2018,20,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,K-Map Minimization & Logic Gates,Electromagnetics,Medium,,C
+GATE_2018_Q21,2018,21,1,MCQ,Engineering Mathematics,Linear Algebra,"Matrices, Determinants & Eigenvalues",Linear Algebra,Easy,,C
+GATE_2018_Q22,2018,22,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,D
+GATE_2018_Q23,2018,23,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Fallback,Easy,,B
+GATE_2018_Q24,2018,24,1,MCQ,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",Continuous/Discrete Fourier Transforms,Fallback,Medium,,C
+GATE_2018_Q25,2018,25,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,0.12 to 0.13
+GATE_2018_Q26,2018,26,1,NAT,Communications,Digital Modulation & Performance,"Entropy, Channel Capacity & Block Codes",Communications,Medium,,16 to 16
+GATE_2018_Q27,2018,27,1,NAT,Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation,Probability & Statistics,Medium,,0.12 to 0.14
+GATE_2018_Q28,2018,28,1,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,0.40 to 0.43
+GATE_2018_Q29,2018,29,1,NAT,Digital Circuits,Combinational & Sequential Circuits,"Counters, Flip-Flops & Timing Constraints",Digital Circuits,Medium,,5 to 5
+GATE_2018_Q30,2018,30,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,0.47 to 0.51
+GATE_2018_Q31,2018,31,1,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Line Theory, Reflection & Matching",Electromagnetics,Medium,,0.001 to 0.001
+GATE_2018_Q32,2018,32,1,NAT,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,2 to 2
+GATE_2018_Q33,2018,33,1,NAT,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,0.25 to 0.25
+GATE_2018_Q34,2018,34,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,"KCL, KVL, Nodal & Mesh Analysis",Calculus & Numerical Methods,Medium,,‐0.01 to 0.01
+GATE_2018_Q35,2018,35,1,MCQ,Networks,Basic Circuit Analysis & Laws,Linear & Non-Linear Op-Amp Circuits,Circuit Analysis,Easy,,4.3 to 5.3
+GATE_2018_Q36,2018,36,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,B
+GATE_2018_Q37,2018,37,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,D
+GATE_2018_Q38,2018,38,2,MCQ,Communications,Digital Modulation & Performance,"AWGN, Random Processes & Noise Figure",Communications,Medium,,B
+GATE_2018_Q39,2018,39,2,MCQ,Control Systems,State Space Analysis,"State Space Modeling, STM & Controllability",Fallback,Medium,,A
+GATE_2018_Q40,2018,40,2,MCQ,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,B
+GATE_2018_Q41,2018,41,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Medium,,C
+GATE_2018_Q42,2018,42,2,MCQ,Engineering Mathematics,Differential Equations,First & Higher-Order Differential Equations,Differential Equations,Medium,,A
+GATE_2018_Q43,2018,43,2,NAT,Engineering Mathematics,Differential Equations,"KCL, KVL, Nodal & Mesh Analysis",Differential Equations,Medium,,B
+GATE_2018_Q44,2018,44,2,MCQ,Engineering Mathematics,Differential Equations,Plane Wave Propagation & Polarization,Differential Equations,Medium,,A
+GATE_2018_Q45,2018,45,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2018_Q46,2018,46,2,NAT,Networks,Basic Circuit Analysis & Laws,First & Second Order Transients,Circuit Analysis,Medium,,0.284 to 0.348
+GATE_2018_Q47,2018,47,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,6.2 to 6.6
+GATE_2018_Q48,2018,48,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Linear & Non-Linear Op-Amp Circuits,Analog Circuits,Medium,,0.4 to 0.6
+GATE_2018_Q49,2018,49,2,NAT,Signals and Systems,LTI Systems & Fourier Transforms,Coherent Detection & BER Formulation,LTI Systems,Medium,,8 to 8
+GATE_2018_Q50,2018,50,2,NAT,Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation,Fallback,Medium,,‐0.5 to ‐0.5
+GATE_2018_Q51,2018,51,2,NAT,Control Systems,Time & Frequency Response Stability,Mason's Gain Formula & Block Diagrams,Control Systems,Medium,,14 to 17
+GATE_2018_Q52,2018,52,2,NAT,Engineering Mathematics,Linear Algebra & Calculus,"Bode Plots, Nyquist Stability & Margins",Calculus & Numerical Methods,Hard,,0.1 to 0.1
+GATE_2018_Q53,2018,53,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,0.41 to 0.435
+GATE_2018_Q54,2018,54,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,0.59 to 0.63
+GATE_2018_Q55,2018,55,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,Energy Bands & Carrier Transport,Semiconductor Physics,Medium,,0.11 to 0.13
+GATE_2018_Q56,2018,56,2,NAT,Digital Circuits,Combinational & Sequential Circuits,"Counters, Flip-Flops & Timing Constraints",Digital Circuits,Medium,,0.82 to 0.86
+GATE_2018_Q57,2018,57,2,NAT,Digital Circuits,Combinational & Sequential Circuits,Static CMOS Gates & Duality,Digital Circuits,Medium,,8 to 8
+GATE_2018_Q58,2018,58,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Rectangular Waveguides & TE/TM Modes,Electromagnetics,Hard,,0.7 to 0.8
+GATE_2018_Q59,2018,59,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Plane Wave Propagation & Polarization,Electromagnetics,Medium,,1.9 to 2.1
+GATE_2018_Q60,2018,60,2,NAT,Engineering Mathematics,Differential Equations,First & Higher-Order Differential Equations,Differential Equations,Medium,,‐0.23 to ‐0.19
+GATE_2018_Q61,2018,61,2,NAT,Engineering Mathematics,Complex Analysis,Cauchy-Riemann & Contour Integration,Fallback,Hard,,2 to 2
+GATE_2018_Q62,2018,62,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,4.4 to 4.6
+GATE_2018_Q63,2018,63,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,7.9 to 8.1
+GATE_2018_Q64,2018,64,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,13 to 13
+GATE_2018_Q65,2018,65,2,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Energy Bands & Carrier Transport,Sampling & Transforms,Hard,,2.90 to 3.10
+GATE_2020_Q1,2020,1,1,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,A
+GATE_2020_Q2,2020,2,1,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Medium,,A
+GATE_2020_Q3,2020,3,1,MCQ,General Aptitude,Verbal Ability,Vocabulary,Verbal Aptitude,Medium,,A
+GATE_2020_Q4,2020,4,1,MCQ,General Aptitude,Numerical Ability,Probability & Combinatorics,Quantitative Aptitude,Medium,,A
+GATE_2020_Q5,2020,5,1,MCQ,General Aptitude,Numerical Ability,Elementary Algebra,Quantitative Aptitude,Medium,,B
+GATE_2020_Q6,2020,6,2,MCQ,General Aptitude,Numerical Ability,Elementary Algebra,Quantitative Aptitude,Medium,,A
+GATE_2020_Q7,2020,7,2,MCQ,General Aptitude,Numerical Ability,Reading Comprehension,Quantitative Aptitude,Hard,,A
+GATE_2020_Q8,2020,8,2,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Medium,,B
+GATE_2020_Q9,2020,9,2,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Medium,,D
+GATE_2020_Q10,2020,10,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,C
+GATE_2020_Q11,2020,11,1,MCQ,Digital Circuits,Sequential Circuits & Timing,"Counters, Flip-Flops & Timing Constraints",Fallback,Medium,,2.95 to 3.15
+GATE_2020_Q12,2020,12,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Easy,,14
+GATE_2020_Q13,2020,13,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Fallback,Medium,,48
+GATE_2020_Q14,2020,14,1,NAT,Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation,Probability & Statistics,Easy,,A
+GATE_2020_Q15,2020,15,1,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Medium,,B
+GATE_2020_Q16,2020,16,1,NAT,Control Systems,"Transfer Functions, Block Diagrams & SFG",Mason's Gain Formula & Block Diagrams,Fallback,Medium,,A
+GATE_2020_Q17,2020,17,1,MCQ,Engineering Mathematics,Differential Equations,"KCL, KVL, Nodal & Mesh Analysis",Differential Equations,Medium,,6
+GATE_2020_Q18,2020,18,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Linear & Non-Linear Op-Amp Circuits,Analog Circuits,Medium,,A
+GATE_2020_Q19,2020,19,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,Mason's Gain Formula & Block Diagrams,LTI Systems,Easy,,6
+GATE_2020_Q20,2020,20,1,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Line Theory, Reflection & Matching",Electromagnetics,Medium,,2.80 to 2.85
+GATE_2020_Q21,2020,21,1,NAT,Digital Circuits,Microprocessors & Logic Families,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,650.538
+GATE_2020_Q22,2020,22,1,NAT,Digital Circuits,Combinational & Sequential Circuits,Coherent Detection & BER Formulation,Digital Circuits,Medium,,0.5
+GATE_2020_Q23,2020,23,1,NAT,Networks,Basic Circuit Analysis & Laws,"Matrices, Determinants & Eigenvalues",Circuit Analysis,Medium,,C
+GATE_2020_Q24,2020,24,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,D
+GATE_2020_Q25,2020,25,1,MCQ,Networks,Basic Circuit Analysis & Laws,"Thevenin, Norton & Maximum Power",Circuit Analysis,Medium,,A
+GATE_2020_Q26,2020,26,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,Energy Bands & Carrier Transport,Semiconductor Physics,Medium,,B
+GATE_2020_Q27,2020,27,1,NAT,Engineering Mathematics,Probability & Statistics,"AWGN, Random Processes & Noise Figure",Probability & Statistics,Medium,,b
+GATE_2020_Q28,2020,28,1,MCQ,Communications,Digital Modulation & Performance,"KCL, KVL, Nodal & Mesh Analysis",Communications,Medium,,58.1 to 59.1
+GATE_2020_Q29,2020,29,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,C
+GATE_2020_Q30,2020,30,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,800
+GATE_2020_Q31,2020,31,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,B
+GATE_2020_Q32,2020,32,1,NAT,Analog Circuits,Diode Applications & Power Circuits,"Clippers, Clampers & Voltage Regulators",Fallback,Easy,,A
+GATE_2020_Q33,2020,33,1,MCQ,Engineering Mathematics,Calculus & Differential Equations,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,–2
+GATE_2020_Q34,2020,34,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,"KCL, KVL, Nodal & Mesh Analysis",Calculus & Numerical Methods,Easy,,C
+GATE_2020_Q35,2020,35,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Line Theory, Reflection & Matching",Electromagnetics,Medium,,D
+GATE_2020_Q36,2020,36,2,MCQ,Networks,Basic Circuit Analysis & Laws,K-Map Minimization & Logic Gates,Circuit Analysis,Medium,,3
+GATE_2020_Q37,2020,37,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,2.25
+GATE_2020_Q38,2020,38,2,NAT,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",Continuous/Discrete Fourier Transforms,Fallback,Medium,,C
+GATE_2020_Q39,2020,39,2,MCQ,Engineering Mathematics,Linear Algebra,"Matrices, Determinants & Eigenvalues",Fallback,Medium,,4
+GATE_2020_Q40,2020,40,2,NAT,Analog Circuits,Diode Circuits & Power Supplies,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,1
+GATE_2020_Q41,2020,41,2,MCQ,Control Systems,State Space Analysis,"State Space Modeling, STM & Controllability",Fallback,Medium,,77
+GATE_2020_Q42,2020,42,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,0.28 to 0.32
+GATE_2020_Q43,2020,43,2,NAT,Signals and Systems,LTI Systems & Fourier Transforms,Mason's Gain Formula & Block Diagrams,LTI Systems,Medium,,2
+GATE_2020_Q44,2020,44,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,A
+GATE_2020_Q45,2020,45,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2020_Q46,2020,46,2,NAT,Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation,Fallback,Medium,,D
+GATE_2020_Q47,2020,47,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2020_Q48,2020,48,2,MCQ,Control Systems,Time & Frequency Response Stability,Root Locus Construction & Stability,Control Systems,Medium,,D
+GATE_2020_Q49,2020,49,2,NAT,Control Systems,"Transfer Functions, Block Diagrams & SFG",Mason's Gain Formula & Block Diagrams,Fallback,Medium,,C
+GATE_2020_Q50,2020,50,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Plane Wave Propagation & Polarization,Electromagnetics,Medium,,0.8
+GATE_2020_Q51,2020,51,2,NAT,Digital Circuits,Combinational & Sequential Circuits,"Counters, Flip-Flops & Timing Constraints",Digital Circuits,Medium,,30
+GATE_2020_Q52,2020,52,2,NAT,Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation,Probability & Statistics,Medium,,D
+GATE_2020_Q53,2020,53,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,D
+GATE_2020_Q54,2020,54,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,D
+GATE_2020_Q55,2020,55,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2020_Q56,2020,56,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Coherent Detection & BER Formulation,Digital Circuits,Medium,,D
+GATE_2020_Q57,2020,57,2,MCQ,Engineering Mathematics,Linear Algebra & Calculus,"KCL, KVL, Nodal & Mesh Analysis",Calculus & Numerical Methods,Medium,,B
+GATE_2020_Q58,2020,58,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Dipole Radiation, Directivity & Friis Formula",Electromagnetics,Medium,,D
+GATE_2020_Q59,2020,59,2,MCQ,Engineering Mathematics,Differential Equations,First & Higher-Order Differential Equations,Differential Equations,Medium,,C
+GATE_2020_Q60,2020,60,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,0.8
+GATE_2020_Q61,2020,61,2,NAT,Control Systems,Time & Frequency Response Stability,Transient Specs & Error Constants,Control Systems,Hard,,30
+GATE_2020_Q62,2020,62,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,D
+GATE_2020_Q63,2020,63,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,K-Map Minimization & Logic Gates,Digital Circuits,Medium,,D
+GATE_2020_Q64,2020,64,2,MCQ,Signals and Systems,Signal Classification & LTI System Properties,N-Point DFT & Circular Convolution,Sampling & Transforms,Medium,,D
+GATE_2020_Q65,2020,65,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2021_Q1,2021,1,1,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,C
+GATE_2021_Q2,2021,2,1,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,0.1386
+GATE_2021_Q3,2021,3,1,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Medium,,A
+GATE_2021_Q4,2021,4,1,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Medium,,-12
+GATE_2021_Q5,2021,5,1,MCQ,General Aptitude,Verbal Ability,English Grammar,Verbal Aptitude,Medium,,D
+GATE_2021_Q6,2021,6,2,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Charts, Graphs & Tables",Spatial Ability,Hard,,A
+GATE_2021_Q7,2021,7,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,D
+GATE_2021_Q8,2021,8,2,MCQ,General Aptitude,Numerical Ability,Reading Comprehension,Quantitative Aptitude,Hard,,107.67
+GATE_2021_Q9,2021,9,2,MCQ,General Aptitude,Numerical Ability,Deductive Logic & Syllogisms,Quantitative Aptitude,Hard,,D
+GATE_2021_Q10,2021,10,2,MCQ,General Aptitude,Verbal Ability,English Grammar,Verbal Aptitude,Medium,,0.2443
+GATE_2021_Q11,2021,11,1,MCQ,Control Systems,Time & Frequency Response Stability,Mason's Gain Formula & Block Diagrams,Control Systems,Medium,,56.548
+GATE_2021_Q12,2021,12,1,NAT,Networks,Basic Circuit Analysis & Laws,First & Second Order Transients,Circuit Analysis,Medium,,A
+GATE_2021_Q13,2021,13,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Linear & Non-Linear Op-Amp Circuits,Analog Circuits,Medium,,0
+GATE_2021_Q14,2021,14,1,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,9.32
+GATE_2021_Q15,2021,15,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Linear & Non-Linear Op-Amp Circuits,Analog Circuits,Medium,,A
+GATE_2021_Q16,2021,16,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,Energy Bands & Carrier Transport,Semiconductor Physics,Medium,,A
+GATE_2021_Q17,2021,17,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,Energy Bands & Carrier Transport,Semiconductor Physics,Medium,,0.5
+GATE_2021_Q18,2021,18,1,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,D
+GATE_2021_Q19,2021,19,1,MCQ,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,4.51
+GATE_2021_Q20,2021,20,1,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Dipole Radiation, Directivity & Friis Formula",Electromagnetic Theory,Medium,,C
+GATE_2021_Q21,2021,21,1,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetic Theory,Easy,,5
+GATE_2021_Q22,2021,22,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetic Theory,Medium,,C
+GATE_2021_Q23,2021,23,1,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetic Theory,Easy,,A
+GATE_2021_Q24,2021,24,1,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Coherent Detection & BER Formulation,Electromagnetic Theory,Medium,,32
+GATE_2021_Q25,2021,25,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,K-Map Minimization & Logic Gates,Electromagnetic Theory,Medium,,B
+GATE_2021_Q26,2021,26,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Line Theory, Reflection & Matching",Electromagnetic Theory,Medium,,0
+GATE_2021_Q27,2021,27,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,8
+GATE_2021_Q28,2021,28,1,MCQ,Control Systems,Time & Frequency Response Stability,"Bode Plots, Nyquist Stability & Margins",Control Systems,Medium,,C
+GATE_2021_Q29,2021,29,1,NAT,Digital Circuits,Combinational & Sequential Circuits,ADC Architectures & DAC Ladders,Digital Circuits,Medium,,0.5
+GATE_2021_Q30,2021,30,1,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Medium,,3.125
+GATE_2021_Q31,2021,31,1,NAT,Digital Circuits,Combinational & Sequential Circuits,"Counters, Flip-Flops & Timing Constraints",Digital Circuits,Medium,,B
+GATE_2021_Q32,2021,32,1,MCQ,Networks,Transient Analysis,First & Second Order Transients,Fallback,Medium,,B
+GATE_2021_Q33,2021,33,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2021_Q34,2021,34,1,NAT,Signals and Systems,LTI Systems & Fourier Transforms,Continuous/Discrete Fourier Transforms,LTI Systems,Medium,,10
+GATE_2021_Q35,2021,35,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,"Bode Plots, Nyquist Stability & Margins",Sampling & Transforms,Medium,,B
+GATE_2021_Q36,2021,36,2,NAT,Signals and Systems,LTI Systems & Fourier Transforms,Convolution & LTI System Properties,LTI Systems,Medium,,A
+GATE_2021_Q37,2021,37,2,NAT,Signals and Systems,Signal Classification & LTI System Properties,Continuous/Discrete Fourier Transforms,Sampling & Transforms,Medium,,B
+GATE_2021_Q38,2021,38,2,MCQ,Signals and Systems,Signal Classification & LTI System Properties,N-Point DFT & Circular Convolution,Sampling & Transforms,Medium,,2
+GATE_2021_Q39,2021,39,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,K-Map Minimization & Logic Gates,Semiconductor Physics,Medium,,30.72
+GATE_2021_Q40,2021,40,2,NAT,Engineering Mathematics,Linear Algebra & Calculus,Mason's Gain Formula & Block Diagrams,Calculus & Numerical Methods,Medium,,0.04
+GATE_2021_Q41,2021,41,2,MCQ,Engineering Mathematics,Probability & Statistics,"KCL, KVL, Nodal & Mesh Analysis",Probability,Medium,,C
+GATE_2021_Q42,2021,42,2,MCQ,Engineering Mathematics,Linear Algebra & Calculus,First & Higher-Order Differential Equations,Calculus,Medium,,3.14
+GATE_2021_Q43,2021,43,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Medium,,9.26
+GATE_2021_Q44,2021,44,2,NAT,Engineering Mathematics,Linear Algebra,Coherent Detection & BER Formulation,Linear Algebra,Medium,,1011313.71
+GATE_2021_Q45,2021,45,2,MCQ,Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation,Probability,Medium,,94.44
+GATE_2021_Q46,2021,46,2,MCQ,Engineering Mathematics,Linear Algebra & Calculus,"Counters, Flip-Flops & Timing Constraints",Calculus,Medium,,1400
+GATE_2021_Q47,2021,47,2,MCQ,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,3.322
+GATE_2021_Q48,2021,48,2,NAT,Communications,Digital Modulation & Performance,"AWGN, Random Processes & Noise Figure",Communications,Medium,,10
+GATE_2021_Q49,2021,49,2,NAT,Communications,Digital Modulation & Performance,"PCM, Quantization Noise & SQNR",Communications,Medium,,8
+GATE_2021_Q50,2021,50,2,NAT,Communications,Digital Modulation & Performance,Probability Distributions & Expectation,Communications,Medium,,A
+GATE_2021_Q51,2021,51,2,MCQ,Communications,Digital Modulation & Performance,"Entropy, Channel Capacity & Block Codes",Communications,Medium,,D
+GATE_2021_Q52,2021,52,2,NAT,Communications,Digital Modulation & Performance,"KCL, KVL, Nodal & Mesh Analysis",Communications,Medium,,1.44
+GATE_2021_Q53,2021,53,2,NAT,Signals and Systems,Signal Classification & LTI System Properties,"Bode Plots, Nyquist Stability & Margins",Sampling & Transforms,Medium,,1
+GATE_2021_Q54,2021,54,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,1.198
+GATE_2021_Q55,2021,55,2,NAT,Communications,Digital Modulation & Performance,"AM, FM, PM & Carson's Bandwidth",Communications,Medium,,C
+GATE_2021_Q56,2021,56,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2021_Q57,2021,57,2,NAT,Engineering Mathematics,Probability & Statistics,Coherent Detection & BER Formulation,Probability,Medium,,C
+GATE_2021_Q58,2021,58,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2021_Q59,2021,59,2,NAT,Engineering Mathematics,Complex Analysis & Vector Calculus,"KCL, KVL, Nodal & Mesh Analysis",Vector Calculus,Medium,,A
+GATE_2021_Q60,2021,60,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,Energy Bands & Carrier Transport,Semiconductor Physics,Medium,,C
+GATE_2021_Q61,2021,61,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,K-Map Minimization & Logic Gates,Semiconductor Physics,Medium,,C
+GATE_2021_Q62,2021,62,2,NAT,Networks,Transient Analysis,First & Second Order Transients,Fallback,Medium,,C
+GATE_2021_Q63,2021,63,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Hard,,D
+GATE_2021_Q64,2021,64,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Rectangular Waveguides & TE/TM Modes,Electromagnetic Theory,Hard,,C
+GATE_2021_Q65,2021,65,2,MCQ,Networks,Basic Circuit Analysis & Laws,"Z, Y, h & ABCD Parameters",Circuit Analysis,Medium,,B
+GATE_2022_Q1,2022,1,1,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,C
+GATE_2022_Q2,2022,2,1,MCQ,General Aptitude,Numerical Ability,"Percentages, Ratios & Mixtures",Quantitative Aptitude,Medium,,C
+GATE_2022_Q3,2022,3,1,MCQ,General Aptitude,Numerical Ability,"Geometric Shapes, Folding & Transformations",Quantitative Aptitude,Medium,,D
+GATE_2022_Q4,2022,4,1,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Medium,,D
+GATE_2022_Q5,2022,5,1,MCQ,General Aptitude,Spatial/Analytical Reasoning,Arithmetic & Number Theory,Spatial Ability,Medium,,B
+GATE_2022_Q6,2022,6,2,MCQ,General Aptitude,Numerical Ability,Reading Comprehension,Quantitative Aptitude,Hard,,B
+GATE_2022_Q7,2022,7,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,D
+GATE_2022_Q8,2022,8,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,C
+GATE_2022_Q9,2022,9,2,MCQ,General Aptitude,Numerical Ability,Deductive Logic & Syllogisms,Quantitative Aptitude,Hard,,B
+GATE_2022_Q10,2022,10,2,MCQ,General Aptitude,Numerical Ability,"Geometric Shapes, Folding & Transformations",Quantitative Aptitude,Hard,,C
+GATE_2022_Q11,2022,11,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,"Counters, Flip-Flops & Timing Constraints",Calculus & Numerical Methods,Easy,,A
+GATE_2022_Q12,2022,12,1,MCQ,Engineering Mathematics,Linear Algebra,"Matrices, Determinants & Eigenvalues",Fallback,Easy,,B
+GATE_2022_Q13,2022,13,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,B
+GATE_2022_Q14,2022,14,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2022_Q15,2022,15,1,MCQ,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",Continuous/Discrete Fourier Transforms,Fallback,Medium,,B
+GATE_2022_Q16,2022,16,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,Energy Bands & Carrier Transport,Semiconductor Physics,Medium,,C
+GATE_2022_Q17,2022,17,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,Energy Bands & Carrier Transport,Semiconductor Physics,Medium,,D
+GATE_2022_Q18,2022,18,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,D
+GATE_2022_Q19,2022,19,1,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Medium,,C
+GATE_2022_Q20,2022,20,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,K-Map Minimization & Logic Gates,Semiconductor Physics,Medium,,B
+GATE_2022_Q21,2022,21,1,MCQ,Control Systems,Time & Frequency Response Stability,"Bode Plots, Nyquist Stability & Margins",Control Systems,Medium,,C
+GATE_2022_Q22,2022,22,1,MCQ,Control Systems,Time & Frequency Response Stability,Mason's Gain Formula & Block Diagrams,Control Systems,Medium,,D
+GATE_2022_Q23,2022,23,1,MCQ,Communications,Digital Modulation & Performance,"AWGN, Random Processes & Noise Figure",Communications,Easy,,B
+GATE_2022_Q24,2022,24,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetic Theory,Medium,,D
+GATE_2022_Q25,2022,25,1,MSQ,Engineering Mathematics,Differential Equations,Coherent Detection & BER Formulation,Differential Equations,Easy,,A
+GATE_2022_Q26,2022,26,1,MSQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,C
+GATE_2022_Q27,2022,27,1,MSQ,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,C
+GATE_2022_Q28,2022,28,1,MSQ,Networks,Transient Analysis,First & Second Order Transients,Fallback,Medium,,C
+GATE_2022_Q29,2022,29,1,MSQ,Communications,Information Theory & Error Control Coding,"Entropy, Channel Capacity & Block Codes",Fallback,Medium,,A
+GATE_2022_Q30,2022,30,1,MSQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetic Theory,Medium,,A
+GATE_2022_Q31,2022,31,1,NAT,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,4
+GATE_2022_Q32,2022,32,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,0.5
+GATE_2022_Q33,2022,33,1,NAT,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Sampling & Transforms,Medium,,0
+GATE_2022_Q34,2022,34,1,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,5.6
+GATE_2022_Q35,2022,35,1,NAT,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,3
+GATE_2022_Q36,2022,36,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,D
+GATE_2022_Q37,2022,37,2,MCQ,Engineering Mathematics,Linear Algebra,Coherent Detection & BER Formulation,Linear Algebra,Medium,,D
+GATE_2022_Q38,2022,38,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2022_Q39,2022,39,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Hard,,D
+GATE_2022_Q40,2022,40,2,MCQ,Engineering Mathematics,Linear Algebra & Calculus,"KCL, KVL, Nodal & Mesh Analysis",Calculus & Numerical Methods,Medium,,A
+GATE_2022_Q41,2022,41,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,D
+GATE_2022_Q42,2022,42,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"Bode Plots, Nyquist Stability & Margins",Analog Circuits,Medium,,A
+GATE_2022_Q43,2022,43,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Counters, Flip-Flops & Timing Constraints",Digital Circuits,Medium,,B
+GATE_2022_Q44,2022,44,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2022_Q45,2022,45,2,MSQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2022_Q46,2022,46,2,MSQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Fallback,Medium,,A
+GATE_2022_Q47,2022,47,2,MSQ,Analog Circuits,Transistor Amplifiers & Biasing,"KCL, KVL, Nodal & Mesh Analysis",BJT Amplifiers,Medium,,B
+GATE_2022_Q48,2022,48,2,MSQ,Digital Circuits,Combinational & Sequential Circuits,K-Map Minimization & Logic Gates,Digital Circuits,Hard,,B
+GATE_2022_Q49,2022,49,2,MSQ,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,B
+GATE_2022_Q50,2022,50,2,MSQ,Signals and Systems,LTI Systems & Fourier Transforms,Transient Specs & Error Constants,LTI Systems,Medium,,A
+GATE_2022_Q51,2022,51,2,MSQ,Digital Circuits,Combinational & Sequential Circuits,ADC Architectures & DAC Ladders,Digital Circuits,Medium,,B
+GATE_2022_Q52,2022,52,2,MSQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Rectangular Waveguides & TE/TM Modes,Electromagnetic Theory,Hard,,A
+GATE_2022_Q53,2022,53,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,512
+GATE_2022_Q54,2022,54,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,4
+GATE_2022_Q55,2022,55,2,NAT,Signals and Systems,Signal Classification & LTI System Properties,N-Point DFT & Circular Convolution,Sampling & Transforms,Medium,,8
+GATE_2022_Q56,2022,56,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,K-Map Minimization & Logic Gates,Semiconductor Physics,Medium,,0.58
+GATE_2022_Q57,2022,57,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,0.75
+GATE_2022_Q58,2022,58,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Hard,,-0.5
+GATE_2022_Q59,2022,59,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Hard,,-2
+GATE_2022_Q60,2022,60,2,NAT,Control Systems,"Transfer Functions, Block Diagrams & SFG",Mason's Gain Formula & Block Diagrams,Fallback,Medium,,-0.1
+GATE_2022_Q61,2022,61,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,1
+GATE_2022_Q62,2022,62,2,NAT,Communications,Digital Modulation & Performance,"Entropy, Channel Capacity & Block Codes",Communications,Medium,,0.850
+GATE_2022_Q63,2022,63,2,NAT,Communications,Digital Modulation & Performance,"KCL, KVL, Nodal & Mesh Analysis",Communications,Medium,,0.23
+GATE_2022_Q64,2022,64,2,NAT,Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation,Probability & Statistics,Medium,,1.167
+GATE_2022_Q65,2022,65,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetic Theory,Medium,,0.5
+GATE_2023_Q1,2023,1,1,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,C
+GATE_2023_Q2,2023,2,1,MCQ,General Aptitude,Verbal Ability,Arithmetic & Number Theory,Verbal Aptitude,Medium,,A
+GATE_2023_Q3,2023,3,1,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,C
+GATE_2023_Q4,2023,4,1,MCQ,General Aptitude,Numerical Ability,Deductive Logic & Syllogisms,Quantitative Aptitude,Medium,,C
+GATE_2023_Q5,2023,5,1,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Medium,,C
+GATE_2023_Q6,2023,6,2,MCQ,General Aptitude,Numerical Ability,Reading Comprehension,Quantitative Aptitude,Hard,,D
+GATE_2023_Q7,2023,7,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,A
+GATE_2023_Q8,2023,8,2,MCQ,General Aptitude,Numerical Ability,Reading Comprehension,Quantitative Aptitude,Hard,,B
+GATE_2023_Q9,2023,9,2,MCQ,General Aptitude,Numerical Ability,Reading Comprehension,Quantitative Aptitude,Hard,,A
+GATE_2023_Q10,2023,10,2,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Medium,,C
+GATE_2023_Q11,2023,11,1,MCQ,Engineering Mathematics,Complex Analysis & Vector Calculus,"KCL, KVL, Nodal & Mesh Analysis",Vector Calculus,Medium,,C
+GATE_2023_Q12,2023,12,1,MCQ,Engineering Mathematics,Complex Analysis & Vector Calculus,"KCL, KVL, Nodal & Mesh Analysis",Vector Calculus,Medium,,B
+GATE_2023_Q13,2023,13,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,N-Point DFT & Circular Convolution,Signals & Systems,Medium,,A
+GATE_2023_Q14,2023,14,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,"Counters, Flip-Flops & Timing Constraints",Calculus,Easy,,B
+GATE_2023_Q15,2023,15,1,MCQ,Engineering Mathematics,Complex Analysis & Vector Calculus,"Matrices, Determinants & Eigenvalues",Vector Calculus,Easy,,C
+GATE_2023_Q16,2023,16,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2023_Q17,2023,17,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2023_Q18,2023,18,1,MCQ,Networks,Basic Circuit Analysis & Laws,First & Second Order Transients,Circuit Analysis,Medium,,D
+GATE_2023_Q19,2023,19,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,B
+GATE_2023_Q20,2023,20,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Plane Wave Propagation & Polarization,Electromagnetic Theory,Medium,,D
+GATE_2023_Q21,2023,21,1,MCQ,Analog Circuits,Transistor Amplifiers & Biasing,BJT & MOSFET Small-Signal Amplifiers,Analog Circuits,Medium,,D
+GATE_2023_Q22,2023,22,1,MCQ,Analog Circuits,Transistor Amplifiers & Biasing,BJT & MOSFET Small-Signal Amplifiers,Analog Circuits,Medium,,D
+GATE_2023_Q23,2023,23,1,MCQ,Digital Circuits,Combinational & Sequential Circuits,"KCL, KVL, Nodal & Mesh Analysis",Combinational Circuits,Medium,,A
+GATE_2023_Q24,2023,24,1,MCQ,Digital Circuits,Sequential Circuits & Timing,"KCL, KVL, Nodal & Mesh Analysis",Sequential Circuits,Medium,,A
+GATE_2023_Q25,2023,25,1,MCQ,Control Systems,Time & Frequency Response Stability,Mason's Gain Formula & Block Diagrams,Control Systems,Medium,,A
+GATE_2023_Q26,2023,26,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,"KCL, KVL, Nodal & Mesh Analysis",Signals & Systems,Medium,,B
+GATE_2023_Q27,2023,27,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Continuous/Discrete Fourier Transforms,Signals & Systems,Medium,,B
+GATE_2023_Q28,2023,28,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Continuous/Discrete Fourier Transforms,Signals & Systems,Medium,,C
+GATE_2023_Q29,2023,29,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Continuous/Discrete Fourier Transforms,Signals & Systems,Medium,,B
+GATE_2023_Q30,2023,30,1,MCQ,Communications,Digital Modulation & Performance,"AWGN, Random Processes & Noise Figure",Communication Systems,Medium,,A
+GATE_2023_Q31,2023,31,1,NAT,Digital Circuits,Boolean Algebra & K-Maps,ADC Architectures & DAC Ladders,Digital Logic,Medium,,10
+GATE_2023_Q32,2023,32,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,1.36
+GATE_2023_Q33,2023,33,1,NAT,Networks,Basic Circuit Analysis & Laws,"Z, Y, h & ABCD Parameters",Circuit Analysis,Medium,,80
+GATE_2023_Q34,2023,34,1,NAT,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Digital Logic,Medium,,2
+GATE_2023_Q35,2023,35,1,NAT,Networks,Basic Circuit Analysis & Laws,First & Second Order Transients,Circuit Analysis,Medium,,4
+GATE_2023_Q36,2023,36,2,MCQ,Communications,Digital Modulation & Performance,K-Map Minimization & Logic Gates,Communication Systems,Medium,,B
+GATE_2023_Q37,2023,37,2,MCQ,Engineering Mathematics,Linear Algebra & Calculus,"KCL, KVL, Nodal & Mesh Analysis",Calculus,Medium,,B
+GATE_2023_Q38,2023,38,2,MCQ,Engineering Mathematics,Complex Analysis & Vector Calculus,"Matrices, Determinants & Eigenvalues",Vector Calculus,Medium,,A
+GATE_2023_Q39,2023,39,2,MCQ,Analog Circuits,Operational Amplifiers & Applications,Linear & Non-Linear Op-Amp Circuits,Op-Amps,Medium,,A
+GATE_2023_Q40,2023,40,2,MCQ,Analog Circuits,Diode Circuits & Power Supplies,"KCL, KVL, Nodal & Mesh Analysis",Diode Circuits,Medium,,A
+GATE_2023_Q41,2023,41,2,MCQ,Control Systems,Time & Frequency Response Stability,Transient Specs & Error Constants,Control Systems,Medium,,A
+GATE_2023_Q42,2023,42,2,MCQ,Control Systems,Time & Frequency Response Stability,Mason's Gain Formula & Block Diagrams,Control Systems,Medium,,A
+GATE_2023_Q43,2023,43,2,MCQ,Engineering Mathematics,Complex Analysis & Vector Calculus,"State Space Modeling, STM & Controllability",Vector Calculus,Medium,,A
+GATE_2023_Q44,2023,44,2,MCQ,Networks,Transient Analysis,First & Second Order Transients,Fallback,Medium,,B
+GATE_2023_Q45,2023,45,2,MCQ,Communications,Digital Modulation & Performance,"KCL, KVL, Nodal & Mesh Analysis",Communication Systems,Medium,,B
+GATE_2023_Q46,2023,46,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"Z, Y, h & ABCD Parameters",Analog Circuits,Medium,,A
+GATE_2023_Q47,2023,47,2,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Continuous/Discrete Fourier Transforms,Signals & Systems,Medium,,A
+GATE_2023_Q48,2023,48,2,MCQ,Signals and Systems,Signal Classification & LTI System Properties,N-Point DFT & Circular Convolution,Signals & Systems,Medium,,C
+GATE_2023_Q49,2023,49,2,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Signals & Systems,Medium,,A
+GATE_2023_Q50,2023,50,2,MCQ,Communications,Digital Modulation & Performance,"Bode Plots, Nyquist Stability & Margins",Communication Systems,Medium,,D
+GATE_2023_Q51,2023,51,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Line Theory, Reflection & Matching",Electromagnetic Theory,Medium,,A
+GATE_2023_Q52,2023,52,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Line Theory, Reflection & Matching",Electromagnetic Theory,Medium,,B
+GATE_2023_Q53,2023,53,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetic Theory,Hard,,A
+GATE_2023_Q54,2023,54,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Line Theory, Reflection & Matching",Electromagnetic Theory,Medium,,B
+GATE_2023_Q55,2023,55,2,NAT,Engineering Mathematics,Linear Algebra & Calculus,"KCL, KVL, Nodal & Mesh Analysis",Calculus,Medium,,0
+GATE_2023_Q56,2023,56,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,2.25
+GATE_2023_Q57,2023,57,2,NAT,Control Systems,Time & Frequency Response Stability,"Bode Plots, Nyquist Stability & Margins",Control Systems,Medium,,4
+GATE_2023_Q58,2023,58,2,NAT,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Signals & Systems,Medium,,15
+GATE_2023_Q59,2023,59,2,NAT,Communications,Digital Modulation & Performance,"AWGN, Random Processes & Noise Figure",Communication Systems,Medium,,0.25
+GATE_2023_Q60,2023,60,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Plane Wave Propagation & Polarization,Electromagnetic Theory,Medium,,0.133
+GATE_2023_Q61,2023,61,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,69.87
+GATE_2023_Q62,2023,62,2,NAT,Analog Circuits,Operational Amplifiers & Applications,Linear & Non-Linear Op-Amp Circuits,Op-Amps,Medium,,8.317
+GATE_2023_Q63,2023,63,2,NAT,Digital Circuits,Sequential Circuits & Timing,"KCL, KVL, Nodal & Mesh Analysis",Sequential Circuits,Medium,,250
+GATE_2023_Q64,2023,64,2,NAT,Digital Circuits,Sequential Circuits & Timing,"Counters, Flip-Flops & Timing Constraints",Fallback,Medium,,2
+GATE_2023_Q65,2023,65,2,NAT,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communication Systems,Medium,,1.98
+GATE_2024_Q1,2024,1,1,MCQ,General Aptitude,Verbal Ability,Vocabulary,Verbal Aptitude,Easy,,A
+GATE_2024_Q2,2024,2,1,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,A
+GATE_2024_Q3,2024,3,1,MCQ,General Aptitude,Numerical Ability,"Percentages, Ratios & Mixtures",Quantitative Aptitude,Medium,,B
+GATE_2024_Q4,2024,4,1,NAT,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,C
+GATE_2024_Q5,2024,5,1,MCQ,General Aptitude,Numerical Ability,Vocabulary,Quantitative Aptitude,Easy,,A
+GATE_2024_Q6,2024,6,2,MCQ,General Aptitude,Verbal Ability,Reading Comprehension,Verbal Aptitude,Hard,,C
+GATE_2024_Q7,2024,7,2,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Hard,,D
+GATE_2024_Q8,2024,8,2,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Charts, Graphs & Tables",Spatial Ability,Hard,,C
+GATE_2024_Q9,2024,9,2,NAT,General Aptitude,Spatial/Analytical Reasoning,Arithmetic & Number Theory,Spatial Ability,Medium,,A
+GATE_2024_Q10,2024,10,2,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Hard,,A
+GATE_2024_Q11,2024,11,1,MCQ,Engineering Mathematics,Differential Equations,First & Higher-Order Differential Equations,Differential Equations,Easy,,A
+GATE_2024_Q12,2024,12,1,MCQ,Control Systems,Time & Frequency Response Stability,"KCL, KVL, Nodal & Mesh Analysis",Control Systems,Medium,,A
+GATE_2024_Q13,2024,13,1,MCQ,Control Systems,Time & Frequency Response Stability,Laplace Transform Properties & ROC,Control Systems,Medium,,D
+GATE_2024_Q14,2024,14,1,MCQ,Control Systems,Frequency Domain Analysis,"Bode Plots, Nyquist Stability & Margins",Fallback,Easy,,D
+GATE_2024_Q15,2024,15,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,K-Map Minimization & Logic Gates,Electromagnetics,Medium,,A
+GATE_2024_Q16,2024,16,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,K-Map Minimization & Logic Gates,Calculus & Numerical Methods,Easy,,B
+GATE_2024_Q17,2024,17,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,A
+GATE_2024_Q18,2024,18,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,Linear & Non-Linear Op-Amp Circuits,Semiconductor Physics,Medium,,A
+GATE_2024_Q19,2024,19,1,MCQ,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,A
+GATE_2024_Q20,2024,20,1,MCQ,Engineering Mathematics,Probability & Statistics,"AWGN, Random Processes & Noise Figure",Probability & Statistics,Medium,,A
+GATE_2024_Q21,2024,21,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,Convolution & LTI System Properties,LTI Systems,Medium,,A
+GATE_2024_Q22,2024,22,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Easy,,A
+GATE_2024_Q23,2024,23,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,A
+GATE_2024_Q24,2024,24,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,Mason's Gain Formula & Block Diagrams,LTI Systems,Medium,,A
+GATE_2024_Q25,2024,25,1,MCQ,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,A
+GATE_2024_Q26,2024,26,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,A
+GATE_2024_Q27,2024,27,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,2047 to 2047
+GATE_2024_Q28,2024,28,1,NAT,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,2.49 to 2.51
+GATE_2024_Q29,2024,29,1,NAT,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,11 to 11
+GATE_2024_Q30,2024,30,1,NAT,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,5 to 5
+GATE_2024_Q31,2024,31,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,2 to 2
+GATE_2024_Q32,2024,32,1,NAT,Networks,Basic Circuit Analysis & Laws,First & Second Order Transients,Circuit Analysis,Medium,,0.75 to 0.75
+GATE_2024_Q33,2024,33,1,NAT,Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation,Fallback,Medium,,0.50 to 0.50
+GATE_2024_Q34,2024,34,1,NAT,Communications,Digital Modulation & Performance,"KCL, KVL, Nodal & Mesh Analysis",Communications,Medium,,4 to 4
+GATE_2024_Q35,2024,35,1,MCQ,Analog Circuits,Operational Amplifiers & Applications,Linear & Non-Linear Op-Amp Circuits,Fallback,Easy,,0.250 to 0.250
+GATE_2024_Q36,2024,36,2,MCQ,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,A
+GATE_2024_Q37,2024,37,2,MCQ,Control Systems,Time & Frequency Response Stability,Convolution & LTI System Properties,Control Systems,Medium,,A
+GATE_2024_Q38,2024,38,2,MCQ,Control Systems,Transfer Functions & Block Diagrams,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Hard,,B
+GATE_2024_Q39,2024,39,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,K-Map Minimization & Logic Gates,Electromagnetics,Medium,,A
+GATE_2024_Q40,2024,40,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Medium,,B
+GATE_2024_Q41,2024,41,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Medium,,B
+GATE_2024_Q42,2024,42,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2024_Q43,2024,43,2,MCQ,Engineering Mathematics,Complex Analysis,"KCL, KVL, Nodal & Mesh Analysis",Complex Analysis,Medium,,D
+GATE_2024_Q44,2024,44,2,MCQ,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",Continuous/Discrete Fourier Transforms,Fallback,Medium,,MTA
+GATE_2024_Q45,2024,45,2,MCQ,Communications,Digital Modulation & Performance,Probability Distributions & Expectation,Communications,Medium,,B
+GATE_2024_Q46,2024,46,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,ADC Architectures & DAC Ladders,Digital Circuits,Medium,,B
+GATE_2024_Q47,2024,47,2,MCQ,Communications,Digital Modulation & Performance,"KCL, KVL, Nodal & Mesh Analysis",Communications,Medium,,A
+GATE_2024_Q48,2024,48,2,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Sampling & Transforms,Medium,,MTA
+GATE_2024_Q49,2024,49,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,D
+GATE_2024_Q50,2024,50,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,B
+GATE_2024_Q51,2024,51,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,B
+GATE_2024_Q52,2024,52,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,A
+GATE_2024_Q53,2024,53,2,MCQ,Control Systems,State Space Analysis,"State Space Modeling, STM & Controllability",Fallback,Medium,,A
+GATE_2024_Q54,2024,54,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2024_Q55,2024,55,2,MCQ,Engineering Mathematics,Linear Algebra,Coherent Detection & BER Formulation,Linear Algebra,Hard,,A
+GATE_2024_Q56,2024,56,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2024_Q57,2024,57,2,NAT,Communications,Pulse Code Modulation & Digital Baseband,"PCM, Quantization Noise & SQNR",Fallback,Medium,,45.00 to 45.30
+GATE_2024_Q58,2024,58,2,NAT,Engineering Mathematics,Linear Algebra & Calculus,"Line Theory, Reflection & Matching",Calculus & Numerical Methods,Medium,,200 to 200
+GATE_2024_Q59,2024,59,2,NAT,Signals and Systems,Signal Classification & LTI System Properties,Continuous/Discrete Fourier Transforms,Sampling & Transforms,Medium,,112 to 112
+GATE_2024_Q60,2024,60,2,NAT,Networks,Two-Port Networks,"Z, Y, h & ABCD Parameters",Fallback,Medium,,1.5 to 1.5
+GATE_2024_Q61,2024,61,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,MOS Capacitor C-V & Threshold Physics,Semiconductor Physics,Medium,,4.10 to 4.50
+GATE_2024_Q62,2024,62,2,NAT,Networks,Network Theorems,"Thevenin, Norton & Maximum Power",Fallback,Medium,,2.5 to 2.5
+GATE_2024_Q63,2024,63,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,Energy Bands & Carrier Transport,Semiconductor Physics,Medium,,0.17 to 0.19
+GATE_2024_Q64,2024,64,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,52.40 to 52.60
+GATE_2024_Q65,2024,65,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,Energy Bands & Carrier Transport,Semiconductor Physics,Hard,,4.00 to 4.26
+GATE_2025_Q1,2025,1,1,MCQ,General Aptitude,Verbal Ability,Vocabulary,Verbal Aptitude,Medium,,A
+GATE_2025_Q2,2025,2,1,MCQ,General Aptitude,Verbal Ability,English Grammar,Verbal Aptitude,Medium,,D
+GATE_2025_Q3,2025,3,1,MCQ,General Aptitude,Numerical Ability,"Time, Speed & Work",Quantitative Aptitude,Medium,,B
+GATE_2025_Q4,2025,4,1,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Medium,,B
+GATE_2025_Q5,2025,5,1,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Medium,,A
+GATE_2025_Q6,2025,6,2,MCQ,General Aptitude,Numerical Ability,"Geometric Shapes, Folding & Transformations",Quantitative Aptitude,Hard,,B
+GATE_2025_Q7,2025,7,2,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Medium,,D
+GATE_2025_Q8,2025,8,2,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Hard,,MTA
+GATE_2025_Q9,2025,9,2,MCQ,General Aptitude,Numerical Ability,Deductive Logic & Syllogisms,Quantitative Aptitude,Hard,,C
+GATE_2025_Q10,2025,10,2,MCQ,General Aptitude,Numerical Ability,"Time, Speed & Work",Quantitative Aptitude,Hard,,B
+GATE_2025_Q11,2025,11,1,MCQ,Engineering Mathematics,Linear Algebra,"Matrices, Determinants & Eigenvalues",Fallback,Easy,,A
+GATE_2025_Q12,2025,12,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2025_Q13,2025,13,1,MCQ,Engineering Mathematics,Probability & Statistics,"KCL, KVL, Nodal & Mesh Analysis",Probability & Statistics,Medium,,A
+GATE_2025_Q14,2025,14,1,MCQ,Communications,Digital Modulation & Performance,"AM, FM, PM & Carson's Bandwidth",Communications,Medium,,A
+GATE_2025_Q15,2025,15,1,MCQ,Communications,Digital Modulation & Performance,"Entropy, Channel Capacity & Block Codes",Communications,Easy,,A
+GATE_2025_Q16,2025,16,1,MCQ,Control Systems,Time & Frequency Response Stability,"Bode Plots, Nyquist Stability & Margins",Control Systems,Easy,,D
+GATE_2025_Q17,2025,17,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Fallback,Medium,,D
+GATE_2025_Q18,2025,18,1,MCQ,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",Continuous/Discrete Fourier Transforms,Fallback,Easy,,A
+GATE_2025_Q19,2025,19,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,A
+GATE_2025_Q20,2025,20,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Easy,,A
+GATE_2025_Q21,2025,21,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,BJT & MOSFET Small-Signal Amplifiers,Analog Circuits,Medium,,A
+GATE_2025_Q22,2025,22,1,MCQ,Analog Circuits,Transistor Amplifiers & Biasing,"KCL, KVL, Nodal & Mesh Analysis",BJT Amplifiers,Medium,,C
+GATE_2025_Q23,2025,23,1,MCQ,Digital Circuits,Combinational & Sequential Circuits,K-Map Minimization & Logic Gates,Digital Circuits,Easy,,A
+GATE_2025_Q24,2025,24,1,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Medium,,B
+GATE_2025_Q25,2025,25,1,MCQ,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,A
+GATE_2025_Q26,2025,26,1,MCQ,Control Systems,Transfer Functions & Block Diagrams,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2025_Q27,2025,27,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,K-Map Minimization & Logic Gates,Sampling & Transforms,Medium,,C
+GATE_2025_Q28,2025,28,1,MCQ,Communications,Digital Modulation & Performance,"AM, FM, PM & Carson's Bandwidth",Communications,Medium,,A
+GATE_2025_Q29,2025,29,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,A
+GATE_2025_Q30,2025,30,1,MCQ,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,BJT & MOSFET Small-Signal Amplifiers,Fallback,Medium,,B
+GATE_2025_Q31,2025,31,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,A
+GATE_2025_Q32,2025,32,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,"KCL, KVL, Nodal & Mesh Analysis",Calculus & Numerical Methods,Medium,,0.25 to 0.25
+GATE_2025_Q33,2025,33,1,NAT,Communications,Digital Modulation & Performance,"Matrices, Determinants & Eigenvalues",Communications,Medium,,3 to 3
+GATE_2025_Q34,2025,34,1,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,"KCL, KVL, Nodal & Mesh Analysis",Analog Circuits,Medium,,50 to 50
+GATE_2025_Q35,2025,35,1,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,ADC Architectures & DAC Ladders,Analog Circuits,Medium,,250 to 250
+GATE_2025_Q36,2025,36,2,MCQ,Communications,Digital Modulation & Performance,Mason's Gain Formula & Block Diagrams,Communications,Hard,,D
+GATE_2025_Q37,2025,37,2,MCQ,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,A
+GATE_2025_Q38,2025,38,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,"AM, FM, PM & Carson's Bandwidth",Analog Circuits,Medium,,A
+GATE_2025_Q39,2025,39,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2025_Q40,2025,40,2,MCQ,Engineering Mathematics,Linear Algebra,"Matrices, Determinants & Eigenvalues",Fallback,Medium,,A
+GATE_2025_Q41,2025,41,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Medium,,D
+GATE_2025_Q42,2025,42,2,MCQ,Communications,Digital Modulation & Performance,"AWGN, Random Processes & Noise Figure",Communications,Medium,,A
+GATE_2025_Q43,2025,43,2,MCQ,Analog Circuits,Transistor Amplifiers & Biasing,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,D
+GATE_2025_Q44,2025,44,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,ADC Architectures & DAC Ladders,Digital Circuits,Medium,,A
+GATE_2025_Q45,2025,45,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2025_Q46,2025,46,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,Energy Bands & Carrier Transport,Semiconductor Physics,Medium,,B
+GATE_2025_Q47,2025,47,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,A
+GATE_2025_Q48,2025,48,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,B
+GATE_2025_Q49,2025,49,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2025_Q50,2025,50,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2025_Q51,2025,51,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2025_Q52,2025,52,2,MCQ,Engineering Mathematics,Complex Analysis,"Counters, Flip-Flops & Timing Constraints",Complex Analysis,Hard,,A
+GATE_2025_Q53,2025,53,2,MCQ,Engineering Mathematics,Differential Equations,First & Higher-Order Differential Equations,Differential Equations,Medium,,B
+GATE_2025_Q54,2025,54,2,MCQ,Communications,Information Theory & Error Control Coding,"Entropy, Channel Capacity & Block Codes",Fallback,Medium,,B
+GATE_2025_Q55,2025,55,2,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,Continuous/Discrete Fourier Transforms,LTI Systems,Medium,,A
+GATE_2025_Q56,2025,56,2,MCQ,Control Systems,"Transfer Functions, Block Diagrams & SFG",Mason's Gain Formula & Block Diagrams,Fallback,Medium,,B
+GATE_2025_Q57,2025,57,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2025_Q58,2025,58,2,NAT,Engineering Mathematics,Probability & Statistics,Probability Distributions & Expectation,Probability & Statistics,Medium,,7
+GATE_2025_Q59,2025,59,2,NAT,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,3.0 to 3.0
+GATE_2025_Q60,2025,60,2,NAT,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,0.0 to 0.0
+GATE_2025_Q61,2025,61,2,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,13.32 to 13.34
+GATE_2025_Q62,2025,62,2,NAT,Digital Circuits,Combinational & Sequential Circuits,"Counters, Flip-Flops & Timing Constraints",Digital Circuits,Medium,,200 to 200
+GATE_2025_Q63,2025,63,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,0.23 to 0.24
+GATE_2025_Q64,2025,64,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Line Theory, Reflection & Matching",Electromagnetics,Medium,,6.3 to 6.5
+GATE_2025_Q65,2025,65,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetics,Medium,,0.62 to 0.63
+GATE_2026_Q1,2026,1,1,MCQ,General Aptitude,Verbal Ability,Vocabulary,Verbal Aptitude,Easy,,B
+GATE_2026_Q2,2026,2,1,MCQ,General Aptitude,Numerical Ability,Deductive Logic & Syllogisms,Quantitative Aptitude,Medium,,A
+GATE_2026_Q3,2026,3,1,MCQ,General Aptitude,Spatial/Analytical Reasoning,"Geometric Shapes, Folding & Transformations",Spatial Ability,Medium,,D
+GATE_2026_Q4,2026,4,1,NAT,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,B
+GATE_2026_Q5,2026,5,1,MCQ,General Aptitude,Numerical Ability,Vocabulary,Quantitative Aptitude,Easy,,B
+GATE_2026_Q6,2026,6,2,MCQ,General Aptitude,Verbal Ability,Vocabulary,Verbal Aptitude,Hard,,A
+GATE_2026_Q7,2026,7,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Hard,,C
+GATE_2026_Q8,2026,8,2,MCQ,General Aptitude,Numerical Ability,Arithmetic & Number Theory,Quantitative Aptitude,Medium,,C
+GATE_2026_Q9,2026,9,2,NAT,General Aptitude,Verbal Ability,Arithmetic & Number Theory,Verbal Aptitude,Medium,,C
+GATE_2026_Q10,2026,10,2,MCQ,General Aptitude,Spatial/Analytical Reasoning,Vocabulary,Spatial Ability,Hard,,C
+GATE_2026_Q11,2026,11,1,MCQ,Engineering Mathematics,Complex Analysis & Vector Calculus,"Matrices, Determinants & Eigenvalues",Vector Calculus,Easy,,A
+GATE_2026_Q12,2026,12,1,MCQ,Engineering Mathematics,Complex Analysis & Vector Calculus,K-Map Minimization & Logic Gates,Vector Calculus,Easy,,D
+GATE_2026_Q13,2026,13,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Laplace Transform Properties & ROC,General Mathematics,Easy,,D
+GATE_2026_Q14,2026,14,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,C
+GATE_2026_Q15,2026,15,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,"KCL, KVL, Nodal & Mesh Analysis",Sampling & Transforms,Medium,,D
+GATE_2026_Q16,2026,16,1,MCQ,Signals and Systems,Signal Classification & LTI System Properties,"KCL, KVL, Nodal & Mesh Analysis",Sampling & Transforms,Medium,,A
+GATE_2026_Q17,2026,17,1,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Linear & Non-Linear Op-Amp Circuits,Analog Circuits,Medium,,C
+GATE_2026_Q18,2026,18,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,D
+GATE_2026_Q19,2026,19,1,MCQ,Control Systems,"Transfer Functions, Block Diagrams & SFG",Mason's Gain Formula & Block Diagrams,Fallback,Medium,,B
+GATE_2026_Q20,2026,20,1,MCQ,Networks,Basic Circuit Analysis & Laws,K-Map Minimization & Logic Gates,Circuit Analysis,Medium,,A
+GATE_2026_Q21,2026,21,1,MCQ,Electromagnetics,Antennas & Radiation Mechanisms,"Dipole Radiation, Directivity & Friis Formula",Fallback,Medium,,B
+GATE_2026_Q22,2026,22,1,MCQ,Control Systems,Frequency Domain Analysis,"Bode Plots, Nyquist Stability & Margins",Fallback,Medium,,C
+GATE_2026_Q23,2026,23,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,A
+GATE_2026_Q24,2026,24,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Plane Wave Propagation & Polarization,Electromagnetics,Easy,,A
+GATE_2026_Q25,2026,25,1,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,A
+GATE_2026_Q26,2026,26,1,MCQ,Engineering Mathematics,Linear Algebra,"Matrices, Determinants & Eigenvalues",Linear Algebra,Medium,,B
+GATE_2026_Q27,2026,27,1,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Counters, Flip-Flops & Timing Constraints",Digital Circuits,Medium,,B
+GATE_2026_Q28,2026,28,1,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"KCL, KVL, Nodal & Mesh Analysis",Electromagnetics,Medium,,A
+GATE_2026_Q29,2026,29,1,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2026_Q30,2026,30,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,0.95 to 1.05
+GATE_2026_Q31,2026,31,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,71.50 to 72.50
+GATE_2026_Q32,2026,32,1,NAT,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,0.95 to 1.05
+GATE_2026_Q33,2026,33,1,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Rectangular Waveguides & TE/TM Modes,Electromagnetics,Medium,,20.50 to 21.50
+GATE_2026_Q34,2026,34,1,NAT,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Circuit Analysis,Medium,,20.00 to 21.00
+GATE_2026_Q35,2026,35,1,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Matrices, Determinants & Eigenvalues",Digital Circuits,Easy,,4.90 to 5.10
+GATE_2026_Q36,2026,36,2,MCQ,Engineering Mathematics,Linear Algebra & Calculus,K-Map Minimization & Logic Gates,General Mathematics,Medium,,A
+GATE_2026_Q37,2026,37,2,MCQ,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",Continuous/Discrete Fourier Transforms,Fallback,Medium,,A
+GATE_2026_Q38,2026,38,2,MCQ,Engineering Mathematics,Probability & Statistics,K-Map Minimization & Logic Gates,Probability,Medium,,A
+GATE_2026_Q39,2026,39,2,MCQ,Networks,Basic Circuit Analysis & Laws,AC Circuit Phasors & Resonance,Circuit Analysis,Medium,,B
+GATE_2026_Q40,2026,40,2,MCQ,Control Systems,Compensators & Controllers,Lead/Lag Compensation & PID Tuning,Fallback,Hard,,B
+GATE_2026_Q41,2026,41,2,MCQ,Control Systems,"Transfer Functions, Block Diagrams & SFG",Mason's Gain Formula & Block Diagrams,Fallback,Medium,,C
+GATE_2026_Q42,2026,42,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2026_Q43,2026,43,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,C
+GATE_2026_Q44,2026,44,2,MCQ,Communications,Digital Modulation & Performance,Coherent Detection & BER Formulation,Communications,Medium,,B
+GATE_2026_Q45,2026,45,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"KCL, KVL, Nodal & Mesh Analysis",Digital Circuits,Medium,,B
+GATE_2026_Q46,2026,46,2,MCQ,Networks,Basic Circuit Analysis & Laws,"KCL, KVL, Nodal & Mesh Analysis",Fallback,Medium,,B
+GATE_2026_Q47,2026,47,2,MCQ,Signals and Systems,Signal Classification & LTI System Properties,Convolution & LTI System Properties,Sampling & Transforms,Medium,,B
+GATE_2026_Q48,2026,48,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Medium,,C
+GATE_2026_Q49,2026,49,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Counters, Flip-Flops & Timing Constraints",Digital Circuits,Medium,,A
+GATE_2026_Q50,2026,50,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,"Counters, Flip-Flops & Timing Constraints",Digital Circuits,Medium,,A
+GATE_2026_Q51,2026,51,2,MCQ,Networks,Basic Circuit Analysis & Laws,"Z, Y, h & ABCD Parameters",Circuit Analysis,Medium,,D
+GATE_2026_Q52,2026,52,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,"Line Theory, Reflection & Matching",Electromagnetics,Hard,,B
+GATE_2026_Q53,2026,53,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Linear & Non-Linear Op-Amp Circuits,Analog Circuits,Medium,,C
+GATE_2026_Q54,2026,54,2,MCQ,Electronic Devices,Semiconductor Physics & PN Junctions,Energy Bands & Carrier Transport,Semiconductor Physics,Medium,,A
+GATE_2026_Q55,2026,55,2,MCQ,Communications,Digital Modulation & Performance,"Entropy, Channel Capacity & Block Codes",Communications,Medium,,C
+GATE_2026_Q56,2026,56,2,MCQ,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,A
+GATE_2026_Q57,2026,57,2,MCQ,Communications,Digital Modulation & Performance,"AM, FM, PM & Carson's Bandwidth",Communications,Medium,,A
+GATE_2026_Q58,2026,58,2,MCQ,Digital Circuits,Boolean Algebra & K-Maps,K-Map Minimization & Logic Gates,Fallback,Medium,,A
+GATE_2026_Q59,2026,59,2,NAT,Control Systems,Time & Frequency Response Stability,"KCL, KVL, Nodal & Mesh Analysis",Control Systems,Medium,,1386 to 1386
+GATE_2026_Q60,2026,60,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,2.50 to 2.60
+GATE_2026_Q61,2026,61,2,NAT,Engineering Mathematics,Linear Algebra & Calculus,"KCL, KVL, Nodal & Mesh Analysis",Calculus,Medium,,0.60 to 0.70
+GATE_2026_Q62,2026,62,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Linear & Non-Linear Op-Amp Circuits,Analog Circuits,Hard,,2.90 to 3.10
+GATE_2026_Q63,2026,63,2,NAT,Digital Circuits,Combinational & Sequential Circuits,"Multiplexers, Decoders & Arithmetic Units",Digital Circuits,Medium,,0.10 to 0.20
+GATE_2026_Q64,2026,64,2,NAT,Electronic Devices,Semiconductor Physics & PN Junctions,"KCL, KVL, Nodal & Mesh Analysis",Semiconductor Physics,Medium,,34.50 to 36.50
+GATE_2026_Q65,2026,65,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,K-Map Minimization & Logic Gates,Analog Circuits,Medium,,3.70 to 4.30
+GATE_2015_S1_Q1,2015,1,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S1_Q2,2015,2,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S1_Q3,2015,3,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S1_Q4,2015,4,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S1_Q5,2015,5,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S1_Q6,2015,6,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S1_Q7,2015,7,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S1_Q8,2015,8,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S1_Q9,2015,9,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S1_Q10,2015,10,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S1_Q11,2015,11,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,2
+GATE_2015_S1_Q12,2015,12,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S1_Q13,2015,13,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S1_Q14,2015,14,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S1_Q15,2015,15,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,0.5
+GATE_2015_S1_Q16,2015,16,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S1_Q17,2015,17,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S1_Q18,2015,18,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S1_Q19,2015,19,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,1.414
+GATE_2015_S1_Q20,2015,20,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S1_Q21,2015,21,1,NAT,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S1_Q22,2015,22,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,A
+GATE_2015_S1_Q23,2015,23,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S1_Q24,2015,24,1,NAT,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.25
+GATE_2015_S1_Q25,2015,25,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S1_Q26,2015,26,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S1_Q27,2015,27,1,NAT,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S1_Q28,2015,28,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S1_Q29,2015,29,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S1_Q30,2015,30,1,NAT,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,10
+GATE_2015_S1_Q31,2015,31,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S1_Q32,2015,32,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S1_Q33,2015,33,1,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S1_Q34,2015,34,1,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,D
+GATE_2015_S1_Q35,2015,35,1,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.7
+GATE_2015_S1_Q36,2015,36,2,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S1_Q37,2015,37,2,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S1_Q38,2015,38,2,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S1_Q39,2015,39,2,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S1_Q40,2015,40,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,15
+GATE_2015_S1_Q41,2015,41,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S1_Q42,2015,42,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,B
+GATE_2015_S1_Q43,2015,43,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S1_Q44,2015,44,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S1_Q45,2015,45,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,25
+GATE_2015_S1_Q46,2015,46,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S1_Q47,2015,47,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S1_Q48,2015,48,2,NAT,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S1_Q49,2015,49,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S1_Q50,2015,50,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,50
+GATE_2015_S1_Q51,2015,51,2,NAT,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,A
+GATE_2015_S1_Q52,2015,52,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S1_Q53,2015,53,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S1_Q54,2015,54,2,NAT,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S1_Q55,2015,55,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,100
+GATE_2015_S1_Q56,2015,56,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S1_Q57,2015,57,2,NAT,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S1_Q58,2015,58,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S1_Q59,2015,59,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S1_Q60,2015,60,2,NAT,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,0
+GATE_2015_S1_Q61,2015,61,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S1_Q62,2015,62,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S1_Q63,2015,63,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S1_Q64,2015,64,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S1_Q65,2015,65,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,1
+GATE_2015_S2_Q1,2015,1,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S2_Q2,2015,2,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S2_Q3,2015,3,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S2_Q4,2015,4,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S2_Q5,2015,5,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S2_Q6,2015,6,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S2_Q7,2015,7,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S2_Q8,2015,8,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S2_Q9,2015,9,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S2_Q10,2015,10,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S2_Q11,2015,11,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,1
+GATE_2015_S2_Q12,2015,12,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S2_Q13,2015,13,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S2_Q14,2015,14,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S2_Q15,2015,15,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,0.75
+GATE_2015_S2_Q16,2015,16,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S2_Q17,2015,17,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S2_Q18,2015,18,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S2_Q19,2015,19,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,2.0
+GATE_2015_S2_Q20,2015,20,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S2_Q21,2015,21,1,NAT,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S2_Q22,2015,22,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,B
+GATE_2015_S2_Q23,2015,23,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S2_Q24,2015,24,1,NAT,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.5
+GATE_2015_S2_Q25,2015,25,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S2_Q26,2015,26,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S2_Q27,2015,27,1,NAT,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S2_Q28,2015,28,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S2_Q29,2015,29,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S2_Q30,2015,30,1,NAT,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,12
+GATE_2015_S2_Q31,2015,31,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S2_Q32,2015,32,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S2_Q33,2015,33,1,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S2_Q34,2015,34,1,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,A
+GATE_2015_S2_Q35,2015,35,1,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.8
+GATE_2015_S2_Q36,2015,36,2,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S2_Q37,2015,37,2,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S2_Q38,2015,38,2,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S2_Q39,2015,39,2,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S2_Q40,2015,40,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,20
+GATE_2015_S2_Q41,2015,41,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S2_Q42,2015,42,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,C
+GATE_2015_S2_Q43,2015,43,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S2_Q44,2015,44,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S2_Q45,2015,45,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,30
+GATE_2015_S2_Q46,2015,46,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S2_Q47,2015,47,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S2_Q48,2015,48,2,NAT,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S2_Q49,2015,49,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S2_Q50,2015,50,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,60
+GATE_2015_S2_Q51,2015,51,2,NAT,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,B
+GATE_2015_S2_Q52,2015,52,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S2_Q53,2015,53,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S2_Q54,2015,54,2,NAT,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S2_Q55,2015,55,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,120
+GATE_2015_S2_Q56,2015,56,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S2_Q57,2015,57,2,NAT,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S2_Q58,2015,58,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S2_Q59,2015,59,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S2_Q60,2015,60,2,NAT,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,2
+GATE_2015_S2_Q61,2015,61,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S2_Q62,2015,62,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S2_Q63,2015,63,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S2_Q64,2015,64,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S2_Q65,2015,65,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,4
+GATE_2015_S3_Q1,2015,1,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q2,2015,2,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S3_Q3,2015,3,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S3_Q4,2015,4,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S3_Q5,2015,5,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S3_Q6,2015,6,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q7,2015,7,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S3_Q8,2015,8,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S3_Q9,2015,9,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S3_Q10,2015,10,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q11,2015,11,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,3
+GATE_2015_S3_Q12,2015,12,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S3_Q13,2015,13,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S3_Q14,2015,14,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q15,2015,15,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,1.25
+GATE_2015_S3_Q16,2015,16,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S3_Q17,2015,17,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S3_Q18,2015,18,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S3_Q19,2015,19,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,3.0
+GATE_2015_S3_Q20,2015,20,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q21,2015,21,1,NAT,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S3_Q22,2015,22,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,C
+GATE_2015_S3_Q23,2015,23,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S3_Q24,2015,24,1,NAT,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.8
+GATE_2015_S3_Q25,2015,25,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q26,2015,26,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S3_Q27,2015,27,1,NAT,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S3_Q28,2015,28,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q29,2015,29,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S3_Q30,2015,30,1,NAT,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,15
+GATE_2015_S3_Q31,2015,31,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S3_Q32,2015,32,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S3_Q33,2015,33,1,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q34,2015,34,1,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,B
+GATE_2015_S3_Q35,2015,35,1,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.9
+GATE_2015_S3_Q36,2015,36,2,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S3_Q37,2015,37,2,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S3_Q38,2015,38,2,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q39,2015,39,2,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S3_Q40,2015,40,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,25
+GATE_2015_S3_Q41,2015,41,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S3_Q42,2015,42,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,D
+GATE_2015_S3_Q43,2015,43,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q44,2015,44,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S3_Q45,2015,45,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,40
+GATE_2015_S3_Q46,2015,46,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S3_Q47,2015,47,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S3_Q48,2015,48,2,NAT,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q49,2015,49,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S3_Q50,2015,50,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,80
+GATE_2015_S3_Q51,2015,51,2,NAT,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,C
+GATE_2015_S3_Q52,2015,52,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S3_Q53,2015,53,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q54,2015,54,2,NAT,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S3_Q55,2015,55,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,150
+GATE_2015_S3_Q56,2015,56,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S3_Q57,2015,57,2,NAT,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S3_Q58,2015,58,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q59,2015,59,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S3_Q60,2015,60,2,NAT,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,5
+GATE_2015_S3_Q61,2015,61,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2015_S3_Q62,2015,62,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2015_S3_Q63,2015,63,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2015_S3_Q64,2015,64,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2015_S3_Q65,2015,65,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,10
+GATE_2017_S1_Q1,2017,1,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S1_Q2,2017,2,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S1_Q3,2017,3,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S1_Q4,2017,4,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S1_Q5,2017,5,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S1_Q6,2017,6,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S1_Q7,2017,7,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S1_Q8,2017,8,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S1_Q9,2017,9,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S1_Q10,2017,10,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S1_Q11,2017,11,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.5
+GATE_2017_S1_Q12,2017,12,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,A
+GATE_2017_S1_Q13,2017,13,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S1_Q14,2017,14,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S1_Q15,2017,15,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,1.5
+GATE_2017_S1_Q16,2017,16,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S1_Q17,2017,17,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S1_Q18,2017,18,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S1_Q19,2017,19,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,4.0
+GATE_2017_S1_Q20,2017,20,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S1_Q21,2017,21,1,NAT,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S1_Q22,2017,22,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S1_Q23,2017,23,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S1_Q24,2017,24,1,NAT,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.33
+GATE_2017_S1_Q25,2017,25,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,A
+GATE_2017_S1_Q26,2017,26,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S1_Q27,2017,27,1,NAT,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S1_Q28,2017,28,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S1_Q29,2017,29,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S1_Q30,2017,30,1,NAT,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,10
+GATE_2017_S1_Q31,2017,31,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S1_Q32,2017,32,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S1_Q33,2017,33,1,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S1_Q34,2017,34,1,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S1_Q35,2017,35,1,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.6
+GATE_2017_S1_Q36,2017,36,2,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S1_Q37,2017,37,2,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S1_Q38,2017,38,2,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,A
+GATE_2017_S1_Q39,2017,39,2,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S1_Q40,2017,40,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,18
+GATE_2017_S1_Q41,2017,41,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S1_Q42,2017,42,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S1_Q43,2017,43,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S1_Q44,2017,44,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S1_Q45,2017,45,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,24
+GATE_2017_S1_Q46,2017,46,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S1_Q47,2017,47,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S1_Q48,2017,48,2,NAT,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S1_Q49,2017,49,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S1_Q50,2017,50,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,48
+GATE_2017_S1_Q51,2017,51,2,NAT,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S1_Q52,2017,52,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S1_Q53,2017,53,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S1_Q54,2017,54,2,NAT,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,B
+GATE_2017_S1_Q55,2017,55,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,96
+GATE_2017_S1_Q56,2017,56,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S1_Q57,2017,57,2,NAT,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S1_Q58,2017,58,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S1_Q59,2017,59,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S1_Q60,2017,60,2,NAT,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,8
+GATE_2017_S1_Q61,2017,61,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S1_Q62,2017,62,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S1_Q63,2017,63,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S1_Q64,2017,64,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S1_Q65,2017,65,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,16
+GATE_2017_S2_Q1,2017,1,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S2_Q2,2017,2,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S2_Q3,2017,3,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S2_Q4,2017,4,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S2_Q5,2017,5,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S2_Q6,2017,6,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S2_Q7,2017,7,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S2_Q8,2017,8,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S2_Q9,2017,9,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S2_Q10,2017,10,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S2_Q11,2017,11,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,1.2
+GATE_2017_S2_Q12,2017,12,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,B
+GATE_2017_S2_Q13,2017,13,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S2_Q14,2017,14,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S2_Q15,2017,15,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.8
+GATE_2017_S2_Q16,2017,16,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S2_Q17,2017,17,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S2_Q18,2017,18,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S2_Q19,2017,19,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,3.5
+GATE_2017_S2_Q20,2017,20,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S2_Q21,2017,21,1,NAT,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S2_Q22,2017,22,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S2_Q23,2017,23,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S2_Q24,2017,24,1,NAT,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.45
+GATE_2017_S2_Q25,2017,25,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,B
+GATE_2017_S2_Q26,2017,26,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S2_Q27,2017,27,1,NAT,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S2_Q28,2017,28,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S2_Q29,2017,29,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S2_Q30,2017,30,1,NAT,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,14
+GATE_2017_S2_Q31,2017,31,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S2_Q32,2017,32,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S2_Q33,2017,33,1,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S2_Q34,2017,34,1,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S2_Q35,2017,35,1,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.75
+GATE_2017_S2_Q36,2017,36,2,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S2_Q37,2017,37,2,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S2_Q38,2017,38,2,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,B
+GATE_2017_S2_Q39,2017,39,2,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S2_Q40,2017,40,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,22
+GATE_2017_S2_Q41,2017,41,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S2_Q42,2017,42,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S2_Q43,2017,43,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S2_Q44,2017,44,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S2_Q45,2017,45,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,28
+GATE_2017_S2_Q46,2017,46,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S2_Q47,2017,47,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S2_Q48,2017,48,2,NAT,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S2_Q49,2017,49,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S2_Q50,2017,50,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,56
+GATE_2017_S2_Q51,2017,51,2,NAT,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S2_Q52,2017,52,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S2_Q53,2017,53,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S2_Q54,2017,54,2,NAT,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,C
+GATE_2017_S2_Q55,2017,55,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,112
+GATE_2017_S2_Q56,2017,56,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S2_Q57,2017,57,2,NAT,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S2_Q58,2017,58,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S2_Q59,2017,59,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S2_Q60,2017,60,2,NAT,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,4
+GATE_2017_S2_Q61,2017,61,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2017_S2_Q62,2017,62,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2017_S2_Q63,2017,63,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2017_S2_Q64,2017,64,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2017_S2_Q65,2017,65,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,8
+GATE_2019_Q1,2019,1,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2019_Q2,2019,2,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q3,2019,3,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2019_Q4,2019,4,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2019_Q5,2019,5,1,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q6,2019,6,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2019_Q7,2019,7,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2019_Q8,2019,8,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2019_Q9,2019,9,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2019_Q10,2019,10,2,MCQ,General Aptitude,Numerical Ability,Verbal,Quantitative Aptitude,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q11,2019,11,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,2.5
+GATE_2019_Q12,2019,12,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2019_Q13,2019,13,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q14,2019,14,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2019_Q15,2019,15,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.6
+GATE_2019_Q16,2019,16,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,D
+GATE_2019_Q17,2019,17,1,MCQ,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q18,2019,18,1,NAT,Engineering Mathematics,Linear Algebra & Calculus,Linear Algebra,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2019_Q19,2019,19,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,1.732
+GATE_2019_Q20,2019,20,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2019_Q21,2019,21,1,NAT,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,D
+GATE_2019_Q22,2019,22,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q23,2019,23,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2019_Q24,2019,24,1,NAT,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,0.82
+GATE_2019_Q25,2019,25,1,MCQ,Networks,Circuit Analysis & Transients,Circuit Analysis,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2019_Q26,2019,26,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q27,2019,27,1,NAT,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2019_Q28,2019,28,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2019_Q29,2019,29,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2019_Q30,2019,30,1,NAT,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,16
+GATE_2019_Q31,2019,31,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q32,2019,32,1,MCQ,Signals and Systems,LTI Systems & Fourier Transforms,LTI Systems,LTI Systems,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2019_Q33,2019,33,1,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2019_Q34,2019,34,1,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2019_Q35,2019,35,1,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,MODERATE,TEXT_COMPLETE_DIAGRAM_EXTERNAL,0.85
+GATE_2019_Q36,2019,36,2,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q37,2019,37,2,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2019_Q38,2019,38,2,MCQ,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2019_Q39,2019,39,2,NAT,Electronic Devices,Semiconductor Physics & MOSFETs,Semiconductor Physics,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2019_Q40,2019,40,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,24
+GATE_2019_Q41,2019,41,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q42,2019,42,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2019_Q43,2019,43,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2019_Q44,2019,44,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,D
+GATE_2019_Q45,2019,45,2,NAT,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,32
+GATE_2019_Q46,2019,46,2,MCQ,Analog Circuits,Op-Amps & Transistor Amplifiers,Op-Amps,Analog Circuits,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q47,2019,47,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2019_Q48,2019,48,2,NAT,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2019_Q49,2019,49,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2019_Q50,2019,50,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,64
+GATE_2019_Q51,2019,51,2,NAT,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q52,2019,52,2,MCQ,Digital Circuits,Combinational & Sequential Circuits,Combinational,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2019_Q53,2019,53,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2019_Q54,2019,54,2,NAT,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2019_Q55,2019,55,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,128
+GATE_2019_Q56,2019,56,2,MCQ,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q57,2019,57,2,NAT,Control Systems,Time & Frequency Response Stability,Time,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2019_Q58,2019,58,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_COMPLETE_DIAGRAM_EXTERNAL,C
+GATE_2019_Q59,2019,59,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2019_Q60,2019,60,2,NAT,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,6
+GATE_2019_Q61,2019,61,2,MCQ,Communications,Digital Modulation & Information Theory,Digital Modulation,Fallback,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,A
+GATE_2019_Q62,2019,62,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,B
+GATE_2019_Q63,2019,63,2,NAT,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,C
+GATE_2019_Q64,2019,64,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,D
+GATE_2019_Q65,2019,65,2,MCQ,Electromagnetics,Uniform Plane Waves & Boundary Conditions,Transmission Lines,Electromagnetics,CHALLENGING,TEXT_AND_DIAGRAM_COMPLETE,12

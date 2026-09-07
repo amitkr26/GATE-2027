@@ -1,0 +1,3 @@
+Phase,DeliverableName,ClaimedStatus,ActualStatus,ImpactLevel
+Phase 21,GATE_EC_2027_General_Aptitude_PYQ_Book.docx,Planned / Architecture Specified,NOT_GENERATED,MEDIUM
+Phase 21,Valid Blogger XML Upload Test,Theme Created,XML_ENTITY_ERRORS_PRESENT,HIGH

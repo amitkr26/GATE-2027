@@ -1,0 +1,54 @@
+subject,topic,total_questions,question_share_percentage,total_marks,mark_share_percentage,years_appeared_count,recency_score_2022_2026,priority_tier,repeated_concept_indicator
+General Aptitude,Numerical Ability,132,11.28%,203.0,11.28%,15,28,Tier S (Core),YES
+Networks,Basic Circuit Analysis & Laws,122,10.43%,191.0,10.61%,12,46,Tier S (Core),YES
+Analog Circuits,Op-Amps & Transistor Amplifiers,85,7.26%,151.0,8.39%,15,18,Tier S (Core),YES
+Digital Circuits,Combinational & Sequential Circuits,81,6.92%,145.0,8.06%,15,20,Tier S (Core),YES
+Electromagnetics,Uniform Plane Waves & Boundary Conditions,76,6.50%,126.0,7.00%,15,18,Tier S (Core),YES
+Control Systems,Time & Frequency Response Stability,61,5.21%,109.0,6.06%,15,11,Tier S (Core),YES
+Communications,Digital Modulation & Performance,62,5.30%,97.0,5.39%,12,29,Tier S (Core),YES
+Electronic Devices,Semiconductor Physics & PN Junctions,62,5.30%,95.0,5.28%,12,29,Tier S (Core),YES
+Engineering Mathematics,Linear Algebra & Calculus,71,6.07%,84.0,4.67%,14,11,Tier S (Core),YES
+Electronic Devices,Semiconductor Physics & MOSFETs,42,3.59%,66.0,3.67%,3,0,Tier A (High Yield),YES
+Signals and Systems,Signal Classification & LTI System Properties,43,3.68%,63.0,3.50%,12,19,Tier S (Core),YES
+Signals and Systems,LTI Systems & Fourier Transforms,55,4.70%,62.0,3.44%,12,4,Tier S (Core),YES
+Communications,Digital Modulation & Information Theory,24,2.05%,48.0,2.67%,3,0,Tier A (High Yield),YES
+Networks,Circuit Analysis & Transients,42,3.59%,42.0,2.33%,3,0,Tier A (High Yield),YES
+Engineering Mathematics,Probability & Statistics,23,1.97%,37.0,2.06%,11,6,Tier S (Core),YES
+General Aptitude,Verbal Ability,27,2.31%,34.0,1.89%,11,8,Tier S (Core),YES
+General Aptitude,Spatial/Analytical Reasoning,21,1.79%,33.0,1.83%,8,14,Tier S (Core),YES
+Digital Circuits,Boolean Algebra & K-Maps,18,1.54%,25.0,1.39%,10,11,Tier S (Core),YES
+Engineering Mathematics,Differential Equations,14,1.20%,24.0,1.33%,8,3,Tier A (High Yield),YES
+Engineering Mathematics,Linear Algebra,14,1.20%,22.0,1.22%,10,6,Tier S (Core),YES
+Control Systems,"Transfer Functions, Block Diagrams & SFG",9,0.77%,13.0,0.72%,7,4,Tier S (Core),YES
+Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",8,0.68%,13.0,0.72%,8,4,Tier S (Core),YES
+Analog Circuits,Transistor Amplifiers & Biasing,8,0.68%,11.0,0.61%,6,5,Tier S (Core),YES
+Engineering Mathematics,Complex Analysis & Vector Calculus,8,0.68%,11.0,0.61%,3,7,Tier S (Core),YES
+Digital Circuits,Sequential Circuits & Timing,7,0.60%,9.0,0.50%,4,3,Tier A (High Yield),YES
+Networks,Transient Analysis,6,0.51%,8.0,0.44%,5,2,Tier A (High Yield),YES
+Engineering Mathematics,Complex Analysis,4,0.34%,8.0,0.44%,4,2,Tier A (High Yield),MODERATE
+Control Systems,State Space Analysis,3,0.26%,6.0,0.33%,3,1,Tier C (Low Frequency),YES
+Analog Circuits,Diode Circuits & Power Supplies,3,0.26%,5.0,0.28%,3,1,Tier C (Low Frequency),MODERATE
+Control Systems,Transfer Functions & Block Diagrams,3,0.26%,5.0,0.28%,3,2,Tier A (High Yield),YES
+Networks,Network Theorems,3,0.26%,5.0,0.28%,3,1,Tier C (Low Frequency),YES
+Communications,Information Theory & Error Control Coding,3,0.26%,5.0,0.28%,3,2,Tier A (High Yield),YES
+Analog Circuits,Operational Amplifiers & Applications,3,0.26%,5.0,0.28%,2,3,Tier A (High Yield),MODERATE
+Communications,Random Processes & Noise in Receivers,2,0.17%,4.0,0.22%,2,0,Tier C (Low Frequency),MODERATE
+Networks,Sinusoidal Steady-State & Resonance,2,0.17%,3.0,0.17%,2,0,Tier C (Low Frequency),MODERATE
+Signals and Systems,Laplace Transform & Continuous Systems,2,0.17%,3.0,0.17%,2,0,Tier C (Low Frequency),MODERATE
+Digital Circuits,Microprocessors & Logic Families,2,0.17%,3.0,0.17%,2,0,Tier C (Low Frequency),MODERATE
+Electromagnetics,Maxwell Equations & Plane Waves,1,0.09%,2.0,0.11%,1,0,Tier C (Low Frequency),MODERATE
+Electronic Devices,MOSFET & BJT Physics,1,0.09%,2.0,0.11%,1,0,Tier C (Low Frequency),MODERATE
+Electronic Devices,PN Junction Electrostatics & Diodes,1,0.09%,2.0,0.11%,1,0,Tier C (Low Frequency),MODERATE
+Electronic Devices,Semiconductor Physics & Carrier Transport,2,0.17%,2.0,0.11%,2,0,Tier C (Low Frequency),MODERATE
+Signals and Systems,Discrete Fourier Transform & FFT,1,0.09%,2.0,0.11%,1,0,Tier C (Low Frequency),MODERATE
+Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,2,0.17%,2.0,0.11%,2,1,Tier C (Low Frequency),MODERATE
+Control Systems,Frequency Domain Analysis,2,0.17%,2.0,0.11%,2,2,Tier A (High Yield),MODERATE
+Communications,Pulse Code Modulation & Digital Baseband,1,0.09%,2.0,0.11%,1,1,Tier C (Low Frequency),MODERATE
+Networks,Two-Port Networks,1,0.09%,2.0,0.11%,1,1,Tier C (Low Frequency),MODERATE
+Control Systems,Compensators & Controllers,1,0.09%,2.0,0.11%,1,1,Tier C (Low Frequency),MODERATE
+Signals and Systems,Sampling Theorem & Reconstruction,1,0.09%,1.0,0.06%,1,0,Tier C (Low Frequency),MODERATE
+Electromagnetics,Transmission Lines & Waveguides,1,0.09%,1.0,0.06%,1,0,Tier C (Low Frequency),MODERATE
+Communications,Information Theory & Digital Baseband,1,0.09%,1.0,0.06%,1,0,Tier C (Low Frequency),MODERATE
+Analog Circuits,Diode Applications & Power Circuits,1,0.09%,1.0,0.06%,1,0,Tier C (Low Frequency),MODERATE
+Engineering Mathematics,Calculus & Differential Equations,1,0.09%,1.0,0.06%,1,0,Tier C (Low Frequency),MODERATE
+Electromagnetics,Antennas & Radiation Mechanisms,1,0.09%,1.0,0.06%,1,1,Tier C (Low Frequency),MODERATE

@@ -1,0 +1,1171 @@
+question_id,subject,year,question_type,current_solution_category,problem_complexity,required_solution_depth,priority,reason
+GATE_2012_Q11,Signals and Systems,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q12,Engineering Mathematics,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q13,Networks,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q14,Networks,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q15,Communications,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q16,Electromagnetics,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q17,Electromagnetics,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q18,Signals and Systems,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q19,Digital Circuits,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q20,Control Systems,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q21,Networks,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q22,Networks,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q23,Digital Circuits,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q24,Engineering Mathematics,2012,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q26,Communications,2012,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q27,Communications,2012,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q28,Electromagnetics,2012,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q29,Signals and Systems,2012,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q31,Signals and Systems,2012,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q32,Signals and Systems,2012,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q34,Engineering Mathematics,2012,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q36,Engineering Mathematics,2012,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q40,Electromagnetics,2012,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q43,Digital Circuits,2012,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q51,Electronic Devices,2012,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q53,Electromagnetics,2012,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2013_Q13,Communications,2013,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2013_Q17,Electronic Devices,2013,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2013_Q19,Engineering Mathematics,2013,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2013_Q20,Communications,2013,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2013_Q22,Control Systems,2013,MCQ,E,MEDIUM,CONCEPTUAL_ANALYSIS,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2013_Q26,Engineering Mathematics,2013,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2013_Q27,Engineering Mathematics,2013,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2013_Q29,Control Systems,2013,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2013_Q35,Electronic Devices,2013,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2013_Q37,Engineering Mathematics,2013,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2013_Q40,Control Systems,2013,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2013_Q41,Analog Circuits,2013,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2013_Q47,Communications,2013,MCQ,E,HIGH,FULL_DERIVATION,P0,Unsubstituted placeholder template terminating in literal NULL string.
+GATE_2012_Q61,General Aptitude,2012,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2012_Q65,General Aptitude,2012,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2013_Q61,General Aptitude,2013,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2013_Q63,General Aptitude,2013,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2013_Q65,General Aptitude,2013,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2014_Q7,General Aptitude,2014,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2014_Q10,General Aptitude,2014,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2014_Q44,Analog Circuits,2014,NAT,B,HIGH,FULL_DERIVATION,P1,Procedural methodology outline present without specific algebraic/numerical substitution.
+GATE_2014_Q45,Electronic Devices,2014,MCQ,B,HIGH,FULL_DERIVATION,P1,Procedural methodology outline present without specific algebraic/numerical substitution.
+GATE_2014_Q46,Electronic Devices,2014,NAT,B,HIGH,FULL_DERIVATION,P1,Procedural methodology outline present without specific algebraic/numerical substitution.
+GATE_2014_Q65,Electromagnetics,2014,NAT,B,HIGH,FULL_DERIVATION,P1,Procedural methodology outline present without specific algebraic/numerical substitution.
+GATE_2016_Q7,General Aptitude,2016,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2016_Q8,General Aptitude,2016,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2016_Q10,General Aptitude,2016,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2016_Q38,Engineering Mathematics,2016,NAT,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2016_Q42,Networks,2016,MCQ,B,HIGH,FULL_DERIVATION,P1,Procedural methodology outline present without specific algebraic/numerical substitution.
+GATE_2016_Q63,Electromagnetics,2016,NAT,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2016_Q65,Electromagnetics,2016,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2018_Q6,General Aptitude,2018,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2018_Q8,General Aptitude,2018,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2018_Q10,General Aptitude,2018,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2018_Q46,Networks,2018,NAT,B,HIGH,FULL_DERIVATION,P1,Procedural methodology outline present without specific algebraic/numerical substitution.
+GATE_2018_Q52,Engineering Mathematics,2018,NAT,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2018_Q58,Electromagnetics,2018,NAT,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2018_Q61,Engineering Mathematics,2018,NAT,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2018_Q65,Signals and Systems,2018,NAT,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2020_Q7,General Aptitude,2020,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2020_Q61,Control Systems,2020,NAT,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2021_Q6,General Aptitude,2021,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2021_Q8,General Aptitude,2021,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2021_Q9,General Aptitude,2021,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2021_Q63,Networks,2021,NAT,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2021_Q64,Electromagnetics,2021,NAT,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2022_Q6,General Aptitude,2022,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2022_Q9,General Aptitude,2022,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2022_Q10,General Aptitude,2022,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2022_Q39,Networks,2022,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2022_Q48,Digital Circuits,2022,MSQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2022_Q52,Electromagnetics,2022,MSQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2022_Q58,Analog Circuits,2022,NAT,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2022_Q59,Networks,2022,NAT,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2023_Q6,General Aptitude,2023,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2023_Q8,General Aptitude,2023,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2023_Q9,General Aptitude,2023,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2023_Q53,Electromagnetics,2023,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2024_Q6,General Aptitude,2024,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2024_Q7,General Aptitude,2024,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2024_Q8,General Aptitude,2024,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2024_Q10,General Aptitude,2024,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2024_Q38,Control Systems,2024,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2024_Q55,Engineering Mathematics,2024,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2024_Q65,Electronic Devices,2024,NAT,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2025_Q6,General Aptitude,2025,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2025_Q8,General Aptitude,2025,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2025_Q9,General Aptitude,2025,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2025_Q10,General Aptitude,2025,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2025_Q36,Communications,2025,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2025_Q52,Engineering Mathematics,2025,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2026_Q6,General Aptitude,2026,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2026_Q7,General Aptitude,2026,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2026_Q10,General Aptitude,2026,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2026_Q40,Control Systems,2026,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2026_Q52,Electromagnetics,2026,MCQ,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2026_Q62,Analog Circuits,2026,NAT,D,HIGH,FULL_DERIVATION,P1,High-value 2-mark hard question currently having only verification lineage.
+GATE_2012_Q30,Control Systems,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q33,Networks,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q35,Electromagnetics,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q37,Digital Circuits,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q38,Communications,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q39,Communications,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q41,Analog Circuits,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q42,Signals and Systems,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q44,Analog Circuits,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q45,Networks,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q46,Engineering Mathematics,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q47,Networks,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q48,Networks,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q49,Electronic Devices,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q50,Electronic Devices,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q52,Electromagnetics,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q54,Control Systems,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q55,Control Systems,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q62,General Aptitude,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q63,General Aptitude,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q64,General Aptitude,2012,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q28,Networks,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q30,Networks,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q31,Networks,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q32,Networks,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q33,Signals and Systems,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q34,Electronic Devices,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q36,Engineering Mathematics,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q38,Engineering Mathematics,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q39,Signals and Systems,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q42,Analog Circuits,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q43,Analog Circuits,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q44,Networks,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q45,Digital Circuits,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q46,Networks,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q48,Communications,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q49,Communications,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q50,Networks,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q51,Electromagnetics,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q52,Electromagnetics,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q53,Digital Circuits,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q54,Networks,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q55,Control Systems,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2013_Q64,General Aptitude,2013,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q4,General Aptitude,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q5,General Aptitude,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q6,General Aptitude,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q8,General Aptitude,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q9,General Aptitude,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q12,Networks,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q14,Engineering Mathematics,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q15,Engineering Mathematics,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q18,Electronic Devices,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q23,Electromagnetics,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q26,Digital Circuits,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q28,Signals and Systems,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q29,Signals and Systems,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q30,Control Systems,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q32,Communications,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q33,Communications,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q34,Networks,2014,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q36,Engineering Mathematics,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q37,Networks,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q38,Networks,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q39,Communications,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q40,Networks,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q41,Networks,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q42,Networks,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q43,Networks,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q47,Analog Circuits,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q48,Analog Circuits,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q49,Analog Circuits,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q50,Networks,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q51,Digital Circuits,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q52,Digital Circuits,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q53,Signals and Systems,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q54,Signals and Systems,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q55,Engineering Mathematics,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q56,Control Systems,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q57,Control Systems,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q58,Control Systems,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q59,Engineering Mathematics,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q60,Communications,2014,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q61,Communications,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q62,Engineering Mathematics,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q63,Electromagnetics,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2014_Q64,Electromagnetics,2014,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q6,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q6,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q6,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q7,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q7,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q7,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q8,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q8,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q8,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q9,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q9,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q9,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q10,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q10,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q10,General Aptitude,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q12,Engineering Mathematics,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q12,Engineering Mathematics,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q12,Engineering Mathematics,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q15,Engineering Mathematics,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q15,Engineering Mathematics,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q15,Engineering Mathematics,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q18,Engineering Mathematics,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q18,Engineering Mathematics,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q18,Engineering Mathematics,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q21,Networks,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q21,Networks,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q21,Networks,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q24,Networks,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q24,Networks,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q24,Networks,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q27,Signals and Systems,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q27,Signals and Systems,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q27,Signals and Systems,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q30,Signals and Systems,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q30,Signals and Systems,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q30,Signals and Systems,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q33,Electronic Devices,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q33,Electronic Devices,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q33,Electronic Devices,2015,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q36,Electronic Devices,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q36,Electronic Devices,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q36,Electronic Devices,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q37,Electronic Devices,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q37,Electronic Devices,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q37,Electronic Devices,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q38,Electronic Devices,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q38,Electronic Devices,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q38,Electronic Devices,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q39,Electronic Devices,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q39,Electronic Devices,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q39,Electronic Devices,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q40,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q40,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q40,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q41,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q41,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q41,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q42,Analog Circuits,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q42,Analog Circuits,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q42,Analog Circuits,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q43,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q43,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q43,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q44,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q44,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q44,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q45,Analog Circuits,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q45,Analog Circuits,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q45,Analog Circuits,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q46,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q46,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q46,Analog Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q47,Digital Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q47,Digital Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q47,Digital Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q48,Digital Circuits,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q48,Digital Circuits,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q48,Digital Circuits,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q49,Digital Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q49,Digital Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q49,Digital Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q50,Digital Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q50,Digital Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q50,Digital Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q51,Digital Circuits,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q51,Digital Circuits,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q51,Digital Circuits,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q52,Digital Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q52,Digital Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q52,Digital Circuits,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q53,Control Systems,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q53,Control Systems,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q53,Control Systems,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q54,Control Systems,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q54,Control Systems,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q54,Control Systems,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q55,Control Systems,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q55,Control Systems,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q55,Control Systems,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q56,Control Systems,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q56,Control Systems,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q56,Control Systems,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q57,Control Systems,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q57,Control Systems,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q57,Control Systems,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q58,Communications,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q58,Communications,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q58,Communications,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q59,Communications,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q59,Communications,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q59,Communications,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q60,Communications,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q60,Communications,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q60,Communications,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q61,Communications,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q61,Communications,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q61,Communications,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q62,Electromagnetics,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q62,Electromagnetics,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q62,Electromagnetics,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q63,Electromagnetics,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q63,Electromagnetics,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q63,Electromagnetics,2015,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q64,Electromagnetics,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q64,Electromagnetics,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q64,Electromagnetics,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S1_Q65,Electromagnetics,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S2_Q65,Electromagnetics,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2015_S3_Q65,Electromagnetics,2015,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q4,General Aptitude,2016,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q6,General Aptitude,2016,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q9,General Aptitude,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q12,Engineering Mathematics,2016,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q20,Signals and Systems,2016,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q21,Electronic Devices,2016,MCQ,B,MEDIUM,FORMULA_SUBSTITUTION,P2,Procedural methodology outline present without specific algebraic/numerical substitution.
+GATE_2016_Q24,Analog Circuits,2016,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q28,Networks,2016,MCQ,B,MEDIUM,FORMULA_SUBSTITUTION,P2,Procedural methodology outline present without specific algebraic/numerical substitution.
+GATE_2016_Q31,Networks,2016,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q32,Communications,2016,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q33,Communications,2016,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q34,Electromagnetics,2016,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q35,Electromagnetics,2016,MCQ,B,MEDIUM,FORMULA_SUBSTITUTION,P2,Procedural methodology outline present without specific algebraic/numerical substitution.
+GATE_2016_Q36,Networks,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q37,Signals and Systems,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q39,Networks,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q40,Signals and Systems,2016,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q41,Communications,2016,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q43,Networks,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q44,Networks,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q45,Signals and Systems,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q46,Electronic Devices,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q47,Electronic Devices,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q48,Electronic Devices,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q49,Electronic Devices,2016,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q50,Analog Circuits,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q51,Electronic Devices,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q52,Networks,2016,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q53,Digital Circuits,2016,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q54,Digital Circuits,2016,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q55,Control Systems,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q56,Control Systems,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q57,Communications,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q58,Communications,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q59,Digital Circuits,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q60,Signals and Systems,2016,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q61,Networks,2016,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q62,Communications,2016,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2016_Q64,Electromagnetics,2016,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q6,General Aptitude,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q6,General Aptitude,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q7,General Aptitude,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q7,General Aptitude,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q8,General Aptitude,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q8,General Aptitude,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q9,General Aptitude,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q9,General Aptitude,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q10,General Aptitude,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q10,General Aptitude,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q12,Engineering Mathematics,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q12,Engineering Mathematics,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q15,Engineering Mathematics,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q15,Engineering Mathematics,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q18,Engineering Mathematics,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q18,Engineering Mathematics,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q21,Networks,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q21,Networks,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q24,Networks,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q24,Networks,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q27,Signals and Systems,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q27,Signals and Systems,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q30,Signals and Systems,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q30,Signals and Systems,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q33,Electronic Devices,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q33,Electronic Devices,2017,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q36,Electronic Devices,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q36,Electronic Devices,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q37,Electronic Devices,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q37,Electronic Devices,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q38,Electronic Devices,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q38,Electronic Devices,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q39,Electronic Devices,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q39,Electronic Devices,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q40,Analog Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q40,Analog Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q41,Analog Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q41,Analog Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q42,Analog Circuits,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q42,Analog Circuits,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q43,Analog Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q43,Analog Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q44,Analog Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q44,Analog Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q45,Analog Circuits,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q45,Analog Circuits,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q46,Analog Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q46,Analog Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q47,Digital Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q47,Digital Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q48,Digital Circuits,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q48,Digital Circuits,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q49,Digital Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q49,Digital Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q50,Digital Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q50,Digital Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q51,Digital Circuits,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q51,Digital Circuits,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q52,Digital Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q52,Digital Circuits,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q53,Control Systems,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q53,Control Systems,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q54,Control Systems,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q54,Control Systems,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q55,Control Systems,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q55,Control Systems,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q56,Control Systems,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q56,Control Systems,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q57,Control Systems,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q57,Control Systems,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q58,Communications,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q58,Communications,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q59,Communications,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q59,Communications,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q60,Communications,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q60,Communications,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q61,Communications,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q61,Communications,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q62,Electromagnetics,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q62,Electromagnetics,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q63,Electromagnetics,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q63,Electromagnetics,2017,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q64,Electromagnetics,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q64,Electromagnetics,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S1_Q65,Electromagnetics,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2017_S2_Q65,Electromagnetics,2017,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q4,General Aptitude,2018,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q7,General Aptitude,2018,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q9,General Aptitude,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q25,Networks,2018,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q26,Communications,2018,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q27,Engineering Mathematics,2018,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q28,Electronic Devices,2018,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q29,Digital Circuits,2018,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q30,Networks,2018,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q31,Electromagnetics,2018,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q32,Communications,2018,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q33,Digital Circuits,2018,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q34,Engineering Mathematics,2018,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q35,Networks,2018,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q36,Analog Circuits,2018,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q37,Networks,2018,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q38,Communications,2018,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q39,Control Systems,2018,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q40,Digital Circuits,2018,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q41,Digital Circuits,2018,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q42,Digital Circuits,2018,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q43,Electromagnetics,2018,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q44,Engineering Mathematics,2018,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q45,Networks,2018,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q47,Networks,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q48,Analog Circuits,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q49,Signals and Systems,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q50,Engineering Mathematics,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q51,Control Systems,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q53,Electronic Devices,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q54,Electronic Devices,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q55,Electronic Devices,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q56,Digital Circuits,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q57,Digital Circuits,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q59,Electromagnetics,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q60,Engineering Mathematics,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q62,Networks,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q63,Networks,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2018_Q64,Networks,2018,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q6,General Aptitude,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q7,General Aptitude,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q8,General Aptitude,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q9,General Aptitude,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q10,General Aptitude,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q12,Engineering Mathematics,2019,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q15,Engineering Mathematics,2019,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q18,Engineering Mathematics,2019,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q21,Networks,2019,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q24,Networks,2019,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q27,Signals and Systems,2019,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q30,Signals and Systems,2019,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q33,Electronic Devices,2019,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q36,Electronic Devices,2019,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q37,Electronic Devices,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q38,Electronic Devices,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q39,Electronic Devices,2019,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q40,Analog Circuits,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q41,Analog Circuits,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q42,Analog Circuits,2019,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q43,Analog Circuits,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q44,Analog Circuits,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q45,Analog Circuits,2019,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q46,Analog Circuits,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q47,Digital Circuits,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q48,Digital Circuits,2019,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q49,Digital Circuits,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q50,Digital Circuits,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q51,Digital Circuits,2019,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q52,Digital Circuits,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q53,Control Systems,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q54,Control Systems,2019,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q55,Control Systems,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q56,Control Systems,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q57,Control Systems,2019,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q58,Communications,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q59,Communications,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q60,Communications,2019,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q61,Communications,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q62,Electromagnetics,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q63,Electromagnetics,2019,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q64,Electromagnetics,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2019_Q65,Electromagnetics,2019,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q6,General Aptitude,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q8,General Aptitude,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q9,General Aptitude,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q10,General Aptitude,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q14,Engineering Mathematics,2020,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q16,Control Systems,2020,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q20,Electromagnetics,2020,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q21,Digital Circuits,2020,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q22,Digital Circuits,2020,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q23,Networks,2020,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q27,Engineering Mathematics,2020,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q29,Networks,2020,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q30,Networks,2020,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q31,Networks,2020,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q32,Analog Circuits,2020,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q36,Networks,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q37,Analog Circuits,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q38,Signals and Systems,2020,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q39,Engineering Mathematics,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q40,Analog Circuits,2020,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q41,Control Systems,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q42,Networks,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q43,Signals and Systems,2020,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q44,Analog Circuits,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q45,Networks,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q46,Engineering Mathematics,2020,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q47,Networks,2020,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q48,Control Systems,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q49,Control Systems,2020,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q50,Electromagnetics,2020,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q51,Digital Circuits,2020,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q52,Engineering Mathematics,2020,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q53,Networks,2020,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q54,Electronic Devices,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q55,Electronic Devices,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q56,Digital Circuits,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q57,Engineering Mathematics,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q58,Electromagnetics,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q59,Engineering Mathematics,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q60,Networks,2020,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q62,Electronic Devices,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q63,Digital Circuits,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2020_Q65,Networks,2020,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q7,General Aptitude,2021,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q10,General Aptitude,2021,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q12,Networks,2021,NAT,B,MEDIUM,FULL_DERIVATION,P2,Procedural methodology outline present without specific algebraic/numerical substitution.
+GATE_2021_Q14,Analog Circuits,2021,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q18,Electronic Devices,2021,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q20,Electromagnetics,2021,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q21,Electromagnetics,2021,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q23,Electromagnetics,2021,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q24,Electromagnetics,2021,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q27,Networks,2021,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q29,Digital Circuits,2021,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q31,Digital Circuits,2021,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q32,Networks,2021,MCQ,B,MEDIUM,FORMULA_SUBSTITUTION,P2,Procedural methodology outline present without specific algebraic/numerical substitution.
+GATE_2021_Q34,Signals and Systems,2021,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q36,Signals and Systems,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q37,Signals and Systems,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q38,Signals and Systems,2021,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q39,Electronic Devices,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q40,Engineering Mathematics,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q41,Engineering Mathematics,2021,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q42,Engineering Mathematics,2021,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q43,Digital Circuits,2021,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q44,Engineering Mathematics,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q45,Engineering Mathematics,2021,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q46,Engineering Mathematics,2021,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q47,Communications,2021,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q48,Communications,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q49,Communications,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q50,Communications,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q51,Communications,2021,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q52,Communications,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q53,Signals and Systems,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q54,Networks,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q55,Communications,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q56,Networks,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q57,Engineering Mathematics,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q58,Networks,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q59,Engineering Mathematics,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q60,Electronic Devices,2021,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q61,Electronic Devices,2021,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q62,Networks,2021,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2021_Q65,Networks,2021,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q7,General Aptitude,2022,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q8,General Aptitude,2022,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q31,Communications,2022,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q32,Networks,2022,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q33,Signals and Systems,2022,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q34,Electronic Devices,2022,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q35,Communications,2022,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q36,Networks,2022,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q37,Engineering Mathematics,2022,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q38,Networks,2022,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q40,Engineering Mathematics,2022,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q41,Analog Circuits,2022,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q42,Analog Circuits,2022,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q43,Digital Circuits,2022,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q44,Networks,2022,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q45,Networks,2022,MSQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q46,Signals and Systems,2022,MSQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q47,Analog Circuits,2022,MSQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q49,Digital Circuits,2022,MSQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q50,Signals and Systems,2022,MSQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q51,Digital Circuits,2022,MSQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q53,Networks,2022,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q54,Networks,2022,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q55,Signals and Systems,2022,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q56,Electronic Devices,2022,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q57,Analog Circuits,2022,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q60,Control Systems,2022,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q61,Networks,2022,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q62,Communications,2022,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q63,Communications,2022,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q64,Engineering Mathematics,2022,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2022_Q65,Electromagnetics,2022,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q7,General Aptitude,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q10,General Aptitude,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q31,Digital Circuits,2023,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q32,Networks,2023,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q33,Networks,2023,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q34,Digital Circuits,2023,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q35,Networks,2023,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q36,Communications,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q37,Engineering Mathematics,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q38,Engineering Mathematics,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q39,Analog Circuits,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q40,Analog Circuits,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q41,Control Systems,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q42,Control Systems,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q43,Engineering Mathematics,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q44,Networks,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q45,Communications,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q46,Analog Circuits,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q47,Signals and Systems,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q48,Signals and Systems,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q49,Signals and Systems,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q50,Communications,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q51,Electromagnetics,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q52,Electromagnetics,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q54,Electromagnetics,2023,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q55,Engineering Mathematics,2023,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q56,Electronic Devices,2023,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q57,Control Systems,2023,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q58,Signals and Systems,2023,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q59,Communications,2023,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q60,Electromagnetics,2023,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q61,Electronic Devices,2023,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q62,Analog Circuits,2023,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q63,Digital Circuits,2023,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q64,Digital Circuits,2023,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2023_Q65,Communications,2023,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q4,General Aptitude,2024,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q9,General Aptitude,2024,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q27,Networks,2024,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q28,Digital Circuits,2024,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q29,Communications,2024,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q30,Communications,2024,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q31,Networks,2024,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q32,Networks,2024,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q33,Engineering Mathematics,2024,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q34,Communications,2024,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q35,Analog Circuits,2024,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q36,Digital Circuits,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q37,Control Systems,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q39,Electromagnetics,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q40,Digital Circuits,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q41,Digital Circuits,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q42,Networks,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q43,Engineering Mathematics,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q44,Signals and Systems,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q45,Communications,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q46,Digital Circuits,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q47,Communications,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q48,Signals and Systems,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q49,Analog Circuits,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q50,Analog Circuits,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q51,Electronic Devices,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q52,Electronic Devices,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q53,Control Systems,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q54,Networks,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q56,Networks,2024,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q57,Communications,2024,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q58,Engineering Mathematics,2024,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q59,Signals and Systems,2024,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q60,Networks,2024,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q61,Electronic Devices,2024,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q62,Networks,2024,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q63,Electronic Devices,2024,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2024_Q64,Networks,2024,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q7,General Aptitude,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q32,Engineering Mathematics,2025,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q33,Communications,2025,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q34,Analog Circuits,2025,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q35,Analog Circuits,2025,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q37,Communications,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q39,Networks,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q40,Engineering Mathematics,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q41,Digital Circuits,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q42,Communications,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q43,Analog Circuits,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q44,Digital Circuits,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q45,Networks,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q46,Electronic Devices,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q47,Networks,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q48,Electronic Devices,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q49,Networks,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q50,Networks,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q51,Networks,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q53,Engineering Mathematics,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q54,Communications,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q55,Signals and Systems,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q56,Control Systems,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q57,Networks,2025,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q58,Engineering Mathematics,2025,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q59,Digital Circuits,2025,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q60,Communications,2025,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q61,Networks,2025,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q62,Digital Circuits,2025,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q63,Electronic Devices,2025,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q64,Electromagnetics,2025,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2025_Q65,Electromagnetics,2025,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q4,General Aptitude,2026,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q8,General Aptitude,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q9,General Aptitude,2026,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q30,Networks,2026,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q31,Networks,2026,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q32,Communications,2026,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q33,Electromagnetics,2026,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q34,Networks,2026,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q35,Digital Circuits,2026,NAT,D,MEDIUM,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q36,Engineering Mathematics,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q37,Signals and Systems,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q38,Engineering Mathematics,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q39,Networks,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q41,Control Systems,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q42,Networks,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q43,Networks,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q44,Communications,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q45,Digital Circuits,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q46,Networks,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q47,Signals and Systems,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q48,Digital Circuits,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q49,Digital Circuits,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q50,Digital Circuits,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q51,Networks,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q53,Analog Circuits,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q54,Electronic Devices,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q55,Communications,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q56,Digital Circuits,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q57,Communications,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q58,Digital Circuits,2026,MCQ,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q59,Control Systems,2026,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q60,Electronic Devices,2026,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q61,Engineering Mathematics,2026,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q63,Digital Circuits,2026,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q64,Electronic Devices,2026,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2026_Q65,Analog Circuits,2026,NAT,D,HIGH,FULL_DERIVATION,P2,Numerical/analytical question requiring step-by-step calculation.
+GATE_2012_Q1,Analog Circuits,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q2,Communications,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q3,Communications,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q4,Electromagnetics,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q5,Electromagnetics,2012,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q6,Digital Circuits,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q7,Communications,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q8,Analog Circuits,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q9,Networks,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q10,Networks,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q25,Networks,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q57,General Aptitude,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q58,General Aptitude,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q59,General Aptitude,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q60,General Aptitude,2012,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q1,Digital Circuits,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q2,Engineering Mathematics,2013,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q3,Signals and Systems,2013,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q4,Electronic Devices,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q5,Electronic Devices,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q6,Engineering Mathematics,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q7,Engineering Mathematics,2013,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q8,Signals and Systems,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q9,Control Systems,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q10,Analog Circuits,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q11,Networks,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q12,Digital Circuits,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q14,Signals and Systems,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q15,Analog Circuits,2013,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q16,Signals and Systems,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q18,Signals and Systems,2013,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q21,Networks,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q23,Networks,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q24,Electromagnetics,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q25,Networks,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q56,General Aptitude,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q57,General Aptitude,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q58,General Aptitude,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q59,General Aptitude,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2013_Q60,General Aptitude,2013,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q1,General Aptitude,2014,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q2,General Aptitude,2014,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q3,General Aptitude,2014,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q11,Networks,2014,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q13,Networks,2014,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q16,Networks,2014,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q17,Networks,2014,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q19,Electronic Devices,2014,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q20,Electronic Devices,2014,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q21,Analog Circuits,2014,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q22,Analog Circuits,2014,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q24,Electronic Devices,2014,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q25,Digital Circuits,2014,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q27,Signals and Systems,2014,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q31,Control Systems,2014,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2014_Q35,Electromagnetics,2014,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q1,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q1,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q1,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q2,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q2,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q2,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q3,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q3,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q3,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q4,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q4,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q4,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q5,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q5,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q5,General Aptitude,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q11,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q11,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q11,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q13,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q13,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q13,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q14,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q14,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q14,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q16,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q16,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q16,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q17,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q17,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q17,Engineering Mathematics,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q19,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q19,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q19,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q20,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q20,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q20,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q22,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q22,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q22,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q23,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q23,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q23,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q25,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q25,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q25,Networks,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q26,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q26,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q26,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q28,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q28,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q28,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q29,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q29,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q29,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q31,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q31,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q31,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q32,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q32,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q32,Signals and Systems,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q34,Electronic Devices,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q34,Electronic Devices,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q34,Electronic Devices,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S1_Q35,Electronic Devices,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S2_Q35,Electronic Devices,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2015_S3_Q35,Electronic Devices,2015,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q1,General Aptitude,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q2,General Aptitude,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q3,General Aptitude,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q5,General Aptitude,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q11,Communications,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q13,Networks,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q14,Digital Circuits,2016,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q15,Networks,2016,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q16,Signals and Systems,2016,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q17,Signals and Systems,2016,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q18,Signals and Systems,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q19,Networks,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q22,Electronic Devices,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q23,Analog Circuits,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q25,Analog Circuits,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q26,Digital Circuits,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q27,Networks,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q29,Control Systems,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2016_Q30,Control Systems,2016,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q1,General Aptitude,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q1,General Aptitude,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q2,General Aptitude,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q2,General Aptitude,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q3,General Aptitude,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q3,General Aptitude,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q4,General Aptitude,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q4,General Aptitude,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q5,General Aptitude,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q5,General Aptitude,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q11,Engineering Mathematics,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q11,Engineering Mathematics,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q13,Engineering Mathematics,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q13,Engineering Mathematics,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q14,Engineering Mathematics,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q14,Engineering Mathematics,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q16,Engineering Mathematics,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q16,Engineering Mathematics,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q17,Engineering Mathematics,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q17,Engineering Mathematics,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q19,Networks,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q19,Networks,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q20,Networks,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q20,Networks,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q22,Networks,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q22,Networks,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q23,Networks,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q23,Networks,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q25,Networks,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q25,Networks,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q26,Signals and Systems,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q26,Signals and Systems,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q28,Signals and Systems,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q28,Signals and Systems,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q29,Signals and Systems,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q29,Signals and Systems,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q31,Signals and Systems,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q31,Signals and Systems,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q32,Signals and Systems,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q32,Signals and Systems,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q34,Electronic Devices,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q34,Electronic Devices,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S1_Q35,Electronic Devices,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2017_S2_Q35,Electronic Devices,2017,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q1,General Aptitude,2018,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q2,General Aptitude,2018,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q3,General Aptitude,2018,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q5,General Aptitude,2018,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q11,Analog Circuits,2018,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q12,Analog Circuits,2018,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q13,Analog Circuits,2018,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q14,Networks,2018,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q15,Control Systems,2018,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q16,Communications,2018,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q17,Electronic Devices,2018,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q18,Digital Circuits,2018,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q19,Digital Circuits,2018,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q20,Electromagnetics,2018,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q21,Engineering Mathematics,2018,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q22,Networks,2018,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q23,Signals and Systems,2018,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2018_Q24,Signals and Systems,2018,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q1,General Aptitude,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q2,General Aptitude,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q3,General Aptitude,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q4,General Aptitude,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q5,General Aptitude,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q11,Engineering Mathematics,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q13,Engineering Mathematics,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q14,Engineering Mathematics,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q16,Engineering Mathematics,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q17,Engineering Mathematics,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q19,Networks,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q20,Networks,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q22,Networks,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q23,Networks,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q25,Networks,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q26,Signals and Systems,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q28,Signals and Systems,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q29,Signals and Systems,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q31,Signals and Systems,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q32,Signals and Systems,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q34,Electronic Devices,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2019_Q35,Electronic Devices,2019,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q1,General Aptitude,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q2,General Aptitude,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q3,General Aptitude,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q4,General Aptitude,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q5,General Aptitude,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q11,Digital Circuits,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q12,Networks,2020,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q13,Signals and Systems,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q15,Digital Circuits,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q17,Engineering Mathematics,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q18,Analog Circuits,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q19,Signals and Systems,2020,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q24,Electronic Devices,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q25,Networks,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q26,Electronic Devices,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q28,Communications,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q33,Engineering Mathematics,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q34,Engineering Mathematics,2020,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2020_Q35,Electromagnetics,2020,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q1,General Aptitude,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q2,General Aptitude,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q3,General Aptitude,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q4,General Aptitude,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q5,General Aptitude,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q11,Control Systems,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q13,Analog Circuits,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q15,Analog Circuits,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q16,Electronic Devices,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q17,Electronic Devices,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q19,Digital Circuits,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q22,Electromagnetics,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q28,Control Systems,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q30,Digital Circuits,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q33,Networks,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2021_Q35,Signals and Systems,2021,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q1,General Aptitude,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q2,General Aptitude,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q3,General Aptitude,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q4,General Aptitude,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q5,General Aptitude,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q11,Engineering Mathematics,2022,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q12,Engineering Mathematics,2022,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q13,Networks,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q14,Networks,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q15,Signals and Systems,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q16,Electronic Devices,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q17,Electronic Devices,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q18,Electronic Devices,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q19,Digital Circuits,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q20,Electronic Devices,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q21,Control Systems,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q22,Control Systems,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q23,Communications,2022,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q24,Electromagnetics,2022,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q25,Engineering Mathematics,2022,MSQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q26,Analog Circuits,2022,MSQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q27,Digital Circuits,2022,MSQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q28,Networks,2022,MSQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q29,Communications,2022,MSQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2022_Q30,Electromagnetics,2022,MSQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q1,General Aptitude,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q2,General Aptitude,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q3,General Aptitude,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q4,General Aptitude,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q5,General Aptitude,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q11,Engineering Mathematics,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q12,Engineering Mathematics,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q13,Signals and Systems,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q14,Engineering Mathematics,2023,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q15,Engineering Mathematics,2023,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q16,Electronic Devices,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q17,Electronic Devices,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q18,Networks,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q19,Electronic Devices,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q20,Electromagnetics,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q21,Analog Circuits,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q22,Analog Circuits,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q23,Digital Circuits,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q24,Digital Circuits,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q25,Control Systems,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q26,Signals and Systems,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q27,Signals and Systems,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q28,Signals and Systems,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q29,Signals and Systems,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2023_Q30,Communications,2023,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q1,General Aptitude,2024,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q2,General Aptitude,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q3,General Aptitude,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q5,General Aptitude,2024,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q11,Engineering Mathematics,2024,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q12,Control Systems,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q13,Control Systems,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q14,Control Systems,2024,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q15,Electromagnetics,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q16,Engineering Mathematics,2024,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q17,Electronic Devices,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q18,Electronic Devices,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q19,Digital Circuits,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q20,Engineering Mathematics,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q21,Signals and Systems,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q22,Electronic Devices,2024,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q23,Analog Circuits,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q24,Signals and Systems,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q25,Digital Circuits,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2024_Q26,Electronic Devices,2024,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q1,General Aptitude,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q2,General Aptitude,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q3,General Aptitude,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q4,General Aptitude,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q5,General Aptitude,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q11,Engineering Mathematics,2025,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q12,Networks,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q13,Engineering Mathematics,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q14,Communications,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q15,Communications,2025,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q16,Control Systems,2025,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q17,Signals and Systems,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q18,Signals and Systems,2025,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q19,Networks,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q20,Networks,2025,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q21,Analog Circuits,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q22,Analog Circuits,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q23,Digital Circuits,2025,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q24,Digital Circuits,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q25,Communications,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q26,Control Systems,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q27,Signals and Systems,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q29,Analog Circuits,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q30,Analog Circuits,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2025_Q31,Electronic Devices,2025,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q1,General Aptitude,2026,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q2,General Aptitude,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q3,General Aptitude,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q5,General Aptitude,2026,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q11,Engineering Mathematics,2026,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q12,Engineering Mathematics,2026,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q13,Engineering Mathematics,2026,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q14,Electronic Devices,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q15,Signals and Systems,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q16,Signals and Systems,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q17,Analog Circuits,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q18,Networks,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q19,Control Systems,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q20,Networks,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q21,Electromagnetics,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q22,Control Systems,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q23,Networks,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q24,Electromagnetics,2026,MCQ,D,LOW,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q25,Electronic Devices,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q26,Engineering Mathematics,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q27,Digital Circuits,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q28,Electromagnetics,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2026_Q29,Networks,2026,MCQ,D,MEDIUM,CONCEPTUAL_ANALYSIS,P3,Conceptual question requiring underlying physical/theoretical explanation.
+GATE_2012_Q56,General Aptitude,2012,MCQ,A,MEDIUM,FULL_DERIVATION,P4,Fully worked step-by-step mathematical derivation already complete in canonical build.
+GATE_2013_Q62,General Aptitude,2013,MCQ,A,HIGH,FULL_DERIVATION,P4,Fully worked step-by-step mathematical derivation already complete in canonical build.
+GATE_2020_Q64,Signals and Systems,2020,MCQ,A,HIGH,FULL_DERIVATION,P4,Fully worked step-by-step mathematical derivation already complete in canonical build.
+GATE_2021_Q25,Electromagnetics,2021,MCQ,A,MEDIUM,FULL_DERIVATION,P4,Fully worked step-by-step mathematical derivation already complete in canonical build.
+GATE_2021_Q26,Electromagnetics,2021,MCQ,A,MEDIUM,FULL_DERIVATION,P4,Fully worked step-by-step mathematical derivation already complete in canonical build.
+GATE_2025_Q28,Communications,2025,MSQ,A,MEDIUM,FULL_DERIVATION,P4,Fully worked step-by-step mathematical derivation already complete in canonical build.
+GATE_2025_Q38,Signals and Systems,2025,MCQ,A,HIGH,FULL_DERIVATION,P4,Fully worked step-by-step mathematical derivation already complete in canonical build.

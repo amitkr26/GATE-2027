@@ -1,0 +1,16 @@
+year,claimed_sessions,officially_verified_sessions,paper_identifier,session_identifier,exam_date,exam_shift,question_count,distinct_question_paper,evidence_source,evidence_level,confidence,audit_status
+2012,1,1,GATE 2012 EC Paper,Single Session,2012-02-12,Forenoon,65,YES,Official IIT Delhi Notification & Paper,LEVEL_1_OFFICIAL,HIGHEST,PASS
+2013,1,1,GATE 2013 EC Paper (Booklet EC-A),Single Session,2013-02-10,Forenoon,65,YES,Official IIT Bombay Notification & Paper,LEVEL_1_OFFICIAL,HIGHEST,PASS
+2014,1,4 (Set 1–4),GATE 2014 EC Paper (Set 1),Session 1 (Set 1),2014-02-15,Forenoon,65,YES (Set 1 of 4 Multi-Session Sets),Official IIT Kharagpur Portal,LEVEL_1_OFFICIAL,HIGH,PASS (Canonical Set 1 Included)
+2015,3,3 (Shift 1–3),"GATE 2015 EC Sessions 1, 2, 3","31st Jan S1, 31st Jan S2, 1st Feb S1",2015-01-31 & 2015-02-01,Multi-Shift,195,YES (3 Completely Distinct Question Papers),Official IIT Kanpur Notification & Paper EC2015.pdf,LEVEL_1_OFFICIAL,HIGHEST,PASS (All 3 Shifts Included)
+2016,1,3 (Set 1–3),GATE 2016 EC Paper (Set 1),Session 1 (Set 1),2016-02-07,Forenoon,65,YES (Set 1 of 3 Multi-Session Sets),Official IISc Bangalore Portal,LEVEL_1_OFFICIAL,HIGH,PASS (Canonical Set 1 Included)
+2017,2,2 (Session 1 & 2),GATE 2017 EC Sessions 1 & 2,5th Feb Morning & Afternoon,2017-02-05,Morning & Afternoon,130,YES (2 Completely Distinct Question Papers),Official IIT Roorkee Notification & EC2-2017.pdf,LEVEL_1_OFFICIAL,HIGHEST,PASS (Both Sessions Included)
+2018,1,1,GATE 2018 EC Paper (Set 5),Single Session,2018-02-10,Forenoon,65,YES,Official IIT Guwahati Notification & Paper,LEVEL_1_OFFICIAL,HIGHEST,PASS
+2019,1,1,GATE 2019 EC Paper,Single Session (Shift 1),2019-02-09,Forenoon,65,YES,Official IIT Madras Notification & Paper,LEVEL_1_OFFICIAL,HIGHEST,PASS
+2020,1,1,GATE 2020 EC Paper,Single Session,2020-02-02,Forenoon,65,YES,Official IIT Delhi Portal & Paper,LEVEL_1_OFFICIAL,HIGHEST,PASS
+2021,1,1,GATE 2021 EC Paper,Single Session,2021-02-07,Afternoon,65,YES,Official IIT Bombay Portal & Paper,LEVEL_1_OFFICIAL,HIGHEST,PASS
+2022,1,1,GATE 2022 EC Paper,Single Session,2022-02-06,Forenoon,65,YES,Official IIT Kharagpur Portal & Paper,LEVEL_1_OFFICIAL,HIGHEST,PASS
+2023,1,1,GATE 2023 EC Paper,Single Session,2023-02-05,Forenoon,65,YES,Official IIT Kanpur Portal & Paper,LEVEL_1_OFFICIAL,HIGHEST,PASS
+2024,1,1,GATE 2024 EC Paper,Single Session,2024-02-11,Forenoon,65,YES,Official IISc Bangalore Portal & Paper,LEVEL_1_OFFICIAL,HIGHEST,PASS
+2025,1,1,GATE 2025 EC Paper,Single Session,2025-02-09,Forenoon,65,YES,Official IIT Roorkee Portal & Paper,LEVEL_1_OFFICIAL,HIGHEST,PASS
+2026,1,1,GATE 2026 EC Paper,Single Session,2026-02-08,Forenoon,65,YES,Official Organizing Committee Paper,LEVEL_1_OFFICIAL,HIGHEST,PASS

@@ -1,0 +1,781 @@
+question_id,year,question_number,subject,topic,question_type,text_length_chars,options_present,fidelity_classification,auditor_notes
+GATE_2012_Q1,2012,1,General Aptitude,Digital Modulation & Performance,MCQ,2012,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q2,2012,2,General Aptitude,Random Processes & Noise in Receivers,MCQ,289,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q3,2012,3,General Aptitude,Baseband Transmission & Matched Filter,MCQ,287,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q4,2012,4,General Aptitude,Uniform Plane Waves & Boundary Conditions,MCQ,495,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q5,2012,5,General Aptitude,Uniform Plane Waves & Boundary Conditions,MCQ,558,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q6,2012,6,General Aptitude,Basic Circuit Analysis & Laws,MCQ,203,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q7,2012,7,General Aptitude,Digital Modulation & Performance,MCQ,211,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q8,2012,8,General Aptitude,Basic Circuit Analysis & Laws,MCQ,285,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q9,2012,9,General Aptitude,Transient Analysis,MCQ,288,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q10,2012,10,General Aptitude,Basic Circuit Analysis & Laws,MCQ,155,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q11,2012,11,Signals and Systems,Laplace Transform & Continuous Systems,MCQ,445,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q12,2012,12,Engineering Mathematics,Differential Equations,MCQ,179,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q13,2012,13,Networks,Basic Circuit Analysis & Laws,MCQ,266,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q14,2012,14,Networks,Basic Circuit Analysis & Laws,MCQ,135,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q15,2012,15,Digital Circuits,Combinational Logic Design,MCQ,358,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q16,2012,16,Electromagnetics,Transmission Lines & Smith Chart,MCQ,296,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q17,2012,17,Electromagnetics,Antennas & Radiation Mechanisms,MCQ,411,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q18,2012,18,Signals and Systems,Z-Transform & Discrete Systems,MCQ,207,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q19,2012,19,Digital Circuits,Boolean Algebra & K-Maps,MCQ,213,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q20,2012,20,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,312,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q21,2012,21,Networks,Basic Circuit Analysis & Laws,MCQ,144,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q22,2012,22,Networks,Basic Circuit Analysis & Laws,MCQ,208,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q23,2012,23,Digital Circuits,Sequential Circuits & Timing,MCQ,394,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q24,2012,24,Networks,Basic Circuit Analysis & Laws,MCQ,0,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q25,2012,25,Networks,Basic Circuit Analysis & Laws,MCQ,33,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q26,2012,26,Digital Circuits,Sequential Circuits & Timing,MCQ,9028,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q27,2012,27,Communications,Digital Modulation & Performance,MCQ,516,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q28,2012,28,Electromagnetics,Transmission Lines & Smith Chart,MCQ,288,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q29,2012,29,Signals and Systems,Signal Classification & LTI System Properties,MCQ,270,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q30,2012,30,Networks,Basic Circuit Analysis & Laws,MCQ,215,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q31,2012,31,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",MCQ,347,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q32,2012,32,Signals and Systems,Signal Classification & LTI System Properties,MCQ,487,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q33,2012,33,Networks,Network Theorems,MCQ,241,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q34,2012,34,Engineering Mathematics,Differential Equations,MCQ,235,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q35,2012,35,Networks,Basic Circuit Analysis & Laws,MCQ,213,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q36,2012,36,Communications,Digital Modulation & Performance,MCQ,379,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q37,2012,37,Networks,Basic Circuit Analysis & Laws,MCQ,269,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q38,2012,38,Networks,Basic Circuit Analysis & Laws,MCQ,244,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q39,2012,39,Networks,Basic Circuit Analysis & Laws,MCQ,355,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q40,2012,40,Electromagnetics,Waveguides & Resonators,MCQ,582,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q41,2012,41,Networks,Basic Circuit Analysis & Laws,MCQ,289,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q42,2012,42,Signals and Systems,Signal Classification & LTI System Properties,MCQ,206,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q43,2012,43,Digital Circuits,Combinational Logic Design,MCQ,442,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q44,2012,44,Networks,Basic Circuit Analysis & Laws,MCQ,171,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q45,2012,45,Networks,Basic Circuit Analysis & Laws,MCQ,155,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q46,2012,46,Networks,Basic Circuit Analysis & Laws,MCQ,123,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q47,2012,47,Networks,Two-Port Networks,MCQ,727,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q48,2012,48,Networks,Basic Circuit Analysis & Laws,MCQ,135,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q49,2012,49,Networks,Basic Circuit Analysis & Laws,MCQ,623,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q50,2012,50,Networks,Basic Circuit Analysis & Laws,MCQ,113,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q51,2012,51,Electronic Devices,PN Junction Electrostatics & Diodes,MCQ,485,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q52,2012,52,Networks,Basic Circuit Analysis & Laws,MCQ,251,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q53,2012,53,Control Systems,Compensators & Controllers,MCQ,456,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q54,2012,54,Networks,Basic Circuit Analysis & Laws,MCQ,0,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q55,2012,55,Networks,Basic Circuit Analysis & Laws,MCQ,427,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q56,2012,56,General Aptitude,Spatial/Analytical Reasoning,MCQ,18169,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q57,2012,57,General Aptitude,Verbal Ability,MCQ,271,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q58,2012,58,General Aptitude,Verbal Ability,MCQ,256,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q59,2012,59,General Aptitude,Numerical Ability,MCQ,0,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q60,2012,60,General Aptitude,Numerical Ability,MCQ,37,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q61,2012,61,General Aptitude,Spatial/Analytical Reasoning,MCQ,20004,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2012_Q62,2012,62,General Aptitude,Numerical Ability,MCQ,220,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q63,2012,63,General Aptitude,Numerical Ability,MCQ,283,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q64,2012,64,General Aptitude,Numerical Ability,MCQ,0,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2012_Q65,2012,65,General Aptitude,Spatial/Analytical Reasoning,MCQ,21256,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q1,2013,1,General Aptitude,Boolean Algebra & K-Maps,MCQ,2127,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q2,2013,2,General Aptitude,Basic Circuit Analysis & Laws,MCQ,394,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q3,2013,3,General Aptitude,Signal Classification & LTI System Properties,MCQ,325,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q4,2013,4,General Aptitude,Boolean Algebra & K-Maps,MCQ,435,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q5,2013,5,General Aptitude,Basic Circuit Analysis & Laws,MCQ,344,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q6,2013,6,General Aptitude,Basic Circuit Analysis & Laws,MCQ,331,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q7,2013,7,General Aptitude,Vector Calculus,MCQ,104,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q8,2013,8,General Aptitude,Signal Classification & LTI System Properties,MCQ,213,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q9,2013,9,General Aptitude,Frequency Domain Analysis,MCQ,294,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q10,2013,10,General Aptitude,Operational Amplifiers & Applications,MCQ,407,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q11,2013,11,Networks,Basic Circuit Analysis & Laws,MCQ,301,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q12,2013,12,Networks,Basic Circuit Analysis & Laws,MCQ,283,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q13,2013,13,Communications,Digital Modulation & Performance,MCQ,212,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q14,2013,14,Networks,Basic Circuit Analysis & Laws,MCQ,373,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q15,2013,15,Networks,Basic Circuit Analysis & Laws,MCQ,409,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q16,2013,16,Signals and Systems,Sampling Theorem & Reconstruction,MCQ,209,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q17,2013,17,Electromagnetics,Waveguides & Resonators,MCQ,285,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q18,2013,18,Signals and Systems,Signal Classification & LTI System Properties,MCQ,384,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q19,2013,19,Engineering Mathematics,Linear Algebra,MCQ,327,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q20,2013,20,Communications,Digital Modulation & Performance,MCQ,235,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q21,2013,21,Networks,Basic Circuit Analysis & Laws,MCQ,191,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q22,2013,22,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,165,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q23,2013,23,Networks,Network Theorems,MCQ,241,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q24,2013,24,Networks,Basic Circuit Analysis & Laws,MCQ,0,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q25,2013,25,Networks,Basic Circuit Analysis & Laws,MCQ,33,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q26,2013,26,Analog Circuits,Operational Amplifiers & Applications,MCQ,9526,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q27,2013,27,Engineering Mathematics,Linear Algebra,MCQ,323,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q28,2013,28,Networks,Network Theorems,MCQ,285,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q29,2013,29,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,536,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q30,2013,30,Networks,Basic Circuit Analysis & Laws,MCQ,283,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q31,2013,31,Networks,Basic Circuit Analysis & Laws,MCQ,503,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q32,2013,32,Networks,Basic Circuit Analysis & Laws,MCQ,376,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q33,2013,33,Signals and Systems,Signal Classification & LTI System Properties,MCQ,382,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q34,2013,34,Networks,Basic Circuit Analysis & Laws,MCQ,380,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q35,2013,35,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,MCQ,632,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q36,2013,36,Signals and Systems,Laplace Transform & Continuous Systems,MCQ,420,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q37,2013,37,Engineering Mathematics,Differential Equations,MCQ,678,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q38,2013,38,Engineering Mathematics,Probability & Statistics,MCQ,323,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q39,2013,39,Signals and Systems,Discrete Fourier Transform & FFT,MCQ,534,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q40,2013,40,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,224,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q41,2013,41,Analog Circuits,Operational Amplifiers & Applications,MCQ,111,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q42,2013,42,Networks,Basic Circuit Analysis & Laws,MCQ,524,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q43,2013,43,Networks,Basic Circuit Analysis & Laws,MCQ,241,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q44,2013,44,Networks,Basic Circuit Analysis & Laws,MCQ,647,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q45,2013,45,Networks,Basic Circuit Analysis & Laws,MCQ,609,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q46,2013,46,Networks,Basic Circuit Analysis & Laws,MCQ,223,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q47,2013,47,Communications,Information Theory & Error Control Coding,MCQ,499,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q48,2013,48,Communications,Digital Modulation & Performance,MCQ,93,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q49,2013,49,Communications,Digital Modulation & Performance,MCQ,404,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q50,2013,50,Networks,Basic Circuit Analysis & Laws,MCQ,170,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q51,2013,51,Electromagnetics,Uniform Plane Waves & Boundary Conditions,MCQ,464,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q52,2013,52,Networks,Basic Circuit Analysis & Laws,MCQ,540,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q53,2013,53,Digital Circuits,Boolean Algebra & K-Maps,MCQ,501,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q54,2013,54,Networks,Basic Circuit Analysis & Laws,MCQ,0,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q55,2013,55,Networks,Basic Circuit Analysis & Laws,MCQ,427,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q56,2013,56,General Aptitude,Spatial/Analytical Reasoning,MCQ,21180,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q57,2013,57,General Aptitude,Logical Reasoning,MCQ,362,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q58,2013,58,General Aptitude,Numerical Ability,MCQ,275,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q59,2013,59,General Aptitude,Numerical Ability,MCQ,0,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q60,2013,60,General Aptitude,Numerical Ability,MCQ,37,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q61,2013,61,General Aptitude,Spatial/Analytical Reasoning,MCQ,22268,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2013_Q62,2013,62,General Aptitude,Numerical Ability,MCQ,367,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q63,2013,63,General Aptitude,Logical Reasoning,MCQ,460,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q64,2013,64,General Aptitude,Numerical Ability,MCQ,0,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2013_Q65,2013,65,General Aptitude,Spatial/Analytical Reasoning,MCQ,23523,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q1,2014,1,General Aptitude,Verbal Ability,MCQ,318,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q2,2014,2,General Aptitude,Verbal Ability,MCQ,307,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q3,2014,3,General Aptitude,Verbal Ability,MCQ,288,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q4,2014,4,General Aptitude,Numerical Ability,NAT,321,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q5,2014,5,General Aptitude,Verbal Ability,MCQ,1317,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q6,2014,6,General Aptitude,Numerical Ability,MCQ,363,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q7,2014,7,General Aptitude,Numerical Ability,MCQ,629,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q8,2014,8,General Aptitude,Numerical Ability,NAT,205,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q9,2014,9,General Aptitude,Numerical Ability,NAT,274,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q10,2014,10,General Aptitude,Data Interpretation,MCQ,1800,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q11,2014,11,Networks,Basic Circuit Analysis & Laws,MCQ,233,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q12,2014,12,Networks,Basic Circuit Analysis & Laws,NAT,205,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q13,2014,13,Networks,Basic Circuit Analysis & Laws,MCQ,192,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q14,2014,14,Engineering Mathematics,Linear Algebra,NAT,149,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q15,2014,15,Engineering Mathematics,Probability & Statistics,NAT,174,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q16,2014,16,Networks,Network Theorems,MCQ,278,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q17,2014,17,Networks,Basic Circuit Analysis & Laws,MCQ,387,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q18,2014,18,Networks,Basic Circuit Analysis & Laws,NAT,280,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q19,2014,19,Networks,Basic Circuit Analysis & Laws,MCQ,396,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q20,2014,20,Networks,Basic Circuit Analysis & Laws,MCQ,282,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q21,2014,21,Networks,Basic Circuit Analysis & Laws,MCQ,239,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q22,2014,22,Networks,Basic Circuit Analysis & Laws,MCQ,465,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q23,2014,23,Networks,Basic Circuit Analysis & Laws,NAT,127,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q24,2014,24,Digital Circuits,Boolean Algebra & K-Maps,MCQ,280,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q25,2014,25,Networks,Basic Circuit Analysis & Laws,MCQ,121,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q26,2014,26,Digital Circuits,Sequential Circuits & Timing,NAT,291,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q27,2014,27,Signals and Systems,Signal Classification & LTI System Properties,MCQ,186,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q28,2014,28,Control Systems,Frequency Domain Analysis,NAT,346,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q29,2014,29,Signals and Systems,Signal Classification & LTI System Properties,NAT,247,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q30,2014,30,Control Systems,"Transfer Functions, Block Diagrams & SFG",NAT,236,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q31,2014,31,Control Systems,Frequency Domain Analysis,MCQ,419,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q32,2014,32,Communications,Digital Modulation & Performance,NAT,173,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q33,2014,33,Networks,Basic Circuit Analysis & Laws,NAT,98,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q34,2014,34,Networks,Basic Circuit Analysis & Laws,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q35,2014,35,Digital Circuits,Sequential Circuits & Timing,MCQ,6669,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q36,2014,36,Engineering Mathematics,Calculus,MCQ,259,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q37,2014,37,Networks,Basic Circuit Analysis & Laws,MCQ,217,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q38,2014,38,Networks,Basic Circuit Analysis & Laws,NAT,147,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q39,2014,39,Communications,Digital Modulation & Performance,NAT,392,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q40,2014,40,Networks,Basic Circuit Analysis & Laws,NAT,205,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q41,2014,41,Networks,Sinusoidal Steady-State & Resonance,MCQ,449,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q42,2014,42,Networks,Basic Circuit Analysis & Laws,NAT,126,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q43,2014,43,Networks,Basic Circuit Analysis & Laws,NAT,161,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q44,2014,44,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,NAT,182,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q45,2014,45,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,470,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q46,2014,46,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,NAT,451,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q47,2014,47,Analog Circuits,Operational Amplifiers & Applications,NAT,278,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q48,2014,48,Analog Circuits,Operational Amplifiers & Applications,MCQ,385,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q49,2014,49,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,NAT,278,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q50,2014,50,Networks,Basic Circuit Analysis & Laws,MCQ,190,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q51,2014,51,Digital Circuits,Boolean Algebra & K-Maps,MCQ,411,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q52,2014,52,Digital Circuits,Boolean Algebra & K-Maps,MCQ,420,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q53,2014,53,Networks,Basic Circuit Analysis & Laws,MCQ,213,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q54,2014,54,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",NAT,246,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q55,2014,55,Engineering Mathematics,Differential Equations,MCQ,324,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q56,2014,56,Control Systems,State Space Analysis,MCQ,513,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q57,2014,57,Control Systems,Frequency Domain Analysis,NAT,130,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q58,2014,58,Networks,Basic Circuit Analysis & Laws,MCQ,292,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q59,2014,59,Engineering Mathematics,Probability & Statistics,MCQ,271,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q60,2014,60,Communications,Random Processes & Noise in Receivers,MCQ,404,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q61,2014,61,Communications,Digital Modulation & Performance,NAT,554,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2014_Q62,2014,62,Communications,Information Theory & Error Control Coding,NAT,176,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q63,2014,63,Electromagnetics,Antennas & Radiation Mechanisms,NAT,428,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q64,2014,64,Networks,Basic Circuit Analysis & Laws,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2014_Q65,2014,65,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,9309,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q1,2016,1,General Aptitude,Verbal Ability,MCQ,301,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q2,2016,2,General Aptitude,Numerical Ability,MCQ,125,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q3,2016,3,General Aptitude,Numerical Ability,MCQ,224,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q4,2016,4,General Aptitude,Numerical Ability,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q5,2016,5,General Aptitude,Verbal Ability,MCQ,1337,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q6,2016,6,General Aptitude,Numerical Ability,MCQ,416,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q7,2016,7,General Aptitude,Verbal Ability,MCQ,653,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q8,2016,8,General Aptitude,Logical Reasoning,MCQ,492,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q9,2016,9,General Aptitude,Numerical Ability,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q10,2016,10,General Aptitude,Verbal Ability,MCQ,1705,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q11,2016,11,Communications,Digital Modulation & Performance,MCQ,216,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q12,2016,12,Engineering Mathematics,Probability & Statistics,NAT,113,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q13,2016,13,Networks,Basic Circuit Analysis & Laws,MCQ,477,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q14,2016,14,Digital Circuits,Boolean Algebra & K-Maps,MCQ,426,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q15,2016,15,Networks,Basic Circuit Analysis & Laws,MCQ,166,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q16,2016,16,Signals and Systems,Signal Classification & LTI System Properties,MCQ,216,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q17,2016,17,Signals and Systems,Signal Classification & LTI System Properties,MCQ,247,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q18,2016,18,Signals and Systems,Z-Transform & Discrete Systems,MCQ,331,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q19,2016,19,Engineering Mathematics,Linear Algebra,MCQ,187,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q20,2016,20,Signals and Systems,Signal Classification & LTI System Properties,NAT,289,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q21,2016,21,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,541,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q22,2016,22,Networks,Basic Circuit Analysis & Laws,MCQ,530,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q23,2016,23,Networks,Basic Circuit Analysis & Laws,MCQ,350,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q24,2016,24,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,NAT,332,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q25,2016,25,Analog Circuits,Operational Amplifiers & Applications,MCQ,790,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q26,2016,26,Digital Circuits,Sequential Circuits & Timing,MCQ,574,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q27,2016,27,Networks,Basic Circuit Analysis & Laws,MCQ,197,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q28,2016,28,Networks,Transient Analysis,MCQ,157,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q29,2016,29,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,479,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q30,2016,30,Digital Circuits,Sequential Circuits & Timing,MCQ,645,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q31,2016,31,Networks,Basic Circuit Analysis & Laws,NAT,341,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q32,2016,32,Networks,Basic Circuit Analysis & Laws,NAT,314,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q33,2016,33,Communications,Analog Modulation & Demodulation,NAT,219,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q34,2016,34,Networks,Basic Circuit Analysis & Laws,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q35,2016,35,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,8953,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q36,2016,36,Networks,Basic Circuit Analysis & Laws,NAT,140,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q37,2016,37,Signals and Systems,Signal Classification & LTI System Properties,NAT,187,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q38,2016,38,Engineering Mathematics,Complex Analysis,NAT,147,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q39,2016,39,Networks,Basic Circuit Analysis & Laws,NAT,205,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q40,2016,40,Signals and Systems,Laplace Transform & Continuous Systems,MCQ,211,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q41,2016,41,Communications,Digital Modulation & Performance,MCQ,538,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q42,2016,42,Networks,Transient Analysis,MCQ,470,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q43,2016,43,Networks,Basic Circuit Analysis & Laws,NAT,230,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q44,2016,44,Networks,Network Theorems,NAT,152,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q45,2016,45,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",NAT,292,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q46,2016,46,Digital Circuits,Boolean Algebra & K-Maps,NAT,426,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q47,2016,47,Electronic Devices,MOSFET Physics & MOS Capacitors,NAT,340,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q48,2016,48,Networks,Basic Circuit Analysis & Laws,NAT,208,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q49,2016,49,Digital Circuits,Boolean Algebra & K-Maps,MCQ,731,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q50,2016,50,Networks,Basic Circuit Analysis & Laws,NAT,392,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q51,2016,51,Networks,Basic Circuit Analysis & Laws,NAT,390,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q52,2016,52,Networks,Basic Circuit Analysis & Laws,MCQ,163,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q53,2016,53,Digital Circuits,Combinational Logic Design,MCQ,250,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q54,2016,54,Networks,Basic Circuit Analysis & Laws,MCQ,686,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q55,2016,55,Control Systems,Root Locus Technique,NAT,197,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q56,2016,56,Control Systems,Time Domain Analysis & System Response,NAT,222,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q57,2016,57,Control Systems,"Transfer Functions, Block Diagrams & SFG",NAT,169,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q58,2016,58,Communications,Information Theory & Error Control Coding,NAT,219,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q59,2016,59,Digital Circuits,Combinational Logic Design,NAT,745,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q60,2016,60,Communications,Random Processes & Noise in Receivers,MCQ,627,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q61,2016,61,Networks,Basic Circuit Analysis & Laws,MCQ,351,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q62,2016,62,Communications,Random Processes & Noise in Receivers,MCQ,566,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2016_Q63,2016,63,Electromagnetics,Antennas & Radiation Mechanisms,NAT,667,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q64,2016,64,Networks,Basic Circuit Analysis & Laws,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2016_Q65,2016,65,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,11191,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q1,2018,1,General Aptitude,Verbal Ability,MCQ,271,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q2,2018,2,General Aptitude,Verbal Ability,MCQ,266,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q3,2018,3,General Aptitude,Numerical Ability,MCQ,194,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q4,2018,4,General Aptitude,Numerical Ability,NAT,90,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q5,2018,5,General Aptitude,Verbal Ability,MCQ,1117,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q6,2018,6,General Aptitude,Numerical Ability,MCQ,463,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q7,2018,7,General Aptitude,Numerical Ability,MCQ,255,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q8,2018,8,General Aptitude,Verbal Ability,MCQ,1077,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q9,2018,9,General Aptitude,Numerical Ability,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q10,2018,10,General Aptitude,Verbal Ability,MCQ,3417,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q11,2018,11,Networks,Basic Circuit Analysis & Laws,MCQ,844,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q12,2018,12,Analog Circuits,Operational Amplifiers & Applications,MCQ,362,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q13,2018,13,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,MCQ,476,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q14,2018,14,Networks,Basic Circuit Analysis & Laws,MCQ,397,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q15,2018,15,Control Systems,Frequency Domain Analysis,MCQ,668,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q16,2018,16,Communications,Digital Modulation & Performance,MCQ,195,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q17,2018,17,Networks,Basic Circuit Analysis & Laws,MCQ,615,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q18,2018,18,Digital Circuits,Boolean Algebra & K-Maps,MCQ,137,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q19,2018,19,Networks,Basic Circuit Analysis & Laws,MCQ,754,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q20,2018,20,Digital Circuits,Boolean Algebra & K-Maps,MCQ,375,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q21,2018,21,Engineering Mathematics,Linear Algebra,MCQ,323,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q22,2018,22,Networks,Basic Circuit Analysis & Laws,MCQ,215,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q23,2018,23,Signals and Systems,Signal Classification & LTI System Properties,MCQ,611,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q24,2018,24,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",MCQ,414,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q25,2018,25,Networks,Basic Circuit Analysis & Laws,NAT,245,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q26,2018,26,Communications,Information Theory & Error Control Coding,NAT,248,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q27,2018,27,Engineering Mathematics,Probability & Statistics,NAT,376,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q28,2018,28,Networks,Basic Circuit Analysis & Laws,NAT,464,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q29,2018,29,Digital Circuits,Sequential Circuits & Timing,NAT,439,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q30,2018,30,Networks,Basic Circuit Analysis & Laws,NAT,410,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q31,2018,31,Electromagnetics,Transmission Lines & Smith Chart,NAT,240,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q32,2018,32,Communications,Digital Modulation & Performance,NAT,206,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q33,2018,33,Digital Circuits,Boolean Algebra & K-Maps,NAT,176,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q34,2018,34,Networks,Basic Circuit Analysis & Laws,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q35,2018,35,Analog Circuits,Operational Amplifiers & Applications,MCQ,10159,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q36,2018,36,Networks,Basic Circuit Analysis & Laws,MCQ,673,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q37,2018,37,Networks,Basic Circuit Analysis & Laws,MCQ,636,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q38,2018,38,Communications,Random Processes & Noise in Receivers,MCQ,492,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q39,2018,39,Control Systems,State Space Analysis,MCQ,355,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q40,2018,40,Digital Circuits,Boolean Algebra & K-Maps,MCQ,540,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q41,2018,41,Digital Circuits,Combinational Logic Design,MCQ,587,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q42,2018,42,Engineering Mathematics,Differential Equations,MCQ,984,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q43,2018,43,Networks,Basic Circuit Analysis & Laws,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q44,2018,44,Electromagnetics,Uniform Plane Waves & Boundary Conditions,MCQ,871,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q45,2018,45,Networks,Basic Circuit Analysis & Laws,MCQ,229,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q46,2018,46,Networks,Transient Analysis,NAT,185,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q47,2018,47,Networks,Basic Circuit Analysis & Laws,NAT,718,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q48,2018,48,Analog Circuits,Operational Amplifiers & Applications,NAT,274,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q49,2018,49,Communications,Digital Modulation & Performance,NAT,221,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q50,2018,50,Engineering Mathematics,Probability & Statistics,NAT,643,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q51,2018,51,Control Systems,"Transfer Functions, Block Diagrams & SFG",NAT,272,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q52,2018,52,Control Systems,Frequency Domain Analysis,NAT,296,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q53,2018,53,Networks,Basic Circuit Analysis & Laws,NAT,697,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q54,2018,54,Networks,Basic Circuit Analysis & Laws,NAT,323,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q55,2018,55,Electronic Devices,Semiconductor Physics & Carrier Transport,NAT,411,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q56,2018,56,Digital Circuits,Sequential Circuits & Timing,NAT,800,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q57,2018,57,Digital Circuits,CMOS Logic Families,NAT,541,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q58,2018,58,Electromagnetics,Waveguides & Resonators,NAT,395,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q59,2018,59,Electromagnetics,Uniform Plane Waves & Boundary Conditions,NAT,670,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q60,2018,60,Engineering Mathematics,Differential Equations,NAT,253,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q61,2018,61,Engineering Mathematics,Complex Analysis,NAT,164,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q62,2018,62,Networks,Basic Circuit Analysis & Laws,NAT,187,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q63,2018,63,Networks,Basic Circuit Analysis & Laws,NAT,467,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2018_Q64,2018,64,Networks,Basic Circuit Analysis & Laws,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2018_Q65,2018,65,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,13086,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q1,2020,1,General Aptitude,Numerical Ability,MCQ,139,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q2,2020,2,General Aptitude,Spatial/Analytical Reasoning,MCQ,657,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q3,2020,3,General Aptitude,Verbal Ability,MCQ,153,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q4,2020,4,General Aptitude,Numerical Ability,MCQ,280,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q5,2020,5,General Aptitude,Numerical Ability,MCQ,328,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q6,2020,6,General Aptitude,Numerical Ability,MCQ,276,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q7,2020,7,General Aptitude,Verbal Ability,MCQ,959,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q8,2020,8,General Aptitude,Spatial/Analytical Reasoning,MCQ,358,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q9,2020,9,General Aptitude,Spatial/Analytical Reasoning,MCQ,296,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q10,2020,10,General Aptitude,Numerical Ability,MCQ,165,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q11,2020,11,Digital Circuits,Sequential Circuits & Timing,MCQ,467,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q12,2020,12,Networks,Basic Circuit Analysis & Laws,MCQ,338,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q13,2020,13,Signals and Systems,Signal Classification & LTI System Properties,MCQ,278,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q14,2020,14,Engineering Mathematics,Probability & Statistics,NAT,411,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q15,2020,15,Digital Circuits,Combinational Logic Design,MCQ,252,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q16,2020,16,Control Systems,"Transfer Functions, Block Diagrams & SFG",NAT,203,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q17,2020,17,Networks,Basic Circuit Analysis & Laws,MCQ,208,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q18,2020,18,Analog Circuits,Operational Amplifiers & Applications,MCQ,366,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q19,2020,19,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,254,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q20,2020,20,Electromagnetics,Transmission Lines & Smith Chart,NAT,252,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q21,2020,21,Networks,Basic Circuit Analysis & Laws,NAT,198,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q22,2020,22,Communications,Digital Modulation & Performance,NAT,126,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q23,2020,23,Engineering Mathematics,Linear Algebra,NAT,288,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q24,2020,24,Networks,Basic Circuit Analysis & Laws,MCQ,598,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q25,2020,25,Networks,Network Theorems,MCQ,247,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q26,2020,26,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,315,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q27,2020,27,Communications,Random Processes & Noise in Receivers,NAT,280,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q28,2020,28,Networks,Basic Circuit Analysis & Laws,MCQ,414,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q29,2020,29,Networks,Basic Circuit Analysis & Laws,NAT,144,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q30,2020,30,Networks,Basic Circuit Analysis & Laws,NAT,171,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q31,2020,31,Networks,Basic Circuit Analysis & Laws,NAT,205,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q32,2020,32,Analog Circuits,Diode Applications & Power Circuits,NAT,476,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q33,2020,33,Networks,Basic Circuit Analysis & Laws,MCQ,195,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q34,2020,34,Networks,Basic Circuit Analysis & Laws,MCQ,248,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q35,2020,35,Electromagnetics,Transmission Lines & Smith Chart,MCQ,300,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q36,2020,36,Digital Circuits,Boolean Algebra & K-Maps,MCQ,263,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q37,2020,37,Networks,Basic Circuit Analysis & Laws,MCQ,526,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q38,2020,38,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",NAT,156,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q39,2020,39,Engineering Mathematics,Linear Algebra,MCQ,441,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q40,2020,40,Networks,Basic Circuit Analysis & Laws,NAT,233,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q41,2020,41,Control Systems,State Space Analysis,MCQ,791,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q42,2020,42,Networks,Basic Circuit Analysis & Laws,MCQ,199,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q43,2020,43,Control Systems,"Transfer Functions, Block Diagrams & SFG",NAT,300,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q44,2020,44,Networks,Basic Circuit Analysis & Laws,MCQ,615,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q45,2020,45,Networks,Basic Circuit Analysis & Laws,MCQ,154,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q46,2020,46,Engineering Mathematics,Probability & Statistics,NAT,548,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q47,2020,47,Networks,Basic Circuit Analysis & Laws,NAT,332,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q48,2020,48,Control Systems,Root Locus Technique,MCQ,279,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q49,2020,49,Control Systems,"Transfer Functions, Block Diagrams & SFG",NAT,212,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q50,2020,50,Electromagnetics,Uniform Plane Waves & Boundary Conditions,NAT,199,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q51,2020,51,Digital Circuits,Sequential Circuits & Timing,NAT,301,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q52,2020,52,Engineering Mathematics,Probability & Statistics,NAT,226,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q53,2020,53,Networks,Basic Circuit Analysis & Laws,NAT,742,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q54,2020,54,Networks,Basic Circuit Analysis & Laws,MCQ,419,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q55,2020,55,Networks,Basic Circuit Analysis & Laws,MCQ,434,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q56,2020,56,Communications,Digital Modulation & Performance,MCQ,392,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q57,2020,57,Networks,Basic Circuit Analysis & Laws,MCQ,523,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q58,2020,58,Electromagnetics,Antennas & Radiation Mechanisms,MCQ,478,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q59,2020,59,Engineering Mathematics,Differential Equations,MCQ,282,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q60,2020,60,Networks,Basic Circuit Analysis & Laws,NAT,408,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q61,2020,61,Control Systems,Time Domain Analysis & System Response,NAT,218,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q62,2020,62,Networks,Basic Circuit Analysis & Laws,MCQ,588,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q63,2020,63,Digital Circuits,Boolean Algebra & K-Maps,MCQ,496,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2020_Q64,2020,64,Signals and Systems,Discrete Fourier Transform & FFT,MCQ,950,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2020_Q65,2020,65,Networks,Basic Circuit Analysis & Laws,MCQ,356,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q1,2021,1,General Aptitude,Numerical Ability,MCQ,160,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q2,2021,2,General Aptitude,Numerical Ability,MCQ,254,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q3,2021,3,General Aptitude,Spatial/Analytical Reasoning,MCQ,313,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q4,2021,4,General Aptitude,Spatial/Analytical Reasoning,MCQ,362,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q5,2021,5,General Aptitude,Verbal Ability,MCQ,277,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q6,2021,6,General Aptitude,Data Interpretation,MCQ,489,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q7,2021,7,General Aptitude,Numerical Ability,MCQ,183,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q8,2021,8,General Aptitude,Verbal Ability,MCQ,900,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q9,2021,9,General Aptitude,Logical Reasoning,MCQ,556,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q10,2021,10,General Aptitude,Verbal Ability,MCQ,352,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q11,2021,11,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,338,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q12,2021,12,Networks,Transient Analysis,NAT,306,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q13,2021,13,Analog Circuits,Operational Amplifiers & Applications,MCQ,295,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q14,2021,14,Networks,Basic Circuit Analysis & Laws,NAT,287,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q15,2021,15,Analog Circuits,Operational Amplifiers & Applications,MCQ,636,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q16,2021,16,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,648,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q17,2021,17,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,740,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q18,2021,18,Networks,Basic Circuit Analysis & Laws,NAT,588,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q19,2021,19,Digital Circuits,Boolean Algebra & K-Maps,MCQ,606,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q20,2021,20,Electromagnetics,Antennas & Radiation Mechanisms,NAT,293,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q21,2021,21,Networks,Basic Circuit Analysis & Laws,NAT,333,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q22,2021,22,Networks,Basic Circuit Analysis & Laws,MCQ,232,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q23,2021,23,Networks,Basic Circuit Analysis & Laws,NAT,463,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q24,2021,24,Communications,Digital Modulation & Performance,NAT,378,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q25,2021,25,Digital Circuits,Boolean Algebra & K-Maps,MCQ,862,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q26,2021,26,Electromagnetics,Transmission Lines & Smith Chart,MCQ,673,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q27,2021,27,Networks,Basic Circuit Analysis & Laws,NAT,195,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q28,2021,28,Control Systems,Frequency Domain Analysis,MCQ,569,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q29,2021,29,Digital Circuits,Data Converters (ADC & DAC),NAT,352,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q30,2021,30,Digital Circuits,Combinational Logic Design,MCQ,371,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q31,2021,31,Digital Circuits,Sequential Circuits & Timing,NAT,646,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q32,2021,32,Networks,Transient Analysis,MCQ,272,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q33,2021,33,Networks,Basic Circuit Analysis & Laws,MCQ,538,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q34,2021,34,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",NAT,596,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q35,2021,35,Control Systems,Frequency Domain Analysis,MCQ,248,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q36,2021,36,Signals and Systems,Signal Classification & LTI System Properties,NAT,310,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q37,2021,37,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",NAT,531,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q38,2021,38,Signals and Systems,Discrete Fourier Transform & FFT,MCQ,439,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q39,2021,39,Digital Circuits,Boolean Algebra & K-Maps,NAT,527,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q40,2021,40,Control Systems,"Transfer Functions, Block Diagrams & SFG",NAT,621,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q41,2021,41,Networks,Basic Circuit Analysis & Laws,MCQ,518,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q42,2021,42,Engineering Mathematics,Differential Equations,MCQ,303,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q43,2021,43,Digital Circuits,Combinational Logic Design,MCQ,311,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q44,2021,44,Communications,Digital Modulation & Performance,NAT,267,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q45,2021,45,Engineering Mathematics,Probability & Statistics,MCQ,314,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q46,2021,46,Digital Circuits,Sequential Circuits & Timing,MCQ,299,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q47,2021,47,Communications,Digital Modulation & Performance,MCQ,223,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q48,2021,48,Communications,Random Processes & Noise in Receivers,NAT,213,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q49,2021,49,Communications,Pulse Code Modulation & Digital Baseband,NAT,549,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q50,2021,50,Engineering Mathematics,Probability & Statistics,NAT,466,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q51,2021,51,Communications,Information Theory & Error Control Coding,MCQ,499,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q52,2021,52,Networks,Basic Circuit Analysis & Laws,NAT,301,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q53,2021,53,Control Systems,Frequency Domain Analysis,NAT,642,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q54,2021,54,Networks,Basic Circuit Analysis & Laws,NAT,382,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q55,2021,55,Communications,Analog Modulation & Demodulation,NAT,340,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q56,2021,56,Networks,Basic Circuit Analysis & Laws,NAT,218,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q57,2021,57,Communications,Digital Modulation & Performance,NAT,436,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q58,2021,58,Networks,Basic Circuit Analysis & Laws,NAT,353,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q59,2021,59,Networks,Basic Circuit Analysis & Laws,NAT,172,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q60,2021,60,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,787,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q61,2021,61,Digital Circuits,Boolean Algebra & K-Maps,MCQ,683,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q62,2021,62,Networks,Transient Analysis,NAT,868,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q63,2021,63,Networks,Basic Circuit Analysis & Laws,NAT,156,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2021_Q64,2021,64,Electromagnetics,Waveguides & Resonators,NAT,353,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2021_Q65,2021,65,Networks,Two-Port Networks,MCQ,347,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q1,2022,1,General Aptitude,Numerical Ability,MCQ,133,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q2,2022,2,General Aptitude,Numerical Ability,MCQ,226,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q3,2022,3,General Aptitude,Spatial/Analytical Reasoning,MCQ,306,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q4,2022,4,General Aptitude,Spatial/Analytical Reasoning,MCQ,336,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q5,2022,5,General Aptitude,Numerical Ability,MCQ,724,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q6,2022,6,General Aptitude,Verbal Ability,MCQ,1088,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q7,2022,7,General Aptitude,Numerical Ability,MCQ,233,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q8,2022,8,General Aptitude,Numerical Ability,MCQ,199,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q9,2022,9,General Aptitude,Logical Reasoning,MCQ,661,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q10,2022,10,General Aptitude,Spatial/Analytical Reasoning,MCQ,944,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q11,2022,11,Digital Circuits,Sequential Circuits & Timing,MCQ,529,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q12,2022,12,Engineering Mathematics,Linear Algebra,MCQ,309,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q13,2022,13,Networks,Basic Circuit Analysis & Laws,MCQ,173,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q14,2022,14,Networks,Basic Circuit Analysis & Laws,MCQ,177,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q15,2022,15,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",MCQ,202,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q16,2022,16,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,1005,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q17,2022,17,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,541,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q18,2022,18,Networks,Basic Circuit Analysis & Laws,MCQ,620,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q19,2022,19,Digital Circuits,Combinational Logic Design,MCQ,475,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q20,2022,20,Digital Circuits,Boolean Algebra & K-Maps,MCQ,489,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q21,2022,21,Control Systems,Frequency Domain Analysis,MCQ,627,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q22,2022,22,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,676,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q23,2022,23,Communications,Random Processes & Noise in Receivers,MCQ,908,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q24,2022,24,Networks,Basic Circuit Analysis & Laws,MCQ,359,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q25,2022,25,Communications,Digital Modulation & Performance,MSQ,443,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q26,2022,26,Networks,Basic Circuit Analysis & Laws,MSQ,437,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q27,2022,27,Digital Circuits,Boolean Algebra & K-Maps,MSQ,261,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q28,2022,28,Networks,Transient Analysis,MSQ,495,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q29,2022,29,Communications,Information Theory & Error Control Coding,MSQ,316,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q30,2022,30,Networks,Basic Circuit Analysis & Laws,MSQ,488,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q31,2022,31,Communications,Digital Modulation & Performance,NAT,360,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q32,2022,32,Networks,Basic Circuit Analysis & Laws,NAT,349,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q33,2022,33,Signals and Systems,Signal Classification & LTI System Properties,NAT,290,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q34,2022,34,Networks,Basic Circuit Analysis & Laws,NAT,405,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q35,2022,35,Communications,Digital Modulation & Performance,NAT,284,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q36,2022,36,Networks,Basic Circuit Analysis & Laws,MCQ,222,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q37,2022,37,Communications,Digital Modulation & Performance,MCQ,376,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q38,2022,38,Networks,Basic Circuit Analysis & Laws,MCQ,308,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q39,2022,39,Networks,Basic Circuit Analysis & Laws,MCQ,365,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q40,2022,40,Networks,Basic Circuit Analysis & Laws,MCQ,539,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q41,2022,41,Networks,Basic Circuit Analysis & Laws,MCQ,241,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q42,2022,42,Control Systems,Frequency Domain Analysis,MCQ,427,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q43,2022,43,Digital Circuits,Sequential Circuits & Timing,MCQ,375,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q44,2022,44,Networks,Basic Circuit Analysis & Laws,MCQ,337,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q45,2022,45,Networks,Basic Circuit Analysis & Laws,MSQ,277,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q46,2022,46,Signals and Systems,Signal Classification & LTI System Properties,MSQ,366,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q47,2022,47,Networks,Basic Circuit Analysis & Laws,MSQ,492,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q48,2022,48,Digital Circuits,Boolean Algebra & K-Maps,MSQ,433,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q49,2022,49,Digital Circuits,Boolean Algebra & K-Maps,MSQ,481,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q50,2022,50,Control Systems,Time Domain Analysis & System Response,MSQ,563,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q51,2022,51,Digital Circuits,Data Converters (ADC & DAC),MSQ,443,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q52,2022,52,Electromagnetics,Waveguides & Resonators,MSQ,406,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q53,2022,53,Networks,Basic Circuit Analysis & Laws,NAT,205,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q54,2022,54,Networks,Basic Circuit Analysis & Laws,NAT,627,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q55,2022,55,Signals and Systems,Discrete Fourier Transform & FFT,NAT,421,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q56,2022,56,Digital Circuits,Boolean Algebra & K-Maps,NAT,619,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q57,2022,57,Networks,Basic Circuit Analysis & Laws,MCQ,236,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q58,2022,58,Networks,Basic Circuit Analysis & Laws,NAT,169,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q59,2022,59,Networks,Basic Circuit Analysis & Laws,NAT,485,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q60,2022,60,Control Systems,"Transfer Functions, Block Diagrams & SFG",NAT,466,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q61,2022,61,Networks,Basic Circuit Analysis & Laws,NAT,373,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q62,2022,62,Communications,Information Theory & Error Control Coding,NAT,550,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q63,2022,63,Networks,Basic Circuit Analysis & Laws,NAT,633,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2022_Q64,2022,64,Engineering Mathematics,Probability & Statistics,NAT,476,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2022_Q65,2022,65,Networks,Basic Circuit Analysis & Laws,NAT,491,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q1,2023,1,General Aptitude,Numerical Ability,MCQ,179,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q2,2023,2,General Aptitude,Numerical Ability,MCQ,184,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q3,2023,3,General Aptitude,Numerical Ability,MCQ,192,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q4,2023,4,General Aptitude,Logical Reasoning,MCQ,459,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q5,2023,5,General Aptitude,Spatial/Analytical Reasoning,MCQ,141,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q6,2023,6,General Aptitude,Verbal Ability,MCQ,637,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q7,2023,7,General Aptitude,Numerical Ability,MCQ,349,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q8,2023,8,General Aptitude,Verbal Ability,MCQ,703,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q9,2023,9,General Aptitude,Verbal Ability,MCQ,1019,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q10,2023,10,General Aptitude,Spatial/Analytical Reasoning,MCQ,372,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q11,2023,11,Networks,Basic Circuit Analysis & Laws,MCQ,296,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q12,2023,12,Networks,Basic Circuit Analysis & Laws,MCQ,207,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q13,2023,13,Signals and Systems,Discrete Fourier Transform & FFT,MCQ,189,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q14,2023,14,Digital Circuits,Sequential Circuits & Timing,MCQ,301,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q15,2023,15,Engineering Mathematics,Linear Algebra,MCQ,503,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q16,2023,16,Networks,Basic Circuit Analysis & Laws,MCQ,325,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q17,2023,17,Networks,Basic Circuit Analysis & Laws,MCQ,646,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q18,2023,18,Networks,Transient Analysis,MCQ,336,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q19,2023,19,Networks,Basic Circuit Analysis & Laws,MCQ,353,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q20,2023,20,Electromagnetics,Uniform Plane Waves & Boundary Conditions,MCQ,396,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q21,2023,21,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,MCQ,364,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q22,2023,22,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,MCQ,614,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q23,2023,23,Networks,Basic Circuit Analysis & Laws,MCQ,247,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q24,2023,24,Networks,Basic Circuit Analysis & Laws,MCQ,286,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q25,2023,25,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,330,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q26,2023,26,Networks,Basic Circuit Analysis & Laws,MCQ,277,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q27,2023,27,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",MCQ,263,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q28,2023,28,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",MCQ,240,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q29,2023,29,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",MCQ,605,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q30,2023,30,Communications,Random Processes & Noise in Receivers,MCQ,241,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q31,2023,31,Digital Circuits,Data Converters (ADC & DAC),NAT,362,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q32,2023,32,Networks,Basic Circuit Analysis & Laws,NAT,194,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q33,2023,33,Networks,Two-Port Networks,NAT,299,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q34,2023,34,Digital Circuits,Boolean Algebra & K-Maps,NAT,362,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q35,2023,35,Networks,Transient Analysis,NAT,412,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q36,2023,36,Digital Circuits,Boolean Algebra & K-Maps,MCQ,739,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q37,2023,37,Networks,Basic Circuit Analysis & Laws,MCQ,247,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q38,2023,38,Engineering Mathematics,Linear Algebra,MCQ,202,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q39,2023,39,Analog Circuits,Operational Amplifiers & Applications,MCQ,355,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q40,2023,40,Networks,Basic Circuit Analysis & Laws,MCQ,498,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q41,2023,41,Control Systems,Time Domain Analysis & System Response,MCQ,271,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q42,2023,42,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,823,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q43,2023,43,Control Systems,State Space Analysis,MCQ,482,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q44,2023,44,Networks,Transient Analysis,MCQ,396,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q45,2023,45,Networks,Basic Circuit Analysis & Laws,MCQ,663,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q46,2023,46,Networks,Two-Port Networks,MCQ,457,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q47,2023,47,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",MCQ,407,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q48,2023,48,Signals and Systems,Discrete Fourier Transform & FFT,MCQ,700,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q49,2023,49,Signals and Systems,Signal Classification & LTI System Properties,MCQ,390,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q50,2023,50,Control Systems,Frequency Domain Analysis,MCQ,340,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q51,2023,51,Electromagnetics,Transmission Lines & Smith Chart,MCQ,799,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q52,2023,52,Electromagnetics,Transmission Lines & Smith Chart,MCQ,570,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q53,2023,53,Networks,Basic Circuit Analysis & Laws,MCQ,447,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q54,2023,54,Electromagnetics,Transmission Lines & Smith Chart,MCQ,315,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q55,2023,55,Networks,Basic Circuit Analysis & Laws,NAT,205,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q56,2023,56,Networks,Basic Circuit Analysis & Laws,NAT,363,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q57,2023,57,Control Systems,Frequency Domain Analysis,NAT,476,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q58,2023,58,Signals and Systems,Signal Classification & LTI System Properties,NAT,271,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q59,2023,59,Communications,Random Processes & Noise in Receivers,NAT,325,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q60,2023,60,Electromagnetics,Uniform Plane Waves & Boundary Conditions,NAT,326,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2023_Q61,2023,61,Networks,Basic Circuit Analysis & Laws,NAT,424,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q62,2023,62,Analog Circuits,Operational Amplifiers & Applications,NAT,366,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q63,2023,63,Networks,Basic Circuit Analysis & Laws,NAT,265,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q64,2023,64,Digital Circuits,Sequential Circuits & Timing,NAT,294,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2023_Q65,2023,65,Communications,Digital Modulation & Performance,NAT,545,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q1,2024,1,General Aptitude,Verbal Ability,MCQ,465,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q2,2024,2,General Aptitude,Numerical Ability,MCQ,584,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q3,2024,3,General Aptitude,Numerical Ability,MCQ,232,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q4,2024,4,General Aptitude,Numerical Ability,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q5,2024,5,General Aptitude,Verbal Ability,MCQ,1817,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q6,2024,6,General Aptitude,Verbal Ability,MCQ,594,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q7,2024,7,General Aptitude,Spatial/Analytical Reasoning,MCQ,562,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q8,2024,8,General Aptitude,Data Interpretation,MCQ,1095,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q9,2024,9,General Aptitude,Numerical Ability,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q10,2024,10,General Aptitude,Spatial/Analytical Reasoning,MCQ,3286,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q11,2024,11,Engineering Mathematics,Differential Equations,MCQ,455,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q12,2024,12,Networks,Basic Circuit Analysis & Laws,MCQ,299,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q13,2024,13,Signals and Systems,Laplace Transform & Continuous Systems,MCQ,630,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q14,2024,14,Control Systems,Frequency Domain Analysis,MCQ,827,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q15,2024,15,Digital Circuits,Boolean Algebra & K-Maps,MCQ,730,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q16,2024,16,Digital Circuits,Boolean Algebra & K-Maps,MCQ,602,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q17,2024,17,Networks,Basic Circuit Analysis & Laws,MCQ,648,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q18,2024,18,Analog Circuits,Operational Amplifiers & Applications,MCQ,625,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q19,2024,19,Digital Circuits,Boolean Algebra & K-Maps,MCQ,200,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q20,2024,20,Communications,Random Processes & Noise in Receivers,MCQ,442,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q21,2024,21,Signals and Systems,Signal Classification & LTI System Properties,MCQ,492,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q22,2024,22,Networks,Basic Circuit Analysis & Laws,MCQ,330,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q23,2024,23,Networks,Basic Circuit Analysis & Laws,MCQ,488,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q24,2024,24,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,550,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q25,2024,25,Digital Circuits,Boolean Algebra & K-Maps,MCQ,703,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q26,2024,26,Networks,Basic Circuit Analysis & Laws,MCQ,541,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q27,2024,27,Networks,Basic Circuit Analysis & Laws,NAT,538,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q28,2024,28,Digital Circuits,Boolean Algebra & K-Maps,NAT,319,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q29,2024,29,Communications,Digital Modulation & Performance,NAT,126,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q30,2024,30,Communications,Digital Modulation & Performance,NAT,407,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q31,2024,31,Networks,Basic Circuit Analysis & Laws,NAT,117,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q32,2024,32,Networks,Transient Analysis,NAT,216,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q33,2024,33,Engineering Mathematics,Probability & Statistics,NAT,322,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q34,2024,34,Networks,Basic Circuit Analysis & Laws,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q35,2024,35,Analog Circuits,Operational Amplifiers & Applications,MCQ,11326,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q36,2024,36,Digital Circuits,Boolean Algebra & K-Maps,MCQ,486,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q37,2024,37,Signals and Systems,Signal Classification & LTI System Properties,MCQ,479,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q38,2024,38,Networks,Basic Circuit Analysis & Laws,MCQ,552,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q39,2024,39,Digital Circuits,Boolean Algebra & K-Maps,MCQ,531,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q40,2024,40,Digital Circuits,Combinational Logic Design,MCQ,498,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q41,2024,41,Digital Circuits,Combinational Logic Design,MCQ,486,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q42,2024,42,Networks,Basic Circuit Analysis & Laws,MCQ,386,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q43,2024,43,Networks,Basic Circuit Analysis & Laws,MCQ,427,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q44,2024,44,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",MCQ,471,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q45,2024,45,Engineering Mathematics,Probability & Statistics,MCQ,417,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q46,2024,46,Digital Circuits,Data Converters (ADC & DAC),MCQ,471,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q47,2024,47,Networks,Basic Circuit Analysis & Laws,MCQ,373,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q48,2024,48,Signals and Systems,Signal Classification & LTI System Properties,MCQ,534,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q49,2024,49,Networks,Basic Circuit Analysis & Laws,MCQ,755,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q50,2024,50,Networks,Basic Circuit Analysis & Laws,MCQ,474,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q51,2024,51,Networks,Basic Circuit Analysis & Laws,MCQ,765,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q52,2024,52,Networks,Basic Circuit Analysis & Laws,MCQ,853,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q53,2024,53,Control Systems,State Space Analysis,MCQ,708,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q54,2024,54,Networks,Basic Circuit Analysis & Laws,MCQ,806,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q55,2024,55,Communications,Digital Modulation & Performance,MCQ,266,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q56,2024,56,Networks,Basic Circuit Analysis & Laws,MCQ,327,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q57,2024,57,Communications,Pulse Code Modulation & Digital Baseband,NAT,487,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q58,2024,58,Electromagnetics,Transmission Lines & Smith Chart,NAT,319,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q59,2024,59,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",NAT,519,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q60,2024,60,Networks,Two-Port Networks,NAT,153,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q61,2024,61,Electronic Devices,MOSFET Physics & MOS Capacitors,NAT,460,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q62,2024,62,Networks,Network Theorems,NAT,301,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2024_Q63,2024,63,Electronic Devices,Semiconductor Physics & Carrier Transport,NAT,335,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q64,2024,64,Networks,Basic Circuit Analysis & Laws,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2024_Q65,2024,65,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,14282,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q1,2025,1,General Aptitude,Verbal Ability,MCQ,332,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q2,2025,2,General Aptitude,Verbal Ability,MCQ,235,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q3,2025,3,General Aptitude,Numerical Ability,MCQ,337,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q4,2025,4,General Aptitude,Spatial/Analytical Reasoning,MCQ,529,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q5,2025,5,General Aptitude,Spatial/Analytical Reasoning,MCQ,217,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q6,2025,6,General Aptitude,Spatial/Analytical Reasoning,MCQ,931,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q7,2025,7,General Aptitude,Spatial/Analytical Reasoning,MCQ,445,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q8,2025,8,General Aptitude,Spatial/Analytical Reasoning,MCQ,635,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q9,2025,9,General Aptitude,Logical Reasoning,MCQ,920,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q10,2025,10,General Aptitude,Numerical Ability,MCQ,771,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q11,2025,11,Engineering Mathematics,Linear Algebra,MCQ,502,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q12,2025,12,Networks,Basic Circuit Analysis & Laws,MCQ,288,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q13,2025,13,Networks,Basic Circuit Analysis & Laws,MCQ,257,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q14,2025,14,Communications,Analog Modulation & Demodulation,MCQ,450,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q15,2025,15,Communications,Information Theory & Error Control Coding,MCQ,367,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q16,2025,16,Control Systems,Frequency Domain Analysis,MCQ,776,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q17,2025,17,Signals and Systems,Signal Classification & LTI System Properties,MCQ,514,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q18,2025,18,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",MCQ,360,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q19,2025,19,Networks,Basic Circuit Analysis & Laws,MCQ,426,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q20,2025,20,Networks,Basic Circuit Analysis & Laws,MCQ,516,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q21,2025,21,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,MCQ,425,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q22,2025,22,Networks,Basic Circuit Analysis & Laws,MCQ,250,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q23,2025,23,Digital Circuits,Boolean Algebra & K-Maps,MCQ,404,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q24,2025,24,Digital Circuits,Combinational Logic Design,MCQ,544,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q25,2025,25,Communications,Digital Modulation & Performance,MCQ,369,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q26,2025,26,Networks,Basic Circuit Analysis & Laws,MCQ,475,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q27,2025,27,Digital Circuits,Boolean Algebra & K-Maps,MCQ,570,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q28,2025,28,Communications,Analog Modulation & Demodulation,MCQ,1118,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q29,2025,29,Networks,Basic Circuit Analysis & Laws,MCQ,319,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q30,2025,30,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,MCQ,465,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q31,2025,31,Networks,Basic Circuit Analysis & Laws,MCQ,220,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q32,2025,32,Networks,Basic Circuit Analysis & Laws,NAT,356,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q33,2025,33,Engineering Mathematics,Linear Algebra,NAT,329,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q34,2025,34,Networks,Basic Circuit Analysis & Laws,NAT,261,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q35,2025,35,Digital Circuits,Data Converters (ADC & DAC),NAT,427,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q36,2025,36,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,902,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q37,2025,37,Communications,Digital Modulation & Performance,MCQ,517,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q38,2025,38,Communications,Analog Modulation & Demodulation,MCQ,851,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q39,2025,39,Networks,Basic Circuit Analysis & Laws,MCQ,419,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q40,2025,40,Engineering Mathematics,Linear Algebra,MCQ,632,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q41,2025,41,Digital Circuits,Combinational Logic Design,MCQ,550,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q42,2025,42,Communications,Random Processes & Noise in Receivers,MCQ,740,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q43,2025,43,Networks,Basic Circuit Analysis & Laws,MCQ,513,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q44,2025,44,Digital Circuits,Data Converters (ADC & DAC),MCQ,444,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q45,2025,45,Networks,Basic Circuit Analysis & Laws,MCQ,572,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q46,2025,46,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,390,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q47,2025,47,Networks,Basic Circuit Analysis & Laws,MCQ,435,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q48,2025,48,Networks,Basic Circuit Analysis & Laws,MCQ,417,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q49,2025,49,Networks,Basic Circuit Analysis & Laws,MCQ,472,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q50,2025,50,Networks,Basic Circuit Analysis & Laws,MCQ,345,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q51,2025,51,Networks,Basic Circuit Analysis & Laws,MCQ,467,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q52,2025,52,Digital Circuits,Sequential Circuits & Timing,MCQ,322,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q53,2025,53,Engineering Mathematics,Differential Equations,MCQ,992,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q54,2025,54,Communications,Information Theory & Error Control Coding,MCQ,395,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q55,2025,55,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",MCQ,545,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q56,2025,56,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,295,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q57,2025,57,Networks,Basic Circuit Analysis & Laws,MCQ,223,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q58,2025,58,Engineering Mathematics,Probability & Statistics,NAT,558,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q59,2025,59,Digital Circuits,Boolean Algebra & K-Maps,NAT,342,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q60,2025,60,Communications,Digital Modulation & Performance,NAT,393,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q61,2025,61,Networks,Basic Circuit Analysis & Laws,NAT,401,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q62,2025,62,Digital Circuits,Sequential Circuits & Timing,NAT,372,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2025_Q63,2025,63,Networks,Basic Circuit Analysis & Laws,NAT,418,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q64,2025,64,Electromagnetics,Transmission Lines & Smith Chart,NAT,283,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2025_Q65,2025,65,Networks,Basic Circuit Analysis & Laws,NAT,403,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q1,2026,1,General Aptitude,Verbal Ability,MCQ,172,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q2,2026,2,General Aptitude,Logical Reasoning,MCQ,511,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q3,2026,3,General Aptitude,Spatial/Analytical Reasoning,MCQ,263,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q4,2026,4,General Aptitude,Numerical Ability,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q5,2026,5,General Aptitude,Verbal Ability,MCQ,165,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q6,2026,6,General Aptitude,Verbal Ability,MCQ,597,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q7,2026,7,General Aptitude,Numerical Ability,MCQ,917,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q8,2026,8,General Aptitude,Numerical Ability,MCQ,182,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q9,2026,9,General Aptitude,Numerical Ability,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q10,2026,10,General Aptitude,Verbal Ability,MCQ,590,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q11,2026,11,Engineering Mathematics,Linear Algebra,MCQ,516,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q12,2026,12,Digital Circuits,Boolean Algebra & K-Maps,MCQ,388,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q13,2026,13,Signals and Systems,Laplace Transform & Continuous Systems,MCQ,311,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q14,2026,14,Networks,Basic Circuit Analysis & Laws,MCQ,289,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q15,2026,15,Networks,Basic Circuit Analysis & Laws,MCQ,719,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q16,2026,16,Networks,Basic Circuit Analysis & Laws,MCQ,414,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q17,2026,17,Analog Circuits,Operational Amplifiers & Applications,MCQ,230,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q18,2026,18,Networks,Basic Circuit Analysis & Laws,MCQ,258,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q19,2026,19,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,205,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q20,2026,20,Digital Circuits,Boolean Algebra & K-Maps,MCQ,336,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q21,2026,21,Electromagnetics,Antennas & Radiation Mechanisms,MCQ,570,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q22,2026,22,Control Systems,Frequency Domain Analysis,MCQ,399,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q23,2026,23,Networks,Basic Circuit Analysis & Laws,MCQ,688,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q24,2026,24,Electromagnetics,Uniform Plane Waves & Boundary Conditions,MCQ,482,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q25,2026,25,Networks,Basic Circuit Analysis & Laws,MCQ,269,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q26,2026,26,Engineering Mathematics,Linear Algebra,MCQ,302,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q27,2026,27,Digital Circuits,Sequential Circuits & Timing,MCQ,260,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q28,2026,28,Networks,Basic Circuit Analysis & Laws,MCQ,323,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q29,2026,29,Networks,Basic Circuit Analysis & Laws,MCQ,389,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q30,2026,30,Networks,Basic Circuit Analysis & Laws,NAT,124,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q31,2026,31,Networks,Basic Circuit Analysis & Laws,NAT,228,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q32,2026,32,Communications,Digital Modulation & Performance,NAT,402,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q33,2026,33,Electromagnetics,Waveguides & Resonators,NAT,191,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q34,2026,34,Networks,Basic Circuit Analysis & Laws,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q35,2026,35,Engineering Mathematics,Linear Algebra,MCQ,508,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q36,2026,36,Digital Circuits,Boolean Algebra & K-Maps,MCQ,597,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q37,2026,37,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",MCQ,417,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q38,2026,38,Digital Circuits,Boolean Algebra & K-Maps,MCQ,484,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q39,2026,39,Networks,Sinusoidal Steady-State & Resonance,MCQ,363,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q40,2026,40,Control Systems,Compensators & Controllers,MCQ,410,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q41,2026,41,Control Systems,"Transfer Functions, Block Diagrams & SFG",MCQ,393,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q42,2026,42,Networks,Basic Circuit Analysis & Laws,MCQ,206,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q43,2026,43,Networks,Basic Circuit Analysis & Laws,MCQ,474,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q44,2026,44,Communications,Digital Modulation & Performance,MCQ,451,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q45,2026,45,Networks,Basic Circuit Analysis & Laws,MCQ,79,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q46,2026,46,Networks,Basic Circuit Analysis & Laws,MCQ,293,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q47,2026,47,Signals and Systems,Signal Classification & LTI System Properties,MCQ,520,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q48,2026,48,Digital Circuits,Combinational Logic Design,MCQ,361,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q49,2026,49,Digital Circuits,Sequential Circuits & Timing,MCQ,489,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q50,2026,50,Digital Circuits,Sequential Circuits & Timing,MCQ,766,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q51,2026,51,Networks,Two-Port Networks,MCQ,380,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q52,2026,52,Electromagnetics,Transmission Lines & Smith Chart,MCQ,452,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q53,2026,53,Analog Circuits,Operational Amplifiers & Applications,MCQ,192,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q54,2026,54,Electronic Devices,Semiconductor Physics & Carrier Transport,MCQ,346,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q55,2026,55,Communications,Information Theory & Error Control Coding,MCQ,427,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q56,2026,56,Digital Circuits,Boolean Algebra & K-Maps,MCQ,337,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q57,2026,57,Communications,Analog Modulation & Demodulation,MCQ,681,YES,TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q58,2026,58,Digital Circuits,Boolean Algebra & K-Maps,MCQ,495,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q59,2026,59,Networks,Basic Circuit Analysis & Laws,NAT,199,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q60,2026,60,Networks,Basic Circuit Analysis & Laws,NAT,299,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q61,2026,61,Networks,Basic Circuit Analysis & Laws,NAT,361,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q62,2026,62,Analog Circuits,Operational Amplifiers & Applications,NAT,199,N/A (NAT),TEXT_COMPLETE_DIAGRAM_EXTERNAL,Question stem and options fully preserved; accompanying schematic is referenced.
+GATE_2026_Q63,2026,63,Digital Circuits,Combinational Logic Design,NAT,232,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q64,2026,64,Networks,Basic Circuit Analysis & Laws,NAT,0,N/A (NAT),TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.
+GATE_2026_Q65,2026,65,Digital Circuits,Boolean Algebra & K-Maps,MCQ,589,YES,TEXT_AND_DIAGRAM_COMPLETE,Complete standalone analytical / mathematical question.

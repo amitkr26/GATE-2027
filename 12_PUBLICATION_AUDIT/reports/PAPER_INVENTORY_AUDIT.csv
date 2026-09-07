@@ -1,0 +1,19 @@
+Year,Session_or_Set,Expected_In_Dataset,Actual_Questions,Actual_Marks,MCQ_Count,NAT_Count,MSQ_Count,Status,Notes
+2012,Single Session,YES,65,100.0,65,0,0,PASS,Canonical standard 65 questions / 100 marks
+2013,Single Session,YES,65,100.0,65,0,0,PASS,Canonical standard 65 questions / 100 marks
+2014,Single Session,YES,65,100.0,35,30,0,PASS,Canonical standard 65 questions / 100 marks
+2015,Session_1,YES,65,100.0,47,18,0,PASS,Canonical standard 65 questions / 100 marks
+2015,Session_2,YES,65,100.0,47,18,0,PASS,Canonical standard 65 questions / 100 marks
+2015,Session_3,YES,65,100.0,47,18,0,PASS,Canonical standard 65 questions / 100 marks
+2016,Single Session,YES,65,100.0,37,28,0,PASS,Canonical standard 65 questions / 100 marks
+2017,Session_1,YES,65,100.0,47,18,0,PASS,Canonical standard 65 questions / 100 marks
+2017,Session_2,YES,65,100.0,47,18,0,PASS,Canonical standard 65 questions / 100 marks
+2018,Single Session,YES,65,100.0,33,32,0,PASS,Canonical standard 65 questions / 100 marks
+2019,Single_Session,YES,65,100.0,47,18,0,PASS,Canonical standard 65 questions / 100 marks
+2020,Single Session,YES,65,100.0,42,23,0,PASS,Canonical standard 65 questions / 100 marks
+2021,Single Session,YES,65,100.0,35,30,0,PASS,Canonical standard 65 questions / 100 marks
+2022,Single Session,YES,65,100.0,34,17,14,PASS,Canonical standard 65 questions / 100 marks
+2023,Single Session,YES,65,100.0,49,16,0,PASS,Canonical standard 65 questions / 100 marks
+2024,Single Session,YES,65,100.0,47,18,0,PASS,Canonical standard 65 questions / 100 marks
+2025,Single Session,YES,65,100.0,53,12,0,PASS,Canonical standard 65 questions / 100 marks
+2026,Single Session,YES,65,100.0,52,13,0,PASS,Canonical standard 65 questions / 100 marks

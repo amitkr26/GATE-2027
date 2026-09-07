@@ -1,0 +1,60 @@
+Topic,Subject,TotalQuestions,TotalMarks,YearRecurrenceCount,Recent5YearMarks,RawPriorityScore,NormalizedPriorityScore,PreparationTier
+Basic Circuit Analysis & Laws,Networks,244,376.0,12,156.0,200.8,94.0,TIER_1_CRITICAL
+Verbal & Quantitative Aptitude,General Aptitude,60,90.0,3,0.0,36.9,15.57,TIER_3_FOUNDATIONAL
+Op-Amps & Transistor Amplifiers,Analog Circuits,42,84.0,3,0.0,34.5,14.94,TIER_3_FOUNDATIONAL
+Numerical Ability,General Aptitude,52,77.0,12,27.0,42.5,37.38,TIER_3_FOUNDATIONAL
+Combinational & Sequential Circuits,Digital Circuits,36,72.0,3,0.0,29.7,13.66,TIER_3_FOUNDATIONAL
+Boolean Algebra & K-Maps,Digital Circuits,44,66.0,12,36.0,40.8,37.94,TIER_3_FOUNDATIONAL
+Semiconductor Physics & MOSFETs,Electronic Devices,42,66.0,3,0.0,27.3,13.02,TIER_3_FOUNDATIONAL
+Time & Frequency Response Stability,Control Systems,30,60.0,3,0.0,24.9,12.38,TIER_3_FOUNDATIONAL
+Digital Modulation & Performance,Communications,35,53.0,12,19.0,30.5,33.29,TIER_3_FOUNDATIONAL
+Linear Algebra & Calculus,Engineering Mathematics,48,48.0,3,0.0,20.1,11.11,TIER_3_FOUNDATIONAL
+Digital Modulation & Information Theory,Communications,24,48.0,3,0.0,20.1,11.11,TIER_3_FOUNDATIONAL
+Transmission Lines & Waveguides,Electromagnetics,24,48.0,3,0.0,20.1,11.11,TIER_3_FOUNDATIONAL
+Verbal Ability,General Aptitude,33,47.0,11,20.0,28.1,30.85,TIER_3_FOUNDATIONAL
+Circuit Analysis & Transients,Networks,42,42.0,3,0.0,17.7,10.47,TIER_3_FOUNDATIONAL
+LTI Systems & Fourier Transforms,Signals and Systems,42,42.0,3,0.0,17.7,10.47,TIER_3_FOUNDATIONAL
+Signal Classification & LTI System Properties,Signals and Systems,25,37.0,12,15.0,22.9,30.82,TIER_3_FOUNDATIONAL
+Spatial/Analytical Reasoning,General Aptitude,24,37.0,9,20.0,23.5,25.78,TIER_3_FOUNDATIONAL
+"Transfer Functions, Block Diagrams & SFG",Control Systems,23,35.0,12,14.0,21.8,30.42,TIER_3_FOUNDATIONAL
+Sequential Circuits & Timing,Digital Circuits,21,31.0,10,15.0,19.9,26.18,TIER_3_FOUNDATIONAL
+Operational Amplifiers & Applications,Analog Circuits,19,28.0,9,11.0,17.2,23.09,TIER_3_FOUNDATIONAL
+"Fourier Analysis (CTFT, DTFT & Fourier Series)",Signals and Systems,17,27.0,11,15.0,18.6,27.76,TIER_3_FOUNDATIONAL
+Semiconductor Physics & Carrier Transport,Electronic Devices,17,27.0,9,10.0,16.5,22.8,TIER_3_FOUNDATIONAL
+Combinational Logic Design,Digital Circuits,15,25.0,9,12.0,16.3,22.97,TIER_3_FOUNDATIONAL
+Probability & Statistics,Engineering Mathematics,15,25.0,9,7.0,14.8,22.01,TIER_3_FOUNDATIONAL
+Frequency Domain Analysis,Control Systems,16,22.0,9,10.0,14.5,22.26,TIER_3_FOUNDATIONAL
+Linear Algebra,Engineering Mathematics,16,20.0,9,11.0,14.0,22.24,TIER_3_FOUNDATIONAL
+Random Processes & Noise in Receivers,Communications,12,19.0,10,7.0,12.7,23.37,TIER_3_FOUNDATIONAL
+Transmission Lines & Smith Chart,Electromagnetics,12,19.0,8,12.0,13.6,20.33,TIER_3_FOUNDATIONAL
+Differential Equations,Engineering Mathematics,10,18.0,8,3.0,10.5,18.49,TIER_3_FOUNDATIONAL
+Information Theory & Error Control Coding,Communications,10,17.0,8,8.0,11.6,19.35,TIER_3_FOUNDATIONAL
+Transient Analysis,Networks,12,16.0,7,6.0,10.3,16.86,TIER_3_FOUNDATIONAL
+Uniform Plane Waves & Boundary Conditions,Electromagnetics,9,14.0,6,4.0,8.6,14.26,TIER_3_FOUNDATIONAL
+Transistor Biasing & Small-Signal Amplifiers,Analog Circuits,10,14.0,6,4.0,8.6,14.26,TIER_3_FOUNDATIONAL
+Logical Reasoning,General Aptitude,8,13.0,7,6.0,9.1,16.54,TIER_3_FOUNDATIONAL
+Network Theorems,Networks,7,11.0,6,2.0,6.8,13.55,TIER_3_FOUNDATIONAL
+Two-Port Networks,Networks,6,11.0,5,7.0,8.0,12.52,TIER_3_FOUNDATIONAL
+Discrete Fourier Transform & FFT,Signals and Systems,6,11.0,5,5.0,7.4,12.13,TIER_3_FOUNDATIONAL
+Waveguides & Resonators,Electromagnetics,6,10.0,6,3.0,6.7,13.64,TIER_3_FOUNDATIONAL
+State Space Analysis,Control Systems,5,10.0,5,4.0,6.7,11.83,TIER_3_FOUNDATIONAL
+Antennas & Radiation Mechanisms,Electromagnetics,6,9.0,6,1.0,5.7,13.15,TIER_3_FOUNDATIONAL
+Analog Modulation & Demodulation,Communications,6,9.0,4,6.0,6.6,10.11,TIER_3_FOUNDATIONAL
+Data Converters (ADC & DAC),Digital Circuits,6,9.0,5,8.0,7.5,12.5,TIER_3_FOUNDATIONAL
+Time Domain Analysis & System Response,Control Systems,4,8.0,4,4.0,5.6,9.62,TIER_3_FOUNDATIONAL
+Laplace Transform & Continuous Systems,Signals and Systems,5,7.0,5,2.0,4.9,11.13,TIER_3_FOUNDATIONAL
+Data Interpretation,General Aptitude,3,6.0,3,2.0,3.9,7.02,TIER_3_FOUNDATIONAL
+Compensators & Controllers,Control Systems,2,4.0,2,2.0,2.8,4.81,TIER_3_FOUNDATIONAL
+Sinusoidal Steady-State & Resonance,Networks,2,4.0,2,2.0,2.8,4.81,TIER_3_FOUNDATIONAL
+Complex Analysis,Engineering Mathematics,2,4.0,2,0.0,2.2,4.43,TIER_3_FOUNDATIONAL
+MOSFET Physics & MOS Capacitors,Electronic Devices,2,4.0,2,2.0,2.8,4.81,TIER_3_FOUNDATIONAL
+Root Locus Technique,Control Systems,2,4.0,2,0.0,2.2,4.43,TIER_3_FOUNDATIONAL
+Pulse Code Modulation & Digital Baseband,Communications,2,4.0,2,2.0,2.8,4.81,TIER_3_FOUNDATIONAL
+Z-Transform & Discrete Systems,Signals and Systems,2,2.0,2,0.0,1.4,4.21,TIER_3_FOUNDATIONAL
+PN Junction Electrostatics & Diodes,Electronic Devices,1,2.0,1,0.0,1.1,2.21,TIER_3_FOUNDATIONAL
+Calculus,Engineering Mathematics,1,2.0,1,0.0,1.1,2.21,TIER_3_FOUNDATIONAL
+CMOS Logic Families,Digital Circuits,1,2.0,1,0.0,1.1,2.21,TIER_3_FOUNDATIONAL
+Baseband Transmission & Matched Filter,General Aptitude,1,1.0,1,0.0,0.7,2.11,TIER_3_FOUNDATIONAL
+Vector Calculus,General Aptitude,1,1.0,1,0.0,0.7,2.11,TIER_3_FOUNDATIONAL
+Sampling Theorem & Reconstruction,Signals and Systems,1,1.0,1,0.0,0.7,2.11,TIER_3_FOUNDATIONAL
+Diode Applications & Power Circuits,Analog Circuits,1,1.0,1,0.0,0.7,2.11,TIER_3_FOUNDATIONAL

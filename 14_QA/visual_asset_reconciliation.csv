@@ -1,0 +1,12 @@
+metric,exact_count,notes
+Total Unique Visual Assets on Disk (08_VISUAL_ASSETS),755,All raster PNG files across root and subdirectories
+Total Assets in VISUAL_ASSET_MANIFEST.csv,382,Every single manifest entry references a valid disk file
+Total Missing Referenced Assets,0,Zero missing files; 382/382 manifest references exist
+"Total Question-Card Crops on Disk (2015, 2017, 2019)",390,65 crops per paper across 6 sessions
+Total Schematic Diagrams on Disk,365,319 in subdirs + 46 in root/other
+Total Embedded Image Instances in Canonical PDF,610,390 question-card crops + 220 manifest diagrams
+Total Unique Image XREFs in Canonical PDF,607,Matches DOCX relationships (607)
+Duplicate / Reused Image Instances in PDF,3,610 total instances minus 607 unique xrefs
+Manifest Assets Superseded by Full Card Crops,162,162 schematics for 2015/2019 bypassed in favor of full card crops
+Auxiliary / Unused Diagram Variations on Disk,145,"Unreferenced crops, alternate crops, or intermediate extraction artifacts"
+Incorrectly Mapped Assets in PDF,0,All embedded images map strictly to their corresponding question IDs

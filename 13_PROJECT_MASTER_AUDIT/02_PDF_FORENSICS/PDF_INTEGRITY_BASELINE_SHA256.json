@@ -1,0 +1,147 @@
+{
+  "audit_timestamp": "2026-09-04T11:00:46.553181",
+  "total_pdf_count": 28,
+  "root_directory": "D:\\Amit\\amit\\EC\\EC",
+  "manifest": {
+    "18.pdf": {
+      "size_bytes": 1048727,
+      "sha256": "713b2935a3df911b4a9ac7b596ae49c2ea95a980650ef16c4cf87e291ab26f8a",
+      "path": "D:\\Amit\\amit\\EC\\EC\\18.pdf"
+    },
+    "19.pdf": {
+      "size_bytes": 3231916,
+      "sha256": "73c7b52338e5e1eb568639d6305df1a95b884f144230c1596d5b869bf00f6daa",
+      "path": "D:\\Amit\\amit\\EC\\EC\\19.pdf"
+    },
+    "20.pdf": {
+      "size_bytes": 6051674,
+      "sha256": "a90278ff6ced6a160f4cd716df6e5630aa4a8151ff15258f4fc972f5ce905a9f",
+      "path": "D:\\Amit\\amit\\EC\\EC\\20.pdf"
+    },
+    "21.pdf": {
+      "size_bytes": 6841526,
+      "sha256": "ab4bc9c5a899e00dd85c18a61f9c4e29832cc0b41c5fa1d5d0d8e4bd643eaed1",
+      "path": "D:\\Amit\\amit\\EC\\EC\\21.pdf"
+    },
+    "22.pdf": {
+      "size_bytes": 2340107,
+      "sha256": "58bae689f71e4dad856dbbce1c19736e31087d2568b936bf091782c1c35489f9",
+      "path": "D:\\Amit\\amit\\EC\\EC\\22.pdf"
+    },
+    "23.pdf": {
+      "size_bytes": 6802790,
+      "sha256": "99e4f85d859c809fe98aa84ba6e109c80f923e958f68161a43e3f70590f57ec2",
+      "path": "D:\\Amit\\amit\\EC\\EC\\23.pdf"
+    },
+    "24.pdf": {
+      "size_bytes": 4691669,
+      "sha256": "f2a8322c49c7a8268d84851bcb9ab3d23c5c437120472cebdf6d44f6a0f32498",
+      "path": "D:\\Amit\\amit\\EC\\EC\\24.pdf"
+    },
+    "25.pdf": {
+      "size_bytes": 2278211,
+      "sha256": "f6d386e02f68e4bd9b47800c96bee62a7a6f2c82130fb5fd5fbbeefc7fa161d7",
+      "path": "D:\\Amit\\amit\\EC\\EC\\25.pdf"
+    },
+    "26.pdf": {
+      "size_bytes": 874117,
+      "sha256": "903068f98bc1cd1f62418c502a684e1413834252eb6729aef7a3d480f9aa85fb",
+      "path": "D:\\Amit\\amit\\EC\\EC\\26.pdf"
+    },
+    "EC1-2017.pdf": {
+      "size_bytes": 4435727,
+      "sha256": "be8c38bdbef93203cb156cb481b40ea18ed455996493d1b7345433d64c79c6a3",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC1-2017.pdf"
+    },
+    "EC2-2017.pdf": {
+      "size_bytes": 3920230,
+      "sha256": "1e1bef78998fb3936e5ef4d5df39254c52c437da6f81cb3b417302c3ba08e0e7",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2-2017.pdf"
+    },
+    "EC2007.pdf": {
+      "size_bytes": 2998616,
+      "sha256": "2d2e510e0bd7d4a7d4d52897da7e7dc752d72eea3bee8bb73bce40d527d4b0d2",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2007.pdf"
+    },
+    "EC2008.pdf": {
+      "size_bytes": 3606590,
+      "sha256": "17da7c144078ca8029dcb4a360aa6a2d156225358c109ce1540afebe7eb47ea8",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2008.pdf"
+    },
+    "EC2009.pdf": {
+      "size_bytes": 2506935,
+      "sha256": "2accb05d19c2dcf0414d08debe237ddd674988d7ad1ac8eebf3b3a561fa1c738",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2009.pdf"
+    },
+    "EC2010.pdf": {
+      "size_bytes": 184228,
+      "sha256": "4b2ffd60032be759528af312d0e6783a035c7dcdcd4806749a78398e67da1c36",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2010.pdf"
+    },
+    "EC2011.pdf": {
+      "size_bytes": 1065409,
+      "sha256": "b697cafd3037eb2c6f091321d81d4c2d403e88ef3b862137f4b4d0431e472c9c",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2011.pdf"
+    },
+    "EC2012.pdf": {
+      "size_bytes": 290066,
+      "sha256": "8e9b1fd1953f46161926521a50b34e7a27381d26992405aafab5700362cf979a",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2012.pdf"
+    },
+    "EC2013.pdf": {
+      "size_bytes": 712879,
+      "sha256": "54ec33625f13c9b81cf305d16d5156b92e269752b0e8d1e1d6a77480f7fdf260",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2013.pdf"
+    },
+    "EC2014.pdf": {
+      "size_bytes": 2970340,
+      "sha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2014.pdf"
+    },
+    "EC2015.pdf": {
+      "size_bytes": 7383167,
+      "sha256": "2e80524dd523445b02c62b7aa119c7028be07c91570c32ba18bba7aebd3e3a84",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2015.pdf"
+    },
+    "EC2016.pdf": {
+      "size_bytes": 1833290,
+      "sha256": "a83df4a7ce780a6c17d63e3dc80754c99490213582685c034c3447550a807ca0",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2016.pdf"
+    },
+    "EC2018.pdf": {
+      "size_bytes": 491096,
+      "sha256": "49d633a9a809dda3221cf62f51e4cbe990b1e8f653f61490986ae1ff072f224a",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2018.pdf"
+    },
+    "EC2019.pdf": {
+      "size_bytes": 3231916,
+      "sha256": "73c7b52338e5e1eb568639d6305df1a95b884f144230c1596d5b869bf00f6daa",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2019.pdf"
+    },
+    "EC2020.pdf": {
+      "size_bytes": 2120719,
+      "sha256": "35454b43ed44459f9489eb5bfaf4a85d3db7f79edb2933612d93962bc6159372",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2020.pdf"
+    },
+    "EC2021.pdf": {
+      "size_bytes": 7708430,
+      "sha256": "59d819892915cbd52fbbd61006e9fc3aeee664d5d0d02b63fb6eac2ebefbca26",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2021.pdf"
+    },
+    "EC2022.pdf": {
+      "size_bytes": 944207,
+      "sha256": "78d2c80828ad20b8b9022ecd7a0945a031d5a8217999c8c35a51519fb5d9cb6a",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2022.pdf"
+    },
+    "EC2023.pdf": {
+      "size_bytes": 479211,
+      "sha256": "9923ab3871dd92c560d502e37d6eaf00a6a75d8a29401f5360ec6bb415781b9b",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2023.pdf"
+    },
+    "EC2024.pdf": {
+      "size_bytes": 1259548,
+      "sha256": "4f7f4b0af084b3b6a1c2aa9a844515722dfa63ae61e02a583e90917933b2bde8",
+      "path": "D:\\Amit\\amit\\EC\\EC\\EC2024.pdf"
+    }
+  }
+}

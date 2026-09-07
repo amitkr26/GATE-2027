@@ -1,0 +1,11 @@
+subject_name,total_questions,total_marks,mark_share_percentage,average_questions_per_paper,average_marks_per_paper,max_marks_in_single_paper,min_marks_in_single_paper,recent_5yr_average_marks,historical_trend,strategic_importance_score
+Networks,306,453,25.17%,17.00,25.17,41,7,34.60,INCREASING,100.0
+General Aptitude,200,290,16.11%,11.11,16.11,25,15,15.00,DECREASING,88.6
+Digital Circuits,121,203,11.28%,6.72,11.28,21,2,14.20,INCREASING,62.0
+Communications,86,147,8.17%,4.78,8.17,15,4,8.40,STABLE,44.9
+Control Systems,81,142,7.89%,4.50,7.89,12,3,6.80,DECREASING,43.4
+Analog Circuits,71,126,7.00%,3.94,7.00,14,0,3.00,DECREASING,38.5
+Signals and Systems,96,125,6.94%,5.33,6.94,12,2,7.40,STABLE,38.2
+Engineering Mathematics,92,117,6.50%,5.11,6.50,10,3,4.20,DECREASING,35.8
+Electronic Devices,62,99,5.50%,3.44,5.50,11,0,2.40,DECREASING,30.2
+Electromagnetics,55,98,5.44%,3.06,5.44,9,2,4.00,DECREASING,29.9

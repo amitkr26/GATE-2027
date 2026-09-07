@@ -1,0 +1,11 @@
+subject,total_questions,question_share_percentage,total_marks,mark_share_percentage,average_questions_per_paper,average_marks_per_paper,max_marks_in_single_paper,min_marks_in_single_paper,recent_5yr_average_marks,historical_trend,strategic_importance_score,priority_tier
+General Aptitude,180,15.38%,270.0,15.00%,10.00,15.00,15.0,15.0,15.00,STABLE,90.0,Tier S
+Networks,176,15.04%,251.0,13.94%,9.78,13.94,22.0,6.0,15.80,INCREASING,83.7,Tier S
+Engineering Mathematics,135,11.54%,187.0,10.39%,7.50,10.39,17.0,5.0,10.40,STABLE,62.3,Tier A
+Digital Circuits,108,9.23%,182.0,10.11%,6.00,10.11,16.0,6.0,11.00,INCREASING,60.7,Tier A
+Analog Circuits,102,8.72%,175.0,9.72%,5.67,9.72,14.0,3.0,8.80,DECREASING,58.3,Tier A
+Electronic Devices,108,9.23%,167.0,9.28%,6.00,9.28,14.0,6.0,8.60,STABLE,55.7,Tier A
+Communications,93,7.95%,157.0,8.72%,5.17,8.72,15.0,1.0,10.00,INCREASING,52.3,Tier B
+Signals and Systems,110,9.40%,144.0,8.00%,6.11,8.00,13.0,5.0,8.00,STABLE,48.0,Tier B
+Control Systems,79,6.75%,137.0,7.61%,4.39,7.61,10.0,2.0,6.40,DECREASING,45.7,Tier B
+Electromagnetics,79,6.75%,130.0,7.22%,4.39,7.22,14.0,3.0,6.00,DECREASING,43.3,Tier B
