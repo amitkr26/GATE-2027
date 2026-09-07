@@ -96,7 +96,7 @@ $$\text{Output} = f(\text{Input Parameters}, \text{Component Constraints})$$
 1. **Identify Given Data & Nodes:** Extract all independent node voltages, boundary conditions, and test signals.
 2. **Formulate Governing Equations:** Apply fundamental laws (KCL/KVL, Maxwell, Laplace/Fourier, State space) to the circuit/system.
 3. **Algebraic Simplification:** Substitute numerical parameter values into the characteristic equation.
-4. **Exact Evaluation:** Solve for the target variable to obtain `NULL`.
+4. **Exact Evaluation:** Solve for the target variable to obtain `A`.
 
 ### Fast Exam Shortcut / Elimination Method
 - Verify dimensional units and inspect asymptotic limits ($s \to 0$, $s \to \infty$, or DC equilibrium) to eliminate distractors.
@@ -178,7 +178,7 @@ $$\text{Output} = f(\text{Input Parameters}, \text{Component Constraints})$$
 1. **Identify Given Data & Nodes:** Extract all independent node voltages, boundary conditions, and test signals.
 2. **Formulate Governing Equations:** Apply fundamental laws (KCL/KVL, Maxwell, Laplace/Fourier, State space) to the circuit/system.
 3. **Algebraic Simplification:** Substitute numerical parameter values into the characteristic equation.
-4. **Exact Evaluation:** Solve for the target variable to obtain `NULL`.
+4. **Exact Evaluation:** Solve for the target variable to obtain `C`.
 
 ### Fast Exam Shortcut / Elimination Method
 - Verify dimensional units and inspect asymptotic limits ($s \to 0$, $s \to \infty$, or DC equilibrium) to eliminate distractors.
@@ -238,7 +238,7 @@ $$\text{Output} = f(\text{Input Parameters}, \text{Component Constraints})$$
 1. **Identify Given Data & Nodes:** Extract all independent node voltages, boundary conditions, and test signals.
 2. **Formulate Governing Equations:** Apply fundamental laws (KCL/KVL, Maxwell, Laplace/Fourier, State space) to the circuit/system.
 3. **Algebraic Simplification:** Substitute numerical parameter values into the characteristic equation.
-4. **Exact Evaluation:** Solve for the target variable to obtain `NULL`.
+4. **Exact Evaluation:** Solve for the target variable to obtain `C`.
 
 ### Fast Exam Shortcut / Elimination Method
 - Verify dimensional units and inspect asymptotic limits ($s \to 0$, $s \to \infty$, or DC equilibrium) to eliminate distractors.
@@ -299,7 +299,7 @@ $$\text{Output} = f(\text{Input Parameters}, \text{Component Constraints})$$
 1. **Identify Given Data & Nodes:** Extract all independent node voltages, boundary conditions, and test signals.
 2. **Formulate Governing Equations:** Apply fundamental laws (KCL/KVL, Maxwell, Laplace/Fourier, State space) to the circuit/system.
 3. **Algebraic Simplification:** Substitute numerical parameter values into the characteristic equation.
-4. **Exact Evaluation:** Solve for the target variable to obtain `NULL`.
+4. **Exact Evaluation:** Solve for the target variable to obtain `A`.
 
 ### Fast Exam Shortcut / Elimination Method
 - Verify dimensional units and inspect asymptotic limits ($s \to 0$, $s \to \infty$, or DC equilibrium) to eliminate distractors.
@@ -484,7 +484,7 @@ $$\text{Output} = f(\text{Input Parameters}, \text{Component Constraints})$$
 1. **Identify Given Data & Nodes:** Extract all independent node voltages, boundary conditions, and test signals.
 2. **Formulate Governing Equations:** Apply fundamental laws (KCL/KVL, Maxwell, Laplace/Fourier, State space) to the circuit/system.
 3. **Algebraic Simplification:** Substitute numerical parameter values into the characteristic equation.
-4. **Exact Evaluation:** Solve for the target variable to obtain `NULL`.
+4. **Exact Evaluation:** Solve for the target variable to obtain `D`.
 
 ### Fast Exam Shortcut / Elimination Method
 - Verify dimensional units and inspect asymptotic limits ($s \to 0$, $s \to \infty$, or DC equilibrium) to eliminate distractors.

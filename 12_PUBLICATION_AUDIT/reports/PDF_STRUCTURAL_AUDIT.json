@@ -1,0 +1,53 @@
+{
+  "pdf_file": "D:\\Amit\\amit\\EC\\EC\\GATE_EC_2027_PREPARATION_SYSTEM\\GATE_EC_2027_COMPLETE_PREPARATION_GUIDE.pdf",
+  "file_size_bytes": 30611071,
+  "total_pages": 981,
+  "metadata": {
+    "format": "PDF 1.7",
+    "title": "",
+    "author": "python-docx",
+    "subject": "",
+    "keywords": "",
+    "creator": "Microsoft\u00ae Word for Microsoft 365",
+    "producer": "Microsoft\u00ae Word for Microsoft 365",
+    "creationDate": "D:20260904203705+05'30'",
+    "modDate": "D:20260904203705+05'30'",
+    "trapped": "",
+    "encryption": null
+  },
+  "page_dimensions": [
+    [
+      612.0,
+      792.0
+    ]
+  ],
+  "orientations": [
+    "Portrait"
+  ],
+  "total_image_instances": 2277,
+  "unique_image_xrefs": 761,
+  "total_fonts_count": 8,
+  "embedded_fonts": [
+    "BCDEEE+Calibri",
+    "BCDFEE+Calibri",
+    "BCDGEE+SegoeUISymbol",
+    "BCDHEE+Calibri-Bold",
+    "BCDIEE+Calibri-Bold",
+    "BCDJEE+CambriaMath",
+    "BCDKEE+NirmalaUI",
+    "BCDLEE+Ebrima"
+  ],
+  "non_embedded_fonts": [],
+  "blank_pages_count": 0,
+  "blank_pages": [],
+  "pages_zero_text_count": 0,
+  "pages_zero_text": [],
+  "pages_low_text_count": 0,
+  "pages_low_text_sample": [],
+  "pages_image_only_count": 0,
+  "pages_image_only": [],
+  "suspicious_encoding_pages_count": 0,
+  "suspicious_encoding_pages": [],
+  "duplicate_pages_count": 0,
+  "duplicate_pages_groups": []
+}

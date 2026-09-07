@@ -38,17 +38,20 @@ def audit_pdf():
         page_text = page.get_text()
 
         # 1. Text checks
-        # Check for header leak
-        if "tronics and Communication Engineering" in page_text:
+        # Check for header leak (truncated 'tronics' without preceding 'Elec')
+        if re.search(r'(?<!Elec)tronics and Communication Engineering', page_text):
             header_leak_occurrences.append((page_num + 1, "tronics and Communication Engineering"))
 
         # Check for CBT scorecard leaks
         if any(term in page_text for term in ["Candidate Response", "Chosen Option", "Given Answer"]):
             cbt_response_occurrences.append((page_num + 1, "CBT Scorecard string"))
 
-        # Check for generic boilerplate solutions
+        # Check for generic boilerplate solutions or NULL placeholders
         if "This question is an analytical problem from GATE" in page_text:
             boilerplate_occurrences.append((page_num + 1, "Legacy boilerplate text"))
+
+        if "to obtain NULL" in page_text or "obtain `NULL`" in page_text:
+            boilerplate_occurrences.append((page_num + 1, "NULL solution placeholder"))
 
         # Check for coaching watermark text in text layer
         for ct in coaching_terms:
@@ -99,10 +102,11 @@ def audit_pdf():
                 # Check for teal coaching banner in bottom 25% of image:
                 bot_h = max(10, int(h * 0.25))
                 bot_region = img_arr[-bot_h:, :, :]
-                # Gate academy teal is typically R ~ 0-60, G ~ 120-180, B ~ 170-220
+                # Gate academy teal banner is a solid bar spanning the width (R ~ 0-60, G ~ 120-180, B ~ 170-220)
                 teal_mask = (bot_region[:, :, 0] < 80) & (bot_region[:, :, 1] > 100) & (bot_region[:, :, 2] > 130)
                 teal_pixel_count = np.sum(teal_mask)
-                if teal_pixel_count > 200:  # solid banner bar
+                teal_row_counts = np.sum(teal_mask, axis=1)
+                if teal_pixel_count > 1000 and np.max(teal_row_counts) > 100:  # solid banner bar
                     teal_coaching_footer_images.append({
                         "page": page_num + 1,
                         "xref": xref,

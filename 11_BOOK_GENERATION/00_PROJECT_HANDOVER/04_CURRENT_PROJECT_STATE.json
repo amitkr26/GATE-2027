@@ -1,0 +1,39 @@
+{
+  "project_name": "GATE_EC_2027_PREPARATION_SYSTEM",
+  "project_goal": "Professional GATE EC PYQ Book Series (10 Subject Books + 1 Master Preparation Guide)",
+  "authoritative_root": "D:/Amit/amit/EC/EC/GATE_EC_2027_PREPARATION_SYSTEM",
+  "protected_source_root": "D:/Amit/amit/EC/EC",
+  "current_phase": "PHASE_20_COMPLETED_READY_FOR_PHASE_21",
+  "last_verified_phase": "Phase 20 (Taxonomy Formalization & Book Architecture)",
+  "primary_dataset": "02_MASTER_DATASET/MASTER_QUESTION_DATASET_V5_CANDIDATE.csv",
+  "primary_dataset_sha256": "5509d44701ff2354a151bd70660afe9fd2df3248bd82a7608439d395842ce36f",
+  "dataset_row_count": 1170,
+  "subject_count": 10,
+  "topic_count": 68,
+  "question_count": 1170,
+  "source_pdf_count": 28,
+  "completed_phases": [
+    "Phase 0-13",
+    "Phase 14",
+    "Phase 15",
+    "Phase 16",
+    "Phase 17",
+    "Phase 18",
+    "Phase 19",
+    "Phase 20"
+  ],
+  "critical_paths": {
+    "master_dataset": "02_MASTER_DATASET/MASTER_QUESTION_DATASET_V5_CANDIDATE.csv",
+    "book_taxonomy": "11_BOOK_GENERATION/02_TAXONOMY_AND_ARCHITECTURE/01_PHASE20_MASTER_BOOK_TAXONOMY.csv",
+    "subject_topic_map": "11_BOOK_GENERATION/02_TAXONOMY_AND_ARCHITECTURE/02_PHASE20_SUBJECT_TOPIC_SUBTOPIC_MAP.csv",
+    "dashboard_app": "GATE_EC_2027_STUDY_DASHBOARD.html",
+    "tools_directory": "12_PROJECT_TOOLS/"
+  },
+  "known_risks": [
+    "425 diagram-dependent questions will require PNG clipping from source PDFs during technical subject book generation (Networks, Analog, Electronic Devices).",
+    "General Aptitude (Pilot Subject) has low diagram dependency (< 5%) and is immediately ready for compilation."
+  ],
+  "open_issues": [],
+  "next_recommended_phase": "PHASE_21_GENERAL_APTITUDE_PILOT_BOOK_GENERATION",
+  "handover_ready": true
+}
