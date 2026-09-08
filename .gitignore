@@ -22,3 +22,13 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.bak
+
+# Node & Web Portal
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*
+.vercel
+

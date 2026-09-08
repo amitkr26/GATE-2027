@@ -1,0 +1,11 @@
+{
+  "buildCommand": "cd gate_cbt_portal && npm install && npm run build",
+  "outputDirectory": "gate_cbt_portal/dist",
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
