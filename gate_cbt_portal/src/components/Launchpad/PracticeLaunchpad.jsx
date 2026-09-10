@@ -192,11 +192,11 @@ export default function PracticeLaunchpad({
         <div className="launch-hero-inner">
           <div>
             <div className="hero-tag">
-              <Zap size={14} /> Official NTA / IIT CBT Engine
+              <Zap size={14} /> Berojgar Academy • NTA CBT Engine
             </div>
-            <h1 className="hero-title">GATE ECE Practice Portal</h1>
+            <h1 className="hero-title">Berojgar Academy CBT Portal</h1>
             <p className="hero-subtitle">
-              Topic-wise and Subject-wise practice for Network Theory, Digital, EMT, EDC, Analog, Signals, Communications, Controls, Math & Aptitude.
+              GATE ECE Master Preparation System — Topic-wise & subject-wise practice with authentic NTA / TCS iON exam simulation.
             </p>
           </div>
 

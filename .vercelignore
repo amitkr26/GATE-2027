@@ -1,0 +1,10 @@
+# Exclude large non-portal files
+11_BOOK_GENERATION/
+GATE_EC_2027_PREPARATION_GUIDE_TEST.docx
+GATE_EC_2027_COMPLETE_PREPARATION_GUIDE.docx
+*.docx
+*.xml
+*.bak
+__pycache__/
+.git/
+.vercel/
