@@ -178,7 +178,7 @@ img{max-width:100%;display:block;height:auto}
 
 .idx{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border:1.5px solid var(--line-strong);border-radius:50%;font-family:var(--mono);font-size:12px;font-weight:600;flex-shrink:0}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:var(--radius);font-weight:600;font-size:14px;cursor:pointer;border:1.5px solid var(--ink);transition:all .15s ease}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:var(--radius);font-weight:600;font-size:14px;cursor:pointer;border:1.5px solid var(--ink);white-space:nowrap;transition:all .15s ease}
 
 .btn-solid{background:var(--ink);color:var(--paper)}
 
@@ -230,19 +230,19 @@ img{max-width:100%;display:block;height:auto}
 
 .site-header{position:sticky;top:0;z-index:999;background:var(--paper-raised);border-bottom:2px solid var(--ink)}
 
-.header-row{display:flex;align-items:center;gap:24px;padding:16px 24px}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 24px}
 
-.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;font-size:21px;flex-shrink:0}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;font-size:20px;flex-shrink:0;text-decoration:none;color:var(--ink)}
 
 .brand img{width:36px;height:36px;border-radius:4px}
 
-.main-nav{flex:1;display:flex;justify-content:center}
+.main-nav{display:flex;align-items:center;justify-content:center;flex:1}
 
-.main-nav ul{list-style:none;display:flex;gap:4px}
+.main-nav ul{list-style:none;display:flex;align-items:center;gap:3px;margin:0;padding:0;flex-wrap:nowrap}
 
 .main-nav li{position:relative}
 
-.main-nav a{display:block;padding:8px 14px;font-weight:600;font-size:13.5px;border-bottom:2px solid transparent}
+.main-nav a{display:inline-flex;align-items:center;gap:4px;padding:6px 9px;font-weight:600;font-size:13px;border-bottom:2px solid transparent;white-space:nowrap!important;text-decoration:none;color:var(--ink);transition:color .15s,border-color .15s}
 
 .main-nav a:hover{border-color:var(--rust);color:var(--blue)}
 
@@ -256,11 +256,13 @@ img{max-width:100%;display:block;height:auto}
 
 .header-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
 
-.search-pill{display:flex;align-items:center;gap:8px;background:var(--paper);border:1.5px solid var(--ink);border-radius:var(--radius);padding:8px 12px;width:180px}
+.search-pill{display:flex;align-items:center;gap:6px;background:var(--paper);border:1.5px solid var(--ink);border-radius:var(--radius);padding:6px 10px;width:130px;transition:width .2s ease}
 
-.search-pill input{border:none;background:none;flex:1;font-size:13px;color:var(--ink);font-family:var(--sans)}
+.search-pill:focus-within{width:160px}
 
-.icon-btn{width:38px;height:38px;border-radius:var(--radius);background:var(--paper);border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:15px;cursor:pointer}
+.search-pill input{border:none;background:none;flex:1;font-size:12.5px;color:var(--ink);font-family:var(--sans);outline:none;min-width:0}
+
+.icon-btn{width:36px;height:36px;border-radius:var(--radius);background:var(--paper);border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:15px;cursor:pointer}
 
 .icon-btn:hover{background:var(--ink);color:var(--paper)}
 
@@ -274,17 +276,23 @@ img{max-width:100%;display:block;height:auto}
 
 #mobile-nav li{border-bottom:1px solid var(--line)}
 
-#mobile-nav a{display:block;padding:13px 4px;font-weight:600;font-size:14.5px}
+#mobile-nav a{display:block;padding:13px 4px;font-weight:600;font-size:14.5px;text-decoration:none;color:var(--ink)}
 
 .nav-scrim{position:fixed;inset:0;background:rgba(16,24,38,.5);z-index:1000;display:none}
 
 .nav-scrim.is-active{display:block}
 
-@media(min-width:1001px){#mobile-nav,.nav-scrim{display:none!important}}
+.b-filter-btn{font:700 .75rem/1 var(--sans);padding:6px 12px;border-radius:6px;border:1px solid rgba(21,62,144,0.15);background:var(--paper-raised);color:var(--ink);cursor:pointer;transition:all .15s}
 
-@media(max-width:1000px){.main-nav,.search-pill{display:none}.nav-toggle{display:flex}}
+.b-filter-btn:hover{border-color:var(--blue);color:var(--blue)}
 
-@media(max-width:640px){.topbar{display:none}.header-row{padding:13px 16px}.brand span{display:none}}
+.b-filter-btn.is-active{background:var(--blue)!important;color:#ffffff!important;border-color:var(--blue)!important}
+
+@media(min-width:1161px){#mobile-nav,.nav-scrim{display:none!important}}
+
+@media(max-width:1160px){.main-nav,.search-pill{display:none}.nav-toggle{display:flex}}
+
+@media(max-width:640px){.topbar{display:none}.header-row{padding:10px 14px}.brand span{font-size:16px}}
 
 .hero{position:relative;overflow:hidden;border-bottom:2px solid var(--ink)}
 
@@ -1102,6 +1110,13 @@ body:not(.is-homepage) #homepage-blueprint { display: none !important; }
 
 </script>
 
+<script>
+try {
+  if (localStorage.getItem('theme-pref') === 'dark') {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  }
+} catch(e) {}
+</script>
 </head>
 
 
@@ -1196,7 +1211,7 @@ body:not(.is-homepage) #homepage-blueprint { display: none !important; }
 
 </header>
 
-<div class='nav-scrim' id='nav-scrim'/>
+<div class='nav-scrim' id='nav-scrim'></div>
 
 <nav aria-label='Mobile' id='mobile-nav'>
 
@@ -1204,41 +1219,35 @@ body:not(.is-homepage) #homepage-blueprint { display: none !important; }
 
   <form action='/search' method='get' style='display:flex;gap:8px;margin:18px 0'>
 
-    <input name='q' placeholder='Search...' style='flex:1;padding:11px 14px;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink)' type='text'/>
+    <input name='q' placeholder='Search notes &amp; topics...' style='flex:1;padding:11px 14px;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:6px' type='text'/>
 
   </form>
 
   <ul>
 
-    <li><a href='/'>Home</a></li>
+    <li><a expr:href='data:blog.homepageUrl'>Home</a></li>
 
-    <li><a href='https://berojgaracademy.vercel.app' style='color:var(--rust)' target='_blank'>CBT Portal</a></li>
+    <li><a href='https://berojgaracademy.vercel.app' style='color:var(--rust);font-weight:700' target='_blank'>CBT Portal &#8599;</a></li>
 
-    <li><a href='/search/label/Network-Theory'>Network Theory</a></li>
+    <li><a href='https://berojgaracademy.vercel.app/analytics.html' style='color:#059669;font-weight:700' target='_blank'>2027 Analytics &#8599;</a></li>
 
-    <li><a href='/search/label/EMT'>Electromagnetic Theory</a></li>
+    <li><a expr:href='data:blog.homepageUrl + "#subjects"'>Subjects &amp; Notes</a></li>
 
-    <li><a href='/search/label/Control-Systems'>Control Systems</a></li>
+    <li><a expr:href='data:blog.homepageUrl + "#syllabus"'>Syllabus Coverage</a></li>
 
-    <li><a href='/search/label/Electronic-Devices'>Electronic Devices</a></li>
+    <li><a expr:href='data:blog.homepageUrl + "#weightage"'>Weightage Intelligence</a></li>
 
-    <li><a href='/search/label/Analog-Electronics'>Analog Electronics</a></li>
+    <li><a expr:href='data:blog.homepageUrl + "#roadmap"'>Prep Roadmap</a></li>
 
-    <li><a href='/search/label/Digital-Circuits'>Digital Circuits</a></li>
+    <li><a href='/search/label/PYQ'>PYQ Archive</a></li>
 
-    <li><a href='/search/label/Signals-and-Systems'>Signals &amp; Systems</a></li>
-
-    <li><a href='/search/label/Communication-Systems'>Communication Systems</a></li>
-
-    <li><a href='/search/label/PYQ'>PYQ</a></li>
-
-    <li><a href='/search'>Blog</a></li>
+    <li><a href='/search'>All Articles &amp; Blog</a></li>
 
   </ul>
 
 </nav>
 
-<div class='reading-progress' id='reading-progress'/>
+<div class='reading-progress' id='reading-progress'></div>
 
 
 
@@ -1471,28 +1480,19 @@ body:not(.is-homepage) #homepage-blueprint { display: none !important; }
 
 
 
-<script>
-
+<script type='text/javascript'>
+//<![CDATA[
 (function(){
-
   var bars = document.querySelectorAll('.wd-bar');
-
   setTimeout(function(){
-
     bars.forEach(function(b){
-
       var w = b.style.width;
-
       b.style.width = '0%';
-
       setTimeout(function(){ b.style.width = w; }, 100);
-
     });
-
   }, 300);
-
 })();
-
+//]]>
 </script>
 
 <!-- Section: home-blueprint -->
@@ -1770,82 +1770,47 @@ body:not(.is-homepage) #homepage-blueprint { display: none !important; }
 
 
 
-<script>
-
+<script type='text/javascript'>
+//<![CDATA[
 (function(){
-
   var rows = [
-
     {sub:'Networks',      data:[9,10,8,7,9,8,10,9,8,9,8,10,9,8,10]},
-
     {sub:'Aptitude',      data:[10,10,10,10,10,10,10,10,10,10,10,10,10,10,10]},
-
-    {sub:'Signals &amp; Sys', data:[6,5,7,6,5,7,6,8,5,6,7,5,7,6,8]},
-
+    {sub:'Signals & Sys', data:[6,5,7,6,5,7,6,8,5,6,7,5,7,6,8]},
     {sub:'Control Sys',   data:[7,8,6,7,8,6,7,8,7,8,6,7,8,7,8]},
-
     {sub:'Digital Ckt',   data:[8,7,9,8,7,9,8,7,9,8,7,9,8,7,9]},
-
     {sub:'Analog Ckt',    data:[5,6,5,4,6,5,4,5,6,5,4,6,5,6,5]},
-
     {sub:'Eng. Math',     data:[6,6,5,6,6,5,6,6,5,6,6,5,6,6,5]},
-
     {sub:'E. Devices',    data:[4,5,4,3,4,5,3,4,5,3,4,5,4,5,4]},
-
     {sub:'Electromagn.',  data:[4,4,5,4,4,5,4,4,5,3,4,4,4,4,5]},
-
     {sub:'Communications',data:[5,5,5,5,5,4,5,5,4,4,4,4,5,5,5]}
-
   ];
-
   var max=10;
-
   function cls(v){
-
     if(v===0)return'hm-0';
-
-    if(v&lt;=2)return'hm-1';
-
-    if(v&lt;=4)return'hm-2';
-
-    if(v&lt;=6)return'hm-3';
-
-    if(v&lt;=8)return'hm-4';
-
+    if(v<=2)return'hm-1';
+    if(v<=4)return'hm-2';
+    if(v<=6)return'hm-3';
+    if(v<=8)return'hm-4';
     return'hm-5';
-
   }
-
   var tbody=document.getElementById('hm-body');
-
+  if(!tbody) return;
   rows.forEach(function(r){
-
     var tr=document.createElement('tr');
-
     var th=document.createElement('td');
-
     th.className='hm-subj';th.textContent=r.sub;tr.appendChild(th);
-
     r.data.forEach(function(v){
-
       var td=document.createElement('td');
-
       td.className='hm-cell '+cls(v);
-
       td.textContent=v;
-
       td.title=r.sub+': '+v+' marks';
-
       tr.appendChild(td);
-
     });
-
     tbody.appendChild(tr);
-
   });
-
 })();
-
+//]]>
 </script>
 
 <!-- Section: home-topic-priority -->
@@ -1896,7 +1861,7 @@ body:not(.is-homepage) #homepage-blueprint { display: none !important; }
 
   <!-- Subject Filter Buttons -->
   <div style='display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.2rem;padding:.8rem;background:var(--paper-raised);border-radius:10px;border:1px solid rgba(21,62,144,0.08)'>
-    <button class='b-filter-btn active' id='flt-ALL' onclick='filterBloggerTopics("ALL")' style='font:700 .75rem/1 var(--sans);padding:6px 12px;border-radius:6px;border:1.5px solid var(--blue);background:var(--blue);color:#ffffff;cursor:pointer' type='button'>All Topics (25)</button>
+    <button class='b-filter-btn is-active' id='flt-ALL' onclick='filterBloggerTopics("ALL")' style='font:700 .75rem/1 var(--sans);padding:6px 12px;border-radius:6px;border:1.5px solid var(--blue);background:var(--blue);color:#ffffff;cursor:pointer' type='button'>All Topics (25)</button>
     <button class='b-filter-btn' id='flt-NETWORKS' onclick='filterBloggerTopics("NETWORKS")' style='font:700 .75rem/1 var(--sans);padding:6px 12px;border-radius:6px;border:1px solid rgba(21,62,144,0.15);background:#fff;color:var(--ink);cursor:pointer' type='button'>Networks</button>
     <button class='b-filter-btn' id='flt-SIGNALS' onclick='filterBloggerTopics("SIGNALS")' style='font:700 .75rem/1 var(--sans);padding:6px 12px;border-radius:6px;border:1px solid rgba(21,62,144,0.15);background:#fff;color:var(--ink);cursor:pointer' type='button'>Signals</button>
     <button class='b-filter-btn' id='flt-DIGITAL' onclick='filterBloggerTopics("DIGITAL")' style='font:700 .75rem/1 var(--sans);padding:6px 12px;border-radius:6px;border:1px solid rgba(21,62,144,0.15);background:#fff;color:var(--ink);cursor:pointer' type='button'>Digital</button>
@@ -1983,16 +1948,12 @@ function filterBloggerTopics(subj) {
 
   var btns = document.querySelectorAll('.b-filter-btn');
   btns.forEach(function(b) {
-    b.style.background = '#ffffff';
-    b.style.color = 'var(--ink)';
-    b.style.borderColor = 'rgba(21,62,144,0.15)';
+    b.classList.remove('is-active');
   });
 
   var activeBtn = document.getElementById('flt-' + subj);
   if (activeBtn) {
-    activeBtn.style.background = 'var(--blue)';
-    activeBtn.style.color = '#ffffff';
-    activeBtn.style.borderColor = 'var(--blue)';
+    activeBtn.classList.add('is-active');
   }
 }
 //]]>
@@ -2121,58 +2082,35 @@ function filterBloggerTopics(subj) {
 
 
 
-<script>
-
+<script type='text/javascript'>
+//<![CDATA[
 (function(){
-
   var data = [
-
     {year:'2012',mcq:65,nat:0,msq:0},{year:'2013',mcq:65,nat:0,msq:0},
-
     {year:'2014',mcq:35,nat:30,msq:0},{year:'2015',mcq:47,nat:18,msq:0},
-
     {year:'2016',mcq:37,nat:28,msq:0},{year:'2017',mcq:47,nat:18,msq:0},
-
     {year:'2018',mcq:33,nat:32,msq:0},{year:'2019',mcq:47,nat:18,msq:0},
-
     {year:'2020',mcq:42,nat:23,msq:0},{year:'2021',mcq:35,nat:30,msq:0},
-
     {year:'2022',mcq:34,nat:17,msq:14},{year:'2023',mcq:49,nat:16,msq:0},
-
     {year:'2024',mcq:47,nat:18,msq:0},{year:'2025',mcq:53,nat:12,msq:0},
-
     {year:'2026',mcq:52,nat:13,msq:0}
-
   ];
-
   var maxT = 65, c = document.getElementById('yt-bars');
-
+  if (!c) return;
   data.forEach(function(d){
-
     var t = d.mcq+d.nat+d.msq;
-
     var col = document.createElement('div'); col.className='yt-col';
-
     var tip = document.createElement('div'); tip.className='yt-tip';
-
     tip.textContent = d.year+': '+d.mcq+' MCQ, '+d.nat+' NAT'+(d.msq?', '+d.msq+' MSQ':'')+' ('+t+' total)';
-
     var sk = document.createElement('div'); sk.className='yt-stacks';
-
     if(d.msq>0){var m=document.createElement('div');m.className='yt-seg msq';m.style.height='0px';sk.appendChild(m);setTimeout(function(){m.style.height=(d.msq/maxT)*180+'px';},200);}
-
     if(d.nat>0){var n=document.createElement('div');n.className='yt-seg nat';n.style.height='0px';sk.appendChild(n);setTimeout(function(){n.style.height=(d.nat/maxT)*180+'px';},300);}
-
     var q=document.createElement('div');q.className='yt-seg mcq';q.style.height='0px';sk.appendChild(q);setTimeout(function(){q.style.height=(d.mcq/maxT)*180+'px';},400);
-
     var lb=document.createElement('div');lb.className='yt-lbl';lb.textContent=d.year;
-
     col.appendChild(tip);col.appendChild(sk);col.appendChild(lb);c.appendChild(col);
-
   });
-
 })();
-
+//]]>
 </script>
 
 <!-- Section: home-recurring -->
@@ -2384,20 +2322,15 @@ function filterBloggerTopics(subj) {
 
 
 
-<script>
-
+<script type='text/javascript'>
+//<![CDATA[
 (function(){
-
   document.querySelectorAll('.rc-bf').forEach(function(f){
-
     var w = f.style.width; f.style.width = '0%';
-
     setTimeout(function(){ f.style.width = w; }, 200);
-
   });
-
 })();
-
+//]]>
 </script>
 
 <!-- Section: home-syllabus -->
@@ -2554,7 +2487,7 @@ function filterBloggerTopics(subj) {
 
   
 <!-- INTERACTIVE TIME-STRATEGY CALCULATOR -->
-<div class='strat-calc-card' style='margin-top:2.5rem;padding:2.2rem;background:#ffffff;border:1.5px solid rgba(21,62,144,0.12);border-radius:16px;box-shadow:0 10px 30px rgba(21,62,144,0.06)'>
+<div class='strat-calc-card' style='margin-top:2.5rem;padding:2.2rem;background:var(--paper-raised);border:1.5px solid rgba(21,62,144,0.12);border-radius:16px;box-shadow:0 10px 30px rgba(21,62,144,0.06)'>
   <div style='display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem'>
     <div>
       <span style='font:700 .75rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--rust);background:rgba(180,83,9,0.1);padding:5px 12px;border-radius:20px;display:inline-block;margin-bottom:8px'>&#9889; TACTICAL TIME-STRATEGY CALCULATOR</span>
@@ -2579,11 +2512,11 @@ function filterBloggerTopics(subj) {
         <h4 style='font:800 1.3rem/1.2 var(--sans);color:var(--ink);margin:4px 0'>Target: 75&#8211;85+ Marks (Top 100 All India Rank)</h4>
       </div>
       <div style='display:flex;gap:12px'>
-        <div style='background:#ffffff;padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'>
+        <div style='background:var(--paper-raised);padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'>
           <div style='font:800 1.1rem/1 var(--mono);color:var(--rust)'>6&#8211;8 Hrs</div>
           <div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Daily Effort</div>
         </div>
-        <div style='background:#ffffff;padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'>
+        <div style='background:var(--paper-raised);padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'>
           <div style='font:800 1.1rem/1 var(--mono);color:var(--blue)'>100%</div>
           <div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Syllabus Coverage</div>
         </div>
@@ -2625,23 +2558,23 @@ function selectBloggerTimeStrat(mode) {
   var activeStyle = 'font:700 .85rem/1 var(--sans);padding:10px 18px;border-radius:8px;border:1.5px solid var(--blue);background:var(--blue);color:#ffffff;cursor:pointer';
   var inactiveStyle = 'font:700 .85rem/1 var(--sans);padding:10px 18px;border-radius:8px;border:1.5px solid rgba(21,62,144,0.2);background:var(--paper-raised);color:var(--ink);cursor:pointer';
 
-  if(b6) b6.style = inactiveStyle;
-  if(b3) b3.style = inactiveStyle;
-  if(b1) b1.style = inactiveStyle;
-  if(b2) b2.style = inactiveStyle;
+  if(b6) b6.style.cssText = inactiveStyle;
+  if(b3) b3.style.cssText = inactiveStyle;
+  if(b1) b1.style.cssText = inactiveStyle;
+  if(b2) b2.style.cssText = inactiveStyle;
 
   if (mode === '6m') {
-    if(b6) b6.style = activeStyle;
-    panel.innerHTML = "<div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding-bottom:1.2rem;margin-bottom:1.4rem;border-bottom:1px solid var(--line)'><div><span style='font:800 .8rem/1 var(--mono);color:var(--blue);letter-spacing:.05em'>RUNWAY: 180+ DAYS</span><h4 style='font:800 1.3rem/1.2 var(--sans);color:var(--ink);margin:4px 0'>Target: 75&#8211;85+ Marks (Top 100 All India Rank)</h4></div><div style='display:flex;gap:12px'><div style='background:#ffffff;padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:var(--rust)'>6&#8211;8 Hrs</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Daily Effort</div></div><div style='background:#ffffff;padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:var(--blue)'>100%</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Syllabus Coverage</div></div></div></div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem'><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9733; Recommended Subject Order:</h5><ol style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans)'><li><b>Stage 1:</b> Networks &#8594; Signals &amp; Systems &#8594; Digital Circuits</li><li><b>Stage 2:</b> Engg Mathematics &#8594; General Aptitude &#8594; Control Systems</li><li><b>Stage 3:</b> Analog Electronics &#8594; Electronic Devices (EDC)</li><li><b>Stage 4:</b> Communications &#8594; Electromagnetics (EMT)</li></ol></div><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9889; Daily Time Distribution:</h5><ul style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans);list-style-type:square'><li><b>Core Concept Learning:</b> 3 Hours (Theory &amp; Standard Derivations)</li><li><b>PYQ Problem Solving:</b> 2.5 Hours (25&#8211;30 Quality Questions)</li><li><b>Active Revision &amp; Short Notes:</b> 1.5 Hours</li><li><b>Weekly:</b> 1 Subject-wise Timed CBT Test on Weekends</li></ul></div></div>";
+    if(b6) b6.style.cssText = activeStyle;
+    panel.innerHTML = "<div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding-bottom:1.2rem;margin-bottom:1.4rem;border-bottom:1px solid var(--line)'><div><span style='font:800 .8rem/1 var(--mono);color:var(--blue);letter-spacing:.05em'>RUNWAY: 180+ DAYS</span><h4 style='font:800 1.3rem/1.2 var(--sans);color:var(--ink);margin:4px 0'>Target: 75&#8211;85+ Marks (Top 100 All India Rank)</h4></div><div style='display:flex;gap:12px'><div style='background:var(--paper-raised);padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:var(--rust)'>6&#8211;8 Hrs</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Daily Effort</div></div><div style='background:var(--paper-raised);padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:var(--blue)'>100%</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Syllabus Coverage</div></div></div></div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem'><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9733; Recommended Subject Order:</h5><ol style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans)'><li><b>Stage 1:</b> Networks &#8594; Signals &amp; Systems &#8594; Digital Circuits</li><li><b>Stage 2:</b> Engg Mathematics &#8594; General Aptitude &#8594; Control Systems</li><li><b>Stage 3:</b> Analog Electronics &#8594; Electronic Devices (EDC)</li><li><b>Stage 4:</b> Communications &#8594; Electromagnetics (EMT)</li></ol></div><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9889; Daily Time Distribution:</h5><ul style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans);list-style-type:square'><li><b>Core Concept Learning:</b> 3 Hours (Theory &amp; Standard Derivations)</li><li><b>PYQ Problem Solving:</b> 2.5 Hours (25&#8211;30 Quality Questions)</li><li><b>Active Revision &amp; Short Notes:</b> 1.5 Hours</li><li><b>Weekly:</b> 1 Subject-wise Timed CBT Test on Weekends</li></ul></div></div>";
   } else if (mode === '3m') {
-    if(b3) b3.style = activeStyle;
-    panel.innerHTML = "<div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding-bottom:1.2rem;margin-bottom:1.4rem;border-bottom:1px solid var(--line)'><div><span style='font:800 .8rem/1 var(--mono);color:var(--rust);letter-spacing:.05em'>RUNWAY: 90&#8211;120 DAYS</span><h4 style='font:800 1.3rem/1.2 var(--sans);color:var(--ink);margin:4px 0'>Target: 65&#8211;75 Marks (Top 500 PSU/IIT Selection)</h4></div><div style='display:flex;gap:12px'><div style='background:#ffffff;padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:var(--rust)'>7&#8211;9 Hrs</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Daily Effort</div></div><div style='background:#ffffff;padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:var(--rust)'>78% (Top 22 Topics)</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Pareto Focus</div></div></div></div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem'><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9733; 80/20 High-Yield Subject Focus:</h5><ul style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans);list-style-type:square'><li><b>Engg Mathematics &amp; Aptitude:</b> Daily 2 hrs &#8212; Guaranteed 28 marks with high accuracy!</li><li><b>Networks + Signals + Digital:</b> 100% mastery of all topics (30 marks total).</li><li><b>Control Systems:</b> Bode, Nyquist, Root Locus, State Space only (8 marks).</li><li><b>Analog &amp; EDC:</b> Op-Amps, Small Signal BJT/MOSFET, PN junction only.</li></ul></div><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9888; Topics to SKIP (Negative ROI Filter):</h5><ul style='margin:0;padding-left:1.2rem;color:#b91c1c;font:500 .88rem/1.6 var(--sans);list-style-type:square'><li>Skip Waveguides, Cavity Resonators, and complex Antenna arrays in EMT.</li><li>Skip Information Theory channel capacity proofs and obscure receiver architectures.</li><li>Skip multistage IC biasing derivations; solve only standard Op-Amp configurations.</li></ul></div></div>";
+    if(b3) b3.style.cssText = activeStyle;
+    panel.innerHTML = "<div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding-bottom:1.2rem;margin-bottom:1.4rem;border-bottom:1px solid var(--line)'><div><span style='font:800 .8rem/1 var(--mono);color:var(--rust);letter-spacing:.05em'>RUNWAY: 90&#8211;120 DAYS</span><h4 style='font:800 1.3rem/1.2 var(--sans);color:var(--ink);margin:4px 0'>Target: 65&#8211;75 Marks (Top 500 PSU/IIT Selection)</h4></div><div style='display:flex;gap:12px'><div style='background:var(--paper-raised);padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:var(--rust)'>7&#8211;9 Hrs</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Daily Effort</div></div><div style='background:var(--paper-raised);padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:var(--rust)'>78% (Top 22 Topics)</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Pareto Focus</div></div></div></div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem'><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9733; 80/20 High-Yield Subject Focus:</h5><ul style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans);list-style-type:square'><li><b>Engg Mathematics &amp; Aptitude:</b> Daily 2 hrs &#8212; Guaranteed 28 marks with high accuracy!</li><li><b>Networks + Signals + Digital:</b> 100% mastery of all topics (30 marks total).</li><li><b>Control Systems:</b> Bode, Nyquist, Root Locus, State Space only (8 marks).</li><li><b>Analog &amp; EDC:</b> Op-Amps, Small Signal BJT/MOSFET, PN junction only.</li></ul></div><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9888; Topics to SKIP (Negative ROI Filter):</h5><ul style='margin:0;padding-left:1.2rem;color:#b91c1c;font:500 .88rem/1.6 var(--sans);list-style-type:square'><li>Skip Waveguides, Cavity Resonators, and complex Antenna arrays in EMT.</li><li>Skip Information Theory channel capacity proofs and obscure receiver architectures.</li><li>Skip multistage IC biasing derivations; solve only standard Op-Amp configurations.</li></ul></div></div>";
   } else if (mode === '1m') {
-    if(b1) b1.style = activeStyle;
-    panel.innerHTML = "<div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding-bottom:1.2rem;margin-bottom:1.4rem;border-bottom:1px solid var(--line)'><div><span style='font:800 .8rem/1 var(--mono);color:var(--rust);letter-spacing:.05em'>RUNWAY: 30&#8211;45 DAYS</span><h4 style='font:800 1.3rem/1.2 var(--sans);color:var(--ink);margin:4px 0'>Target: 50&#8211;65 Marks (Guaranteed Qualification &amp; NIT Call)</h4></div><div style='display:flex;gap:12px'><div style='background:#ffffff;padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:var(--rust)'>8&#8211;10 Hrs</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Daily Effort</div></div><div style='background:#ffffff;padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:#059669'>Core 5 Subjects</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Target Area</div></div></div></div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem'><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9733; Non-Negotiable Core:</h5><ol style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans)'><li><b>General Aptitude (15 Marks):</b> Practice 15 PYQs every morning.</li><li><b>Engineering Mathematics (13 Marks):</b> Linear Algebra, Calculus, Differential Equations.</li><li><b>Network Theory (9 Marks):</b> Thevenin, Transients, Two-port.</li><li><b>Digital Circuits (9 Marks):</b> Logic gates, K-maps, Counters, Mux.</li><li><b>Control Systems (8 Marks):</b> Routh-Hurwitz, Bode Plots, Transfer Functions.</li></ol></div><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9889; Daily Crash Schedule:</h5><ul style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans);list-style-type:square'><li><b>08:00 &#8211; 11:00:</b> Aptitude &amp; Engineering Mathematics PYQ drill.</li><li><b>12:00 &#8211; 15:00:</b> High-Yield Subject Formulae &amp; 20 PYQ solutions.</li><li><b>16:00 &#8211; 19:00:</b> Subject-wise Mock Test (Timed 45 mins) + in-depth error analysis.</li><li><b>20:30 &#8211; 22:30:</b> Error log revision and formula flashcards.</li></ul></div></div>";
+    if(b1) b1.style.cssText = activeStyle;
+    panel.innerHTML = "<div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding-bottom:1.2rem;margin-bottom:1.4rem;border-bottom:1px solid var(--line)'><div><span style='font:800 .8rem/1 var(--mono);color:var(--rust);letter-spacing:.05em'>RUNWAY: 30&#8211;45 DAYS</span><h4 style='font:800 1.3rem/1.2 var(--sans);color:var(--ink);margin:4px 0'>Target: 50&#8211;65 Marks (Guaranteed Qualification &amp; NIT Call)</h4></div><div style='display:flex;gap:12px'><div style='background:var(--paper-raised);padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:var(--rust)'>8&#8211;10 Hrs</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Daily Effort</div></div><div style='background:var(--paper-raised);padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:#059669'>Core 5 Subjects</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Target Area</div></div></div></div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem'><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9733; Non-Negotiable Core:</h5><ol style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans)'><li><b>General Aptitude (15 Marks):</b> Practice 15 PYQs every morning.</li><li><b>Engineering Mathematics (13 Marks):</b> Linear Algebra, Calculus, Differential Equations.</li><li><b>Network Theory (9 Marks):</b> Thevenin, Transients, Two-port.</li><li><b>Digital Circuits (9 Marks):</b> Logic gates, K-maps, Counters, Mux.</li><li><b>Control Systems (8 Marks):</b> Routh-Hurwitz, Bode Plots, Transfer Functions.</li></ol></div><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9889; Daily Crash Schedule:</h5><ul style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans);list-style-type:square'><li><b>08:00 &#8211; 11:00:</b> Aptitude &amp; Engineering Mathematics PYQ drill.</li><li><b>12:00 &#8211; 15:00:</b> High-Yield Subject Formulae &amp; 20 PYQ solutions.</li><li><b>16:00 &#8211; 19:00:</b> Subject-wise Mock Test (Timed 45 mins) + in-depth error analysis.</li><li><b>20:30 &#8211; 22:30:</b> Error log revision and formula flashcards.</li></ul></div></div>";
   } else if (mode === '2w') {
-    if(b2) b2.style = activeStyle;
-    panel.innerHTML = "<div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding-bottom:1.2rem;margin-bottom:1.4rem;border-bottom:1px solid var(--line)'><div><span style='font:800 .8rem/1 var(--mono);color:#dc2626;letter-spacing:.05em'>RUNWAY: LAST 14 DAYS</span><h4 style='font:800 1.3rem/1.2 var(--sans);color:var(--ink);margin:4px 0'>Target: Maximize Marks &amp; Eliminate Negative Marking</h4></div><div style='display:flex;gap:12px'><div style='background:#ffffff;padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:#dc2626'>10+ Hrs</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Daily Effort</div></div><div style='background:#ffffff;padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:#dc2626'>0 New Topics</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Rule #1</div></div></div></div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem'><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9888; Golden Rules for Final 14 Days:</h5><ul style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans);list-style-type:square'><li><b>DO NOT TOUCH ANY NEW TOPIC:</b> Trying to learn new theory now increases confusion and drops accuracy.</li><li><b>Solve 4 Full Mock Tests:</b> At the exact GATE exam timing (09:30 AM to 12:30 PM or 02:30 PM to 05:30 PM).</li><li><b>Read the Error Log Daily:</b> 70% of rank loss occurs due to recurring silly calculation errors!</li><li><b>Formula Sheet Drill:</b> Write down all formulas from memory twice a day.</li></ul></div><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#127919; Exam Day Attempt Order:</h5><ol style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans)'><li><b>First 20 Mins:</b> General Aptitude (Speed + High Accuracy).</li><li><b>Next 60 Mins:</b> All 1-mark technical questions you are 100% sure of.</li><li><b>Next 70 Mins:</b> High-scoring 2-mark technical questions and NATs.</li><li><b>Last 30 Mins:</b> Re-verify calculations and answer inputs.</li></ol></div></div>";
+    if(b2) b2.style.cssText = activeStyle;
+    panel.innerHTML = "<div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding-bottom:1.2rem;margin-bottom:1.4rem;border-bottom:1px solid var(--line)'><div><span style='font:800 .8rem/1 var(--mono);color:#dc2626;letter-spacing:.05em'>RUNWAY: LAST 14 DAYS</span><h4 style='font:800 1.3rem/1.2 var(--sans);color:var(--ink);margin:4px 0'>Target: Maximize Marks &amp; Eliminate Negative Marking</h4></div><div style='display:flex;gap:12px'><div style='background:var(--paper-raised);padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:#dc2626'>10+ Hrs</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Daily Effort</div></div><div style='background:var(--paper-raised);padding:8px 14px;border-radius:8px;border:1px solid var(--line);text-align:center'><div style='font:800 1.1rem/1 var(--mono);color:#dc2626'>0 New Topics</div><div style='font:600 .68rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;margin-top:4px'>Rule #1</div></div></div></div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem'><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#9888; Golden Rules for Final 14 Days:</h5><ul style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans);list-style-type:square'><li><b>DO NOT TOUCH ANY NEW TOPIC:</b> Trying to learn new theory now increases confusion and drops accuracy.</li><li><b>Solve 4 Full Mock Tests:</b> At the exact GATE exam timing (09:30 AM to 12:30 PM or 02:30 PM to 05:30 PM).</li><li><b>Read the Error Log Daily:</b> 70% of rank loss occurs due to recurring silly calculation errors!</li><li><b>Formula Sheet Drill:</b> Write down all formulas from memory twice a day.</li></ul></div><div><h5 style='font:700 .9rem/1 var(--sans);color:var(--ink);margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em'>&#127919; Exam Day Attempt Order:</h5><ol style='margin:0;padding-left:1.2rem;color:var(--ink-70);font:500 .88rem/1.6 var(--sans)'><li><b>First 20 Mins:</b> General Aptitude (Speed + High Accuracy).</li><li><b>Next 60 Mins:</b> All 1-mark technical questions you are 100% sure of.</li><li><b>Next 70 Mins:</b> High-scoring 2-mark technical questions and NATs.</li><li><b>Last 30 Mins:</b> Re-verify calculations and answer inputs.</li></ol></div></div>";
   }
 }
 //]]>
@@ -3052,7 +2985,7 @@ function selectBloggerTimeStrat(mode) {
 
       <div class='blog-feature' id='blog-feature-slot'>
 
-        <div class='note-thumb is-skeleton'/>
+        <div class='note-thumb is-skeleton'></div>
 
         <div><span class='note-cat'>Loading&#8230;</span><h3>Fetching latest post</h3></div>
 
@@ -3214,7 +3147,7 @@ function selectBloggerTimeStrat(mode) {
 
         </b:if>
 
-        <div id='blog-pager' style='margin-top:28px;text-align:center'/>
+        <div id='blog-pager' style='margin-top:28px;text-align:center'></div>
 
         <b:include name='nextprev'/>
 
@@ -3318,7 +3251,7 @@ function selectBloggerTimeStrat(mode) {
 
         </b:if>
 
-        <details class='post-toc' id='post-toc'><summary>Table of Contents</summary><ol id='toc-list'/></details>
+        <details class='post-toc' id='post-toc'><summary>Table of Contents</summary><ol id='toc-list'></ol></details>
 
         <div class='post-body' id='post-body-content'><data:post.body/></div>
 
@@ -3352,11 +3285,11 @@ function selectBloggerTimeStrat(mode) {
 
         <div id='related-posts'>
 
-          <b:if cond='data:post.labels'><span class='visually-hidden' expr:data-related-label='data:post.labels.first.name' style='display:none'/></b:if>
+          <b:if cond='data:post.labels'><span class='visually-hidden' expr:data-related-label='data:post.labels.first.name' style='display:none'></span></b:if>
 
         </div>
 
-        <div expr:data-current-date='data:post.date.iso8601' expr:data-current-url='data:post.url' id='post-prevnext'/>
+        <div expr:data-current-date='data:post.date.iso8601' expr:data-current-url='data:post.url' id='post-prevnext'></div>
 
         <b:include data='post' name='comments'/>
 
@@ -3406,7 +3339,7 @@ function selectBloggerTimeStrat(mode) {
 
       <section class='comments' expr:data-num-comments='data:post.numberOfComments' id='comments'>
 
-        <a name='comments'/>
+        <a name='comments'></a>
 
         <b:if cond='data:post.allowComments'>
 
@@ -3450,11 +3383,11 @@ function selectBloggerTimeStrat(mode) {
 
                 <div class='comment-form'>
 
-                  <a name='comment-form'/>
+                  <a name='comment-form'></a>
 
                   <h4 id='comment-post-message'><data:messages.postAComment/></h4>
 
-                  <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+                  <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'></iframe>
 
                   <data:post.cmtfpIframe/>
 
@@ -3754,7 +3687,7 @@ function selectBloggerTimeStrat(mode) {
 
 <button aria-label='Back to top' id='back-to-top' type='button'>&#8593;</button>
 
-<script src='https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js' type='text/javascript'/>
+<script src='https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js' type='text/javascript'></script>
 
 <script type='text/javascript'>
 
@@ -3762,7 +3695,7 @@ function selectBloggerTimeStrat(mode) {
 
 var HOME_URL = "<data:blog.homepageUrl/>";
 
-var NO_THUMB = "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&amp;w=600&amp;auto=format&amp;fit=crop";
+var NO_THUMB = "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=600&auto=format&amp;fit=crop";
 
 var CURRENT_POST_URL = "<b:if cond='data:blog.pageType == &quot;item&quot;'><data:blog.url/></b:if>";
 
@@ -3802,7 +3735,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function closeNav() { mobileNav.classList.remove("is-active"); scrim.classList.remove("is-active"); }
 
-  if (navToggle &amp;&amp; mobileNav) {
+  if (navToggle && mobileNav) {
 
     navToggle.addEventListener("click", function () {
 
@@ -3924,7 +3857,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-  if (counters.length &amp;&amp; "IntersectionObserver" in window) {
+  if (counters.length && "IntersectionObserver" in window) {
 
     var obs = new IntersectionObserver(function (entries, o) {
 
@@ -3936,7 +3869,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       var rect = c.getBoundingClientRect();
 
-      if (rect.top < window.innerHeight &amp;&amp; rect.bottom > 0) { animateCounter(c); } else { obs.observe(c); }
+      if (rect.top < window.innerHeight && rect.bottom > 0) { animateCounter(c); } else { obs.observe(c); }
 
     });
 
@@ -3994,7 +3927,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     var tocBox = document.getElementById("post-toc");
 
-    if (headings.length > 1 &amp;&amp; tocList) {
+    if (headings.length > 1 && tocList) {
 
       headings.forEach(function (h, i) {
 
@@ -4056,7 +3989,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     var timeoutId, called = false;
 
-    var cleanup = function () { delete window[cbName]; if (script &amp;&amp; script.parentNode) script.parentNode.removeChild(script); };
+    var cleanup = function () { delete window[cbName]; if (script && script.parentNode) script.parentNode.removeChild(script); };
 
     window[cbName] = function (data) { if (called) return; called = true; clearTimeout(timeoutId); cb(data); cleanup(); };
 
@@ -4076,9 +4009,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function firstImageFrom(entry) {
 
-    if (entry.media$thumbnail &amp;&amp; entry.media$thumbnail.url) return entry.media$thumbnail.url.replace("/s72-c/", "/s600/");
+    if (entry.media$thumbnail && entry.media$thumbnail.url) return entry.media$thumbnail.url.replace("/s72-c/", "/s600/");
 
-    var content = (entry.content &amp;&amp; entry.content.$t) || (entry.summary &amp;&amp; entry.summary.$t) || "";
+    var content = (entry.content && entry.content.$t) || (entry.summary && entry.summary.$t) || "";
 
     var m = content.match(/<img[^>]+src=["']([^"']+)["']/i);
 
@@ -4140,7 +4073,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       var img = firstImageFrom(entry);
 
-      var cat = (entry.category &amp;&amp; entry.category[0]) ? entry.category[0].term : "Notes";
+      var cat = (entry.category && entry.category[0]) ? entry.category[0].term : "Notes";
 
       var excerpt = stripHtml(entry.summary ? entry.summary.$t : (entry.content ? entry.content.$t : "")).substring(0, 100);
 
@@ -4176,9 +4109,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
       loadJsonp(feedUrl, function (data) {
 
-        if (data === null &amp;&amp; retriesLeft > 0) { setTimeout(function () { attempt(retriesLeft - 1); }, 600); return; }
+        if (data === null && retriesLeft > 0) { setTimeout(function () { attempt(retriesLeft - 1); }, 600); return; }
 
-        var entries = (data &amp;&amp; data.feed &amp;&amp; data.feed.entry) || [];
+        var entries = (data && data.feed && data.feed.entry) || [];
 
         renderNoteCards(container, entries, label, data === null);
 
@@ -4196,15 +4129,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var blogListSlot = document.getElementById("blog-list-slot");
 
-  if (blogFeatureSlot &amp;&amp; blogListSlot) {
+  if (blogFeatureSlot && blogListSlot) {
 
     loadJsonp(HOME_URL + "feeds/posts/summary?alt=json-in-script&max-results=6", function (data) {
 
-      var entries = (data &amp;&amp; data.feed &amp;&amp; data.feed.entry) || [];
+      var entries = (data && data.feed && data.feed.entry) || [];
 
       if (!entries.length) {
 
-        blogFeatureSlot.innerHTML = '<div style="padding:16px;text-align:center"><p style="color:var(--ink-70);font-size:13px">Blog posts couldn\'t load. <a href="/search" style="color:var(--blue);font-weight:600">View all &#8594;</a></p></div>';
+        blogFeatureSlot.innerHTML = '<div style="padding:24px;text-align:center;background:var(--blue-tint);border-radius:8px"><p style="color:var(--ink);font-size:14px;margin:0 0 8px;font-weight:600">GATE EC 2027 Notes &amp; Preparation Articles</p><p style="color:var(--ink-70);font-size:13px;margin:0">New subject notes and formula breakdowns are published weekly. Explore the <a href="https://berojgaracademy.vercel.app" target="_blank" style="color:var(--blue);font-weight:700">Live CBT Portal &#8599;</a> to practice PYQs now.</p></div>';
 
         blogListSlot.innerHTML = "";
 
@@ -4214,7 +4147,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       var first = entries[0];
 
-      var cat1 = (first.category &amp;&amp; first.category[0]) ? first.category[0].term : "Blog";
+      var cat1 = (first.category && first.category[0]) ? first.category[0].term : "Blog";
 
       blogFeatureSlot.innerHTML = '<a class="note-thumb" href="' + entryUrl(first) + '" style="background-image:url(' + firstImageFrom(first) + ')"><span class="tag-pill">' + cat1 + '</span></a>' +
 
@@ -4254,7 +4187,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       loadJsonp(HOME_URL + "feeds/posts/summary/-/" + encodeURIComponent(relLabel) + "?alt=json-in-script&max-results=7", function (data) {
 
-        var entries = ((data &amp;&amp; data.feed &amp;&amp; data.feed.entry) || []).filter(function (e) { return entryUrl(e) !== CURRENT_POST_URL; }).slice(0, 6);
+        var entries = ((data && data.feed && data.feed.entry) || []).filter(function (e) { return entryUrl(e) !== CURRENT_POST_URL; }).slice(0, 6);
 
         renderNoteCards(relatedGrid, entries, relLabel, data === null);
 
@@ -4298,7 +4231,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       loadJsonp(HOME_URL + "feeds/posts/summary?alt=json-in-script&max-results=1&orderby=published&published-max=" + encodeURIComponent(curDate), function (data) {
 
-        pnResults.older = data &amp;&amp; data.feed &amp;&amp; data.feed.entry &amp;&amp; data.feed.entry[0];
+        pnResults.older = data && data.feed && data.feed.entry && data.feed.entry[0];
 
         renderPrevNext();
 
@@ -4306,7 +4239,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       loadJsonp(HOME_URL + "feeds/posts/summary?alt=json-in-script&max-results=1&orderby=published&published-min=" + encodeURIComponent(curDate) + "&start-index=2", function (data) {
 
-        pnResults.newer = data &amp;&amp; data.feed &amp;&amp; data.feed.entry &amp;&amp; data.feed.entry[0];
+        pnResults.newer = data && data.feed && data.feed.entry && data.feed.entry[0];
 
         renderPrevNext();
 
@@ -4430,7 +4363,7 @@ function pageCurrentBlogger() {
 
   }
 
-  if (url.indexOf('?q=') == -1 &amp;&amp; url.indexOf('.html') == -1) {
+  if (url.indexOf('?q=') == -1 && url.indexOf('.html') == -1) {
 
     if (url.indexOf('/search/label/') == -1) {
 
@@ -4520,24 +4453,21 @@ pageCurrentBlogger();
 
 <!-- Analytics & Tracking -->
 
-<script defer='defer' src='https://cdn.vercel-insights.com/v1/speed-insights/script.js'/>
+<script defer='defer' src='https://cdn.vercel-insights.com/v1/speed-insights/script.js'></script>
 
-<script defer='defer' src='https://cdn.vercel-insights.com/v1/script.js'/>
+<script defer='defer' src='https://cdn.vercel-insights.com/v1/script.js'></script>
 
 <!-- Google Analytics (GA4) Placeholder -->
 
-<script async='async' src='https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX'/>
+<script async='async' src='https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX'></script>
 
-<script>
-
+<script type='text/javascript'>
+//<![CDATA[
   window.dataLayer = window.dataLayer || [];
-
   function gtag(){dataLayer.push(arguments);}
-
-  gtag(&#39;js&#39;, new Date());
-
-  gtag(&#39;config&#39;, &#39;G-XXXXXXXXXX&#39;);
-
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+//]]>
 </script>
 
 </body>
