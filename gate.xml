@@ -1023,6 +1023,13 @@ html[data-theme="dark"] .hero-circuit{opacity:.25}
 #homepage-blueprint { display: block; }
 body.item .non-home-wrap, body.static_page .non-home-wrap { display: block !important; }
 body.item #homepage-blueprint, body.static_page #homepage-blueprint { display: none !important; }
+
+/* Static Pages Layout */
+body.static_page .layout-2col { display: block; border-top: none; }
+body.static_page .main-col { padding-right: 0; border-right: none; max-width: 920px; margin: 0 auto; width: 100%; }
+body.static_page .sidebar { display: none !important; }
+body.static_page .static-page { padding: 8px 0 40px; }
+body.static_page .static-page > .post-title { display: none; }
 ]]></b:skin>
 
 <!-- Structured Data for SEO, AEO & GEO -->
@@ -1146,9 +1153,9 @@ try {
 
     <div class='topbar-links'>
 
-      <a href='/p/about-us.html'>ABOUT</a>
+      <a href='/p/about.html'>ABOUT</a>
 
-      <a href='/p/contact-us.html'>CONTACT</a>
+      <a href='/p/contact.html'>CONTACT</a>
 
     </div>
 
@@ -3672,9 +3679,9 @@ function selectBloggerTimeStrat(mode) {
 
       <ul>
 
-        <li><a href='/p/about-us.html'>About Us</a></li>
+        <li><a href='/p/about.html'>About Us</a></li>
 
-        <li><a href='/p/contact-us.html'>Contact</a></li>
+        <li><a href='/p/contact.html'>Contact</a></li>
 
         <li><a href='/p/sitemap.html'>Sitemap</a></li>
 
