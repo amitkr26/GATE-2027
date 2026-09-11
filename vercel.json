@@ -28,7 +28,11 @@
   ],
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/analytics",
+      "destination": "/analytics.html"
+    },
+    {
+      "source": "/((?!analytics|assets|favicon|icons).*)",
       "destination": "/index.html"
     }
   ]
