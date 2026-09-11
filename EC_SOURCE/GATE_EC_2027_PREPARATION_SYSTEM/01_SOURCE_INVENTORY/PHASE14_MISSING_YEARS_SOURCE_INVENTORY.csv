@@ -1,5 +1,0 @@
-year,source_filename,source_type,page_count,text_extractable,ocr_required,corruption_status,question_count_detected,session_or_set,answer_key_available,source_quality,recommended_recovery_method
-2015,EC2015.pdf,TCS_ION_EXAM_SLICES,77,PARTIAL_HEADERS_ONLY,YES,NONE (Valid PDF Structure),195,"Sessions 1, 2, 3 (31st Jan S1, 31st Jan S2, 1st Feb S1)",OFFICIAL_IIT_KANPUR_KEY_AVAILABLE,HIGH_RESOLUTION_SLICES,Session-Segmented OCR + Official IIT Kanpur Key Verification
-2017,EC1-2017.pdf,CORRUPTED_BINARY,0,NO,N/A,FATAL_MISSING_PDF_HEADER,0,Session 1 (5th Feb 2017 Morning),OFFICIAL_IIT_ROORKEE_KEY_AVAILABLE_EXTERNALLY,UNUSABLE_LOCAL,External Clean PDF Ingestion + IIT Roorkee Official Key
-2017,EC2-2017.pdf,TCS_ION_TEMPLATE_SLICES,32,METADATA_AND_MARKS_ONLY,YES,NONE (Valid Template Structure),65,Session 2 (5th Feb 2017 Afternoon),OFFICIAL_IIT_ROORKEE_KEY_AVAILABLE,MEDIUM_RESOLUTION_SLICES,Slice OCR + Official IIT Roorkee Key Verification
-2019,19.pdf / EC2019.pdf,SCANNED_IMAGE_RASTER,31,NO,YES,DUPLICATE_COPIES_INTACT,65,Single Session (9th Feb 2019 Shift 1),OFFICIAL_IIT_MADRAS_KEY_AVAILABLE,CLEAN_300DPI_RASTER,Tesseract OCR + Official IIT Madras Key Verification

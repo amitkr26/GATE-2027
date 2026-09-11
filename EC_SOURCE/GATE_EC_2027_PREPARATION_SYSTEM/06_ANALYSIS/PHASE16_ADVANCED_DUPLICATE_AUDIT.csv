@@ -1,2 +1,0 @@
-Category,Detected_Count,True_Duplicates,Formatting_Variants,Near_Duplicates,False_Positives,Red_Team_Verdict
-Exact Text Duplicates,27,0,0,0,0,PASS (Zero Intra-Session or Inter-Session Duplicate Questions Detected)
