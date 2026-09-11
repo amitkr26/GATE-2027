@@ -1,0 +1,586 @@
+<style>
+  /* ==========================================================================
+     BerojgarAcademy - Sitemap & Navigation Hub (Engineered for gate.xml theme)
+     Compatible with Light / Dark Mode & Fluid Responsive Layouts
+     ========================================================================== */
+  .ba-sitemap {
+    font-family: var(--sans, 'Inter', system-ui, -apple-system, sans-serif);
+    color: var(--ink, #0F172A);
+    line-height: 1.72;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 10px 4px 40px;
+  }
+
+  .ba-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--rust, #C4531D);
+    background: var(--rust-tint, #FFF7ED);
+    border: 1px solid var(--rust, #C4531D);
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 20px;
+  }
+  .ba-eyebrow::before {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--rust, #C4531D);
+  }
+
+  .ba-sitemap h1, .ba-sitemap h2, .ba-sitemap h3 {
+    font-family: var(--serif, 'Newsreader', Georgia, serif);
+    font-weight: 600;
+    line-height: 1.22;
+    color: var(--ink, #0F172A);
+    letter-spacing: -0.015em;
+  }
+  .ba-sitemap h1 {
+    font-size: clamp(30px, 4.5vw, 46px);
+    margin: 0 0 20px 0;
+    line-height: 1.18;
+  }
+  .ba-sitemap h2 {
+    font-size: 24px;
+    margin: 44px 0 16px 0;
+    border-bottom: 2.5px solid var(--rust, #C4531D);
+    display: inline-block;
+    padding-bottom: 4px;
+  }
+  .ba-sitemap h3 {
+    font-size: 18px;
+    margin: 0 0 8px 0;
+  }
+  .ba-sitemap p {
+    font-size: 16px;
+    color: var(--ink-70, #3D4759);
+    margin: 0 0 20px 0;
+  }
+  .ba-sitemap .ba-lead {
+    font-size: 18.5px;
+    color: var(--ink, #0F172A);
+    font-weight: 500;
+    line-height: 1.62;
+    margin-bottom: 28px;
+  }
+
+  /* Search & Filter Bar */
+  .ba-search-box {
+    margin: 24px 0 36px;
+    position: relative;
+  }
+  .ba-search-input {
+    width: 100%;
+    padding: 14px 18px 14px 44px;
+    font-family: var(--sans, 'Inter', sans-serif);
+    font-size: 15px;
+    color: var(--ink, #0F172A);
+    background: var(--paper-raised, #FFFFFF);
+    border: 1.5px solid var(--line, #CBD5E1);
+    border-radius: var(--radius-lg, 6px);
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+  }
+  .ba-search-input:focus {
+    border-color: var(--blue, #2563EB);
+    box-shadow: 0 0 0 3px var(--blue-tint, #EFF6FF);
+  }
+  .ba-search-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--ink-50, #6B7488);
+    font-size: 16px;
+    pointer-events: none;
+  }
+
+  /* Grid Layouts */
+  .ba-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 20px 0;
+  }
+  @media (max-width: 768px) {
+    .ba-grid-2 { grid-template-columns: 1fr; gap: 14px; }
+  }
+
+  /* Sitemap Card */
+  .ba-map-card {
+    background: var(--paper-raised, #FFFFFF);
+    border: 1px solid var(--line, #CBD5E1);
+    border-radius: var(--radius-lg, 6px);
+    padding: 22px;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .ba-map-card:hover {
+    border-color: var(--blue, #2563EB);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+  }
+  .ba-map-card .ba-badge {
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 10.5px;
+    color: var(--rust, #C4531D);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    display: inline-block;
+  }
+  .ba-map-links {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0 0;
+  }
+  .ba-map-links li {
+    margin-bottom: 9px;
+    font-size: 14px;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .ba-map-links li:last-child {
+    margin-bottom: 0;
+  }
+  .ba-map-links li::before {
+    content: '→';
+    color: var(--rust, #C4531D);
+    font-family: var(--mono, monospace);
+    font-weight: 700;
+  }
+  .ba-map-links a {
+    color: var(--ink, #0F172A);
+    text-decoration: none;
+    transition: color 0.15s, border-color 0.15s;
+    border-bottom: 1px solid transparent;
+  }
+  .ba-map-links a:hover {
+    color: var(--blue, #2563EB);
+    border-bottom-color: var(--blue, #2563EB);
+  }
+  .ba-map-links .ba-sub {
+    display: block;
+    font-size: 12.5px;
+    color: var(--ink-50, #6B7488);
+    margin-top: 2px;
+  }
+
+  /* Quick Stats Strip */
+  .ba-stats-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    background: var(--paper-raised, #FFFFFF);
+    border: 1px solid var(--line, #CBD5E1);
+    border-radius: var(--radius-lg, 6px);
+    padding: 18px;
+    margin: 28px 0;
+    text-align: center;
+  }
+  @media (max-width: 640px) {
+    .ba-stats-strip { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  }
+  .ba-stat-item .ba-num {
+    font-family: var(--serif, 'Newsreader', serif);
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--blue, #2563EB);
+    display: block;
+    line-height: 1.1;
+  }
+  .ba-stat-item .ba-label {
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 11px;
+    color: var(--ink-50, #6B7488);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-top: 4px;
+    display: block;
+  }
+
+  /* Sister Project Banner */
+  .ba-sister {
+    background: var(--rust-tint, #FFF7ED);
+    border: 1px solid var(--rust, #C4531D);
+    border-radius: 8px;
+    padding: 24px;
+    margin: 40px 0;
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .ba-sister-badge {
+    background: var(--rust, #C4531D);
+    color: #FFFFFF;
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    flex-shrink: 0;
+  }
+  .ba-sister h3 {
+    margin: 0 0 6px 0;
+    font-size: 18px;
+  }
+  .ba-sister p {
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: var(--ink-70, #3D4759);
+  }
+  .ba-sister a {
+    color: var(--rust, #C4531D);
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1.5px solid var(--rust, #C4531D);
+    font-size: 13.5px;
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .ba-sister a:hover {
+    color: var(--ink, #0F172A);
+    border-color: var(--ink, #0F172A);
+  }
+
+  /* Button */
+  .ba-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 26px;
+    background: var(--ink, #0F172A);
+    color: var(--paper, #FFFFFF) !important;
+    text-decoration: none !important;
+    border-radius: var(--radius, 2px);
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    transition: background 0.2s, border-color 0.2s, transform 0.15s;
+    border: 1.5px solid var(--ink, #0F172A);
+  }
+  .ba-btn:hover {
+    background: var(--blue, #2563EB);
+    border-color: var(--blue, #2563EB);
+    color: #FFFFFF !important;
+    transform: translateY(-1px);
+  }
+</style>
+
+<div class="ba-sitemap">
+
+  <div style="text-align: left;">
+    <span class="ba-eyebrow">Index &amp; Navigation</span>
+  </div>
+
+  <h1>Complete GATE EC 2027 Sitemap &amp; Study Directory</h1>
+  
+  <p class="ba-lead">Find everything on Berojgar Academy in one place &mdash; syllabus breakdowns, subject-wise notes library, multi-year weightage intelligence, topic priority matrices, PYQ archives, and practice tools.</p>
+
+  <!-- Quick Numbers -->
+  <div class="ba-stats-strip">
+    <div class="ba-stat-item">
+      <span class="ba-num">10</span>
+      <span class="ba-label">Core Subjects</span>
+    </div>
+    <div class="ba-stat-item">
+      <span class="ba-num">68</span>
+      <span class="ba-label">Syllabus Topics</span>
+    </div>
+    <div class="ba-stat-item">
+      <span class="ba-num">15+</span>
+      <span class="ba-label">Years of PYQs</span>
+    </div>
+    <div class="ba-stat-item">
+      <span class="ba-num">100%</span>
+      <span class="ba-label">Free Forever</span>
+    </div>
+  </div>
+
+  <!-- Live Filter Bar -->
+  <div class="ba-search-box">
+    <span class="ba-search-icon">&#128269;</span>
+    <input type="text" id="ba-sitemap-filter" class="ba-search-input" placeholder="Type to filter subjects, topics, or study sections..." oninput="filterSitemap()" />
+  </div>
+
+  <!-- Section 1: Study Tools & Blueprint Sections -->
+  <h2>Core Platform &amp; Strategic Tools</h2>
+  <div class="ba-grid-2 sitemap-grid">
+    
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">Exam Strategy</span>
+      <h3>Blueprint &amp; Intelligence</h3>
+      <ul class="ba-map-links">
+        <li>
+          <div>
+            <a href="/#home-blueprint">Master Blueprint 2027</a>
+            <span class="ba-sub">15-year historical analysis and mark distributions</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <a href="/#weightage">Subject Weightage Matrix</a>
+            <span class="ba-sub">Strategic priority scoring (NPPI) for all 10 subjects</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <a href="/#priority-matrix">Top 25 Power Topics Matrix</a>
+            <span class="ba-sub">22 high-yield topics delivering 78.4% of total marks</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <a href="/#pattern-evolution">Exam Pattern Evolution</a>
+            <span class="ba-sub">Historical shift across MCQ, NAT, and MSQ question formats</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <a href="/#roadmap">Preparation Roadmap</a>
+            <span class="ba-sub">Phase-by-phase execution plan from foundation to full tests</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">Learning Hub</span>
+      <h3>Notes &amp; Practice Portals</h3>
+      <ul class="ba-map-links">
+        <li>
+          <div>
+            <a href="/#notes-library">Handwritten Notes Library</a>
+            <span class="ba-sub">Direct PDF downloads for all 10 GATE EC subjects</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <a href="/#formula-sheet">Formula Quick Reference Sheets</a>
+            <span class="ba-sub">Key formula cheatsheets for rapid pre-exam revision</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <a href="/search/label/PYQ">PYQ Question Archive</a>
+            <span class="ba-sub">Detailed solutions categorized by year and subject</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <a href="https://berojgaracademy.vercel.app" target="_blank" rel="noopener">Interactive CBT Portal ↗</a>
+            <span class="ba-sub">Full-fidelity test portal with virtual calculator and timers</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <a href="https://berojgaracademy.vercel.app/analytics.html" target="_blank" rel="noopener">2027 Analytics Dashboard ↗</a>
+            <span class="ba-sub">Interactive score simulators and subject correlation models</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Section 2: Subject-Wise Direct Links -->
+  <h2>Subject Directory (10 Core Subjects)</h2>
+  <div class="ba-grid-2 sitemap-grid">
+
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">Foundation 01</span>
+      <h3>Network Theory</h3>
+      <ul class="ba-map-links">
+        <li><a href="/search/label/Network-Theory">Network Theory Overview &amp; Notes</a></li>
+        <li><a href="/#syllabus">KVL, KCL, Node &amp; Mesh Analysis</a></li>
+        <li><a href="/#syllabus">Network Theorems (Thevenin, Norton, Max Power)</a></li>
+        <li><a href="/#syllabus">Transient Response (First &amp; Second Order RLC)</a></li>
+        <li><a href="/#syllabus">Two-Port Networks &amp; Sinusoidal Steady-State</a></li>
+      </ul>
+    </div>
+
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">Foundation 02</span>
+      <h3>Electromagnetic Theory (EMT)</h3>
+      <ul class="ba-map-links">
+        <li><a href="/search/label/EMT">Electromagnetic Theory Notes</a></li>
+        <li><a href="/#syllabus">Maxwell's Equations &amp; Boundary Conditions</a></li>
+        <li><a href="/#syllabus">Uniform Plane Waves &amp; Polarization</a></li>
+        <li><a href="/#syllabus">Transmission Lines &amp; Smith Chart Analysis</a></li>
+        <li><a href="/#syllabus">Waveguides (Rectangular &amp; Circular) &amp; Antennas</a></li>
+      </ul>
+    </div>
+
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">Foundation 03</span>
+      <h3>Control Systems</h3>
+      <ul class="ba-map-links">
+        <li><a href="/search/label/Control-Systems">Control Systems Notes &amp; PYQs</a></li>
+        <li><a href="/#syllabus">Transfer Functions &amp; Signal Flow Graphs</a></li>
+        <li><a href="/#syllabus">Time-Domain Analysis &amp; Routh-Hurwitz</a></li>
+        <li><a href="/#syllabus">Root Locus, Bode Plots &amp; Nyquist Criterion</a></li>
+        <li><a href="/#syllabus">State Space Models &amp; Compensator Design</a></li>
+      </ul>
+    </div>
+
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">Foundation 04</span>
+      <h3>Electronic Devices (EDC)</h3>
+      <ul class="ba-map-links">
+        <li><a href="/search/label/Electronic-Devices">Electronic Devices Notes &amp; PYQs</a></li>
+        <li><a href="/#syllabus">Carrier Transport, Generation-Recombination &amp; Drift-Diffusion</a></li>
+        <li><a href="/#syllabus">P-N Junctions, Zener &amp; Breakdown Physics</a></li>
+        <li><a href="/#syllabus">Bipolar Junction Transistors (BJT) Characteristics</a></li>
+        <li><a href="/#syllabus">MOS Capacitor &amp; MOSFET Operation Models</a></li>
+      </ul>
+    </div>
+
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">Foundation 05</span>
+      <h3>Analog Electronics</h3>
+      <ul class="ba-map-links">
+        <li><a href="/search/label/Analog-Electronics">Analog Electronics Notes</a></li>
+        <li><a href="/#syllabus">Diode Clipping, Clamping &amp; Rectifiers</a></li>
+        <li><a href="/#syllabus">BJT &amp; MOSFET Small-Signal Amplifiers</a></li>
+        <li><a href="/#syllabus">Operational Amplifiers (Op-Amps) &amp; Applications</a></li>
+        <li><a href="/#syllabus">Feedback Amplifiers, Active Filters &amp; Oscillators</a></li>
+      </ul>
+    </div>
+
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">Foundation 06</span>
+      <h3>Digital Circuits</h3>
+      <ul class="ba-map-links">
+        <li><a href="/search/label/Digital-Circuits">Digital Circuits Notes &amp; PYQs</a></li>
+        <li><a href="/#syllabus">Boolean Algebra, Minimization &amp; Logic Gates</a></li>
+        <li><a href="/#syllabus">Combinational Logic (Mux, Demux, Adders)</a></li>
+        <li><a href="/#syllabus">Sequential Logic (Flip-Flops, Counters, FSM)</a></li>
+        <li><a href="/#syllabus">Data Converters (ADC/DAC) &amp; Memory Units</a></li>
+      </ul>
+    </div>
+
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">Foundation 07</span>
+      <h3>Signals &amp; Systems</h3>
+      <ul class="ba-map-links">
+        <li><a href="/search/label/Signals-and-Systems">Signals &amp; Systems Notes</a></li>
+        <li><a href="/#syllabus">Continuous &amp; Discrete LTI Systems</a></li>
+        <li><a href="/#syllabus">Fourier Series &amp; Continuous Fourier Transform (FT)</a></li>
+        <li><a href="/#syllabus">Laplace Transform &amp; ROC Analysis</a></li>
+        <li><a href="/#syllabus">Z-Transform &amp; Nyquist Sampling Theorem</a></li>
+      </ul>
+    </div>
+
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">Foundation 08</span>
+      <h3>Communication Systems</h3>
+      <ul class="ba-map-links">
+        <li><a href="/search/label/Communication-Systems">Communication Systems Notes</a></li>
+        <li><a href="/#syllabus">Random Signals, Noise &amp; SNR Calculations</a></li>
+        <li><a href="/#syllabus">Analog Modulations (AM, FM, PM)</a></li>
+        <li><a href="/#syllabus">Digital Baseband (PCM, DPCM, Matched Filter)</a></li>
+        <li><a href="/#syllabus">Digital Passband (ASK, PSK, FSK, QAM) &amp; Information Theory</a></li>
+      </ul>
+    </div>
+
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">Foundation 09</span>
+      <h3>Engineering Mathematics</h3>
+      <ul class="ba-map-links">
+        <li><a href="/search/label/Engineering-Mathematics">Engineering Mathematics Notes</a></li>
+        <li><a href="/#syllabus">Linear Algebra (Matrices, Eigenvalues, Rank)</a></li>
+        <li><a href="/#syllabus">Calculus, Gradient, Divergence &amp; Curl</a></li>
+        <li><a href="/#syllabus">Differential Equations &amp; Complex Analysis</a></li>
+        <li><a href="/#syllabus">Probability, Random Variables &amp; Distributions</a></li>
+      </ul>
+    </div>
+
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">Foundation 10</span>
+      <h3>General Aptitude</h3>
+      <ul class="ba-map-links">
+        <li><a href="/search/label/General-Aptitude">General Aptitude Practice &amp; PYQs</a></li>
+        <li><a href="/#syllabus">Quantitative Aptitude &amp; Numerical Reasoning</a></li>
+        <li><a href="/#syllabus">Verbal Ability &amp; Reading Comprehension</a></li>
+        <li><a href="/#syllabus">Analytical, Logical &amp; Spatial Reasoning</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Section 3: Institutional, Legal & Support Pages -->
+  <h2>Information, Legal &amp; Institutional</h2>
+  <div class="ba-grid-2 sitemap-grid">
+    
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">About &amp; Team</span>
+      <h3>About Berojgar Academy</h3>
+      <ul class="ba-map-links">
+        <li><a href="/p/about.html">About Us &amp; Our Story</a></li>
+        <li><a href="/p/about.html#mission">Mission &amp; Vision Statement</a></li>
+        <li><a href="/p/about.html#principles">Our 6 Core Principles</a></li>
+        <li><a href="/p/about.html#why-berojgar">Why &ldquo;Berojgar&rdquo;?</a></li>
+      </ul>
+    </div>
+
+    <div class="ba-map-card sitemap-item">
+      <span class="ba-badge">Support &amp; Community</span>
+      <h3>Contact &amp; Assistance</h3>
+      <ul class="ba-map-links">
+        <li><a href="/p/contact.html">Contact Us &amp; Email Support</a></li>
+        <li><a href="/p/contact.html#faq">Frequently Asked Questions (FAQ)</a></li>
+        <li><a href="/p/contact.html#error-report">Submit an Error or Typo Report</a></li>
+        <li><a href="https://www.instagram.com/berojgaracademy/" target="_blank" rel="noopener">Instagram Community (@berojgaracademy)</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61594085251510" target="_blank" rel="noopener">Facebook Page</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Companion Banner -->
+  <div class="ba-sister">
+    <span class="ba-sister-badge">Also From Us</span>
+    <div style="flex: 1; min-width: 250px;">
+      <h3>Looking beyond GATE preparation?</h3>
+      <p>Explore our companion initiative dedicated to comprehensive engineering career pathways &mdash; skill development, off-campus placements, tech domains, and non-GATE PSU opportunities.</p>
+      <a href="https://berojgardegreewala.vercel.app/" target="_blank" rel="noopener">Visit Graduate Career Hub &rarr;</a>
+    </div>
+  </div>
+
+  <div style="text-align: center; margin-top: 40px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;">
+    <a href="/" class="ba-btn">&#8592; Back to Homepage</a>
+    <a href="/p/contact.html" class="ba-btn" style="background:transparent;color:var(--ink)!important;border-color:var(--line);">Need Help? Contact Us</a>
+  </div>
+
+</div>
+
+<script>
+  function filterSitemap() {
+    var query = document.getElementById('ba-sitemap-filter').value.toLowerCase().trim();
+    var cards = document.querySelectorAll('.sitemap-item');
+    cards.forEach(function(card) {
+      var text = card.textContent.toLowerCase();
+      if (query === '' || text.indexOf(query) !== -1) {
+        card.style.display = '';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+</script>
