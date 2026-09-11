@@ -1019,9 +1019,10 @@ html[data-theme="dark"] .hero-circuit{opacity:.25}
 @media(max-width:768px){.section{padding:40px 0}.section-tight{padding:28px 0}.hero-actions{flex-direction:column}.hero-actions .btn{width:100%}.hero-search{flex-direction:column}.hero-search input,.hero-search button{width:100%;border:1.5px solid var(--ink)!important}}
 
 
-/* Conditional Layout Display for Homepage & Post Pages */
-.is-homepage .non-home-wrap { display: none !important; }
-body:not(.is-homepage) #homepage-blueprint { display: none !important; }
+/* Content Visibility */
+#homepage-blueprint { display: block; }
+body.item .non-home-wrap, body.static_page .non-home-wrap { display: block !important; }
+body.item #homepage-blueprint, body.static_page #homepage-blueprint { display: none !important; }
 ]]></b:skin>
 
 <!-- Structured Data for SEO, AEO & GEO -->
@@ -1120,13 +1121,15 @@ try {
   }
 } catch(e) {}
 </script>
-<b:if cond='data:view.isHomepage or data:blog.url == data:blog.homepageUrl'>
+<b:if cond='data:blog.pageType == &quot;item&quot; or data:blog.pageType == &quot;static_page&quot;'>
 <style>
-.non-home-wrap { display: none !important; }
+#homepage-blueprint { display: none !important; }
+.non-home-wrap { display: block !important; }
 </style>
 <b:else/>
 <style>
-#homepage-blueprint { display: none !important; }
+.non-home-wrap { display: none !important; }
+#homepage-blueprint { display: block !important; }
 </style>
 </b:if>
 </head>
@@ -1263,7 +1266,7 @@ try {
 
 
 
-<b:if cond='data:view.isHomepage or data:blog.url == data:blog.homepageUrl'>
+<b:if cond='data:blog.pageType != &quot;item&quot; and data:blog.pageType != &quot;static_page&quot;'>
 <div id='homepage-blueprint'>
 <!-- Section: home-hero -->
 <section class='hero'>
