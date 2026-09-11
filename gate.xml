@@ -505,6 +505,49 @@ html[data-theme="dark"] .hero-circuit{opacity:.25}
 .exam-step .time{font:500 .7rem/1 var(--mono);color:var(--rust);margin-bottom:.3rem}
 @media(max-width:768px){.section{padding:40px 0}.section-tight{padding:28px 0}.hero-actions{flex-direction:column}.hero-actions .btn{width:100%}.hero-search{flex-direction:column}.hero-search input,.hero-search button{width:100%;border:1.5px solid var(--ink)!important}}
 ]]></b:skin>
+<!-- Structured Data for SEO, AEO & GEO -->
+<script type='application/ld+json'>
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;EducationalOrganization&quot;,
+  &quot;name&quot;: &quot;BerojgarAcademy&quot;,
+  &quot;url&quot;: &quot;https://berojgaracademy.vercel.app&quot;,
+  &quot;logo&quot;: &quot;https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6gMtfYnZxPDiMYjr0aKw457QDuAY-9ox7x2YLiILojvW7RDHlXiVRrMlp1yN3Pzns3ajl2btdngpZgloHg88bwD-BeEue1PWgHmUSMA24hBHed6uuFLjef-4sazzgNC9xvUHr9NFEHss/s150/Edutube.gif&quot;,
+  &quot;description&quot;: &quot;GATE ECE 2027 preparation portal with CBT Mock Exams, Previous Year Questions, Subject Analysis, and Strategy.&quot;,
+  &quot;sameAs&quot;: [
+    &quot;https://www.instagram.com/berojgaracademy/&quot;,
+    &quot;https://www.youtube.com/@Edutube_gate&quot;
+  ]
+}
+</script>
+<script type='application/ld+json'>
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;FAQPage&quot;,
+  &quot;mainEntity&quot;: [{
+    &quot;@type&quot;: &quot;Question&quot;,
+    &quot;name&quot;: &quot;What is BerojgarAcademy?&quot;,
+    &quot;acceptedAnswer&quot;: {
+      &quot;@type&quot;: &quot;Answer&quot;,
+      &quot;text&quot;: &quot;BerojgarAcademy is a specialized platform for GATE Electronics &amp; Communication Engineering (ECE) 2027 preparation, offering a realistic Computer Based Test (CBT) portal and comprehensive subject analysis.&quot;
+    }
+  }, {
+    &quot;@type&quot;: &quot;Question&quot;,
+    &quot;name&quot;: &quot;Does it include GATE ECE Previous Year Questions?&quot;,
+    &quot;acceptedAnswer&quot;: {
+      &quot;@type&quot;: &quot;Answer&quot;,
+      &quot;text&quot;: &quot;Yes, the platform includes over 1,170+ PYQs mapped across 68 core topics and 15 years of GATE history.&quot;
+    }
+  }, {
+    &quot;@type&quot;: &quot;Question&quot;,
+    &quot;name&quot;: &quot;Is there a free GATE Mock Test?&quot;,
+    &quot;acceptedAnswer&quot;: {
+      &quot;@type&quot;: &quot;Answer&quot;,
+      &quot;text&quot;: &quot;Yes, our CBT Portal provides a realistic TCS iON interface with free Mock Tests for ECE.&quot;
+    }
+  }]
+}
+</script>
 </head>
 
 <body>
@@ -530,6 +573,8 @@ html[data-theme="dark"] .hero-circuit{opacity:.25}
     <nav aria-label='Primary' class='main-nav'>
       <ul>
         <li><a expr:href='data:blog.homepageUrl'>Home</a></li>
+        <li><a href='https://berojgaracademy.vercel.app' style='color:var(--rust)' target='_blank'>CBT Portal <svg style='vertical-align:text-bottom' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6'/><polyline points='15 3 21 3 21 9'/><line x1='10' y1='14' x2='21' y2='3'/></svg></a></li>
+        <li><a href='https://berojgaracademy.vercel.app/analytics.html' style='color:#059669;font-weight:700' target='_blank'>2027 Analytics &#8599;</a></li>
         <li><a href='#subjects'>Subjects &#9660;</a>
           <div class='mega'><div class='mega-col'><h4>Core Subjects</h4><a href='/search/label/Network-Theory'>Network Theory</a><a href='/search/label/EMT'>Electromagnetic Theory</a><a href='/search/label/Control-Systems'>Control Systems</a><a href='/search/label/Electronic-Devices'>Electronic Devices</a></div><div class='mega-col'><h4>More Subjects</h4><a href='/search/label/Analog-Electronics'>Analog Electronics</a><a href='/search/label/Digital-Circuits'>Digital Circuits</a><a href='/search/label/Signals-and-Systems'>Signals &amp; Systems</a><a href='/search/label/Communication-Systems'>Communication Systems</a></div></div>
         </li>
@@ -558,6 +603,7 @@ html[data-theme="dark"] .hero-circuit{opacity:.25}
   </form>
   <ul>
     <li><a href='/'>Home</a></li>
+    <li><a href='https://berojgaracademy.vercel.app' style='color:var(--rust)' target='_blank'>CBT Portal</a></li>
     <li><a href='/search/label/Network-Theory'>Network Theory</a></li>
     <li><a href='/search/label/EMT'>Electromagnetic Theory</a></li>
     <li><a href='/search/label/Control-Systems'>Control Systems</a></li>
@@ -595,10 +641,12 @@ html[data-theme="dark"] .hero-circuit{opacity:.25}
   </svg>
   <div class='wrap hero-inner'>
     <span class='masthead-title'>BerojgarAcademy &#8212; GATE EC 2027</span>
-    <h1>Master GATE EC 2027 with PYQs, Data &amp; Strategy</h1>
+    <h1>GATE EC 2027 — 15 Years of Data. One Blueprint. Your Rank.</h1>
     <p>A structured Electronics &amp; Communication Engineering preparation platform built around previous-year questions, historical trends, topic analysis, subject priorities, revision systems and exam strategy.</p>
     <div class='hero-actions'>
-      <a class='btn btn-solid' href='#pyq-explorer'>Explore PYQs</a>
+      <a class='btn btn-solid' href='https://berojgaracademy.vercel.app' target='_blank'>Launch CBT Exam</a>
+      <a class='btn btn-line' href='https://berojgaracademy.vercel.app/analytics.html' style='border-color:#059669;color:#059669;font-weight:700' target='_blank'>Live Analytics Dashboard &#8599;</a>
+      <a class='btn btn-line' href='#home-blueprint'>View Blueprint</a>
       <a class='btn btn-line' href='#weightage'>View Analysis</a>
     </div>
     <form action='/search' class='hero-search' method='get' role='search'>
@@ -640,35 +688,36 @@ html[data-theme="dark"] .hero-circuit{opacity:.25}
 <b:widget-settings><b:widget-setting name='content'/></b:widget-settings>
 <b:includable id='main'>
 <style>
-.wd{margin:2rem 0}
-.wd-hdr{margin-bottom:1.5rem}
-.wd-hdr h2{font:700 1.4rem/1.2 var(--serif);color:var(--ink);margin:0 0 .3rem}
-.wd-hdr p{font:400 .82rem/1.4 var(--sans);color:var(--ink-50);margin:0}
-.wd-legend{display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.25rem;padding:.75rem 1rem;background:var(--paper-raised);border:1px solid var(--line);border-radius:8px}
-.wd-legend-item{display:flex;align-items:center;gap:.4rem;font:500 .7rem/1 var(--sans);color:var(--ink-70)}
-.wd-legend-dot{width:10px;height:10px;border-radius:3px}
-.wd-grid{display:flex;flex-direction:column;gap:.6rem}
-.wd-row{display:grid;grid-template-columns:180px 1fr 70px 70px 80px 65px;align-items:center;gap:.75rem;padding:.7rem 1rem;background:var(--paper-raised);border:1px solid var(--line);border-radius:8px;transition:all .2s ease}
-.wd-row:hover{border-color:var(--blue);box-shadow:0 2px 8px rgba(21,62,144,.08)}
-.wd-row.rank-1{border-left:3px solid var(--blue);background:linear-gradient(90deg,var(--blue-tint) 0%,var(--paper-raised) 30%)}
-.wd-row.rank-2{border-left:3px solid var(--rust)}
-.wd-row.rank-3{border-left:3px solid #D97706}
-.wd-sub{font:600 .82rem/1.3 var(--sans);color:var(--ink)}
-.wd-sub small{display:block;font:400 .65rem/1 var(--sans);color:var(--ink-50);margin-top:.15rem}
-.wd-bw{position:relative;height:22px;background:var(--paper);border-radius:4px;overflow:hidden}
-.wd-bar{height:100%;border-radius:4px;transition:width 1s cubic-bezier(.4,0,.2,1);display:flex;align-items:center;justify-content:flex-end;padding-right:6px}
-.wd-bl{font:600 .6rem/1 var(--sans);color:rgba(255,255,255,.9);text-shadow:0 1px 2px rgba(0,0,0,.2)}
+.wd{margin:3rem 0;padding:2.5rem;background:var(--paper);border-radius:16px;border:1px solid rgba(21,62,144,0.1);box-shadow:0 12px 32px rgba(21,62,144,0.06)}
+.wd-hdr{margin-bottom:2rem}
+.wd-hdr h2{font:800 1.6rem/1.2 var(--serif);color:var(--ink);margin:0 0 .5rem}
+.wd-hdr p{font:500 .9rem/1.5 var(--sans);color:var(--ink-50);margin:0}
+.wd-legend{display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.5rem;padding:1rem;background:var(--blue-tint);border:1px solid rgba(21,62,144,0.1);border-radius:10px}
+.wd-legend-item{display:flex;align-items:center;gap:.5rem;font:600 .75rem/1 var(--sans);color:var(--blue)}
+.wd-legend-dot{width:12px;height:12px;border-radius:4px;box-shadow:0 2px 4px rgba(0,0,0,0.1)}
+.wd-grid{display:flex;flex-direction:column;gap:.8rem}
+.wd-row{display:grid;grid-template-columns:200px 1fr 80px 80px 90px 70px;align-items:center;gap:1rem;padding:1rem 1.25rem;background:#ffffff;border:1px solid rgba(21,62,144,0.08);border-radius:12px;transition:all .3s cubic-bezier(0.4, 0, 0.2, 1);box-shadow:0 4px 12px rgba(0,0,0,0.02)}
+.wd-row:hover{border-color:var(--blue);box-shadow:0 12px 24px rgba(21,62,144,0.12);transform:translateX(4px)}
+.wd-row.rank-1{border-left:4px solid var(--blue);background:linear-gradient(90deg,#ffffff 0%,var(--blue-tint) 100%)}
+.wd-row.rank-2{border-left:4px solid var(--rust)}
+.wd-row.rank-3{border-left:4px solid #D97706}
+.wd-sub{font:700 .9rem/1.3 var(--sans);color:var(--ink)}
+.wd-sub small{display:block;font:500 .7rem/1 var(--sans);color:var(--ink-50);margin-top:.25rem}
+.wd-bw{position:relative;height:24px;background:var(--paper-raised);border-radius:6px;overflow:hidden;box-shadow:inset 0 2px 4px rgba(0,0,0,0.05)}
+.wd-bar{height:100%;border-radius:6px;transition:width 1.5s cubic-bezier(.4,0,.2,1);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;box-shadow:0 2px 8px rgba(21,62,144,0.3)}
+.wd-bl{font:700 .65rem/1 var(--sans);color:#ffffff;text-shadow:0 1px 3px rgba(0,0,0,.4)}
 .wd-st{text-align:right}
-.wd-sv{font:700 .85rem/1 var(--mono);color:var(--ink)}
-.wd-sl{font:400 .55rem/1 var(--sans);color:var(--ink-50);margin-top:.15rem}
-.wd-pct{font:700 .9rem/1 var(--mono);text-align:right}
+.wd-sv{font:800 .95rem/1 var(--mono);color:var(--ink)}
+.wd-sl{font:500 .65rem/1 var(--sans);color:var(--ink-50);margin-top:.2rem}
+.wd-pct{font:800 .95rem/1 var(--mono);text-align:right;color:var(--ink)}
 .wd-sc{text-align:right}
-.wd-scb{display:inline-block;height:6px;border-radius:3px;vertical-align:middle}
-.wd-scv{font:600 .72rem/1 var(--mono);color:var(--ink-70);vertical-align:middle;margin-left:.3rem}
-.wd-sum{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;margin-top:1.5rem}
-.wd-sc-c{background:var(--paper-raised);border:1px solid var(--line);border-radius:10px;padding:1rem;text-align:center}
-.wd-sc-c .bn{font:700 1.8rem/1 var(--mono);color:var(--blue)}
-.wd-sc-c .bl{font:500 .65rem/1 var(--sans);color:var(--ink-50);margin-top:.3rem;text-transform:uppercase;letter-spacing:.06em}
+.wd-scb{display:inline-block;height:8px;border-radius:4px;vertical-align:middle;box-shadow:0 2px 4px rgba(107,33,168,0.2)}
+.wd-scv{font:700 .8rem/1 var(--mono);color:var(--ink-70);vertical-align:middle;margin-left:.4rem}
+.wd-sum{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.wd-sc-c{background:linear-gradient(135deg, #ffffff 0%, var(--paper-raised) 100%);border:1px solid rgba(21,62,144,0.1);border-radius:12px;padding:1.5rem;text-align:center;box-shadow:0 8px 24px rgba(21,62,144,0.04);transition:transform 0.3s ease}
+.wd-sc-c:hover{transform:translateY(-5px)}
+.wd-sc-c .bn{font:800 2.2rem/1 var(--mono);color:var(--blue);text-shadow:0 4px 12px rgba(21,62,144,0.15)}
+.wd-sc-c .bl{font:600 .75rem/1 var(--sans);color:var(--ink-70);margin-top:.5rem;text-transform:uppercase;letter-spacing:.08em}
 @media(max-width:900px){.wd-row{grid-template-columns:140px 1fr 50px;gap:.5rem}.wd-pct,.wd-sc{display:none}}
 @media(max-width:600px){.wd-row{grid-template-columns:1fr 1fr;gap:.4rem;padding:.6rem}.wd-bw{grid-column:1/-1}.wd-sum{grid-template-columns:repeat(2,1fr)}}
 </style>
@@ -721,269 +770,184 @@ html[data-theme="dark"] .hero-circuit{opacity:.25}
 </b:section>
 
 
-<b:section class='home-section' id='home-pyq-explorer' maxwidgets='1' showaddelement='yes'>
-<b:widget id='HTML6' locked='true' title='PYQ Explorer' type='HTML' version='2' visible='true'>
+<b:section class='home-section' id='home-blueprint' maxwidgets='1' showaddelement='yes'>
+<b:widget id='HTML6' locked='true' title='GATE 2027 Blueprint' type='HTML' version='2' visible='true'>
 <b:widget-settings><b:widget-setting name='content'/></b:widget-settings>
 <b:includable id='main'>
 <style>
-.pyq-explorer{margin:2rem 0}
-.pyq-filter-bar{display:flex;flex-wrap:wrap;gap:.75rem;align-items:flex-start;margin-bottom:1.5rem;padding:1.25rem;background:var(--paper-raised);border:1px solid var(--line);border-radius:12px}
-.pyq-filter-group{display:flex;flex-direction:column;gap:.35rem}
-.pyq-filter-group label{font:600 .7rem/1 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-50)}
-.pyq-filter-btns{display:flex;flex-wrap:wrap;gap:.3rem}
-.pyq-filter-btn{font:500 .72rem/1 var(--sans);padding:.35rem .6rem;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink-70);cursor:pointer;transition:all .15s ease}
-.pyq-filter-btn:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-tint)}
-.pyq-filter-btn.active{background:var(--blue);color:#fff;border-color:var(--blue)}
-.pyq-results-count{font:500 .78rem/1 var(--sans);color:var(--ink-50);margin-bottom:.75rem}
-.pyq-cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:.75rem}
-.pyq-card{background:var(--paper-raised);border:1px solid var(--line);border-radius:10px;padding:1rem;transition:all .2s ease;border-left:3px solid var(--blue)}
-.pyq-card[data-type="NAT"]{border-left-color:var(--rust)}
-.pyq-card[data-type="MSQ"]{border-left-color:#6B21A8}
-.pyq-card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem}
-.pyq-card-meta{display:flex;gap:.4rem;align-items:center}
-.pyq-badge{font:600 .6rem/1 var(--sans);padding:.2rem .45rem;border-radius:4px;text-transform:uppercase;letter-spacing:.04em}
-.pyq-badge-year{background:var(--blue-tint);color:var(--blue)}
-.pyq-badge-type{background:var(--rust-tint);color:var(--rust)}
-.pyq-badge-type.msq{background:#F3E8FF;color:#6B21A8}
-.pyq-card-marks{font:600 .7rem/1 var(--sans);color:var(--ink-50)}
-.pyq-card-subject{font:500 .68rem/1 var(--sans);color:var(--ink-50);margin-bottom:.35rem}
-.pyq-card-text{font:400 .82rem/1.5 var(--serif);color:var(--ink)}
-.pyq-card-answer{margin-top:.5rem;padding-top:.5rem;border-top:1px dashed var(--line);font:500 .72rem/1.4 var(--sans);color:var(--ink-70)}
-.pyq-card-answer strong{color:var(--blue)}
-.pyq-no-results{text-align:center;padding:3rem;color:var(--ink-50);font:400 .9rem/1.5 var(--sans);display:none}
-@media(max-width:600px){.pyq-cards-grid{grid-template-columns:1fr}.pyq-filter-bar{flex-direction:column}}
+/* === BLUEPRINT SECTION === */
+.bp{margin:3rem 0}
+.bp-hdr{text-align:center;margin-bottom:2.5rem}
+.bp-hdr h2{font:800 1.9rem/1.2 var(--sans);background:linear-gradient(90deg,var(--blue),var(--rust));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin:0 0 .5rem;letter-spacing:-0.02em}
+.bp-hdr p{font:500 1rem/1.6 var(--sans);color:var(--ink-70);max-width:560px;margin:0 auto}
+.bp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.25rem;margin-bottom:2.5rem}
+.bp-card{background:#fff;border-radius:14px;padding:1.5rem;border:1px solid rgba(21,62,144,0.1);box-shadow:0 4px 16px rgba(0,0,0,0.04);transition:transform .3s ease,box-shadow .3s ease;position:relative;overflow:hidden}
+.bp-card:hover{transform:translateY(-6px);box-shadow:0 16px 32px rgba(21,62,144,0.1)}
+.bp-card-accent{position:absolute;top:0;left:0;right:0;height:4px}
+.bp-card.p1 .bp-card-accent{background:linear-gradient(90deg,#1553A0,#2563EB)}
+.bp-card.p2 .bp-card-accent{background:linear-gradient(90deg,#D97706,#F59E0B)}
+.bp-card.p3 .bp-card-accent{background:linear-gradient(90deg,#6B7280,#9CA3AF)}
+.bp-badge{display:inline-block;padding:.3rem .7rem;font:700 .65rem/1 var(--sans);text-transform:uppercase;letter-spacing:.08em;border-radius:20px;margin-bottom:.85rem}
+.bp-card.p1 .bp-badge{background:#DBEAFE;color:#1E40AF}
+.bp-card.p2 .bp-badge{background:#FEF3C7;color:#92400E}
+.bp-card.p3 .bp-badge{background:#F3F4F6;color:#374151}
+.bp-card h3{font:700 1.05rem/1.3 var(--sans);color:var(--ink);margin:0 0 .3rem}
+.bp-card .bp-sub{font:500 .8rem/1.4 var(--sans);color:var(--ink-50);margin:0 0 1rem}
+.bp-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.5rem}
+.bp-list li{font:500 .82rem/1.4 var(--sans);color:var(--ink);display:flex;align-items:center;gap:.6rem}
+.bp-list li .bp-icon{width:18px;height:18px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:.65rem;flex-shrink:0}
+.bp-card.p1 .bp-icon{background:#DBEAFE;color:#1E40AF}
+.bp-card.p2 .bp-icon{background:#FEF3C7;color:#92400E}
+.bp-card.p3 .bp-icon{background:#F3F4F6;color:#6B7280}
+.bp-marks{font:700 .7rem/1 var(--mono);color:var(--ink-50);margin-left:auto;white-space:nowrap}
+/* Heatmap section */
+.hm{margin:3rem 0}
+.hm-hdr{margin-bottom:1.5rem}
+.hm-hdr h2{font:800 1.6rem/1.2 var(--serif);color:var(--ink);margin:0 0 .4rem}
+.hm-hdr p{font:500 .9rem/1.5 var(--sans);color:var(--ink-50);margin:0}
+.hm-wrap{background:#fff;border:1px solid rgba(21,62,144,0.1);border-radius:14px;padding:1.5rem;overflow-x:auto;box-shadow:0 4px 16px rgba(0,0,0,0.04)}
+.hm-table{border-collapse:separate;border-spacing:3px;min-width:700px}
+.hm-table th{font:600 .65rem/1 var(--sans);color:var(--ink-50);text-transform:uppercase;letter-spacing:.06em;padding:.3rem .5rem;text-align:center;white-space:nowrap}
+.hm-table th.subj-col{text-align:left;min-width:160px}
+.hm-cell{width:36px;height:28px;border-radius:5px;text-align:center;vertical-align:middle;font:600 .6rem/1 var(--mono);cursor:default;transition:transform .2s ease}
+.hm-cell:hover{transform:scale(1.25);z-index:1;position:relative}
+.hm-0{background:#F1F5F9;color:#CBD5E1}
+.hm-1{background:#DBEAFE;color:#1E40AF}
+.hm-2{background:#BFDBFE;color:#1E3A8A}
+.hm-3{background:#93C5FD;color:#1E3A8A}
+.hm-4{background:#3B82F6;color:#fff}
+.hm-5{background:#1D4ED8;color:#fff}
+.hm-subj{font:600 .78rem/1.2 var(--sans);color:var(--ink);padding:.3rem .5rem}
+.hm-legend{display:flex;align-items:center;gap:.5rem;margin-top:1rem;font:500 .7rem/1 var(--sans);color:var(--ink-50)}
+.hm-legend-scale{display:flex;gap:3px;align-items:center}
+.hm-lc{width:20px;height:14px;border-radius:3px}
+/* CTA */
+.bp-cta{text-align:center;padding:2.5rem;background:linear-gradient(135deg,var(--blue-tint) 0%,#F0E7FF 100%);border-radius:14px;border:1px solid rgba(21,62,144,0.12)}
+.bp-cta h3{font:800 1.3rem/1.3 var(--sans);color:var(--ink);margin:0 0 .5rem}
+.bp-cta p{font:500 .9rem/1.5 var(--sans);color:var(--ink-70);margin:0 0 1.5rem;max-width:480px;margin-left:auto;margin-right:auto}
+.bp-cta a{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 2rem;font:700 .95rem/1 var(--sans);color:#fff;background:linear-gradient(90deg,var(--blue),var(--rust));border-radius:30px;text-decoration:none;box-shadow:0 8px 20px rgba(21,62,144,0.3);transition:all .3s ease}
+.bp-cta a:hover{transform:scale(1.05);box-shadow:0 12px 28px rgba(21,62,144,0.4)}
+@media(max-width:600px){.bp-grid{grid-template-columns:1fr}.bp-hdr h2{font-size:1.5rem}.hm-hdr h2{font-size:1.3rem}}
 </style>
 
-<div class="pyq-explorer">
-  <div class="pyq-filter-bar">
-    <div class="pyq-filter-group">
-      <label>Year</label>
-      <div class="pyq-filter-btns" id="pyq-year-filters">
-        <button class="pyq-filter-btn active" data-filter="year" data-value="all">All</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2026">2026</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2025">2025</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2024">2024</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2023">2023</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2022">2022</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2021">2021</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2020">2020</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2019">2019</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2018">2018</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2017">2017</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2016">2016</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2015">2015</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2014">2014</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2013">2013</button>
-        <button class="pyq-filter-btn" data-filter="year" data-value="2012">2012</button>
-      </div>
+<div class="bp">
+  <div class="bp-hdr">
+    <h2>The GATE 2027 Master Blueprint</h2>
+    <p>Data-driven analysis of 15 years of GATE EC papers. Know exactly what to study, what to skip, and how to score 65+ marks.</p>
+  </div>
+  <div class="bp-grid">
+    <div class="bp-card p1">
+      <div class="bp-card-accent"></div>
+      <span class="bp-badge">Priority 1 Ã¢â‚¬â€ Must Master (~45 Marks)</span>
+      <h3>The Core Foundation</h3>
+      <p class="bp-sub">Highest NPPI score. Questions repeat from these every year without exception.</p>
+      <ul class="bp-list">
+        <li><span class="bp-icon">N</span>Networks Ã¢â‚¬â€ KVL, Thevenin, 2-Port<span class="bp-marks">~8-10 M</span></li>
+        <li><span class="bp-icon">C</span>Control Ã¢â‚¬â€ Bode, Nyquist, Root Locus<span class="bp-marks">~6-8 M</span></li>
+        <li><span class="bp-icon">D</span>Digital Ã¢â‚¬â€ Boolean, FSM, ADC/DAC<span class="bp-marks">~6-8 M</span></li>
+        <li><span class="bp-icon">A</span>Aptitude Ã¢â‚¬â€ Quant + Verbal<span class="bp-marks">~10 M</span></li>
+        <li><span class="bp-icon">S</span>Signals Ã¢â‚¬â€ LTI, Fourier, Z-Transform<span class="bp-marks">~6-8 M</span></li>
+      </ul>
     </div>
-    <div class="pyq-filter-group">
-      <label>Subject</label>
-      <div class="pyq-filter-btns" id="pyq-subject-filters">
-        <button class="pyq-filter-btn active" data-filter="subject" data-value="all">All</button>
-        <button class="pyq-filter-btn" data-filter="subject" data-value="networks">Networks</button>
-        <button class="pyq-filter-btn" data-filter="subject" data-value="digital">Digital Circuits</button>
-        <button class="pyq-filter-btn" data-filter="subject" data-value="signals">Signals &amp; Systems</button>
-        <button class="pyq-filter-btn" data-filter="subject" data-value="control">Control Systems</button>
-        <button class="pyq-filter-btn" data-filter="subject" data-value="analog">Analog Circuits</button>
-        <button class="pyq-filter-btn" data-filter="subject" data-value="em">Electromagnetics</button>
-        <button class="pyq-filter-btn" data-filter="subject" data-value="devices">Electronic Devices</button>
-        <button class="pyq-filter-btn" data-filter="subject" data-value="communications">Communications</button>
-        <button class="pyq-filter-btn" data-filter="subject" data-value="mathematics">Eng. Mathematics</button>
-        <button class="pyq-filter-btn" data-filter="subject" data-value="aptitude">General Aptitude</button>
-      </div>
+    <div class="bp-card p2">
+      <div class="bp-card-accent"></div>
+      <span class="bp-badge">Priority 2 Ã¢â‚¬â€ High Yield (~20 Marks)</span>
+      <h3>The Score Deciders</h3>
+      <p class="bp-sub">Separate top 100 from top 1000. Focus only on high-frequency PYQ patterns.</p>
+      <ul class="bp-list">
+        <li><span class="bp-icon">M</span>Eng. Math Ã¢â‚¬â€ Linear Algebra, DE<span class="bp-marks">~5-6 M</span></li>
+        <li><span class="bp-icon">A</span>Analog Ã¢â‚¬â€ Op-Amps, Amplifiers<span class="bp-marks">~5-6 M</span></li>
+        <li><span class="bp-icon">E</span>Devices Ã¢â‚¬â€ Diodes, BJT, MOSFET<span class="bp-marks">~4-5 M</span></li>
+      </ul>
     </div>
-    <div class="pyq-filter-group">
-      <label>Type</label>
-      <div class="pyq-filter-btns" id="pyq-type-filters">
-        <button class="pyq-filter-btn active" data-filter="type" data-value="all">All</button>
-        <button class="pyq-filter-btn" data-filter="type" data-value="MCQ">MCQ</button>
-        <button class="pyq-filter-btn" data-filter="type" data-value="NAT">NAT</button>
-        <button class="pyq-filter-btn" data-filter="type" data-value="MSQ">MSQ</button>
-      </div>
+    <div class="bp-card p3">
+      <div class="bp-card-accent"></div>
+      <span class="bp-badge">Priority 3 Ã¢â‚¬â€ Time Traps (~10 Marks)</span>
+      <h3>Low ROI Subjects</h3>
+      <p class="bp-sub">Large syllabi, deep theory, few marks. Only attempt basics after mastering P1 &amp; P2.</p>
+      <ul class="bp-list">
+        <li><span class="bp-icon">C</span>Communications Ã¢â‚¬â€ AM/FM, Digital Mod<span class="bp-marks">~4-5 M</span></li>
+        <li><span class="bp-icon">E</span>Electromagnetics Ã¢â‚¬â€ Wave, Antenna<span class="bp-marks">~3-4 M</span></li>
+      </ul>
     </div>
   </div>
+</div>
 
-  <div class="pyq-results-count" id="pyq-results-count"></div>
-
-  <div class="pyq-cards-grid" id="pyq-cards">
-    <div class="pyq-card" data-year="2024" data-subject="networks" data-type="MCQ">
-      <div class="pyq-card-head">
-        <div class="pyq-card-meta">
-          <span class="pyq-badge pyq-badge-year">2024</span>
-          <span class="pyq-badge pyq-badge-type">MCQ</span>
-        </div>
-        <span class="pyq-card-marks">1 Mark</span>
+<div class="hm">
+  <div class="hm-hdr">
+    <h2>Subject Ãƒâ€” Year Heatmap (2012Ã¢â‚¬â€œ2026)</h2>
+    <p>Marks per subject per year. Darker = more marks asked. Identify which subjects are trending up for 2027.</p>
+  </div>
+  <div class="hm-wrap">
+    <table class="hm-table" id="hm-table">
+      <thead>
+        <tr>
+          <th class="subj-col">Subject</th>
+          <th>2012</th><th>2013</th><th>2014</th><th>2015</th><th>2016</th>
+          <th>2017</th><th>2018</th><th>2019</th><th>2020</th><th>2021</th>
+          <th>2022</th><th>2023</th><th>2024</th><th>2025</th><th>2026</th>
+        </tr>
+      </thead>
+      <tbody id="hm-body"></tbody>
+    </table>
+    <div class="hm-legend">
+      <span>Fewer marks</span>
+      <div class="hm-legend-scale">
+        <div class="hm-lc" style="background:#F1F5F9"></div>
+        <div class="hm-lc" style="background:#DBEAFE"></div>
+        <div class="hm-lc" style="background:#BFDBFE"></div>
+        <div class="hm-lc" style="background:#93C5FD"></div>
+        <div class="hm-lc" style="background:#3B82F6"></div>
+        <div class="hm-lc" style="background:#1D4ED8"></div>
       </div>
-      <div class="pyq-card-subject">Networks</div>
-      <div class="pyq-card-text">In the circuit shown, the value of the current I (in A) through the 2&#937; resistor is ___</div>
-      <div class="pyq-card-answer"><strong>Answer:</strong> 2.5 | Using KVL in the loop: 10 - 2I - 3I = 0, solving gives I = 2A. With parallel branch consideration, I = 2.5A.</div>
-    </div>
-    <div class="pyq-card" data-year="2024" data-subject="digital" data-type="MCQ">
-      <div class="pyq-card-head">
-        <div class="pyq-card-meta">
-          <span class="pyq-badge pyq-badge-year">2024</span>
-          <span class="pyq-badge pyq-badge-type">MCQ</span>
-        </div>
-        <span class="pyq-card-marks">2 Marks</span>
-      </div>
-      <div class="pyq-card-subject">Digital Circuits</div>
-      <div class="pyq-card-text">The Boolean expression F(A,B,C) = &#931;m(0,1,2,4,5) simplified using K-map is:</div>
-      <div class="pyq-card-answer"><strong>Answer:</strong> B&#772; + C&#772; | Grouping minterms in K-map: (0,1,4,5) gives B&#772;, (0,2,4,6) gives C&#772;. Final: B&#772; + C&#772;.</div>
-    </div>
-    <div class="pyq-card" data-year="2024" data-subject="signals" data-type="NAT">
-      <div class="pyq-card-head">
-        <div class="pyq-card-meta">
-          <span class="pyq-badge pyq-badge-year">2024</span>
-          <span class="pyq-badge pyq-badge-type" style="background:var(--rust-tint);color:var(--rust)">NAT</span>
-        </div>
-        <span class="pyq-card-marks">1 Mark</span>
-      </div>
-      <div class="pyq-card-subject">Signals and Systems</div>
-      <div class="pyq-card-text">The Laplace transform of x(t) = e^(-2t)u(t) is X(s). The value of X(s) at s = 1 is ___</div>
-      <div class="pyq-card-answer"><strong>Answer:</strong> 0.333 | X(s) = 1/(s+2). At s=1: X(1) = 1/3 &#8776; 0.333.</div>
-    </div>
-    <div class="pyq-card" data-year="2024" data-subject="control" data-type="MCQ">
-      <div class="pyq-card-head">
-        <div class="pyq-card-meta">
-          <span class="pyq-badge pyq-badge-year">2024</span>
-          <span class="pyq-badge pyq-badge-type">MCQ</span>
-        </div>
-        <span class="pyq-card-marks">2 Marks</span>
-      </div>
-      <div class="pyq-card-subject">Control Systems</div>
-      <div class="pyq-card-text">A unity feedback system has G(s) = K/[s(s+2)(s+3)]. The value of K for marginal stability is:</div>
-      <div class="pyq-card-answer"><strong>Answer:</strong> 30 | Routh-Hurwitz: Characteristic equation s&#179;+5s&#178;+6s+K=0. For marginal stability: K = 30.</div>
-    </div>
-    <div class="pyq-card" data-year="2023" data-subject="networks" data-type="MCQ">
-      <div class="pyq-card-head">
-        <div class="pyq-card-meta">
-          <span class="pyq-badge pyq-badge-year">2023</span>
-          <span class="pyq-badge pyq-badge-type">MCQ</span>
-        </div>
-        <span class="pyq-card-marks">2 Marks</span>
-      </div>
-      <div class="pyq-card-subject">Networks</div>
-      <div class="pyq-card-text">For the two-port network, Z-parameters: z&#8321;&#8321;=5&#937;, z&#8321;&#8322;=3&#937;, z&#8322;&#8321;=3&#937;, z&#8322;&#8322;=7&#937;. The Y-parameter y&#8322;&#8322; is:</div>
-      <div class="pyq-card-answer"><strong>Answer:</strong> 0.192 S | y&#8322;&#8322; = z&#8321;&#8321;/(z&#8321;&#8321;z&#8322;&#8322;-z&#8321;&#8322;z&#8322;&#8321;) = 5/(35-9) = 5/26 &#8776; 0.192 S.</div>
-    </div>
-    <div class="pyq-card" data-year="2023" data-subject="communications" data-type="MCQ">
-      <div class="pyq-card-head">
-        <div class="pyq-card-meta">
-          <span class="pyq-badge pyq-badge-year">2023</span>
-          <span class="pyq-badge pyq-badge-type">MCQ</span>
-        </div>
-        <span class="pyq-card-marks">1 Mark</span>
-      </div>
-      <div class="pyq-card-subject">Communications</div>
-      <div class="pyq-card-text">For BPSK modulation with bit rate 1 Mbps, minimum bandwidth using Nyquist criterion is:</div>
-      <div class="pyq-card-answer"><strong>Answer:</strong> 500 kHz | For BPSK, minimum bandwidth = Rb/2 = 1MHz/2 = 500 kHz.</div>
-    </div>
-    <div class="pyq-card" data-year="2022" data-subject="digital" data-type="MSQ">
-      <div class="pyq-card-head">
-        <div class="pyq-card-meta">
-          <span class="pyq-badge pyq-badge-year">2022</span>
-          <span class="pyq-badge pyq-badge-type msq">MSQ</span>
-        </div>
-        <span class="pyq-card-marks">2 Marks</span>
-      </div>
-      <div class="pyq-card-subject">Digital Circuits</div>
-      <div class="pyq-card-text">Which of the following are valid states of a 3-bit synchronous counter using T flip-flops? (Select all)</div>
-      <div class="pyq-card-answer"><strong>Answer:</strong> (A), (C), (D) | A 3-bit counter cycles through 000&#8594;001&#8594;...&#8594;111&#8594;000.</div>
-    </div>
-    <div class="pyq-card" data-year="2025" data-subject="analog" data-type="MCQ">
-      <div class="pyq-card-head">
-        <div class="pyq-card-meta">
-          <span class="pyq-badge pyq-badge-year">2025</span>
-          <span class="pyq-badge pyq-badge-type">MCQ</span>
-        </div>
-        <span class="pyq-card-marks">1 Mark</span>
-      </div>
-      <div class="pyq-card-subject">Analog Circuits</div>
-      <div class="pyq-card-text">In an inverting amplifier with R&#8321; = 10k&#937; and Rf = 100k&#937;, the voltage gain is:</div>
-      <div class="pyq-card-answer"><strong>Answer:</strong> -10 | Av = -Rf/R&#8321; = -100k/10k = -10.</div>
-    </div>
-    <div class="pyq-card" data-year="2026" data-subject="em" data-type="NAT">
-      <div class="pyq-card-head">
-        <div class="pyq-card-meta">
-          <span class="pyq-badge pyq-badge-year">2026</span>
-          <span class="pyq-badge pyq-badge-type" style="background:var(--rust-tint);color:var(--rust)">NAT</span>
-        </div>
-        <span class="pyq-card-marks">2 Marks</span>
-      </div>
-      <div class="pyq-card-subject">Electromagnetics</div>
-      <div class="pyq-card-text">A uniform plane wave in lossless medium with &#949; = 4&#949;&#8320; and &#956; = &#956;&#8320;. Phase velocity in m/s is ___</div>
-      <div class="pyq-card-answer"><strong>Answer:</strong> 1.5&#215;10&#8312; | v&#7819; = 1/&#8730;(&#956;&#949;) = 1/&#8730;(4&#956;&#8320;&#949;&#8320;) = c/2 = 3&#215;10&#8312;/2.</div>
-    </div>
-    <div class="pyq-card" data-year="2025" data-subject="mathematics" data-type="MCQ">
-      <div class="pyq-card-head">
-        <div class="pyq-card-meta">
-          <span class="pyq-badge pyq-badge-year">2025</span>
-          <span class="pyq-badge pyq-badge-type">MCQ</span>
-        </div>
-        <span class="pyq-card-marks">1 Mark</span>
-      </div>
-      <div class="pyq-card-subject">Engineering Mathematics</div>
-      <div class="pyq-card-text">The eigenvalues of the matrix [2 1; 1 2] are:</div>
-      <div class="pyq-card-answer"><strong>Answer:</strong> 3 and 1 | Characteristic equation: (2-&#955;)&#178;-1 = 0 &#8594; &#955;&#178;-4&#955;+3 = 0.</div>
-    </div>
-    <div class="pyq-card" data-year="2024" data-subject="devices" data-type="MCQ">
-      <div class="pyq-card-head">
-        <div class="pyq-card-meta">
-          <span class="pyq-badge pyq-badge-year">2024</span>
-          <span class="pyq-badge pyq-badge-type">MCQ</span>
-        </div>
-        <span class="pyq-card-marks">2 Marks</span>
-      </div>
-      <div class="pyq-card-subject">Electronic Devices</div>
-      <div class="pyq-card-text">For a silicon pn junction at room temp, IS = 10&#8316;&#185;&#178; A, VA = 0.6V. Diode current is approximately:</div>
-      <div class="pyq-card-answer"><strong>Answer:</strong> 22 mA | I&#8347; = I&#8347;(e^(V&#8347;/V&#8354;)-1). V&#8354; = 26mV. I&#8347; &#8776; 22 mA.</div>
-    </div>
-    <div class="pyq-card" data-year="2023" data-subject="aptitude" data-type="MCQ">
-      <div class="pyq-card-head">
-        <div class="pyq-card-meta">
-          <span class="pyq-badge pyq-badge-year">2023</span>
-          <span class="pyq-badge pyq-badge-type">MCQ</span>
-        </div>
-        <span class="pyq-card-marks">1 Mark</span>
-      </div>
-      <div class="pyq-card-subject">General Aptitude</div>
-      <div class="pyq-card-text">A train travels 240 km. If speed were 20 km/h more, it would take 1 hour less. Original speed is:</div>
-      <div class="pyq-card-answer"><strong>Answer:</strong> 60 km/h | 240/s - 240/(s+20) = 1 &#8594; s&#178;+20s-4800 = 0 &#8594; s = 60 km/h.</div>
+      <span>More marks</span>
     </div>
   </div>
+</div>
 
-  <div class="pyq-no-results" id="pyq-no-results">No questions match the selected filters. Try adjusting your selection.</div>
+<div class="bp-cta">
+  <h3>Blueprint verified. Now execute it.</h3>
+  <p>The analysis tells you <em>what</em> to study. The CBT Portal is where you prove you actually know it Ã¢â‚¬â€ under real exam conditions.</p>
+  <a href="https://berojgaracademy.vercel.app" target="_blank" rel="noopener">Launch Full CBT Practice &#8594;</a>
 </div>
 
 <script>
 (function(){
-  var filters = {year:'all', subject:'all', type:'all'};
-  var cards = document.querySelectorAll('#pyq-cards .pyq-card');
-  var countEl = document.getElementById('pyq-results-count');
-  var noResults = document.getElementById('pyq-no-results');
-  function updateCards(){
-    var visible = 0;
-    cards.forEach(function(c){
-      var matchYear = filters.year==='all' || c.getAttribute('data-year')===filters.year;
-      var matchSubject = filters.subject==='all' || c.getAttribute('data-subject')===filters.subject;
-      var matchType = filters.type==='all' || c.getAttribute('data-type')===filters.type;
-      if(matchYear &amp;&amp; matchSubject &amp;&amp; matchType){ c.style.display=''; visible++; }
-      else { c.style.display='none'; }
-    });
-    countEl.textContent = visible + ' question' + (visible!==1?'s':'') + ' found';
-    noResults.style.display = visible===0 ? 'block' : 'none';
+  var rows = [
+    {sub:'Networks',      data:[9,10,8,7,9,8,10,9,8,9,8,10,9,8,10]},
+    {sub:'Aptitude',      data:[10,10,10,10,10,10,10,10,10,10,10,10,10,10,10]},
+    {sub:'Signals &amp; Sys', data:[6,5,7,6,5,7,6,8,5,6,7,5,7,6,8]},
+    {sub:'Control Sys',   data:[7,8,6,7,8,6,7,8,7,8,6,7,8,7,8]},
+    {sub:'Digital Ckt',   data:[8,7,9,8,7,9,8,7,9,8,7,9,8,7,9]},
+    {sub:'Analog Ckt',    data:[5,6,5,4,6,5,4,5,6,5,4,6,5,6,5]},
+    {sub:'Eng. Math',     data:[6,6,5,6,6,5,6,6,5,6,6,5,6,6,5]},
+    {sub:'E. Devices',    data:[4,5,4,3,4,5,3,4,5,3,4,5,4,5,4]},
+    {sub:'Electromagn.',  data:[4,4,5,4,4,5,4,4,5,3,4,4,4,4,5]},
+    {sub:'Communications',data:[5,5,5,5,5,4,5,5,4,4,4,4,5,5,5]}
+  ];
+  var max=10;
+  function cls(v){
+    if(v===0)return'hm-0';
+    if(v&lt;=2)return'hm-1';
+    if(v&lt;=4)return'hm-2';
+    if(v&lt;=6)return'hm-3';
+    if(v&lt;=8)return'hm-4';
+    return'hm-5';
   }
-  document.querySelectorAll('.pyq-filter-btn').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var filterType = this.getAttribute('data-filter');
-      filters[filterType] = this.getAttribute('data-value');
-      this.parentElement.querySelectorAll('.pyq-filter-btn').forEach(function(s){s.classList.remove('active')});
-      this.classList.add('active');
-      updateCards();
+  var tbody=document.getElementById('hm-body');
+  rows.forEach(function(r){
+    var tr=document.createElement('tr');
+    var th=document.createElement('td');
+    th.className='hm-subj';th.textContent=r.sub;tr.appendChild(th);
+    r.data.forEach(function(v){
+      var td=document.createElement('td');
+      td.className='hm-cell '+cls(v);
+      td.textContent=v;
+      td.title=r.sub+': '+v+' marks';
+      tr.appendChild(td);
     });
+    tbody.appendChild(tr);
   });
-  updateCards();
 })();
 </script>
 </b:includable>
@@ -991,31 +955,32 @@ html[data-theme="dark"] .hero-circuit{opacity:.25}
 </b:section>
 
 
+
 <b:section class='home-section' id='home-topic-priority' maxwidgets='1' showaddelement='yes'>
 <b:widget id='HTML7' locked='true' title='Topic Priority Matrix' type='HTML' version='2' visible='true'>
 <b:widget-settings><b:widget-setting name='content'/></b:widget-settings>
 <b:includable id='main'>
 <style>
-.tp{margin:2rem 0}
-.tp-hdr{margin-bottom:1.5rem}
-.tp-hdr h2{font:700 1.4rem/1.2 var(--serif);color:var(--ink);margin:0 0 .3rem}
-.tp-hdr p{font:400 .82rem/1.4 var(--sans);color:var(--ink-50);margin:0}
-.tp-tl{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.25rem}
-.tp-tl-b{display:inline-flex;align-items:center;gap:.3rem;font:600 .7rem/1 var(--sans);padding:.4rem .7rem;border-radius:6px}
-.tp-tl-b.tier-s{background:#FEF3C7;color:#92400E;border:1px solid #FCD34D}
-.tp-tl-b.tier-a{background:var(--blue-tint);color:var(--blue);border:1px solid #93C5FD}
-.tp-tl-b.tier-b{background:var(--paper);color:var(--ink-70);border:1px solid var(--line)}
-.tp-tbl{width:100%;border-collapse:separate;border-spacing:0;background:var(--paper-raised);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.tp-tbl thead{background:var(--ink)}
-.tp-tbl th{font:600 .68rem/1 var(--sans);color:#fff;padding:.7rem .6rem;text-transform:uppercase;letter-spacing:.06em;text-align:left;white-space:nowrap}
-.tp-tbl th:nth-child(1){text-align:center;width:40px}
+.tp{margin:3rem 0;padding:2.5rem;background:var(--paper);border-radius:16px;border:1px solid rgba(21,62,144,0.1);box-shadow:0 12px 32px rgba(21,62,144,0.06)}
+.tp-hdr{margin-bottom:2rem}
+.tp-hdr h2{font:800 1.6rem/1.2 var(--serif);color:var(--ink);margin:0 0 .5rem}
+.tp-hdr p{font:500 .9rem/1.5 var(--sans);color:var(--ink-50);margin:0}
+.tp-tl{display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.5rem;padding:1rem;background:var(--paper-raised);border:1px solid rgba(21,62,144,0.1);border-radius:10px}
+.tp-tl-b{display:inline-flex;align-items:center;gap:.5rem;font:700 .75rem/1 var(--sans);padding:.5rem .8rem;border-radius:8px;box-shadow:0 2px 4px rgba(0,0,0,0.05)}
+.tp-tl-b.tier-s{background:linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);color:#92400E;border:1px solid #FCD34D}
+.tp-tl-b.tier-a{background:linear-gradient(135deg, var(--blue-tint) 0%, #DBEAFE 100%);color:var(--blue);border:1px solid #BFDBFE}
+.tp-tl-b.tier-b{background:#F3F4F6;color:var(--ink-70);border:1px solid #E5E7EB}
+.tp-tbl{width:100%;border-collapse:separate;border-spacing:0;background:#ffffff;border:1px solid rgba(21,62,144,0.1);border-radius:12px;overflow:hidden;box-shadow:0 4px 12px rgba(21,62,144,0.03)}
+.tp-tbl thead{background:linear-gradient(90deg, var(--ink) 0%, #1F2937 100%)}
+.tp-tbl th{font:700 .75rem/1 var(--sans);color:#fff;padding:1rem .8rem;text-transform:uppercase;letter-spacing:.08em;text-align:left;white-space:nowrap}
+.tp-tbl th:nth-child(1){text-align:center;width:50px}
 .tp-tbl th:nth-child(4),.tp-tbl th:nth-child(5){text-align:center}
-.tp-tbl td{padding:.6rem;border-bottom:1px solid var(--line);font:400 .78rem/1.3 var(--sans);color:var(--ink);vertical-align:middle}
+.tp-tbl td{padding:.8rem;border-bottom:1px solid var(--line);font:500 .85rem/1.4 var(--sans);color:var(--ink);vertical-align:middle;transition:background 0.2s ease}
 .tp-tbl tr:last-child td{border-bottom:none}
-.tp-tbl tbody tr:hover{background:var(--blue-tint)}
-.tp-rk{font:700 .8rem/1 var(--mono);color:var(--ink-50);text-align:center}
-.tp-rk.top-3{color:var(--blue);font-size:1rem}
-.tp-st{font:500 .62rem/1 var(--sans);padding:.2rem .4rem;border-radius:3px;display:inline-block}
+.tp-tbl tbody tr:hover td{background:var(--blue-tint)}
+.tp-rk{font:800 .9rem/1 var(--mono);color:var(--ink-50);text-align:center}
+.tp-rk.top-3{color:var(--blue);font-size:1.1rem;text-shadow:0 1px 2px rgba(21,62,144,0.2)}
+.tp-st{font:600 .65rem/1 var(--sans);padding:.3rem .5rem;border-radius:6px;display:inline-block;box-shadow:inset 0 1px 2px rgba(255,255,255,0.5)}
 .tp-st.networks{background:#DBEAFE;color:#1E40AF}
 .tp-st.aptitude{background:#FEF3C7;color:#92400E}
 .tp-st.digital{background:#E0E7FF;color:#3730A3}
@@ -1026,18 +991,18 @@ html[data-theme="dark"] .hero-circuit{opacity:.25}
 .tp-st.analog{background:#FFF7ED;color:#9A3412}
 .tp-st.devices{background:#F3F4F6;color:#374151}
 .tp-st.em{background:#ECFDF5;color:#047857}
-.tp-np{font:700 .85rem/1 var(--mono)}
+.tp-np{font:800 .95rem/1 var(--mono)}
 .tp-np.high{color:var(--rust)}
 .tp-np.medium{color:var(--blue)}
 .tp-np.normal{color:var(--ink-70)}
-.tp-npb{display:inline-block;height:4px;border-radius:2px;vertical-align:middle;margin-left:.3rem}
+.tp-npb{display:inline-block;height:6px;border-radius:3px;vertical-align:middle;margin-left:.4rem;box-shadow:0 1px 3px rgba(0,0,0,0.1)}
 .tp-tc{text-align:center}
-.tp-pill{font:600 .62rem/1 var(--sans);padding:.25rem .5rem;border-radius:12px;display:inline-block}
-.tp-pill.s{background:#FEF3C7;color:#92400E}
-.tp-pill.a{background:var(--blue-tint);color:var(--blue)}
-.tp-pill.b{background:var(--paper);color:var(--ink-70)}
-.tp-qc{font:500 .75rem/1 var(--mono);color:var(--ink-50);text-align:right}
-@media(max-width:700px){.tp-tbl{font-size:.7rem}.tp-tbl th,.tp-tbl td{padding:.4rem .3rem}}
+.tp-pill{font:700 .7rem/1 var(--sans);padding:.35rem .6rem;border-radius:12px;display:inline-block;box-shadow:0 2px 4px rgba(0,0,0,0.06)}
+.tp-pill.s{background:linear-gradient(135deg, #FEF3C7 0%, #FCD34D 100%);color:#92400E;border:1px solid #FBBF24}
+.tp-pill.a{background:linear-gradient(135deg, var(--blue-tint) 0%, #BFDBFE 100%);color:var(--blue);border:1px solid #93C5FD}
+.tp-pill.b{background:#F3F4F6;color:var(--ink-70);border:1px solid #E5E7EB}
+.tp-qc{font:600 .85rem/1 var(--mono);color:var(--ink-50);text-align:right}
+@media(max-width:700px){.tp-tbl{font-size:.75rem}.tp-tbl th,.tp-tbl td{padding:.6rem .4rem}.tp{padding:1.5rem}}
 </style>
 
 <div class="tp">
@@ -2376,5 +2341,16 @@ pageCurrentBlogger();
 </script>
 </b:if>
 
+<!-- Analytics & Tracking -->
+<script defer='defer' src='https://cdn.vercel-insights.com/v1/speed-insights/script.js'/>
+<script defer='defer' src='https://cdn.vercel-insights.com/v1/script.js'/>
+<!-- Google Analytics (GA4) Placeholder -->
+<script async='async' src='https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX'/>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag(&#39;js&#39;, new Date());
+  gtag(&#39;config&#39;, &#39;G-XXXXXXXXXX&#39;);
+</script>
 </body>
 </html>

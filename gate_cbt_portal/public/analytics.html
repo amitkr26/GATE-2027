@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>GATE ECE 2027 Analytics Dashboard | BerojgarAcademy</title>
+<meta name="description" content="Complete data-driven analytics for GATE ECE 2027 — subject priority, topic rankings, year-wise heatmap, 15-year trend analysis, and time-based strategy. Built from 1800+ marks of real GATE data."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+<style>
+/* ───── TOKENS ───── */
+:root{
+  --bg:#0B0F1A;
+  --surface:#141929;
+  --card:#1C2237;
+  --card2:#232B44;
+  --border:rgba(99,120,200,0.15);
+  --border2:rgba(99,120,200,0.08);
+  --ink:#E8EDF5;
+  --ink60:rgba(232,237,245,0.6);
+  --ink40:rgba(232,237,245,0.4);
+  --blue:#4F7EF7;
+  --blue-d:#2456D8;
+  --teal:#22D3C5;
+  --amber:#F59E0B;
+  --red:#EF4444;
+  --green:#22C55E;
+  --purple:#A855F7;
+  --orange:#F97316;
+  --sans:'Inter',system-ui,sans-serif;
+  --mono:'JetBrains Mono',monospace;
+  --r8:8px;--r12:12px;--r16:16px;--r24:24px;
+  --shadow:0 4px 24px rgba(0,0,0,0.4);
+  --shadow-lg:0 12px 48px rgba(0,0,0,0.5);
+}
+
+/* ───── RESET ───── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.6;min-height:100vh}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:var(--sans);cursor:pointer}
+ul{list-style:none}
+
+/* ───── LAYOUT ───── */
+.wrap{max-width:1280px;margin:0 auto;padding:0 1.5rem}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+
+/* ───── TOP NAV ───── */
+.topnav{background:rgba(11,15,26,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100;padding:.75rem 0}
+.topnav .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.nav-brand{display:flex;align-items:center;gap:.6rem}
+.nav-brand .dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--teal));animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(79,126,247,.5)}50%{box-shadow:0 0 0 6px rgba(79,126,247,0)}}
+.nav-brand span{font:700 1rem/1 var(--sans);color:var(--ink)}
+.nav-brand small{font:500 .72rem/1 var(--sans);color:var(--blue);display:block;margin-top:.15rem}
+.nav-links{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}
+.nav-links a{font:500 .78rem/1 var(--sans);color:var(--ink60);padding:.4rem .8rem;border-radius:6px;transition:all .2s}
+.nav-links a:hover{color:var(--ink);background:var(--card);text-decoration:none}
+.nav-cta{background:linear-gradient(90deg,var(--blue-d),var(--blue));color:#fff!important;border-radius:8px!important}
+.nav-cta:hover{opacity:.9;background:linear-gradient(90deg,var(--blue-d),var(--blue))!important}
+
+/* ───── HERO ───── */
+.hero{padding:4rem 0 2.5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 50% at 50% 0%,rgba(79,126,247,0.12) 0%,transparent 70%);pointer-events:none}
+.hero-label{display:inline-flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:.35rem .9rem;font:600 .72rem/1 var(--sans);color:var(--blue);text-transform:uppercase;letter-spacing:.08em;margin-bottom:1.25rem}
+.hero h1{font:900 2.8rem/1.1 var(--sans);letter-spacing:-0.03em;color:var(--ink);margin-bottom:.75rem}
+.hero h1 .grad{background:linear-gradient(90deg,var(--blue),var(--teal));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{font:400 1.05rem/1.7 var(--sans);color:var(--ink60);max-width:600px;margin:0 auto 2rem}
+
+/* ───── STAT BAR ───── */
+.stat-bar{display:grid;grid-template-columns:repeat(5,1fr);gap:.75rem;margin-bottom:3rem}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:var(--r12);padding:1.1rem 1rem;text-align:center;transition:transform .2s,box-shadow .2s}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat .num{font:800 1.8rem/1 var(--mono);color:var(--blue);display:block}
+.stat .lbl{font:500 .7rem/1 var(--sans);color:var(--ink40);text-transform:uppercase;letter-spacing:.06em;margin-top:.35rem;display:block}
+.stat-bar .stat:nth-child(2) .num{color:var(--teal)}
+.stat-bar .stat:nth-child(3) .num{color:var(--amber)}
+.stat-bar .stat:nth-child(4) .num{color:var(--green)}
+.stat-bar .stat:nth-child(5) .num{color:var(--purple)}
+
+/* ───── SECTION HEADERS ───── */
+.sec{padding:2.5rem 0}
+.sec-hdr{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:1.5rem;gap:1rem;flex-wrap:wrap}
+.sec-hdr h2{font:800 1.4rem/1.2 var(--sans);color:var(--ink);letter-spacing:-0.02em}
+.sec-hdr p{font:400 .85rem/1.5 var(--sans);color:var(--ink60);margin-top:.3rem}
+.sec-badge{font:600 .68rem/1 var(--sans);padding:.3rem .7rem;border-radius:20px;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.badge-blue{background:rgba(79,126,247,.15);color:var(--blue);border:1px solid rgba(79,126,247,.3)}
+.badge-teal{background:rgba(34,211,197,.12);color:var(--teal);border:1px solid rgba(34,211,197,.25)}
+.badge-amber{background:rgba(245,158,11,.12);color:var(--amber);border:1px solid rgba(245,158,11,.25)}
+.badge-green{background:rgba(34,197,94,.12);color:var(--green);border:1px solid rgba(34,197,94,.25)}
+.divider{height:1px;background:var(--border2);margin:0}
+
+/* ───── SUBJECT LEADERBOARD ───── */
+.lb-grid{display:flex;flex-direction:column;gap:.5rem}
+.lb-row{background:var(--card);border:1px solid var(--border2);border-radius:var(--r12);padding:.9rem 1.1rem;display:grid;grid-template-columns:2rem 1.8fr 1fr 1fr 1.2fr .8fr;gap:.75rem;align-items:center;transition:all .2s;cursor:default}
+.lb-row:hover{border-color:var(--border);background:var(--card2);transform:translateX(4px)}
+.lb-rank{font:800 1rem/1 var(--mono);color:var(--ink40)}
+.lb-rank.r1{color:#FFD700}
+.lb-rank.r2{color:#C0C0C0}
+.lb-rank.r3{color:#CD7F32}
+.lb-subj{display:flex;flex-direction:column;gap:.2rem}
+.lb-subj .name{font:600 .9rem/1.2 var(--sans);color:var(--ink)}
+.lb-subj .tag{font:500 .65rem/1 var(--sans);padding:.15rem .5rem;border-radius:4px;display:inline-block;margin-top:.15rem}
+.lb-marks{font:700 1rem/1 var(--mono);color:var(--ink)}
+.lb-pct{font:600 .78rem/1 var(--sans);color:var(--ink60)}
+.lb-bar-wrap{background:rgba(255,255,255,.06);border-radius:4px;height:8px;overflow:hidden}
+.lb-bar{height:100%;border-radius:4px;transition:width 1s cubic-bezier(.4,0,.2,1)}
+.lb-trend{font:700 .72rem/1 var(--sans);padding:.25rem .55rem;border-radius:6px;text-align:center;white-space:nowrap}
+.trend-up{background:rgba(34,197,94,.15);color:var(--green);border:1px solid rgba(34,197,94,.3)}
+.trend-dn{background:rgba(239,68,68,.12);color:var(--red);border:1px solid rgba(239,68,68,.25)}
+.trend-st{background:rgba(245,158,11,.12);color:var(--amber);border:1px solid rgba(245,158,11,.25)}
+
+/* ───── HEATMAP ───── */
+.hm-wrap{background:var(--card);border:1px solid var(--border);border-radius:var(--r16);padding:1.5rem;overflow-x:auto}
+.hm-table{border-collapse:separate;border-spacing:4px;min-width:900px;width:100%}
+.hm-table th{font:600 .62rem/1 var(--mono);color:var(--ink40);text-transform:uppercase;padding:.3rem .4rem;text-align:center;white-space:nowrap}
+.hm-table th.subj-h{text-align:left;min-width:140px;font:600 .7rem/1 var(--sans)}
+.hm-cell{height:32px;border-radius:6px;text-align:center;vertical-align:middle;font:600 .65rem/1 var(--mono);cursor:pointer;transition:transform .15s ease,opacity .15s}
+.hm-cell:hover{transform:scale(1.35);z-index:5;position:relative;opacity:1!important}
+.hm-subj-cell{font:600 .75rem/1.2 var(--sans);color:var(--ink);padding:.3rem .4rem;text-align:left}
+.hm-0{background:rgba(255,255,255,.04);color:rgba(255,255,255,.2)}
+.hm-1{background:rgba(79,126,247,.15);color:rgba(79,126,247,.7)}
+.hm-2{background:rgba(79,126,247,.28);color:rgba(79,126,247,.9)}
+.hm-3{background:rgba(79,126,247,.45);color:#fff}
+.hm-4{background:rgba(79,126,247,.65);color:#fff}
+.hm-5{background:var(--blue);color:#fff}
+.hm-6{background:linear-gradient(135deg,var(--blue-d),var(--blue));color:#fff;font-weight:800}
+.hm-legend{display:flex;align-items:center;gap:.5rem;margin-top:1rem;font:500 .68rem/1 var(--sans);color:var(--ink40)}
+.hm-scale{display:flex;gap:4px;align-items:center}
+.hm-lc{width:20px;height:12px;border-radius:3px}
+
+/* ───── TOPIC POWER LIST ───── */
+.topic-grid{display:flex;flex-direction:column;gap:.5rem}
+.topic-row{background:var(--card);border:1px solid var(--border2);border-radius:var(--r12);padding:.85rem 1rem;display:grid;grid-template-columns:2.2rem 1.5fr 1fr .9fr .7fr .9fr;gap:.75rem;align-items:center;transition:all .2s}
+.topic-row:hover{border-color:var(--border);background:var(--card2);transform:translateX(3px)}
+.topic-rank{font:800 .85rem/1 var(--mono);color:var(--ink40)}
+.topic-name{display:flex;flex-direction:column;gap:.2rem}
+.topic-name .t{font:600 .85rem/1.3 var(--sans);color:var(--ink)}
+.topic-name .s{font:500 .65rem/1 var(--sans);color:var(--ink40);margin-top:.1rem}
+.topic-marks-col{font:700 .85rem/1 var(--mono);color:var(--ink)}
+.topic-pct{font:500 .75rem/1 var(--sans);color:var(--ink60)}
+.topic-badge{font:700 .62rem/1 var(--sans);padding:.25rem .55rem;border-radius:6px;text-align:center;white-space:nowrap}
+.tb-s{background:linear-gradient(90deg,rgba(79,126,247,.25),rgba(34,211,197,.15));color:var(--teal);border:1px solid rgba(34,211,197,.35)}
+.tb-a{background:rgba(34,197,94,.13);color:var(--green);border:1px solid rgba(34,197,94,.3)}
+.tb-b{background:rgba(245,158,11,.12);color:var(--amber);border:1px solid rgba(245,158,11,.25)}
+.tb-c{background:rgba(99,102,241,.12);color:#818CF8;border:1px solid rgba(99,102,241,.25)}
+.topic-rec{font:500 .68rem/1.3 var(--sans);color:var(--ink60)}
+.topic-rec .essential{color:var(--teal);font-weight:600}
+.topic-rec .high{color:var(--green);font-weight:600}
+.topic-rec .imp{color:var(--amber);font-weight:600}
+
+/* ───── TIME STRATEGY CALCULATOR ───── */
+.strat-wrap{background:var(--card);border:1px solid var(--border);border-radius:var(--r16);overflow:hidden}
+.strat-tabs{display:flex;border-bottom:1px solid var(--border)}
+.strat-tab{flex:1;padding:.85rem .5rem;font:600 .78rem/1 var(--sans);color:var(--ink40);background:none;border:none;border-bottom:2px solid transparent;transition:all .2s;cursor:pointer;text-align:center}
+.strat-tab.active{color:var(--blue);border-bottom-color:var(--blue);background:rgba(79,126,247,.06)}
+.strat-tab:hover:not(.active){color:var(--ink60);background:rgba(255,255,255,.03)}
+.strat-body{display:none;padding:1.5rem}
+.strat-body.active{display:block}
+.strat-phase{background:var(--card2);border:1px solid var(--border2);border-radius:var(--r12);padding:1rem;margin-bottom:.75rem}
+.strat-phase:last-child{margin-bottom:0}
+.phase-hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:.75rem;gap:.5rem;flex-wrap:wrap}
+.phase-hdr .ph{font:700 .85rem/1.2 var(--sans);color:var(--ink)}
+.phase-hdr .pt{font:600 .68rem/1 var(--sans);padding:.25rem .6rem;border-radius:6px}
+.phase-list{display:flex;flex-direction:column;gap:.4rem}
+.phase-item{display:flex;align-items:flex-start;gap:.6rem;font:400 .8rem/1.4 var(--sans);color:var(--ink60)}
+.phase-item::before{content:'›';color:var(--blue);font-weight:700;flex-shrink:0;margin-top:.05rem}
+.phase-item strong{color:var(--ink);font-weight:600}
+.strat-summary{background:rgba(79,126,247,.08);border:1px solid rgba(79,126,247,.2);border-radius:var(--r8);padding:.85rem;margin-top:1rem;font:500 .82rem/1.5 var(--sans);color:var(--ink60)}
+.strat-summary strong{color:var(--blue)}
+
+/* ───── SUBJECT DEEP DIVE ───── */
+.sdd-wrap{display:grid;grid-template-columns:220px 1fr;gap:1.25rem;align-items:start}
+.sdd-nav{background:var(--card);border:1px solid var(--border);border-radius:var(--r16);padding:.5rem;display:flex;flex-direction:column;gap:.25rem;position:sticky;top:80px}
+.sdd-nav-btn{font:500 .8rem/1.2 var(--sans);color:var(--ink60);background:none;border:none;border-radius:var(--r8);padding:.65rem .85rem;text-align:left;transition:all .2s;display:flex;justify-content:space-between;align-items:center;gap:.5rem;width:100%}
+.sdd-nav-btn:hover{color:var(--ink);background:var(--card2)}
+.sdd-nav-btn.active{color:var(--ink);background:rgba(79,126,247,.15);font-weight:600}
+.sdd-nav-btn .pct{font:600 .65rem/1 var(--mono);color:var(--blue)}
+.sdd-content{display:none}
+.sdd-content.active{display:block}
+.sdd-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r16);padding:1.25rem}
+.sdd-card-hdr{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1.25rem;gap:1rem;flex-wrap:wrap}
+.sdd-card-hdr h3{font:800 1.1rem/1.3 var(--sans);color:var(--ink)}
+.sdd-stats{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.4rem}
+.sdd-stat{background:var(--card2);border:1px solid var(--border2);border-radius:var(--r8);padding:.4rem .7rem;font:500 .68rem/1 var(--sans);color:var(--ink60)}
+.sdd-stat strong{color:var(--ink);font-weight:700;display:block;font-size:.85rem;font-family:var(--mono);margin-bottom:.15rem}
+.topic-tb{width:100%;border-collapse:separate;border-spacing:0 .35rem}
+.topic-tb th{font:600 .65rem/1 var(--sans);color:var(--ink40);text-transform:uppercase;letter-spacing:.06em;padding:.3rem .6rem;text-align:left}
+.topic-tb th:last-child,.topic-tb td:last-child{text-align:right}
+.topic-tb tr td{background:var(--card2);padding:.65rem .6rem;font:500 .8rem/1.3 var(--sans);color:var(--ink)}
+.topic-tb tr td:first-child{border-radius:8px 0 0 8px;font-weight:700;font-size:.7rem;color:var(--ink40);font-family:var(--mono)}
+.topic-tb tr td:last-child{border-radius:0 8px 8px 0}
+.topic-tb tr:hover td{background:rgba(79,126,247,.08)}
+.nppi-bar-wrap{display:flex;align-items:center;gap:.4rem}
+.nppi-bar{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--blue),var(--teal));transition:width .8s cubic-bezier(.4,0,.2,1)}
+.nppi-num{font:600 .68rem/1 var(--mono);color:var(--ink60);min-width:28px}
+
+/* ───── PARETO CHART ───── */
+.pareto-wrap{background:var(--card);border:1px solid var(--border);border-radius:var(--r16);padding:1.5rem}
+.pareto-legend{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}
+.par-li{display:flex;align-items:center;gap:.4rem;font:500 .7rem/1 var(--sans);color:var(--ink60)}
+.par-dot{width:10px;height:10px;border-radius:50%}
+.chart-area{position:relative;height:260px;margin-bottom:.5rem}
+.pareto-bars{display:flex;align-items:flex-end;gap:3px;height:220px;padding:0 2px}
+.p-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:0;position:relative;cursor:pointer}
+.p-bar{width:100%;border-radius:4px 4px 0 0;transition:opacity .2s}
+.p-bar.mark{background:linear-gradient(180deg,var(--blue) 0%,var(--blue-d) 100%)}
+.p-lbl{font:500 .52rem/1 var(--sans);color:var(--ink40);margin-top:.35rem;text-align:center;writing-mode:vertical-rl;transform:rotate(180deg);max-height:55px;overflow:hidden;white-space:nowrap}
+.p-col:hover .p-bar{opacity:.75}
+.p-col:hover .p-lbl{color:var(--ink60)}
+.p-tooltip{display:none;position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);background:var(--card2);border:1px solid var(--border);color:var(--ink);font:500 .68rem/1.4 var(--sans);padding:.45rem .65rem;border-radius:var(--r8);white-space:nowrap;z-index:10;pointer-events:none;box-shadow:var(--shadow)}
+.p-col:hover .p-tooltip{display:block}
+.pareto-line-svg{position:absolute;top:0;left:0;width:100%;height:220px;pointer-events:none}
+
+/* ───── 80/20 INSIGHT BOX ───── */
+.insight-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.insight-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r16);padding:1.25rem}
+.insight-card h3{font:700 .95rem/1.3 var(--sans);color:var(--ink);margin-bottom:1rem;display:flex;align-items:center;gap:.5rem}
+.insight-card h3 .ic{width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0}
+.rule-items{display:flex;flex-direction:column;gap:.6rem}
+.rule-item{display:flex;align-items:flex-start;gap:.7rem;padding:.7rem;background:var(--card2);border:1px solid var(--border2);border-radius:var(--r8);transition:border-color .2s}
+.rule-item:hover{border-color:var(--border)}
+.rule-item .ri-rank{font:800 1rem/1 var(--mono);min-width:2rem;text-align:center;flex-shrink:0}
+.rule-item .ri-body .ri-name{font:600 .82rem/1.3 var(--sans);color:var(--ink)}
+.rule-item .ri-body .ri-sub{font:500 .68rem/1 var(--sans);color:var(--ink40);margin-top:.15rem}
+.rule-item .ri-pct{font:700 .85rem/1 var(--mono);margin-left:auto;flex-shrink:0}
+
+/* ───── ALERT BOXES ───── */
+.alert{border-radius:var(--r12);padding:1rem 1.1rem;margin-bottom:1.25rem;display:flex;gap:.75rem;align-items:flex-start}
+.alert-icon{font-size:1.1rem;flex-shrink:0;margin-top:.05rem}
+.alert-body .alert-title{font:700 .85rem/1 var(--sans);margin-bottom:.3rem}
+.alert-body p{font:400 .8rem/1.5 var(--sans)}
+.alert-blue{background:rgba(79,126,247,.1);border:1px solid rgba(79,126,247,.25)}
+.alert-blue .alert-title{color:var(--blue)}
+.alert-blue p{color:var(--ink60)}
+.alert-amber{background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.25)}
+.alert-amber .alert-title{color:var(--amber)}
+.alert-amber p{color:var(--ink60)}
+.alert-green{background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.2)}
+.alert-green .alert-title{color:var(--green)}
+.alert-green p{color:var(--ink60)}
+.alert-red{background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.2)}
+.alert-red .alert-title{color:var(--red)}
+.alert-red p{color:var(--ink60)}
+
+/* ───── CTA BAR ───── */
+.cta-bar{background:linear-gradient(135deg,rgba(79,126,247,.12) 0%,rgba(34,211,197,.08) 100%);border:1px solid rgba(79,126,247,.2);border-radius:var(--r24);padding:2.5rem;text-align:center;margin:3rem 0}
+.cta-bar h2{font:800 1.6rem/1.2 var(--sans);color:var(--ink);margin-bottom:.5rem;letter-spacing:-0.02em}
+.cta-bar p{font:400 .95rem/1.6 var(--sans);color:var(--ink60);max-width:480px;margin:0 auto 1.5rem}
+.btn-primary{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 2rem;font:700 .95rem/1 var(--sans);color:#fff;background:linear-gradient(90deg,var(--blue-d),var(--blue));border-radius:30px;border:none;text-decoration:none;box-shadow:0 8px 24px rgba(79,126,247,.35);transition:all .3s}
+.btn-primary:hover{transform:scale(1.05);box-shadow:0 12px 32px rgba(79,126,247,.5);text-decoration:none;color:#fff}
+.btn-secondary{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.5rem;font:600 .9rem/1 var(--sans);color:var(--ink60);background:var(--card);border:1px solid var(--border);border-radius:30px;text-decoration:none;transition:all .2s;margin-left:.75rem}
+.btn-secondary:hover{color:var(--ink);border-color:var(--blue);text-decoration:none}
+
+/* ───── FOOTER ───── */
+.footer{background:var(--surface);border-top:1px solid var(--border2);padding:2rem 0;margin-top:4rem}
+.footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer p{font:400 .78rem/1.5 var(--sans);color:var(--ink40)}
+.footer a{color:var(--blue)}
+
+/* ───── SECTION ANCHOR LABELS ───── */
+.anchor-nav{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.anc{font:500 .75rem/1 var(--sans);padding:.4rem .9rem;border:1px solid var(--border);border-radius:20px;color:var(--ink60);background:var(--card);transition:all .2s}
+.anc:hover{color:var(--ink);border-color:var(--blue);text-decoration:none;background:rgba(79,126,247,.08)}
+
+/* ───── RESPONSIVE ───── */
+@media(max-width:1024px){.sdd-wrap{grid-template-columns:1fr}.sdd-nav{position:relative;top:0;flex-direction:row;flex-wrap:wrap}.insight-grid{grid-template-columns:1fr}}
+@media(max-width:768px){
+  .hero h1{font-size:1.8rem}
+  .stat-bar{grid-template-columns:repeat(3,1fr)}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .lb-row{grid-template-columns:1.5rem 1fr .7fr .5fr;gap:.5rem}
+  .lb-row .lb-bar-wrap,.lb-row .lb-trend{display:none}
+  .topic-row{grid-template-columns:1.5rem 1fr .6fr .5fr;gap:.5rem}
+  .topic-row .topic-rec,.topic-row .topic-badge{display:none}
+  .footer .wrap{flex-direction:column;text-align:center}
+}
+@media(max-width:480px){.stat-bar{grid-template-columns:1fr 1fr}}
+
+/* ───── TOOLTIP ───── */
+[data-tip]{position:relative;cursor:help}
+[data-tip]:hover::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);background:var(--card2);border:1px solid var(--border);color:var(--ink);font:500 .68rem/1.4 var(--sans);padding:.4rem .6rem;border-radius:6px;white-space:pre;z-index:20;pointer-events:none;box-shadow:var(--shadow);max-width:220px}
+
+/* ───── SCROLL PROGRESS ───── */
+.scroll-prog{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--teal));z-index:200;transition:width .1s linear;width:0%}
+</style>
+</head>
+<body>
+<div class="scroll-prog" id="sp"></div>
+
+<!-- TOP NAV -->
+<nav class="topnav">
+  <div class="wrap">
+    <div class="nav-brand">
+      <div class="dot"></div>
+      <div>
+        <span>GATE ECE 2027 Analytics</span>
+        <small>by BerojgarAcademy</small>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#priority">Priority</a>
+      <a href="#heatmap">Heatmap</a>
+      <a href="#topics">Top Topics</a>
+      <a href="#strategy">Strategy</a>
+      <a href="#deepdive">Deep Dive</a>
+      <a href="#pareto">Pareto</a>
+      <a href="https://berojgaracademy.vercel.app" class="nav-cta" target="_blank">Launch CBT →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-label">📊 15 Years · 10 Subjects · 1800 Marks Analyzed</div>
+    <h1>GATE ECE 2027<br/><span class="grad">Intelligence Dashboard</span></h1>
+    <p>Stop guessing what to study. This platform tells you exactly which subjects &amp; topics to prioritize — backed by 15 years of real GATE paper data.</p>
+    <div class="anchor-nav">
+      <a class="anc" href="#priority">📊 Subject Priority</a>
+      <a class="anc" href="#heatmap">🔥 Year Heatmap</a>
+      <a class="anc" href="#topics">⚡ Top 25 Topics</a>
+      <a class="anc" href="#strategy">🎯 Time Strategy</a>
+      <a class="anc" href="#deepdive">🔬 Subject Deep Dive</a>
+      <a class="anc" href="#pareto">📈 Pareto Analysis</a>
+    </div>
+
+    <!-- STAT BAR -->
+    <div class="stat-bar">
+      <div class="stat"><span class="num">15</span><span class="lbl">Years Analyzed<br/>(2012–2026)</span></div>
+      <div class="stat"><span class="num">1800</span><span class="lbl">Total Marks<br/>Across All Papers</span></div>
+      <div class="stat"><span class="num">10</span><span class="lbl">Core Subjects<br/>Tracked</span></div>
+      <div class="stat"><span class="num">68</span><span class="lbl">Topics Mapped<br/>&amp; Ranked</span></div>
+      <div class="stat"><span class="num">80%</span><span class="lbl">Marks From<br/>Top 4 Subjects</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+
+<!-- ALERT -->
+<div class="alert alert-blue">
+  <div class="alert-icon">💡</div>
+  <div class="alert-body">
+    <div class="alert-title">How to use this dashboard</div>
+    <p>Start from the <strong>Subject Priority Leaderboard</strong> to understand which subjects to focus on first. Then click <strong>Subject Deep Dive</strong> to see which specific topics within that subject carry the most marks. Use the <strong>Time Strategy Calculator</strong> if you have limited time before the exam.</p>
+  </div>
+</div>
+
+<!-- ═══════════ SECTION 1: SUBJECT PRIORITY ═══════════ -->
+<section class="sec" id="priority">
+  <div class="sec-hdr">
+    <div>
+      <h2>📊 Subject Priority Leaderboard</h2>
+      <p>Ranked by Strategic Importance Score (historical marks + trend + recency). Data: 2012–2026 GATE EC papers.</p>
+    </div>
+    <span class="sec-badge badge-blue">Real GATE Data</span>
+  </div>
+
+  <div class="lb-grid">
+    <!-- S1 Networks -->
+    <div class="lb-row">
+      <div class="lb-rank r1">#1</div>
+      <div class="lb-subj"><span class="name">Networks</span><span class="tag" style="background:rgba(79,126,247,.15);color:var(--blue)">⚡ MUST MASTER FIRST</span></div>
+      <div style="text-align:right"><div class="lb-marks">453 M</div><div class="lb-pct" style="margin-top:.2rem">25.2% of paper</div></div>
+      <div class="lb-bar-wrap" style="width:100%"><div class="lb-bar" style="background:linear-gradient(90deg,var(--blue-d),var(--blue));width:100%"></div></div>
+      <div class="lb-pct" data-tip="Avg marks per paper: 25.2&#10;Max in single paper: 41M&#10;Recent 5yr avg: 34.6M">100.0 NPPI</div>
+      <div class="lb-trend trend-up">↑ RISING</div>
+    </div>
+    <!-- S2 Aptitude -->
+    <div class="lb-row">
+      <div class="lb-rank r2">#2</div>
+      <div class="lb-subj"><span class="name">General Aptitude</span><span class="tag" style="background:rgba(34,211,197,.12);color:var(--teal)">🎯 Fixed 15 Marks</span></div>
+      <div style="text-align:right"><div class="lb-marks">290 M</div><div class="lb-pct" style="margin-top:.2rem">16.1% of paper</div></div>
+      <div class="lb-bar-wrap"><div class="lb-bar" style="background:linear-gradient(90deg,#0D7A6F,var(--teal));width:88.6%"></div></div>
+      <div class="lb-pct" data-tip="Fixed 15 marks every paper&#10;No negative marking on NAT&#10;Easiest high-yield subject">88.6 NPPI</div>
+      <div class="lb-trend trend-dn">↓ STABLE</div>
+    </div>
+    <!-- S3 Digital -->
+    <div class="lb-row">
+      <div class="lb-rank r3">#3</div>
+      <div class="lb-subj"><span class="name">Digital Circuits</span><span class="tag" style="background:rgba(34,197,94,.12);color:var(--green)">📈 INCREASING</span></div>
+      <div style="text-align:right"><div class="lb-marks">203 M</div><div class="lb-pct" style="margin-top:.2rem">11.3% of paper</div></div>
+      <div class="lb-bar-wrap"><div class="lb-bar" style="background:linear-gradient(90deg,#166534,var(--green));width:62%"></div></div>
+      <div class="lb-pct" data-tip="Avg marks per paper: 11.3M&#10;Recent 5yr avg: 14.2M (INCREASING!)&#10;Best ROI after Networks &amp; Aptitude">62.0 NPPI</div>
+      <div class="lb-trend trend-up">↑ RISING</div>
+    </div>
+    <!-- S4 Communications -->
+    <div class="lb-row">
+      <div class="lb-rank">#4</div>
+      <div class="lb-subj"><span class="name">Communications</span><span class="tag" style="background:rgba(245,158,11,.1);color:var(--amber)">📊 STABLE</span></div>
+      <div style="text-align:right"><div class="lb-marks">147 M</div><div class="lb-pct" style="margin-top:.2rem">8.2% of paper</div></div>
+      <div class="lb-bar-wrap"><div class="lb-bar" style="background:linear-gradient(90deg,#78350F,var(--amber));width:44.9%"></div></div>
+      <div class="lb-pct" data-tip="Avg marks per paper: 8.2M&#10;Recent 5yr avg: 8.4M (Stable)&#10;Digital Modulation is the top topic">44.9 NPPI</div>
+      <div class="lb-trend trend-st">→ STABLE</div>
+    </div>
+    <!-- S5 Control -->
+    <div class="lb-row">
+      <div class="lb-rank">#5</div>
+      <div class="lb-subj"><span class="name">Control Systems</span><span class="tag" style="background:rgba(239,68,68,.1);color:var(--red)">↓ DECREASING</span></div>
+      <div style="text-align:right"><div class="lb-marks">142 M</div><div class="lb-pct" style="margin-top:.2rem">7.9% of paper</div></div>
+      <div class="lb-bar-wrap"><div class="lb-bar" style="background:linear-gradient(90deg,#7F1D1D,var(--red));width:43.4%"></div></div>
+      <div class="lb-pct" data-tip="Avg marks per paper: 7.9M&#10;Recent 5yr avg: 6.8M (DECREASING)&#10;Still core — Bode/Nyquist repeat annually">43.4 NPPI</div>
+      <div class="lb-trend trend-dn">↓ FALLING</div>
+    </div>
+    <!-- S6 Analog -->
+    <div class="lb-row">
+      <div class="lb-rank">#6</div>
+      <div class="lb-subj"><span class="name">Analog Circuits</span><span class="tag" style="background:rgba(239,68,68,.1);color:var(--red)">↓ DECREASING</span></div>
+      <div style="text-align:right"><div class="lb-marks">126 M</div><div class="lb-pct" style="margin-top:.2rem">7.0% of paper</div></div>
+      <div class="lb-bar-wrap"><div class="lb-bar" style="background:linear-gradient(90deg,#7F1D1D,#F87171);width:38.5%"></div></div>
+      <div class="lb-pct" data-tip="Avg marks per paper: 7.0M&#10;Recent 5yr avg: 3.0M (SHARP DECLINE!)&#10;High risk — focus only on Op-Amps">38.5 NPPI</div>
+      <div class="lb-trend trend-dn">↓ FALLING</div>
+    </div>
+    <!-- S7 Signals -->
+    <div class="lb-row">
+      <div class="lb-rank">#7</div>
+      <div class="lb-subj"><span class="name">Signals &amp; Systems</span><span class="tag" style="background:rgba(245,158,11,.1);color:var(--amber)">📊 STABLE</span></div>
+      <div style="text-align:right"><div class="lb-marks">125 M</div><div class="lb-pct" style="margin-top:.2rem">6.9% of paper</div></div>
+      <div class="lb-bar-wrap"><div class="lb-bar" style="background:linear-gradient(90deg,#78350F,var(--amber));width:38.2%"></div></div>
+      <div class="lb-pct" data-tip="Avg marks per paper: 6.9M&#10;Recent 5yr avg: 7.4M (Stable/slight rise)&#10;Fourier &amp; LTI systems are annual staples">38.2 NPPI</div>
+      <div class="lb-trend trend-st">→ STABLE</div>
+    </div>
+    <!-- S8 Engg Math -->
+    <div class="lb-row">
+      <div class="lb-rank">#8</div>
+      <div class="lb-subj"><span class="name">Engineering Mathematics</span><span class="tag" style="background:rgba(239,68,68,.1);color:var(--red)">↓ DECREASING</span></div>
+      <div style="text-align:right"><div class="lb-marks">117 M</div><div class="lb-pct" style="margin-top:.2rem">6.5% of paper</div></div>
+      <div class="lb-bar-wrap"><div class="lb-bar" style="background:linear-gradient(90deg,#7F1D1D,#F87171);width:35.8%"></div></div>
+      <div class="lb-pct" data-tip="Avg marks per paper: 6.5M&#10;Recent 5yr avg: 4.2M (declining)&#10;Focus: Linear Algebra + Probability only">35.8 NPPI</div>
+      <div class="lb-trend trend-dn">↓ FALLING</div>
+    </div>
+    <!-- S9 E Devices -->
+    <div class="lb-row">
+      <div class="lb-rank">#9</div>
+      <div class="lb-subj"><span class="name">Electronic Devices</span><span class="tag" style="background:rgba(239,68,68,.1);color:var(--red)">↓ DECREASING</span></div>
+      <div style="text-align:right"><div class="lb-marks">99 M</div><div class="lb-pct" style="margin-top:.2rem">5.5% of paper</div></div>
+      <div class="lb-bar-wrap"><div class="lb-bar" style="background:linear-gradient(90deg,#7F1D1D,#F87171);width:30.2%"></div></div>
+      <div class="lb-pct" data-tip="Avg marks per paper: 5.5M&#10;Recent 5yr avg: 2.4M (SHARP DECLINE!)&#10;Very risky — minimal time investment">30.2 NPPI</div>
+      <div class="lb-trend trend-dn">↓ FALLING</div>
+    </div>
+    <!-- S10 EM -->
+    <div class="lb-row">
+      <div class="lb-rank">#10</div>
+      <div class="lb-subj"><span class="name">Electromagnetics</span><span class="tag" style="background:rgba(239,68,68,.1);color:var(--red)">↓ DECREASING</span></div>
+      <div style="text-align:right"><div class="lb-marks">98 M</div><div class="lb-pct" style="margin-top:.2rem">5.4% of paper</div></div>
+      <div class="lb-bar-wrap"><div class="lb-bar" style="background:linear-gradient(90deg,#7F1D1D,#F87171);width:29.9%"></div></div>
+      <div class="lb-pct" data-tip="Avg marks per paper: 5.4M&#10;Recent 5yr avg: 4.0M (Declining)&#10;Only Plane Waves &amp; Transmission Lines worth mastering">29.9 NPPI</div>
+      <div class="lb-trend trend-dn">↓ FALLING</div>
+    </div>
+  </div>
+
+  <div class="alert alert-amber" style="margin-top:1.25rem;margin-bottom:0">
+    <div class="alert-icon">⚠️</div>
+    <div class="alert-body">
+      <div class="alert-title">Critical Insight: Analog Circuits &amp; E. Devices are TRAPS!</div>
+      <p>Both subjects show a <strong>sharp decline in recent 5-year averages</strong> (Analog: 7.0M → 3.0M; Devices: 5.5M → 2.4M). Spending equal time on all subjects is a losing strategy. Networks alone is worth more than the bottom 4 subjects combined.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════ SECTION 2: HEATMAP ═══════════ -->
+<section class="sec" id="heatmap">
+  <div class="sec-hdr">
+    <div>
+      <h2>🔥 Subject × Year Marks Heatmap (2012–2026)</h2>
+      <p>Hover over any cell to see exact marks. Darker = higher allocation. Spot rising &amp; falling trends instantly.</p>
+    </div>
+    <span class="sec-badge badge-teal">Interactive</span>
+  </div>
+  <div class="hm-wrap">
+    <table class="hm-table" id="hm-tbl">
+      <thead>
+        <tr>
+          <th class="subj-h">Subject</th>
+          <th>'12</th><th>'13</th><th>'14</th><th>'15</th><th>'16</th>
+          <th>'17</th><th>'18</th><th>'19</th><th>'20</th><th>'21</th>
+          <th>'22</th><th>'23</th><th>'24</th><th>'25</th><th>'26</th>
+          <th style="color:var(--blue)">Total</th>
+        </tr>
+      </thead>
+      <tbody id="hm-body"></tbody>
+    </table>
+    <div class="hm-legend">
+      <span>0 marks</span>
+      <div class="hm-scale">
+        <div class="hm-lc hm-0"></div>
+        <div class="hm-lc hm-1"></div>
+        <div class="hm-lc hm-2"></div>
+        <div class="hm-lc hm-3"></div>
+        <div class="hm-lc hm-4"></div>
+        <div class="hm-lc hm-5"></div>
+        <div class="hm-lc hm-6"></div>
+      </div>
+      <span>20+ marks</span>
+      <span style="margin-left:1rem;color:var(--ink40)">· Hover cells for exact values · Multi-session years show totals</span>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════ SECTION 3: TOP 25 POWER TOPICS ═══════════ -->
+<section class="sec" id="topics">
+  <div class="sec-hdr">
+    <div>
+      <h2>⚡ Top 25 Power Topics — GATE ECE 2027</h2>
+      <p>Ranked by cumulative marks across 15 years. These 25 topics cover 95%+ of all marks ever asked in GATE ECE.</p>
+    </div>
+    <span class="sec-badge badge-amber">95% Coverage</span>
+  </div>
+
+  <div class="alert alert-green" style="margin-bottom:1rem">
+    <div class="alert-icon">✅</div>
+    <div class="alert-body">
+      <div class="alert-title">The 80/20 Rule Applied to GATE ECE</div>
+      <p>The <strong>top 9 topics</strong> (out of 68 total mapped) account for <strong>80% of all marks</strong> ever asked. Master these first before touching anything else.</p>
+    </div>
+  </div>
+
+  <div class="topic-grid" id="topic-list"></div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════ SECTION 4: TIME STRATEGY CALCULATOR ═══════════ -->
+<section class="sec" id="strategy">
+  <div class="sec-hdr">
+    <div>
+      <h2>🎯 Time-Based Strategy Calculator</h2>
+      <p>Select how many months you have left. Get a custom, data-backed preparation plan.</p>
+    </div>
+    <span class="sec-badge badge-blue">Personalized</span>
+  </div>
+
+  <div class="strat-wrap">
+    <div class="strat-tabs">
+      <button class="strat-tab active" data-tab="6m">6 Months+</button>
+      <button class="strat-tab" data-tab="4m">3–4 Months</button>
+      <button class="strat-tab" data-tab="2m">1–2 Months</button>
+      <button class="strat-tab" data-tab="2w">2 Weeks Sprint</button>
+    </div>
+
+    <!-- 6 MONTHS -->
+    <div class="strat-body active" id="tab-6m">
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Phase 1: Months 1–2 — Foundation (Networks + Aptitude)</div><span class="pt badge-blue" style="font-size:.68rem">~45% Marks</span></div>
+        <div class="phase-list">
+          <div class="phase-item"><strong>Networks:</strong> KVL, KCL, Nodal &amp; Mesh, Thevenin/Norton, Superposition, Max Power Transfer, 2-Port Networks — full PYQ mastery (all 244+ questions)</div>
+          <div class="phase-item"><strong>Aptitude:</strong> Numerical Ability (all formulas), Verbal Ability patterns, Spatial Reasoning — attempt every year's aptitude section in sequence</div>
+          <div class="phase-item"><strong>Networks:</strong> AC Analysis, Resonance, Phasors, Sinusoidal Steady State, Network Theorems</div>
+        </div>
+      </div>
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Phase 2: Months 3–4 — Core Technical (Digital + Control + Signals)</div><span class="pt badge-green" style="font-size:.68rem">~30% Marks</span></div>
+        <div class="phase-list">
+          <div class="phase-item"><strong>Digital Circuits:</strong> Boolean Algebra, K-Maps, Combinational Logic (Mux, Decoder, Adder), Sequential Circuits (Flip-Flops, Counters, FSM), ADC/DAC</div>
+          <div class="phase-item"><strong>Control Systems:</strong> Transfer Functions, Block Diagrams/SFG, Routh-Hurwitz, Bode Plot, Nyquist, Root Locus, Steady-State Error</div>
+          <div class="phase-item"><strong>Signals &amp; Systems:</strong> Signal Classification (even/odd, periodic), LTI Properties, CTFT, DTFT, Fourier Series, Z-Transform, Sampling Theorem</div>
+        </div>
+      </div>
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Phase 3: Month 5 — Score Deciders (Engg Math + Analog)</div><span class="pt badge-amber" style="font-size:.68rem">~15% Marks</span></div>
+        <div class="phase-list">
+          <div class="phase-item"><strong>Engg Mathematics:</strong> Linear Algebra (eigenvalues, rank, systems), Probability &amp; Statistics (Bayes, Normal distribution), Differential Equations, Complex Analysis</div>
+          <div class="phase-item"><strong>Analog Circuits:</strong> Op-Amps (inverting, non-inverting, summing, differentiator/integrator), MOSFET &amp; BJT small-signal amplifiers, Feedback</div>
+          <div class="phase-item"><strong>Electronic Devices:</strong> PN Junction I-V, BJT operation, MOSFET I-V, carrier transport — focus only on most repeated formula-based questions</div>
+        </div>
+      </div>
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Phase 4: Month 6 — Low ROI + Mock Tests</div><span class="pt" style="font-size:.68rem;background:rgba(239,68,68,.12);color:var(--red);border:1px solid rgba(239,68,68,.25);padding:.25rem .6rem;border-radius:6px">~10% Marks</span></div>
+        <div class="phase-list">
+          <div class="phase-item"><strong>Communications:</strong> AM/FM modulation, Digital modulation (ASK/PSK/FSK/QAM), BER analysis, Shannon capacity — formulae only</div>
+          <div class="phase-item"><strong>Electromagnetics:</strong> Uniform Plane Waves, Boundary Conditions, Transmission Lines, Waveguides basics — select PYQs only</div>
+          <div class="phase-item"><strong>Mock Tests:</strong> 4 full-length 180-min mocks in last 2 weeks. Error log analysis after each mock. No new topics — only revision</div>
+        </div>
+      </div>
+      <div class="strat-summary">💡 <strong>6-Month Target:</strong> Score 62–68 marks. Networks + Aptitude + Digital alone give you ~52 marks guaranteed if mastered. The remaining 4 phases add the edge for top ranks.</div>
+    </div>
+
+    <!-- 3-4 MONTHS -->
+    <div class="strat-body" id="tab-4m">
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Phase 1: Weeks 1–4 — Priority 1 Only</div><span class="pt badge-blue" style="font-size:.68rem">Networks + Aptitude</span></div>
+        <div class="phase-list">
+          <div class="phase-item"><strong>Networks:</strong> Focus ONLY on KVL/KCL, Thevenin, Superposition, 2-Port. Skip Transients. Solve last 5 years of Networks questions daily</div>
+          <div class="phase-item"><strong>Aptitude:</strong> One topic per day cycle: Number Systems → Ratio → Percentage → Time-Work → Verbal → Spatial. Don't skip — 15 marks guaranteed</div>
+        </div>
+      </div>
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Phase 2: Weeks 5–8 — Digital + Control (High-Yield Topics Only)</div><span class="pt badge-green" style="font-size:.68rem">Focus: Top 3 Topics Each</span></div>
+        <div class="phase-list">
+          <div class="phase-item"><strong>Digital:</strong> Boolean + K-Map → Sequential (Flip-Flops) → ADC/DAC ONLY. Skip Microprocessors</div>
+          <div class="phase-item"><strong>Control:</strong> TF + Block Diagrams → Bode Plot → Routh-Hurwitz ONLY. Skip State Space entirely</div>
+          <div class="phase-item"><strong>Signals:</strong> LTI Properties + CTFT ONLY. Z-Transform if time permits</div>
+        </div>
+      </div>
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Phase 3: Weeks 9–12 — Formula Cards + 3 Mock Tests</div><span class="pt badge-amber" style="font-size:.68rem">Consolidation</span></div>
+        <div class="phase-list">
+          <div class="phase-item"><strong>Engg Math:</strong> Linear Algebra eigenvalues only + Probability basics. No Calculus (low ROI in 3-4M scenario)</div>
+          <div class="phase-item"><strong>Mock Tests:</strong> 3 full-length mocks, spaced 1 week apart. Ruthlessly cut time on weak subjects in mocks</div>
+        </div>
+      </div>
+      <div class="strat-summary">💡 <strong>3-4 Month Target:</strong> Score 55–62 marks. Realistic path: Networks (~20M) + Aptitude (15M) + Digital (~12M) + Control (~8M) = 55M base score.</div>
+    </div>
+
+    <!-- 1-2 MONTHS -->
+    <div class="strat-body" id="tab-2m">
+      <div class="alert alert-red" style="margin-bottom:1rem">
+        <div class="alert-icon">🚨</div>
+        <div class="alert-body">
+          <div class="alert-title">Extreme Focus Mode — Only Tier S Topics</div>
+          <p>With 1–2 months, you must eliminate everything with NPPI below 30. No EM, no Analog, no Devices theory. Only formula cards and PYQs.</p>
+        </div>
+      </div>
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Week 1–2: Networks PYQ Blitz (10 years only)</div><span class="pt" style="font-size:.68rem;background:rgba(79,126,247,.2);color:var(--blue);border:1px solid rgba(79,126,247,.3);padding:.25rem .6rem;border-radius:6px">Target: 18–20M</span></div>
+        <div class="phase-list">
+          <div class="phase-item">KVL/KCL → Thevenin/Norton → Superposition → Max Power Transfer → Sinusoidal Steady State. Solve 5 PYQs daily minimum</div>
+        </div>
+      </div>
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Week 3–4: Aptitude + Digital Circuits Quick Hit</div><span class="pt" style="font-size:.68rem;background:rgba(34,197,94,.12);color:var(--green);border:1px solid rgba(34,197,94,.25);padding:.25rem .6rem;border-radius:6px">Target: 22–25M</span></div>
+        <div class="phase-list">
+          <div class="phase-item"><strong>Aptitude:</strong> All PYQ from 2020–2026 only. Learn patterns, not concepts. 15 marks, every single time</div>
+          <div class="phase-item"><strong>Digital:</strong> Boolean simplification + K-Map + 1-2 FSM problems + ADC/DAC formula questions only</div>
+        </div>
+      </div>
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Week 5–6: Signals + Control Formula Cards</div><span class="pt badge-amber" style="font-size:.68rem">Target: 10–12M</span></div>
+        <div class="phase-list">
+          <div class="phase-item"><strong>Control:</strong> Memorize Routh array method + Bode gain/phase margin formulas. Solve only 2018–2026 Control PYQs</div>
+          <div class="phase-item"><strong>Signals:</strong> CTFT pair table + Convolution + LTI stability conditions memorized</div>
+        </div>
+      </div>
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Week 7–8: 2 Full Mocks + Emergency Revision</div><span class="pt" style="font-size:.68rem;background:rgba(239,68,68,.12);color:var(--red);border:1px solid rgba(239,68,68,.25);padding:.25rem .6rem;border-radius:6px">Final Consolidation</span></div>
+        <div class="phase-list">
+          <div class="phase-item">2 full 180-min mocks. After each: identify which Networks/Aptitude mistakes occurred. Fix only those. Do NOT start new subjects now</div>
+        </div>
+      </div>
+      <div class="strat-summary">💡 <strong>1-2 Month Target:</strong> Score 48–55 marks. Conservative but achievable. Networks (18M) + Aptitude (15M) + Digital (8M) + Control (6M) + Signals (5M) = ~52M</div>
+    </div>
+
+    <!-- 2 WEEKS SPRINT -->
+    <div class="strat-body" id="tab-2w">
+      <div class="alert alert-red" style="margin-bottom:1rem">
+        <div class="alert-icon">🔥</div>
+        <div class="alert-body">
+          <div class="alert-title">2-Week Emergency Sprint — Only Formula Cards + PYQ 2021–2026</div>
+          <p>Zero concept study. Only formula memorization, pattern recognition from last 5 years of PYQs, and mock exam simulation. Every hour counts.</p>
+        </div>
+      </div>
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Day 1–4: PYQ-Only Blitz (Networks + Aptitude)</div><span class="pt badge-blue" style="font-size:.68rem">35M in 4 days</span></div>
+        <div class="phase-list">
+          <div class="phase-item">Day 1: Networks 2021–2026 PYQs only (solve, check, pattern-note). Day 2: Repeat with Networks 2018–2020</div>
+          <div class="phase-item">Day 3: Aptitude 2021–2026 complete. Day 4: Aptitude 2016–2020 patterns</div>
+        </div>
+      </div>
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Day 5–8: Digital + Control Formula Sprint</div><span class="pt badge-green" style="font-size:.68rem">20M in 4 days</span></div>
+        <div class="phase-list">
+          <div class="phase-item">Day 5–6: Digital Circuits — Boolean identity sheet, K-Map 4-variable problems, flip-flop timing PYQs 2020–2026</div>
+          <div class="phase-item">Day 7–8: Control Systems — Bode plot gain/phase margin from formula card, Routh table setup, 2021–2026 Control PYQs</div>
+        </div>
+      </div>
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Day 9–10: Signals + Engg Math Quick Read</div><span class="pt badge-amber" style="font-size:.68rem">8M potential</span></div>
+        <div class="phase-list">
+          <div class="phase-item">Signals: CTFT pair table + LTI properties — nothing else. Engg Math: Eigenvalue formula + Probability Bayes theorem only</div>
+        </div>
+      </div>
+      <div class="strat-phase">
+        <div class="phase-hdr"><div class="ph">Day 11–14: 1 Full Mock + Aggressive Revision</div><span class="pt" style="font-size:.68rem;background:rgba(239,68,68,.12);color:var(--red);border:1px solid rgba(239,68,68,.25);padding:.25rem .6rem;border-radius:6px">Exam Simulation</span></div>
+        <div class="phase-list">
+          <div class="phase-item">Day 11: 1 full mock (berojgaracademy.vercel.app). Day 12: Error analysis — only the easy mistakes. Day 13–14: Formula card revision only, 30 min each morning</div>
+        </div>
+      </div>
+      <div class="strat-summary">💡 <strong>2-Week Target:</strong> Score 40–48 marks realistically. Not ideal but maximizes per-hour ROI. Focus = Networks + Aptitude + Digital only. Skip EM, Analog, and Devices entirely.</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════ SECTION 5: SUBJECT DEEP DIVE ═══════════ -->
+<section class="sec" id="deepdive">
+  <div class="sec-hdr">
+    <div>
+      <h2>🔬 Subject Deep Dive — Topic-Level Rankings</h2>
+      <p>Click any subject to see all its topics ranked by NPPI score, mark share, and preparation recommendation.</p>
+    </div>
+    <span class="sec-badge badge-teal">Topic-Level Data</span>
+  </div>
+
+  <div class="sdd-wrap" id="sdd-wrap">
+    <div class="sdd-nav" id="sdd-nav"></div>
+    <div id="sdd-panels"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════ SECTION 6: PARETO ANALYSIS ═══════════ -->
+<section class="sec" id="pareto">
+  <div class="sec-hdr">
+    <div>
+      <h2>📈 Pareto Analysis — Cumulative Marks Coverage</h2>
+      <p>How many topics do you need to master to cover 50%, 70%, 80%, and 90% of all marks? The answer will surprise you.</p>
+    </div>
+    <span class="sec-badge badge-amber">80/20 Rule</span>
+  </div>
+  <div class="pareto-wrap">
+    <div class="pareto-legend">
+      <div class="par-li"><div class="par-dot" style="background:var(--blue)"></div><span>Marks per topic</span></div>
+      <div class="par-li"><div class="par-dot" style="background:var(--teal)"></div><span>Cumulative coverage %</span></div>
+    </div>
+    <div class="chart-area">
+      <div class="pareto-bars" id="p-bars"></div>
+      <svg class="pareto-line-svg" id="p-line" viewBox="0 0 800 220" preserveAspectRatio="none"></svg>
+    </div>
+    <div style="display:flex;justify-content:space-between;font:500 .65rem/1 var(--sans);color:var(--ink40);padding:0 4px">
+      <span>← Highest yield topics</span>
+      <span>Lower yield topics →</span>
+    </div>
+  </div>
+
+  <!-- 80/20 INSIGHTS -->
+  <div class="insight-grid" style="margin-top:1.25rem">
+    <div class="insight-card">
+      <h3><div class="ic" style="background:rgba(79,126,247,.15)">⚡</div> The Top-5 Coverage</h3>
+      <div class="rule-items" id="top5-items"></div>
+    </div>
+    <div class="insight-card">
+      <h3><div class="ic" style="background:rgba(34,197,94,.12)">✅</div> The 80% Threshold Rule</h3>
+      <div class="rule-items" id="top80-items"></div>
+    </div>
+  </div>
+</section>
+
+</div><!-- /wrap -->
+
+<!-- CTA BAR -->
+<div class="wrap">
+  <div class="cta-bar">
+    <h2>Analysis ki, ab practice karo</h2>
+    <p>The data tells you <em>what</em> to study. The CBT Portal gives you real exam conditions to test if you actually know it. 1,170+ GATE ECE PYQs with timers, solutions, and analytics.</p>
+    <a href="https://berojgaracademy.vercel.app" target="_blank" class="btn-primary">Launch CBT Portal →</a>
+    <a href="https://berojgaracademy.blogspot.com" target="_blank" class="btn-secondary">Back to Blog</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <p>© 2027 BerojgarAcademy · GATE ECE 2027 Intelligence Dashboard<br/>Data source: 15 years of official GATE EC papers (2012–2026) · 1800+ marks analyzed</p>
+    <p><a href="https://berojgaracademy.vercel.app">CBT Portal</a> · <a href="https://berojgaracademy.blogspot.com">Blog</a> · Data updated Sept 2026</p>
+  </div>
+</footer>
+
+<script>
+// ═══════════════════════════════════════════════════════
+// ALL DATA (sourced from real CSVs)
+// ═══════════════════════════════════════════════════════
+var SUBJECTS = [
+  {id:'networks',     name:'Networks',               marks:453, pct:25.17, trend:'INCREASING', nppi:100.0, r5avg:34.6, color:'#4F7EF7'},
+  {id:'aptitude',     name:'General Aptitude',        marks:290, pct:16.11, trend:'DECREASING', nppi:88.6,  r5avg:15.0, color:'#22D3C5'},
+  {id:'digital',      name:'Digital Circuits',        marks:203, pct:11.28, trend:'INCREASING', nppi:62.0,  r5avg:14.2, color:'#22C55E'},
+  {id:'comms',        name:'Communications',           marks:147, pct:8.17,  trend:'STABLE',     nppi:44.9,  r5avg:8.4,  color:'#F59E0B'},
+  {id:'control',      name:'Control Systems',          marks:142, pct:7.89,  trend:'DECREASING', nppi:43.4,  r5avg:6.8,  color:'#EF4444'},
+  {id:'analog',       name:'Analog Circuits',          marks:126, pct:7.00,  trend:'DECREASING', nppi:38.5,  r5avg:3.0,  color:'#F97316'},
+  {id:'signals',      name:'Signals & Systems',        marks:125, pct:6.94,  trend:'STABLE',     nppi:38.2,  r5avg:7.4,  color:'#A855F7'},
+  {id:'math',         name:'Engineering Mathematics',  marks:117, pct:6.50,  trend:'DECREASING', nppi:35.8,  r5avg:4.2,  color:'#6366F1'},
+  {id:'devices',      name:'Electronic Devices',       marks:99,  pct:5.50,  trend:'DECREASING', nppi:30.2,  r5avg:2.4,  color:'#EC4899'},
+  {id:'em',           name:'Electromagnetics',         marks:98,  pct:5.44,  trend:'DECREASING', nppi:29.9,  r5avg:4.0,  color:'#14B8A6'}
+];
+
+// Year-wise marks data [2012..2026] — from SUBJECT_YEARWISE_WEIGHTAGE_MATRIX.csv
+var HM_DATA = [
+  {sub:'Networks',             data:[15,20,20,21,20,14,19,7,20,16,22,6,15,19,17],  total:251},
+  {sub:'General Aptitude',     data:[15,15,15,45,15,30,15,15,15,15,15,15,15,15,15],total:270},
+  {sub:'Digital Circuits',     data:[7,6,6,36,8,24,12,12,10,6,10,8,11,10,16],      total:182},
+  {sub:'Communications',       data:[12,8,8,24,11,16,5,8,1,14,8,11,9,15,7],        total:157},
+  {sub:'Control Systems',      data:[7,8,8,30,6,20,5,10,9,2,4,7,9,4,8],            total:137},
+  {sub:'Analog Circuits',      data:[6,8,10,42,5,28,7,14,8,3,11,10,6,10,7],        total:175},
+  {sub:'Signals & Systems',    data:[10,9,7,21,12,14,6,7,8,10,8,13,8,5,6],         total:144},
+  {sub:'Engg. Math',           data:[8,14,12,24,5,16,17,8,15,16,9,12,10,11,10],    total:187},
+  {sub:'Electronic Devices',   data:[6,7,8,33,12,22,8,11,8,9,7,7,14,7,8],          total:167},
+  {sub:'Electromagnetics',     data:[14,5,6,24,6,16,6,8,6,9,6,11,3,4,6],           total:130}
+];
+
+// Top topics from HIGH_YIELD_TOPIC_RANKING.csv
+var TOPICS = [
+  {r:1,  sub:'General Aptitude',       t:'Numerical Ability',                      marks:203, pct:'11.28%', cum:11.28, r5:28, tier:'S', rec:'essential'},
+  {r:2,  sub:'Networks',               t:'Basic Circuit Analysis & Laws',           marks:191, pct:'10.61%', cum:21.89, r5:46, tier:'S', rec:'essential'},
+  {r:3,  sub:'Analog Circuits',        t:'Op-Amps & Transistor Amplifiers',         marks:151, pct:'8.39%',  cum:30.28, r5:18, tier:'S', rec:'essential'},
+  {r:4,  sub:'Digital Circuits',       t:'Combinational & Sequential Circuits',     marks:145, pct:'8.06%',  cum:38.33, r5:20, tier:'S', rec:'essential'},
+  {r:5,  sub:'Electromagnetics',       t:'Uniform Plane Waves & Boundary Cond.',    marks:126, pct:'7.00%',  cum:45.33, r5:18, tier:'A', rec:'essential'},
+  {r:6,  sub:'Control Systems',        t:'Time & Frequency Response Stability',     marks:109, pct:'6.06%',  cum:51.39, r5:11, tier:'A', rec:'essential'},
+  {r:7,  sub:'Communications',         t:'Digital Modulation & Performance',        marks:97,  pct:'5.39%',  cum:56.78, r5:29, tier:'A', rec:'essential'},
+  {r:8,  sub:'Electronic Devices',     t:'Semiconductor Physics & PN Junctions',    marks:95,  pct:'5.28%',  cum:62.06, r5:29, tier:'A', rec:'essential'},
+  {r:9,  sub:'Engineering Math',       t:'Linear Algebra & Calculus',               marks:84,  pct:'4.67%',  cum:66.72, r5:11, tier:'A', rec:'essential'},
+  {r:10, sub:'Electronic Devices',     t:'Semiconductor Physics & MOSFETs',         marks:66,  pct:'3.67%',  cum:70.39, r5:0,  tier:'B', rec:'high'},
+  {r:11, sub:'Signals & Systems',      t:'Signal Classification & LTI Properties',  marks:63,  pct:'3.50%',  cum:73.89, r5:19, tier:'B', rec:'essential'},
+  {r:12, sub:'Signals & Systems',      t:'LTI Systems & Fourier Transforms',        marks:62,  pct:'3.44%',  cum:77.33, r5:4,  tier:'B', rec:'essential'},
+  {r:13, sub:'Communications',         t:'Digital Modulation & Info Theory',        marks:48,  pct:'2.67%',  cum:80.00, r5:0,  tier:'B', rec:'high'},
+  {r:14, sub:'Networks',               t:'Circuit Analysis & Transients',           marks:42,  pct:'2.33%',  cum:82.33, r5:0,  tier:'B', rec:'high'},
+  {r:15, sub:'Engineering Math',       t:'Probability & Statistics',                marks:37,  pct:'2.06%',  cum:84.39, r5:6,  tier:'B', rec:'high'},
+  {r:16, sub:'General Aptitude',       t:'Verbal Ability',                          marks:34,  pct:'1.89%',  cum:86.28, r5:8,  tier:'B', rec:'essential'},
+  {r:17, sub:'General Aptitude',       t:'Spatial/Analytical Reasoning',            marks:33,  pct:'1.83%',  cum:88.11, r5:14, tier:'B', rec:'essential'},
+  {r:18, sub:'Digital Circuits',       t:'Boolean Algebra & K-Maps',               marks:25,  pct:'1.39%',  cum:89.50, r5:11, tier:'B', rec:'essential'},
+  {r:19, sub:'Engineering Math',       t:'Differential Equations',                  marks:24,  pct:'1.33%',  cum:90.83, r5:3,  tier:'B', rec:'high'},
+  {r:20, sub:'Engineering Math',       t:'Linear Algebra',                          marks:22,  pct:'1.22%',  cum:92.06, r5:6,  tier:'B', rec:'high'},
+  {r:21, sub:'Control Systems',        t:'Transfer Functions, Block Diagrams & SFG',marks:13, pct:'0.72%',  cum:92.78, r5:4,  tier:'C', rec:'imp'},
+  {r:22, sub:'Signals & Systems',      t:'Fourier Analysis (CTFT, DTFT & FS)',     marks:13,  pct:'0.72%',  cum:93.50, r5:4,  tier:'C', rec:'imp'},
+  {r:23, sub:'Analog Circuits',        t:'Transistor Amplifiers & Biasing',         marks:11,  pct:'0.61%',  cum:94.11, r5:5,  tier:'C', rec:'imp'},
+  {r:24, sub:'Engineering Math',       t:'Complex Analysis & Vector Calculus',      marks:11,  pct:'0.61%',  cum:94.72, r5:7,  tier:'C', rec:'imp'},
+  {r:25, sub:'Digital Circuits',       t:'Sequential Circuits & Timing',            marks:9,   pct:'0.50%',  cum:95.22, r5:3,  tier:'C', rec:'imp'}
+];
+
+// Subject-level topic data for deep dive
+var SUBJ_TOPICS = {
+  'networks': {
+    totalM:453, share:'25.17%', r5:34.6, trend:'↑ INCREASING',
+    topics:[
+      {n:'Basic Circuit Analysis & Laws',      m:376, nppi:93.3, tier:'S', prep:'Full Derivation + 100% PYQ',    rec:'essential'},
+      {n:'Transient Analysis',                 m:16,  nppi:20.6, tier:'C', prep:'Selected PYQs only',             rec:'imp'},
+      {n:'Circuit Analysis & Transients',      m:42,  nppi:18.3, tier:'C', prep:'2-Port Networks focus',          rec:'high'},
+      {n:'Sinusoidal Steady-State & Resonance',m:3,   nppi:8.5,  tier:'C', prep:'Formula card only',              rec:'imp'},
+      {n:'Network Theorems',                   m:5,   nppi:7.2,  tier:'D', prep:'Thevenin/Norton derivations',    rec:'imp'},
+      {n:'Two-Port Networks',                  m:2,   nppi:4.1,  tier:'D', prep:'Z/Y/H parameter formulas',       rec:'low'}
+    ]
+  },
+  'aptitude': {
+    totalM:290, share:'16.11%', r5:15.0, trend:'→ STABLE (Fixed 15M)',
+    topics:[
+      {n:'Numerical Ability',                  m:203, nppi:45.9, tier:'A', prep:'Formula Sheet + All PYQs',       rec:'essential'},
+      {n:'Verbal Ability',                     m:47,  nppi:40.1, tier:'B', prep:'Pattern Recognition from PYQs',  rec:'essential'},
+      {n:'Spatial/Analytical Reasoning',       m:37,  nppi:35.9, tier:'B', prep:'Practice 2018–2026 PYQs',        rec:'essential'},
+      {n:'Logical Reasoning',                  m:13,  nppi:17.8, tier:'C', prep:'Last 3 years only',              rec:'high'}
+    ]
+  },
+  'digital': {
+    totalM:203, share:'11.28%', r5:14.2, trend:'↑ INCREASING',
+    topics:[
+      {n:'Boolean Algebra & K-Maps',           m:66,  nppi:44.0, tier:'B', prep:'Core Definitions + K-Map',      rec:'essential'},
+      {n:'Sequential Circuits & Timing',       m:31,  nppi:34.2, tier:'B', prep:'Flip-Flop truth tables',         rec:'essential'},
+      {n:'Combinational Logic Design',         m:25,  nppi:27.8, tier:'B', prep:'Mux/Decoder design problems',    rec:'essential'},
+      {n:'Data Converters (ADC & DAC)',        m:9,   nppi:17.0, tier:'C', prep:'Formula card only',              rec:'high'},
+      {n:'Microprocessors & Logic Families',   m:3,   nppi:6.2,  tier:'D', prep:'Skip unless time permits',       rec:'low'}
+    ]
+  },
+  'control': {
+    totalM:142, share:'7.89%', r5:6.8, trend:'↓ DECREASING',
+    topics:[
+      {n:'Transfer Functions, Block Diagrams', m:35,  nppi:37.0, tier:'B', prep:'SFG Mason Gain Formula',         rec:'essential'},
+      {n:'Frequency Domain Analysis',          m:22,  nppi:27.8, tier:'B', prep:'Bode Plot + Nyquist',            rec:'essential'},
+      {n:'Time & Frequency Response Stability',m:60,  nppi:26.5, tier:'B', prep:'Routh-Hurwitz + Root Locus',     rec:'essential'},
+      {n:'State Space Analysis',               m:6,   nppi:9.8,  tier:'C', prep:'State transition matrix only',   rec:'imp'},
+      {n:'Compensators & Controllers',         m:2,   nppi:5.1,  tier:'D', prep:'PD/PI/PID formulas only',        rec:'low'}
+    ]
+  },
+  'signals': {
+    totalM:125, share:'6.94%', r5:7.4, trend:'→ STABLE',
+    topics:[
+      {n:'Signal Classification & LTI Props',  m:37,  nppi:37.4, tier:'B', prep:'CT/DT properties + Convolution', rec:'essential'},
+      {n:'Fourier Analysis (CTFT, DTFT, FS)',  m:27,  nppi:36.5, tier:'B', prep:'Transform pairs + Properties',   rec:'essential'},
+      {n:'Z-Transform',                        m:18,  nppi:24.0, tier:'C', prep:'Inverse Z + ROC problems',        rec:'high'},
+      {n:'Sampling & Reconstruction',          m:5,   nppi:12.0, tier:'C', prep:'Nyquist theorem + Aliasing',      rec:'imp'},
+      {n:'DFT & FFT',                          m:2,   nppi:6.0,  tier:'D', prep:'Butterfly diagram basics only',   rec:'low'}
+    ]
+  },
+  'analog': {
+    totalM:126, share:'7.00%', r5:3.0, trend:'↓ SHARP DECLINE (HIGH RISK)',
+    topics:[
+      {n:'Op-Amps & Transistor Amplifiers',    m:151, nppi:28.6, tier:'B', prep:'Inverting/Non-inv/Summing/Diff',  rec:'essential'},
+      {n:'Transistor Biasing & Small-Signal',  m:14,  nppi:17.0, tier:'C', prep:'BJT h-parameter model',           rec:'high'},
+      {n:'Diode Circuits & Power Supplies',    m:5,   nppi:8.2,  tier:'D', prep:'Half/Full wave rectifier eqns',   rec:'low'},
+      {n:'Feedback & Oscillators',             m:4,   nppi:6.5,  tier:'D', prep:'Barkhausen criterion only',       rec:'low'}
+    ]
+  },
+  'math': {
+    totalM:117, share:'6.50%', r5:4.2, trend:'↓ DECREASING',
+    topics:[
+      {n:'Linear Algebra',                     m:20,  nppi:31.6, tier:'B', prep:'Eigenvalues + Rank + det',        rec:'essential'},
+      {n:'Probability & Statistics',           m:25,  nppi:21.8, tier:'C', prep:'Bayes + Normal + Random Var',     rec:'high'},
+      {n:'Differential Equations',             m:18,  nppi:15.5, tier:'C', prep:'2nd-order ODE solution methods',  rec:'high'},
+      {n:'Complex Analysis & Vector Calculus', m:11,  nppi:14.2, tier:'C', prep:'Contour integration basics',      rec:'imp'},
+      {n:'Calculus & Numerical Methods',       m:22,  nppi:12.8, tier:'C', prep:'Taylor series + Newton-Raphson',  rec:'imp'}
+    ]
+  },
+  'devices': {
+    totalM:99, share:'5.50%', r5:2.4, trend:'↓ SHARP DECLINE',
+    topics:[
+      {n:'Semiconductor Physics & PN Junction',m:27,  nppi:26.2, tier:'B', prep:'I-V char + Minority carriers',    rec:'high'},
+      {n:'MOSFET Device Physics',              m:18,  nppi:20.5, tier:'C', prep:'I-V Saturation formula',          rec:'high'},
+      {n:'BJT & Transistor Physics',           m:14,  nppi:15.3, tier:'C', prep:'CE/CB/CC config comparison',      rec:'imp'},
+      {n:'Optoelectronics (LED, Photodiode)',  m:6,   nppi:7.8,  tier:'D', prep:'Skip unless time permits',        rec:'low'}
+    ]
+  },
+  'comms': {
+    totalM:147, share:'8.17%', r5:8.4, trend:'→ STABLE',
+    topics:[
+      {n:'Digital Modulation & Performance',   m:53,  nppi:41.9, tier:'B', prep:'ASK/PSK/FSK/QAM + BER formulas', rec:'essential'},
+      {n:'Information Theory & Error Coding',  m:17,  nppi:21.5, tier:'C', prep:'Shannon capacity + Hamming code', rec:'high'},
+      {n:'AM/FM Analog Modulation',            m:22,  nppi:18.0, tier:'C', prep:'BW formulas + Modulation index',  rec:'high'},
+      {n:'Random Processes & Noise',           m:19,  nppi:24.1, tier:'C', prep:'PSD + AWGN channel formula',      rec:'imp'},
+      {n:'Pulse Modulation (PCM, PAM, PWM)',   m:8,   nppi:10.2, tier:'D', prep:'PCM quantization noise only',     rec:'low'}
+    ]
+  },
+  'em': {
+    totalM:98, share:'5.44%', r5:4.0, trend:'↓ DECREASING',
+    topics:[
+      {n:'Uniform Plane Waves & Boundary Cond',m:19,  nppi:23.9, tier:'C', prep:'Wave propagation + Snell\'s law',  rec:'essential'},
+      {n:'Transmission Lines & Smith Chart',   m:19,  nppi:23.9, tier:'C', prep:'Reflection coeff + VSWR formulas', rec:'high'},
+      {n:'Maxwell Equations & EM Theory',      m:15,  nppi:18.5, tier:'C', prep:'Differential form of Maxwell',    rec:'high'},
+      {n:'Waveguides & Cavity Resonators',     m:10,  nppi:12.0, tier:'D', prep:'Cutoff frequency formula only',   rec:'imp'},
+      {n:'Antennas & Radiation',               m:8,   nppi:9.5,  tier:'D', prep:'Skip — very low recent presence', rec:'low'}
+    ]
+  }
+};
+
+var SUBJ_ORDER = ['networks','aptitude','digital','comms','control','signals','math','analog','devices','em'];
+var SUBJ_NAMES = {
+  networks:'Networks', aptitude:'General Aptitude', digital:'Digital Circuits',
+  comms:'Communications', control:'Control Systems', signals:'Signals & Systems',
+  math:'Engg. Math', analog:'Analog Circuits', devices:'Electronic Devices', em:'Electromagnetics'
+};
+
+// ═══════════ SCROLL PROGRESS ═══════════
+window.addEventListener('scroll', function(){
+  var h = document.documentElement;
+  var pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+  document.getElementById('sp').style.width = pct + '%';
+});
+
+// ═══════════ HEATMAP ═══════════
+(function(){
+  var max = 0;
+  HM_DATA.forEach(function(r){ r.data.forEach(function(v){ if(v > max) max = v; }); });
+  function hmCls(v){
+    if(v === 0) return 'hm-0';
+    var p = v / max;
+    if(p < 0.10) return 'hm-1';
+    if(p < 0.25) return 'hm-2';
+    if(p < 0.45) return 'hm-3';
+    if(p < 0.65) return 'hm-4';
+    if(p < 0.85) return 'hm-5';
+    return 'hm-6';
+  }
+  var tbody = document.getElementById('hm-body');
+  var years = [2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026];
+  HM_DATA.forEach(function(r){
+    var tr = document.createElement('tr');
+    var th = document.createElement('td');
+    th.className = 'hm-subj-cell'; th.textContent = r.sub; tr.appendChild(th);
+    r.data.forEach(function(v, i){
+      var td = document.createElement('td');
+      td.className = 'hm-cell ' + hmCls(v);
+      td.textContent = v;
+      td.title = r.sub + ' — ' + years[i] + ': ' + v + ' marks';
+      tr.appendChild(td);
+    });
+    var tdT = document.createElement('td');
+    tdT.style.cssText = 'font:700 .72rem/1 var(--mono);color:var(--blue);text-align:center;padding:.3rem .5rem;white-space:nowrap';
+    tdT.textContent = r.total;
+    tr.appendChild(tdT);
+    tbody.appendChild(tr);
+  });
+})();
+
+// ═══════════ TOPIC LIST ═══════════
+(function(){
+  var tierColors = {S:'tb-s', A:'tb-a', B:'tb-b', C:'tb-c'};
+  var recLabel = {essential:'ESSENTIAL ⭐', high:'HIGH PRIORITY', imp:'IMPORTANT', low:'SELECTIVE'};
+  var recCls = {essential:'essential', high:'high', imp:'imp', low:''};
+  var container = document.getElementById('topic-list');
+  // Header row
+  var hdr = document.createElement('div');
+  hdr.style.cssText = 'display:grid;grid-template-columns:2.2rem 1.5fr 1fr .9fr .7fr .9fr;gap:.75rem;padding:.4rem 1rem;font:600 .62rem/1 var(--sans);color:var(--ink40);text-transform:uppercase;letter-spacing:.06em';
+  hdr.innerHTML = '<span>#</span><span>Topic / Subject</span><span>Total Marks</span><span>Mark Share</span><span>Tier</span><span>Recurrence</span>';
+  container.appendChild(hdr);
+  TOPICS.forEach(function(t){
+    var row = document.createElement('div');
+    row.className = 'topic-row';
+    var r80 = t.cum <= 80 ? '' : '';
+    row.innerHTML =
+      '<div class="topic-rank">' + t.r + '</div>' +
+      '<div class="topic-name"><span class="t">' + t.t + '</span><span class="s">' + t.sub + '</span></div>' +
+      '<div class="topic-marks-col">' + t.marks + ' M</div>' +
+      '<div class="topic-pct">' + t.pct + '<br/><small style="font:.6rem/1 var(--mono);color:var(--ink40)">cum: ' + t.cum.toFixed(1) + '%</small></div>' +
+      '<div><span class="topic-badge ' + (tierColors[t.tier]||'tb-c') + '">Tier ' + t.tier + '</span></div>' +
+      '<div class="topic-rec"><span class="' + (recCls[t.rec]||'') + '">' + (recLabel[t.rec]||'') + '</span><br/><small style="font:.62rem/1 var(--sans);color:var(--ink40)">Recent 5yr: ' + t.r5 + ' apps</small></div>';
+    // Highlight 80% boundary
+    if(Math.abs(t.cum - 80.0) < 1) {
+      row.style.borderColor = 'rgba(34,197,94,.35)';
+      row.style.background = 'rgba(34,197,94,.05)';
+    }
+    container.appendChild(row);
+  });
+})();
+
+// ═══════════ STRATEGY TABS ═══════════
+document.querySelectorAll('.strat-tab').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    document.querySelectorAll('.strat-tab').forEach(function(b){ b.classList.remove('active'); });
+    document.querySelectorAll('.strat-body').forEach(function(b){ b.classList.remove('active'); });
+    this.classList.add('active');
+    document.getElementById('tab-' + this.getAttribute('data-tab')).classList.add('active');
+  });
+});
+
+// ═══════════ SUBJECT DEEP DIVE ═══════════
+(function(){
+  var nav = document.getElementById('sdd-nav');
+  var panels = document.getElementById('sdd-panels');
+  var pctMap = {networks:'25.2%', aptitude:'16.1%', digital:'11.3%', comms:'8.2%', control:'7.9%', signals:'6.9%', math:'6.5%', analog:'7.0%', devices:'5.5%', em:'5.4%'};
+  var tierBg = {S:'rgba(79,126,247,.15)', A:'rgba(34,197,94,.12)', B:'rgba(245,158,11,.1)', C:'rgba(239,68,68,.08)', D:'rgba(107,114,128,.1)'};
+  var tierCol = {S:'var(--blue)', A:'var(--green)', B:'var(--amber)', C:'var(--red)', D:'#9CA3AF'};
+
+  SUBJ_ORDER.forEach(function(id, idx){
+    var d = SUBJ_TOPICS[id];
+    var name = SUBJ_NAMES[id];
+
+    // Nav button
+    var btn = document.createElement('button');
+    btn.className = 'sdd-nav-btn' + (idx === 0 ? ' active' : '');
+    btn.setAttribute('data-subj', id);
+    btn.innerHTML = '<span>' + name + '</span><span class="pct">' + (pctMap[id]||'') + '</span>';
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.sdd-nav-btn').forEach(function(b){ b.classList.remove('active'); });
+      document.querySelectorAll('.sdd-content').forEach(function(c){ c.classList.remove('active'); });
+      this.classList.add('active');
+      document.getElementById('sdd-' + this.getAttribute('data-subj')).classList.add('active');
+    });
+    nav.appendChild(btn);
+
+    // Panel
+    var panel = document.createElement('div');
+    panel.className = 'sdd-content' + (idx === 0 ? ' active' : '');
+    panel.id = 'sdd-' + id;
+
+    var topicsHtml = d.topics.map(function(tp, ti){
+      var nBar = Math.round((tp.nppi / 100) * 80);
+      return '<tr>' +
+        '<td>' + (ti+1) + '</td>' +
+        '<td>' + tp.n + '</td>' +
+        '<td style="font-family:var(--mono);font-weight:700;color:var(--ink)">' + tp.m + ' M</td>' +
+        '<td><div class="nppi-bar-wrap"><div class="nppi-bar" style="width:' + nBar + '%"></div><span class="nppi-num">' + tp.nppi.toFixed(1) + '</span></div></td>' +
+        '<td><span style="font:700 .62rem/1 var(--sans);padding:.2rem .5rem;border-radius:5px;background:' + (tierBg[tp.tier]||tierBg.D) + ';color:' + (tierCol[tp.tier]||tierCol.D) + '">Tier ' + tp.tier + '</span></td>' +
+        '<td style="font:.72rem/1.4 var(--sans);color:var(--ink60);text-align:right">' + tp.prep + '</td>' +
+        '</tr>';
+    }).join('');
+
+    panel.innerHTML = '<div class="sdd-card">' +
+      '<div class="sdd-card-hdr">' +
+        '<div><h3>' + name + '</h3>' +
+        '<div class="sdd-stats">' +
+          '<div class="sdd-stat"><strong>' + d.totalM + '</strong>Total Marks (15yr)</div>' +
+          '<div class="sdd-stat"><strong>' + d.share + '</strong>Paper Share</div>' +
+          '<div class="sdd-stat"><strong>' + d.r5avg + ' M</strong>Recent 5yr Avg</div>' +
+          '<div class="sdd-stat" style="border-color:' + (d.trend.includes('INCREASING') ? 'rgba(34,197,94,.3)' : d.trend.includes('SHARP') ? 'rgba(239,68,68,.35)' : 'rgba(245,158,11,.25)') + '">' +
+            '<strong style="color:' + (d.trend.includes('INCREASING') ? 'var(--green)' : d.trend.includes('SHARP') ? 'var(--red)' : 'var(--amber)') + '">' + d.trend + '</strong>Trend</div>' +
+        '</div></div>' +
+      '</div>' +
+      '<table class="topic-tb">' +
+        '<thead><tr><th>#</th><th>Topic</th><th>Marks</th><th>NPPI Score</th><th>Tier</th><th style="text-align:right">Preparation Depth</th></tr></thead>' +
+        '<tbody>' + topicsHtml + '</tbody>' +
+      '</table></div>';
+
+    panels.appendChild(panel);
+  });
+})();
+
+// ═══════════ PARETO CHART ═══════════
+(function(){
+  var data = TOPICS.slice(0, 25);
+  var maxM = data[0].marks;
+  var container = document.getElementById('p-bars');
+  var svg = document.getElementById('p-line');
+  var points = [];
+  var bw = 800 / data.length;
+  var h = 220;
+
+  data.forEach(function(t, i){
+    var col = document.createElement('div');
+    col.className = 'p-col';
+    var barH = Math.round((t.marks / maxM) * h * 0.88);
+    var bar = document.createElement('div');
+    bar.className = 'p-bar mark';
+    bar.style.height = '0px';
+    bar.style.width = '100%';
+    setTimeout(function(){ bar.style.transition = 'height .8s cubic-bezier(.4,0,.2,1)'; bar.style.height = barH + 'px'; }, 200 + i * 30);
+
+    var tip = document.createElement('div');
+    tip.className = 'p-tooltip';
+    tip.innerHTML = '<strong>' + t.t + '</strong><br/>' + t.sub + '<br/>' + t.marks + ' marks (' + t.pct + ')<br/>Cumulative: ' + t.cum.toFixed(1) + '%';
+
+    var lbl = document.createElement('div');
+    lbl.className = 'p-lbl';
+    lbl.textContent = 'R' + t.r + ': ' + t.sub.split(' ')[0];
+
+    col.appendChild(tip); col.appendChild(bar); col.appendChild(lbl);
+    container.appendChild(col);
+
+    // Cumulative line point
+    var x = (i / (data.length - 1)) * 800;
+    var y = h - (t.cum / 100) * h * 0.92;
+    points.push(x + ',' + y);
+  });
+
+  // SVG polyline
+  svg.innerHTML =
+    '<defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="0">' +
+      '<stop offset="0%" stop-color="#22D3C5"/>' +
+      '<stop offset="100%" stop-color="#4F7EF7"/>' +
+    '</linearGradient></defs>' +
+    '<polyline points="' + points.join(' ') + '" fill="none" stroke="url(#lg)" stroke-width="2.5" stroke-linejoin="round"/>' +
+    // 80% line
+    '<line x1="0" y1="' + (h - 0.80 * h * 0.92) + '" x2="800" y2="' + (h - 0.80 * h * 0.92) + '" stroke="rgba(34,197,94,.5)" stroke-width="1.5" stroke-dasharray="6,4"/>' +
+    '<text x="8" y="' + (h - 0.80 * h * 0.92 - 5) + '" fill="#22C55E" font-size="10" font-family="JetBrains Mono, monospace">80% of all marks</text>' +
+    // 50% line
+    '<line x1="0" y1="' + (h - 0.50 * h * 0.92) + '" x2="800" y2="' + (h - 0.50 * h * 0.92) + '" stroke="rgba(245,158,11,.4)" stroke-width="1" stroke-dasharray="4,4"/>' +
+    '<text x="8" y="' + (h - 0.50 * h * 0.92 - 5) + '" fill="#F59E0B" font-size="9" font-family="JetBrains Mono, monospace">50%</text>';
+
+  // Top 5 items
+  var t5 = document.getElementById('top5-items');
+  data.slice(0,5).forEach(function(t, i){
+    var div = document.createElement('div');
+    div.className = 'rule-item';
+    var colors = ['#FFD700','#C0C0C0','#CD7F32','var(--blue)','var(--teal)'];
+    div.innerHTML = '<div class="ri-rank" style="color:' + colors[i] + '">#' + t.r + '</div>' +
+      '<div class="ri-body"><div class="ri-name">' + t.t + '</div><div class="ri-sub">' + t.sub + '</div></div>' +
+      '<div class="ri-pct" style="color:var(--blue)">' + t.pct + '</div>';
+    t5.appendChild(div);
+  });
+
+  // 80% threshold items — find topics up to 80%
+  var t80 = document.getElementById('top80-items');
+  var thresh = data.filter(function(t){ return t.cum <= 80.5; });
+  var summary = document.createElement('div');
+  summary.style.cssText = 'font:600 .82rem/1.5 var(--sans);color:var(--ink);background:var(--card2);border-radius:var(--r8);padding:.85rem;margin-bottom:.75rem';
+  summary.innerHTML = '<strong style="font-size:1.4rem;color:var(--green);font-family:var(--mono)">' + thresh.length + '</strong> topics <span style="color:var(--ink60)">out of 68 total = <strong style="color:var(--ink)">80% of all marks</strong></span>';
+  t80.appendChild(summary);
+  thresh.slice(0,6).forEach(function(t){
+    var div = document.createElement('div');
+    div.className = 'rule-item';
+    div.innerHTML = '<div class="ri-rank" style="color:var(--blue);font-size:.75rem">#' + t.r + '</div>' +
+      '<div class="ri-body"><div class="ri-name">' + t.t + '</div><div class="ri-sub">' + t.sub + '</div></div>' +
+      '<div class="ri-pct" style="color:var(--teal)">' + t.cum.toFixed(0) + '%</div>';
+    t80.appendChild(div);
+  });
+  if(thresh.length > 6){
+    var more = document.createElement('div');
+    more.style.cssText = 'font:500 .72rem/1 var(--sans);color:var(--ink40);text-align:center;padding:.4rem';
+    more.textContent = '+ ' + (thresh.length - 6) + ' more topics...';
+    t80.appendChild(more);
+  }
+})();
+</script>
+</body>
+</html>

@@ -248,6 +248,24 @@ export default function PracticeLaunchpad({
           >
             <BookmarkCheck size={16} /> Bookmarks & Revision ({bookmarks.length})
           </button>
+          <a
+            href="/analytics.html"
+            className="launch-tab-btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              textDecoration: 'none',
+              background: 'linear-gradient(135deg, rgba(79, 126, 247, 0.15), rgba(34, 211, 197, 0.15))',
+              border: '1.5px solid rgba(79, 126, 247, 0.5)',
+              color: '#0284c7',
+              fontWeight: 700,
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px'
+            }}
+          >
+            <Activity size={16} /> 📊 2027 Analytics & Blueprint
+          </a>
         </div>
       </div>
 
