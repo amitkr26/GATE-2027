@@ -1,0 +1,438 @@
+<style>
+  /* ==========================================================================
+     BerojgarAcademy - About Page Styling (Engineered for gate.xml theme)
+     Compatible with Light / Dark Mode & Fluid Responsive Layouts
+     ========================================================================== */
+  .ba-about {
+    font-family: var(--sans, 'Inter', system-ui, -apple-system, sans-serif);
+    color: var(--ink, #0F172A);
+    line-height: 1.72;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 10px 4px 40px;
+  }
+
+  .ba-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--rust, #C4531D);
+    background: var(--rust-tint, #FFF7ED);
+    border: 1px solid var(--rust, #C4531D);
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 20px;
+  }
+  .ba-eyebrow::before {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--rust, #C4531D);
+  }
+
+  .ba-about h1, .ba-about h2, .ba-about h3 {
+    font-family: var(--serif, 'Newsreader', Georgia, serif);
+    font-weight: 600;
+    line-height: 1.22;
+    color: var(--ink, #0F172A);
+    letter-spacing: -0.015em;
+  }
+  .ba-about h1 {
+    font-size: clamp(30px, 4.5vw, 46px);
+    margin: 0 0 20px 0;
+    line-height: 1.18;
+  }
+  .ba-about h2 {
+    font-size: 26px;
+    margin: 52px 0 20px 0;
+    border-bottom: 2.5px solid var(--rust, #C4531D);
+    display: inline-block;
+    padding-bottom: 4px;
+  }
+  .ba-about h3 {
+    font-size: 19px;
+    margin: 0 0 8px 0;
+  }
+  .ba-about p {
+    font-size: 16.5px;
+    color: var(--ink-70, #3D4759);
+    margin: 0 0 22px 0;
+  }
+  .ba-about .ba-lead {
+    font-size: 19px;
+    color: var(--ink, #0F172A);
+    font-weight: 500;
+    line-height: 1.62;
+    margin-bottom: 28px;
+  }
+  .ba-about .ba-highlight {
+    background: linear-gradient(120deg, var(--blue-tint, #EFF6FF) 0%, var(--blue-tint, #EFF6FF) 100%);
+    background-repeat: no-repeat;
+    background-size: 100% 45%;
+    background-position: 0 88%;
+    padding: 0 4px;
+    color: var(--ink, #0F172A);
+    font-weight: 600;
+  }
+
+  /* Grid Layouts */
+  .ba-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin: 28px 0;
+  }
+  .ba-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 28px 0;
+  }
+  @media (max-width: 768px) {
+    .ba-grid-2, .ba-grid-3 { grid-template-columns: 1fr; gap: 16px; }
+  }
+
+  /* Cards */
+  .ba-card {
+    background: var(--paper-raised, #FFFFFF);
+    border: 1px solid var(--line, #CBD5E1);
+    border-radius: var(--radius-lg, 6px);
+    padding: 24px;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .ba-card:hover {
+    border-color: var(--blue, #2563EB);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+  }
+  .ba-card .ba-num {
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 11px;
+    color: var(--rust, #C4531D);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    display: inline-block;
+  }
+  .ba-card p {
+    font-size: 14.5px;
+    line-height: 1.6;
+    margin-bottom: 0;
+    color: var(--ink-70, #3D4759);
+  }
+
+  /* Quote */
+  .ba-quote {
+    border-left: 4px solid var(--rust, #C4531D);
+    padding: 24px 28px;
+    background: var(--rust-tint, #FFF7ED);
+    margin: 36px 0;
+    border-radius: 0 6px 6px 0;
+    position: relative;
+  }
+  .ba-quote blockquote {
+    font-family: var(--serif, 'Newsreader', Georgia, serif);
+    font-size: 21px;
+    font-style: italic;
+    color: var(--ink, #0F172A);
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+  }
+  .ba-quote cite {
+    display: block;
+    font-size: 12.5px;
+    font-style: normal;
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    color: var(--ink-50, #6B7488);
+    margin-top: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  /* Sister Project Banner */
+  .ba-sister {
+    background: var(--rust-tint, #FFF7ED);
+    border: 1px solid var(--rust, #C4531D);
+    border-radius: 8px;
+    padding: 26px;
+    margin: 40px 0;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .ba-sister-badge {
+    background: var(--rust, #C4531D);
+    color: #FFFFFF;
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    flex-shrink: 0;
+  }
+  .ba-sister h3 {
+    margin: 0 0 6px 0;
+    font-size: 18px;
+  }
+  .ba-sister p {
+    font-size: 14.5px;
+    margin-bottom: 14px;
+    color: var(--ink-70, #3D4759);
+  }
+  .ba-sister a {
+    color: var(--rust, #C4531D);
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1.5px solid var(--rust, #C4531D);
+    font-size: 13.5px;
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s ease;
+  }
+  .ba-sister a:hover {
+    color: var(--ink, #0F172A);
+    border-color: var(--ink, #0F172A);
+  }
+
+  /* Contact Grid */
+  .ba-contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--line, #CBD5E1);
+    border: 1px solid var(--line, #CBD5E1);
+    border-radius: var(--radius-lg, 6px);
+    overflow: hidden;
+    margin-top: 28px;
+  }
+  @media (max-width: 768px) {
+    .ba-contact-grid { grid-template-columns: 1fr; }
+  }
+  .ba-contact-item {
+    background: var(--paper-raised, #FFFFFF);
+    padding: 26px;
+  }
+  .ba-contact-item h3 {
+    margin: 0 0 16px 0;
+    font-size: 19px;
+  }
+  .ba-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .ba-list li {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: var(--ink-70, #3D4759);
+    align-items: baseline;
+  }
+  .ba-list li:last-child {
+    margin-bottom: 0;
+  }
+  .ba-list .ba-ico {
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 11px;
+    color: var(--rust, #C4531D);
+    font-weight: 700;
+    text-transform: uppercase;
+    min-width: 76px;
+    flex-shrink: 0;
+  }
+  .ba-badge-yes {
+    background: #16A34A;
+    color: #ffffff;
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 3px;
+    text-transform: uppercase;
+    min-width: 36px;
+    text-align: center;
+    flex-shrink: 0;
+  }
+  .ba-badge-no {
+    background: var(--rust, #C4531D);
+    color: #ffffff;
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 3px;
+    text-transform: uppercase;
+    min-width: 36px;
+    text-align: center;
+    flex-shrink: 0;
+  }
+  .ba-list a {
+    color: var(--blue, #2563EB);
+    text-decoration: none;
+    border-bottom: 1px solid var(--blue-tint, #EFF6FF);
+    font-weight: 500;
+    transition: border-color 0.15s ease;
+  }
+  .ba-list a:hover {
+    border-color: var(--blue, #2563EB);
+  }
+
+  /* Button */
+  .ba-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 26px;
+    background: var(--ink, #0F172A);
+    color: var(--paper, #FFFFFF) !important;
+    text-decoration: none !important;
+    border-radius: var(--radius, 2px);
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    transition: background 0.2s, border-color 0.2s, transform 0.15s;
+    border: 1.5px solid var(--ink, #0F172A);
+  }
+  .ba-btn:hover {
+    background: var(--blue, #2563EB);
+    border-color: var(--blue, #2563EB);
+    color: #FFFFFF !important;
+    transform: translateY(-1px);
+  }
+</style>
+
+<div class="ba-about">
+
+  <div style="text-align: left;">
+    <span class="ba-eyebrow">About Berojgar Academy</span>
+  </div>
+
+  <h1>We believe every engineering graduate deserves a fair shot at a meaningful career.</h1>
+  
+  <p class="ba-lead">Berojgar Academy is a free, student-first preparation platform for GATE ECE aspirants &mdash; built by engineers who once sat exactly where you're sitting now. No paywalls. No upsells. Just honest notes, real PYQs, and the kind of strategy that actually works.</p>
+
+  <h2>Our Story</h2>
+  <p>It started with a borrowed notebook. In the summer of 2022, our founder &mdash; then a final-year ECE student at a tier-3 college &mdash; was juggling GATE preparation with placement rejections. Coaching fees were out of reach, handwritten notes from toppers were locked behind Telegram paywalls, and the &ldquo;free&rdquo; material online was either outdated or copy-pasted directly from textbooks.</p>
+  
+  <p>So, he did what any stubborn engineering student would do: he started writing his own notes. One subject at a time. Network Theory first, then EMT, then Control Systems. Every formula was re-derived, every PYQ was solved by hand, and every topic was trimmed down to what <em>actually</em> gets asked in the exam.</p>
+
+  <p>Friends asked for copies. Then their juniors. Then strangers on Reddit. By the end of 2023, a quiet Google Drive folder had turned into something bigger &mdash; a small but growing library that students were calling <span class="ba-highlight">&ldquo;the only notes I actually finished reading.&rdquo;</span></p>
+
+  <div class="ba-quote">
+    <blockquote>&ldquo;We didn't start Berojgar Academy to build a brand. We started it because the notes we wished we had didn't exist &mdash; so we wrote them ourselves.&rdquo;</blockquote>
+    <cite>&mdash; The Founding Team</cite>
+  </div>
+
+  <p>Today, the platform serves thousands of GATE ECE aspirants every month with handwritten notes, topic-wise weightage analysis, previous year question papers, and a preparation roadmap that tells you what actually comes in the exam &mdash; not what coaching brochures wish would come.</p>
+
+  <h2>Mission &amp; Vision</h2>
+  <div class="ba-grid-2">
+    <div class="ba-card">
+      <span class="ba-num">Our Mission</span>
+      <h3>Democratize GATE Prep</h3>
+      <p>To make high-quality GATE ECE preparation accessible to every engineering student in India &mdash; regardless of college tier, city, family income, or access to coaching. We do this by publishing free, handwritten, exam-focused resources.</p>
+    </div>
+    <div class="ba-card">
+      <span class="ba-num">Our Vision</span>
+      <h3>A Level Playing Field</h3>
+      <p>An India where a student from a small-town engineering college can compete on equal footing with someone from a top-tier institute &mdash; because the right study material is finally free, well-organised, and easy to finish.</p>
+    </div>
+  </div>
+
+  <h2>What We Stand For</h2>
+  <div class="ba-grid-3">
+    <div class="ba-card">
+      <span class="ba-num">Principle 01</span>
+      <h3>Free, Always.</h3>
+      <p>Every note, PYQ solution, and strategy guide is and will remain 100% free. No premium tiers. No &ldquo;unlock full PDF&rdquo; gimmicks.</p>
+    </div>
+    <div class="ba-card">
+      <span class="ba-num">Principle 02</span>
+      <h3>Exam-Honest</h3>
+      <p>We don't reproduce textbooks. Every note is filtered through one question: <em>Does this actually get asked in GATE ECE?</em> If not, it doesn't make the cut.</p>
+    </div>
+    <div class="ba-card">
+      <span class="ba-num">Principle 03</span>
+      <h3>Short Enough to Finish</h3>
+      <p>We'd rather give you a 40-page PDF you finish in a week than a 400-page one you abandon in ten days. Brevity is respect for your time.</p>
+    </div>
+    <div class="ba-card">
+      <span class="ba-num">Principle 04</span>
+      <h3>Real Experience</h3>
+      <p>Every piece of content is written or reviewed by someone who has actually attempted GATE ECE. No generic content writers. No AI-generated fluff.</p>
+    </div>
+    <div class="ba-card">
+      <span class="ba-num">Principle 05</span>
+      <h3>Student-First</h3>
+      <p>We don't chase clicks or publish clickbait. If it doesn't help you study better, it doesn't get published &mdash; even if it would get more traffic.</p>
+    </div>
+    <div class="ba-card">
+      <span class="ba-num">Principle 06</span>
+      <h3>Open to Correction</h3>
+      <p>If you spot a mistake in any of our notes, email us. We'll fix it, credit you, and update the PDF. We'd rather be corrected than confidently wrong.</p>
+    </div>
+  </div>
+
+  <h2>Why &ldquo;Berojgar&rdquo;?</h2>
+  <p>Every engineering student in India knows the word <em>berojgar</em>. It's what relatives whisper at weddings. It's the fear that shows up in your head at 2 a.m. during your final year. It's the reason most of us are preparing for GATE in the first place.</p>
+  <p>We could have picked a safer, more corporate name. But we chose <strong>Berojgar Academy</strong> on purpose &mdash; because the name is a reminder of what's at stake, and a promise that we're on the side of the student who refuses to let that word become their story.</p>
+  <p>If you're reading this and you're worried about your future &mdash; good. That worry means you care. Now let's turn it into a plan. Start with the <a href="/#weightage" style="color:var(--blue);border-bottom:1px solid var(--blue-tint);font-weight:600;">weightage analysis</a>, pick your first subject, and open the <a href="/#notes-library" style="color:var(--blue);border-bottom:1px solid var(--blue-tint);font-weight:600;">notes library</a>.</p>
+
+  <div class="ba-sister">
+    <span class="ba-sister-badge">Also From Us</span>
+    <div style="flex: 1; min-width: 250px;">
+      <h3>Not sure if GATE is the only path for you?</h3>
+      <p>We've built a companion resource for engineering graduates exploring <em>all</em> their options &mdash; higher studies, private-sector roles, skill-based careers, and PSU routes that don't depend on a single exam. Same team, same no-nonsense approach.</p>
+      <a href="https://berojgardegreewala.vercel.app/" target="_blank" rel="noopener">Explore the Graduate Career Hub &rarr;</a>
+    </div>
+  </div>
+
+  <h2>Get in Touch</h2>
+  <p>Whether it's a correction, a collaboration idea, a request for a new subject, or just a thank-you note &mdash; we'd love to hear from you. We try to reply within 48 hours.</p>
+  
+  <div class="ba-contact-grid">
+    <div class="ba-contact-item">
+      <h3>Reach the Team</h3>
+      <ul class="ba-list">
+        <li><span class="ba-ico">Email</span> <a href="mailto:hello@berojgaracademy.in">hello@berojgaracademy.in</a></li>
+        <li><span class="ba-ico">Support</span> <a href="mailto:support@berojgaracademy.in">support@berojgaracademy.in</a></li>
+        <li><span class="ba-ico">Instagram</span> <a href="https://www.instagram.com/berojgaracademy/" target="_blank" rel="noopener">@berojgaracademy</a></li>
+        <li><span class="ba-ico">Facebook</span> <a href="https://www.facebook.com/profile.php?id=61594085251510" target="_blank" rel="noopener">Berojgar Academy Page</a></li>
+      </ul>
+    </div>
+    <div class="ba-contact-item">
+      <h3>What We Can &amp; Can't Do</h3>
+      <ul class="ba-list">
+        <li><span class="ba-badge-yes">Yes</span> Reporting errors in notes or PYQ solutions</li>
+        <li><span class="ba-badge-yes">Yes</span> Suggesting new subjects or topics to cover</li>
+        <li><span class="ba-badge-yes">Yes</span> Guest contributions from GATE-qualified engineers</li>
+        <li><span class="ba-badge-no">No</span> Solving individual doubts over email (tiny team)</li>
+        <li><span class="ba-badge-no">No</span> Paid mentorship or personal coaching</li>
+      </ul>
+    </div>
+  </div>
+
+  <div style="text-align: center; margin-top: 48px;">
+    <a href="/" class="ba-btn">&#8592; Back to Homepage</a>
+  </div>
+
+</div>

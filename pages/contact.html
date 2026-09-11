@@ -1,0 +1,478 @@
+<style>
+  /* ==========================================================================
+     BerojgarAcademy - Contact Page Styling (Engineered for gate.xml theme)
+     Compatible with Light / Dark Mode & Fluid Responsive Layouts
+     ========================================================================== */
+  .ba-contact {
+    font-family: var(--sans, 'Inter', system-ui, -apple-system, sans-serif);
+    color: var(--ink, #0F172A);
+    line-height: 1.72;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 10px 4px 40px;
+  }
+
+  .ba-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--rust, #C4531D);
+    background: var(--rust-tint, #FFF7ED);
+    border: 1px solid var(--rust, #C4531D);
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 20px;
+  }
+  .ba-eyebrow::before {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--rust, #C4531D);
+  }
+
+  .ba-contact h1, .ba-contact h2, .ba-contact h3 {
+    font-family: var(--serif, 'Newsreader', Georgia, serif);
+    font-weight: 600;
+    line-height: 1.22;
+    color: var(--ink, #0F172A);
+    letter-spacing: -0.015em;
+  }
+  .ba-contact h1 {
+    font-size: clamp(30px, 4.5vw, 46px);
+    margin: 0 0 20px 0;
+    line-height: 1.18;
+  }
+  .ba-contact h2 {
+    font-size: 26px;
+    margin: 52px 0 20px 0;
+    border-bottom: 2.5px solid var(--rust, #C4531D);
+    display: inline-block;
+    padding-bottom: 4px;
+  }
+  .ba-contact h3 {
+    font-size: 19px;
+    margin: 0 0 8px 0;
+  }
+  .ba-contact p {
+    font-size: 16.5px;
+    color: var(--ink-70, #3D4759);
+    margin: 0 0 22px 0;
+  }
+  .ba-contact .ba-lead {
+    font-size: 19px;
+    color: var(--ink, #0F172A);
+    font-weight: 500;
+    line-height: 1.62;
+    margin-bottom: 28px;
+  }
+  .ba-contact .ba-highlight {
+    background: linear-gradient(120deg, var(--blue-tint, #EFF6FF) 0%, var(--blue-tint, #EFF6FF) 100%);
+    background-repeat: no-repeat;
+    background-size: 100% 45%;
+    background-position: 0 88%;
+    padding: 0 4px;
+    color: var(--ink, #0F172A);
+    font-weight: 600;
+  }
+  .ba-contact a {
+    color: var(--blue, #2563EB);
+    text-decoration: none;
+    border-bottom: 1px solid var(--blue-tint, #EFF6FF);
+    transition: border-color 0.15s ease;
+  }
+  .ba-contact a:hover {
+    border-color: var(--blue, #2563EB);
+  }
+
+  /* Grid Layouts */
+  .ba-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin: 28px 0;
+  }
+  .ba-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 28px 0;
+  }
+  @media (max-width: 768px) {
+    .ba-grid-2, .ba-grid-3 { grid-template-columns: 1fr; gap: 16px; }
+  }
+
+  /* Method Cards */
+  .ba-method-card {
+    background: var(--paper-raised, #FFFFFF);
+    border: 1px solid var(--line, #CBD5E1);
+    border-radius: var(--radius-lg, 6px);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .ba-method-card:hover {
+    border-color: var(--blue, #2563EB);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+  }
+  .ba-method-card .ba-ico {
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 11px;
+    color: var(--rust, #C4531D);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .ba-method-card h3 {
+    font-size: 18px;
+    margin: 0;
+  }
+  .ba-method-card p {
+    font-size: 14px;
+    color: var(--ink-50, #6B7488);
+    margin: 0;
+    line-height: 1.5;
+  }
+  .ba-method-card a {
+    color: var(--blue, #2563EB);
+    font-weight: 600;
+    font-size: 14.5px;
+    border-bottom: 1px solid var(--blue-tint, #EFF6FF);
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 4px;
+    word-break: break-all;
+  }
+  .ba-method-card a:hover {
+    border-color: var(--blue, #2563EB);
+  }
+
+  /* FAQ items */
+  .ba-faq-card {
+    background: var(--paper-raised, #FFFFFF);
+    border: 1px solid var(--line, #CBD5E1);
+    border-radius: var(--radius-lg, 6px);
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    transition: border-color 0.2s ease;
+  }
+  .ba-faq-card:hover {
+    border-color: var(--blue, #2563EB);
+  }
+  .ba-faq-card h3 {
+    font-size: 17.5px;
+    margin: 0 0 6px 0;
+    color: var(--ink, #0F172A);
+  }
+  .ba-faq-card p {
+    font-size: 14.5px;
+    margin: 0;
+    color: var(--ink-70, #3D4759);
+    line-height: 1.62;
+  }
+
+  /* Callout & Warning */
+  .ba-callout {
+    background: var(--blue-tint, #EFF6FF);
+    border-left: 4px solid var(--blue, #2563EB);
+    padding: 22px 26px;
+    margin: 32px 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .ba-callout h3 {
+    font-size: 17.5px;
+    margin-bottom: 10px;
+    color: var(--blue, #2563EB);
+  }
+  .ba-callout p {
+    font-size: 14.5px;
+    margin-bottom: 10px;
+    color: var(--ink-70, #3D4759);
+  }
+  .ba-callout p:last-child {
+    margin-bottom: 0;
+  }
+  .ba-callout ul {
+    margin: 8px 0 0 18px;
+    padding: 0;
+    font-size: 14.5px;
+    color: var(--ink-70, #3D4759);
+  }
+  .ba-callout li {
+    margin-bottom: 8px;
+    line-height: 1.55;
+  }
+
+  .ba-warning {
+    background: var(--rust-tint, #FFF7ED);
+    border-left: 4px solid var(--rust, #C4531D);
+    padding: 22px 26px;
+    margin: 32px 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .ba-warning h3 {
+    font-size: 17.5px;
+    margin-bottom: 10px;
+    color: var(--rust, #C4531D);
+  }
+  .ba-warning p {
+    font-size: 14.5px;
+    margin-bottom: 10px;
+    color: var(--ink-70, #3D4759);
+  }
+  .ba-warning p:last-child {
+    margin-bottom: 0;
+  }
+  .ba-warning ul {
+    margin: 8px 0 0 18px;
+    padding: 0;
+    font-size: 14.5px;
+    color: var(--ink-70, #3D4759);
+  }
+  .ba-warning li {
+    margin-bottom: 8px;
+    line-height: 1.55;
+  }
+
+  /* Code Template Box */
+  .ba-template-wrap {
+    position: relative;
+    margin: 24px 0;
+  }
+  .ba-template-bar {
+    background: var(--ink, #0F172A);
+    color: var(--paper, #F8FAFC);
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 8px 16px;
+    border-radius: 6px 6px 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .ba-template {
+    background: var(--paper-raised, #FFFFFF);
+    border: 1px solid var(--line, #CBD5E1);
+    border-top: none;
+    border-radius: 0 0 6px 6px;
+    padding: 22px 24px;
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--ink-70, #3D4759);
+    white-space: pre-wrap;
+    word-wrap: break-word;
+  }
+  .ba-template strong {
+    color: var(--rust, #C4531D);
+  }
+
+  /* Sister Banner */
+  .ba-sister {
+    background: var(--rust-tint, #FFF7ED);
+    border: 1px solid var(--rust, #C4531D);
+    border-radius: 8px;
+    padding: 26px;
+    margin: 40px 0;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .ba-sister-badge {
+    background: var(--rust, #C4531D);
+    color: #FFFFFF;
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    flex-shrink: 0;
+  }
+  .ba-sister h3 {
+    margin: 0 0 6px 0;
+    font-size: 18px;
+  }
+  .ba-sister p {
+    font-size: 14.5px;
+    margin-bottom: 14px;
+    color: var(--ink-70, #3D4759);
+  }
+  .ba-sister a {
+    color: var(--rust, #C4531D);
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1.5px solid var(--rust, #C4531D);
+    font-size: 13.5px;
+    font-family: var(--mono, 'JetBrains Mono', monospace);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s ease;
+  }
+  .ba-sister a:hover {
+    color: var(--ink, #0F172A);
+    border-color: var(--ink, #0F172A);
+  }
+
+  /* Button */
+  .ba-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 26px;
+    background: var(--ink, #0F172A);
+    color: var(--paper, #FFFFFF) !important;
+    text-decoration: none !important;
+    border-radius: var(--radius, 2px);
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    transition: background 0.2s, border-color 0.2s, transform 0.15s;
+    border: 1.5px solid var(--ink, #0F172A);
+  }
+  .ba-btn:hover {
+    background: var(--blue, #2563EB);
+    border-color: var(--blue, #2563EB);
+    color: #FFFFFF !important;
+    transform: translateY(-1px);
+  }
+</style>
+
+<div class="ba-contact">
+
+  <div style="text-align: left;">
+    <span class="ba-eyebrow">Contact &amp; Support</span>
+  </div>
+
+  <h1>We actually read every email.</h1>
+  
+  <p class="ba-lead">Got a correction, a collaboration idea, or just want to say hi? Great. Before you hit send, please read this page &mdash; it'll save you time and help us reply faster.</p>
+
+  <h2>How to Reach Us</h2>
+  <p>Pick the channel that fits your message best. We try to respond within <span class="ba-highlight">48 hours</span> on working days.</p>
+
+  <div class="ba-grid-3">
+    <div class="ba-method-card">
+      <span class="ba-ico">Primary</span>
+      <h3>General Enquiries</h3>
+      <p>For collaborations, feedback, feature requests, or just to say hello.</p>
+      <a href="mailto:hello@berojgaracademy.in">hello@berojgaracademy.in</a>
+    </div>
+    <div class="ba-method-card">
+      <span class="ba-ico">Support</span>
+      <h3>Broken Links &amp; Errors</h3>
+      <p>Found a dead PDF link, a typo in the notes, or a wrong PYQ solution?</p>
+      <a href="mailto:support@berojgaracademy.in">support@berojgaracademy.in</a>
+    </div>
+    <div class="ba-method-card">
+      <span class="ba-ico">Social</span>
+      <h3>Quick Shout-outs</h3>
+      <p>For quick messages, updates, or to see what we're up to lately.</p>
+      <a href="https://www.instagram.com/berojgaracademy/" target="_blank" rel="noopener">Instagram: @berojgaracademy &rarr;</a>
+      <a href="https://www.facebook.com/profile.php?id=61594085251510" target="_blank" rel="noopener">Facebook Page &rarr;</a>
+    </div>
+  </div>
+
+  <h2>Before You Email &mdash; Please Check</h2>
+  <p>We get hundreds of messages every week. Many of them are answered on the site already. A quick check below might save you the email entirely.</p>
+
+  <div class="ba-faq-card">
+    <h3>Are the notes really free?</h3>
+    <p>Yes. Every PDF, PYQ, and strategy guide on Berojgar Academy is 100% free. There is no premium tier, no hidden paywall, and no &ldquo;unlock full version&rdquo; trick. If someone is selling our notes, please report it to us.</p>
+  </div>
+  
+  <div class="ba-faq-card">
+    <h3>Where do I download the notes?</h3>
+    <p>Head to the <a href="/#notes-library">Notes Library</a> on the homepage. Every subject has an accordion with direct PDF links. Google Drive links open in the Drive viewer &mdash; click the download icon there to save a copy.</p>
+  </div>
+  
+  <div class="ba-faq-card">
+    <h3>Can you solve my doubt over email?</h3>
+    <p>We genuinely wish we could, but we're a tiny team and don't have the bandwidth to answer individual doubts. For concept-level help, we recommend the <a href="https://physics.stackexchange.com/" target="_blank" rel="noopener">Physics Stack Exchange</a>, <a href="https://www.reddit.com/r/GATEoverflow/" target="_blank" rel="noopener">r/GATEoverflow</a>, or your college professors.</p>
+  </div>
+  
+  <div class="ba-faq-card">
+    <h3>Do you offer paid mentorship or coaching?</h3>
+    <p>No. Berojgar Academy is and will remain a free, non-commercial project. We don't sell courses, one-on-one mentorship, or &ldquo;premium&rdquo; study plans. If you see anyone claiming to represent us for paid services, it isn't us.</p>
+  </div>
+
+  <h2>Help Us Help You &mdash; What to Include</h2>
+  <p>If your email is about a specific note, PDF, or error, including the details below will help us investigate and patch it much faster:</p>
+
+  <div class="ba-template-wrap">
+    <div class="ba-template-bar">
+      <span>&#9998; Quick Error Report Format</span>
+      <span>Copy &amp; Paste into Email</span>
+    </div>
+    <div class="ba-template"><strong>Subject:</strong> [Short description &mdash; e.g., &ldquo;Typo in Network Theory Part 3, page 12&rdquo;]
+
+<strong>Which note / PDF:</strong> [e.g., &ldquo;Control Systems Part 2&rdquo;]
+<strong>Page / Section:</strong> [e.g., &ldquo;Page 14, question 3(b)&rdquo;]
+<strong>What's wrong:</strong> [e.g., &ldquo;The formula shows R/L but should be L/R&rdquo;]
+<strong>Suggested fix (if any):</strong> [e.g., &ldquo;Should read &tau; = L/R&rdquo;]
+
+<strong>Your name (optional):</strong> [We credit corrections if you'd like]</div>
+  </div>
+
+  <div class="ba-callout">
+    <h3>&#128236; Response Time Expectations</h3>
+    <p>We're a small team of engineers who also have day jobs. Here's what to realistically expect:</p>
+    <ul>
+      <li><strong>Error reports:</strong> Usually within 24&ndash;48 hours. If the fix is valid, we'll update the PDF and credit you.</li>
+      <li><strong>General feedback:</strong> Within 2&ndash;3 working days.</li>
+      <li><strong>Collaboration proposals:</strong> Within a week. Please include a short pitch.</li>
+      <li><strong>Doubt-solving requests:</strong> We won't be able to help, sorry. Please use the community resources listed above.</li>
+    </ul>
+  </div>
+
+  <div class="ba-warning">
+    <h3>&#9888;&#65039; A Note on What We Can't Help With</h3>
+    <p>To set expectations clearly &mdash; we <strong>cannot</strong> respond to:</p>
+    <ul>
+      <li>Requests to solve individual homework or PYQ doubts over email</li>
+      <li>Demands for &ldquo;urgent&rdquo; replies (we're not a customer support desk)</li>
+      <li>Messages asking for paid mentorship, courses, or &ldquo;guaranteed selection&rdquo; plans</li>
+      <li>Bulk PDF requests for redistribution &mdash; the links on the site are already public</li>
+    </ul>
+  </div>
+
+  <h2>Want to Contribute?</h2>
+  <p>If you're a GATE-qualified engineer or a current topper and want to contribute notes, strategy posts, or PYQ solutions to Berojgar Academy &mdash; we'd love to hear from you. All contributors are credited by name.</p>
+  <p>Send a short email to <a href="mailto:hello@berojgaracademy.in">hello@berojgaracademy.in</a> with your GATE score/rank, the subject(s) you'd like to contribute to, and a sample of your notes.</p>
+
+  <div class="ba-sister">
+    <span class="ba-sister-badge">Also From Us</span>
+    <div style="flex: 1; min-width: 250px;">
+      <h3>Exploring options beyond GATE?</h3>
+      <p>Not every engineer's path goes through GATE. We've built a companion resource for graduates exploring higher studies, private-sector roles, skill-based careers, and PSU routes that don't depend on a single exam. Same team, same no-nonsense approach.</p>
+      <a href="https://berojgardegreewala.vercel.app/" target="_blank" rel="noopener">Explore the Graduate Career Hub &rarr;</a>
+    </div>
+  </div>
+
+  <h2>Still Here? Let's Talk.</h2>
+  <p>If you've read this far, you're clearly the kind of thoughtful student we built Berojgar Academy for. Drop us a line &mdash; we promise to read it.</p>
+
+  <div style="text-align: center; margin-top: 36px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;">
+    <a href="mailto:hello@berojgaracademy.in" class="ba-btn">&#9993; Send Us an Email</a>
+    <a href="/" class="ba-btn" style="background:transparent;color:var(--ink)!important;border-color:var(--line);">&#8592; Back to Homepage</a>
+  </div>
+
+</div>
