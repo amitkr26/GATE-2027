@@ -1115,13 +1115,25 @@ try {
   if (localStorage.getItem('theme-pref') === 'dark') {
     document.documentElement.setAttribute('data-theme', 'dark');
   }
+  if (window.location.pathname === '/' || window.location.pathname === '') {
+    document.documentElement.classList.add('is-homepage');
+  }
 } catch(e) {}
 </script>
+<b:if cond='data:view.isHomepage or data:blog.url == data:blog.homepageUrl'>
+<style>
+.non-home-wrap { display: none !important; }
+</style>
+<b:else/>
+<style>
+#homepage-blueprint { display: none !important; }
+</style>
+</b:if>
 </head>
 
 
 
-<body expr:class='data:blog.pageType + (data:view.isHomepage ? \" is-homepage\" : \"\")'>
+<body expr:class='data:blog.pageType'>
 
 <a class='visually-hidden' href='#main-content' style='position:absolute;left:-9999px'>Skip to main content</a>
 
@@ -1231,13 +1243,13 @@ try {
 
     <li><a href='https://berojgaracademy.vercel.app/analytics.html' style='color:#059669;font-weight:700' target='_blank'>2027 Analytics &#8599;</a></li>
 
-    <li><a expr:href='data:blog.homepageUrl + "#subjects"'>Subjects &amp; Notes</a></li>
+    <li><a href="/#subjects">Subjects &amp; Notes</a></li>
 
-    <li><a expr:href='data:blog.homepageUrl + "#syllabus"'>Syllabus Coverage</a></li>
+    <li><a href="/#syllabus">Syllabus Coverage</a></li>
 
-    <li><a expr:href='data:blog.homepageUrl + "#weightage"'>Weightage Intelligence</a></li>
+    <li><a href="/#weightage">Weightage Intelligence</a></li>
 
-    <li><a expr:href='data:blog.homepageUrl + "#roadmap"'>Prep Roadmap</a></li>
+    <li><a href="/#roadmap">Prep Roadmap</a></li>
 
     <li><a href='/search/label/PYQ'>PYQ Archive</a></li>
 
