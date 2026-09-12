@@ -514,7 +514,7 @@ def sanitize_manifest():
     # (Exam Subject Q.k -> Dataset Q.(10+k))
     MAPPINGS_2018 = {
         "GATE_2018_Q42": { # Exam Q.32 ROM Array
-            "asset_path": "08_VISUAL_ASSETS/2018/MAIN/GATE_2018_MAIN_Q32_CLASS_V3_MATH_EXPRESSION.png",
+            "asset_path": "08_VISUAL_ASSETS/2018/Communications/Q032.png",
             "visual_class": "CLASS_V4_CIRCUIT_SCHEMATIC",
             "subject": "Digital Circuits",
             "topic": "Semiconductor Memories (ROM/RAM)",
@@ -523,7 +523,7 @@ def sanitize_manifest():
             "notes": "2x2 ROM array circuit diagram with word lines and bit lines."
         },
         "GATE_2018_Q45": { # Exam Q.35 Capacitor V_C
-            "asset_path": "08_VISUAL_ASSETS/2018/MAIN/GATE_2018_MAIN_Q35_CLASS_V4_CIRCUIT_SCHEMATIC.png",
+            "asset_path": "08_VISUAL_ASSETS/2018/Network_Theory/Q035.png",
             "visual_class": "CLASS_V4_CIRCUIT_SCHEMATIC",
             "subject": "Networks",
             "topic": "Transient Analysis",
@@ -532,7 +532,7 @@ def sanitize_manifest():
             "notes": "Capacitor V_C circuit schematic."
         },
         "GATE_2018_Q46": { # Exam Q.36 Loop current circuit
-            "asset_path": "08_VISUAL_ASSETS/2018/MAIN/GATE_2018_MAIN_Q36_CLASS_V4_CIRCUIT_SCHEMATIC.png",
+            "asset_path": "08_VISUAL_ASSETS/2018/Analog_Circuits/Q036.png",
             "visual_class": "CLASS_V4_CIRCUIT_SCHEMATIC",
             "subject": "Networks",
             "topic": "Basic Circuit Analysis & Laws",
@@ -541,7 +541,7 @@ def sanitize_manifest():
             "notes": "Loop current circuit schematic."
         },
         "GATE_2018_Q52": { # Exam Q.42 Bode plot
-            "asset_path": "08_VISUAL_ASSETS/2018/MAIN/GATE_2018_MAIN_Q42_CLASS_V4_CIRCUIT_SCHEMATIC.png",
+            "asset_path": "08_VISUAL_ASSETS/2018/Digital_Circuits/Q042.png",
             "visual_class": "CLASS_V5_COMPLEX_GRAPH",
             "subject": "Control Systems",
             "topic": "Frequency Domain Analysis",
@@ -550,7 +550,7 @@ def sanitize_manifest():
             "notes": "Bode magnitude and phase plots for G(s)."
         },
         "GATE_2018_Q56": { # Exam Q.46 D Flip-Flop
-            "asset_path": "08_VISUAL_ASSETS/GATE_2018_Q56.png",
+            "asset_path": "08_VISUAL_ASSETS/2018/Digital_Circuits/Q056.png",
             "visual_class": "CLASS_V4_CIRCUIT_SCHEMATIC",
             "subject": "Digital Circuits",
             "topic": "Sequential Circuits & Timing",
@@ -559,7 +559,7 @@ def sanitize_manifest():
             "notes": "Positive edge-triggered D Flip-Flop circuit schematic."
         },
         "GATE_2018_Q57": { # Exam Q.47 Logic Gates
-            "asset_path": "08_VISUAL_ASSETS/GATE_2018_Q57.png",
+            "asset_path": "08_VISUAL_ASSETS/2018/Digital_Circuits/Q057.png",
             "visual_class": "CLASS_V4_CIRCUIT_SCHEMATIC",
             "subject": "Digital Circuits",
             "topic": "CMOS Logic Families",
@@ -568,7 +568,7 @@ def sanitize_manifest():
             "notes": "nMOS pull-down logic gates circuit diagram."
         },
         "GATE_2018_Q63": { # Exam Q.53 Resistor network R1=1, R2=2, R3=3
-            "asset_path": "08_VISUAL_ASSETS/2018/MAIN/GATE_2018_MAIN_Q53_CLASS_V4_CIRCUIT_SCHEMATIC.png",
+            "asset_path": "08_VISUAL_ASSETS/2018/Electronic_Devices/Q053.png",
             "visual_class": "CLASS_V4_CIRCUIT_SCHEMATIC",
             "subject": "Networks",
             "topic": "Two-Port Networks",
@@ -577,7 +577,7 @@ def sanitize_manifest():
             "notes": "Two-port resistive network schematic."
         },
         "GATE_2018_Q64": { # Exam Q.54 Reconstruction filter H(f)
-            "asset_path": "08_VISUAL_ASSETS/2018/MAIN/GATE_2018_MAIN_Q54_CLASS_V4_CIRCUIT_SCHEMATIC.png",
+            "asset_path": "08_VISUAL_ASSETS/2018/Electronic_Devices/Q054.png",
             "visual_class": "CLASS_V4_CIRCUIT_SCHEMATIC",
             "subject": "Communications",
             "topic": "Sampling & Reconstruction",

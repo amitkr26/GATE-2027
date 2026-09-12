@@ -401,7 +401,7 @@
 
 > Choose the most appropriate word from the options given below to complete the following sentence: The principal presented the chief guest with a _______ as token of appreciation. (A) momento (B) memento (C) momentum (D) moment
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q1.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q001.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -422,7 +422,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q2.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q002.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -443,7 +443,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q3.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q003.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -464,7 +464,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q4.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q004.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -485,7 +485,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q5.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q005.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -506,7 +506,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q6.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q006.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -527,7 +527,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q7.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q007.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -548,7 +548,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q8.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q008.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -569,7 +569,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q9.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q009.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -590,7 +590,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q10.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q010.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -611,7 +611,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q1.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q001.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -632,7 +632,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q2.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q002.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -653,7 +653,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q3.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q003.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -674,7 +674,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q4.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q004.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -695,7 +695,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q5.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q005.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -716,7 +716,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q6.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q006.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -737,7 +737,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q7.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q007.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -758,7 +758,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q8.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q008.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -779,7 +779,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q9.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q009.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -800,7 +800,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q10.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q010.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -821,7 +821,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q1.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q001.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -842,7 +842,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q2.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q002.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -863,7 +863,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q3.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q003.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -884,7 +884,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q4.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q004.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -905,7 +905,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q5.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q005.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -926,7 +926,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q6.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q006.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -947,7 +947,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q7.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q007.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -968,7 +968,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q8.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q008.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -989,7 +989,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q9.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q009.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1010,7 +1010,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q10.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q010.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1178,7 +1178,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q1.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q001.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1199,7 +1199,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q2.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q002.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1220,7 +1220,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q3.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q003.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1241,7 +1241,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q4.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q004.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1262,7 +1262,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q5.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q005.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1283,7 +1283,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q6.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q006.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1304,7 +1304,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q7.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q007.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1325,7 +1325,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q8.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q008.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1346,7 +1346,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q9.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q009.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1367,7 +1367,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q10.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q010.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1388,7 +1388,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q1.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q001.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1409,7 +1409,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q2.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q002.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1430,7 +1430,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q3.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q003.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1451,7 +1451,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q4.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q004.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1472,7 +1472,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q5.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q005.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1493,7 +1493,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q6.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q006.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1514,7 +1514,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q7.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q007.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1535,7 +1535,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q8.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q008.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1556,7 +1556,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q9.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q009.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1577,7 +1577,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q10.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q010.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1768,7 +1768,7 @@
 
 > The strategies that the company ______ to sell its products _______ house-to-house marketing. (A) use, includes (B) uses, include (C) used, includes (D) uses, including
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q1.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q001.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1789,7 +1789,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q2.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q002.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1810,7 +1810,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q3.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q003.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1831,7 +1831,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q4.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q004.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1852,7 +1852,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q5.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q005.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1873,7 +1873,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q6.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q006.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1894,7 +1894,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q7.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q007.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1915,7 +1915,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q8.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q008.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1936,7 +1936,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q9.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q009.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1957,7 +1957,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q10.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q010.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2463,7 +2463,7 @@
 
 > General Aptitude : Numerical Ability Which one of the following options represents the given graph? M C L B D I J A K F G f x ( ) 0 x ] (A) 2 ( ) 2 x f x x - = (B) ( ) 2 x f x x - = (C) ( ) 2 x f x x - = (D) ( ) 2 x f x x - =
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q07_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/General_Aptitude/Q007.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2633,7 +2633,7 @@
 
 > Identify the option that has the most appropriate sequence such that a coherent paragraph is formed : P. Over time, such adaptations lead to significant evolutionary changes with the potential to shape the development of new species. Q. In natural world, organisms constantly adapt to their environments in response to challenges and opportunities. ( ) f x (0,1) (0, 1) - x ( ) f x (0,1) (0, 1) - x ( ) f x (1,0) ( 1,0) - x ( ) f x (1,0) (0, 1) - x ] R. This process of adaptation is driven by the principle of natural selection, where favorable traits increase an organism's chances of survival and reproduction. S. As environments change, organisms that can adapt their behavior, structure and physiology to such changes are more likely to survive. (A) P Q R S → → → (B) Q S R P →→ → (C) R S Q P →→ → (D) S P R Q → → →
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q06_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/General_Aptitude/Q006.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3164,7 +3164,7 @@
 
 > Which one of the following plots represents ( ) , x f x x =- whe re x is a non-zero real number? Note : The figures shown are representative. (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q05_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/General_Aptitude/Q005.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3229,7 +3229,7 @@
 
 > The figure below has exactly three intersecting line segments with a rectangular portion WXYZ missing. Which one of the following options P, Q, R and S is the missing portion WXYZ? (P) (Q) (R) (S) (A) P (B) Q (C) R (D) S
 
-![Diagram](../../08_VISUAL_ASSETS/2026/MAIN/GATE_2026_MAIN_Q03_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2026/General_Aptitude/Q003.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage

@@ -313,6 +313,17 @@ def build_book():
                         manifest_map[r["question_id"]] = full_p
     print(f"    Loaded {len(manifest_map)} verified diagram assets from manifest.")
 
+    card_map = {}
+    path_map_csv = os.path.join(PROJECT_ROOT, "08_VISUAL_ASSETS", "IMAGE_PATH_MAP.csv")
+    if os.path.exists(path_map_csv):
+        with open(path_map_csv, "r", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                np = r["new_path"]
+                if not np.endswith("_diagram.png") and not np.endswith("_clean.png"):
+                    full_p = os.path.join(PROJECT_ROOT, np)
+                    if os.path.exists(full_p):
+                        card_map[r["question_id"]] = full_p
+
     solutions = {}
     for sf in sorted(glob.glob(os.path.join(SOLUTIONS_DIR, "*.md"))):
         with open(sf, "r", encoding="utf-8", errors="ignore") as fp:
@@ -875,17 +886,9 @@ def build_book():
                 has_clean_text = bool(q_text and not q_text.startswith("[GATE ") and "Standard GATE" not in q_text and len(q_text) > 30)
 
                 if not has_clean_text:
-                    if year == "2015":
-                        sp = "S1" if "1" in session else ("S2" if "2" in session else "S3")
-                        p = os.path.join(PROJECT_ROOT, "08_VISUAL_ASSETS", f"GATE_2015_{sp}_Q{q_num}.png")
-                        if os.path.exists(p) and os.path.getsize(p) > 2000: screenshot_path = p
-                    elif year == "2017":
-                        sp = "S1" if "1" in session else "S2"
-                        p = os.path.join(PROJECT_ROOT, "08_VISUAL_ASSETS", f"GATE_2017_{sp}_Q{q_num}.png")
-                        if os.path.exists(p) and os.path.getsize(p) > 2000: screenshot_path = p
-                    elif year == "2019":
-                        p = os.path.join(PROJECT_ROOT, "08_VISUAL_ASSETS", f"GATE_2019_Single_Session_Q{q_num}.png")
-                        if os.path.exists(p) and os.path.getsize(p) > 2000: screenshot_path = p
+                    p = card_map.get(q_id)
+                    if p and os.path.exists(p) and os.path.getsize(p) > 2000:
+                        screenshot_path = p
 
                 # Manifest diagram
                 manifest_diagram = manifest_map.get(q_id)

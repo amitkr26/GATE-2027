@@ -48,7 +48,7 @@
 
 > The i-v characteristics of the diode in the circuit given below are {{ {{ { < ≥ - = V 7.0 , A 0 V 7.0 , A 500 7.0 v v v i + 1kΩ 10V - i + - v The current in the circuit is (A) 10 mA (B) 9.3 mA (C) 6.67 mA (D) 6.2 mA
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q08_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Analog_Circuits/Q008.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -71,7 +71,7 @@
 
 > In the voltage regulator shown below, I V is the unregulated input at 15 V. Assume 0.7V BE V = and the base current is negligible for both the BJTs. If the regulated output 0 V is 9 V, the value of 2 R is_____ . Ω
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q40_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Analog_Circuits/Q040.png)
 
 > **Official Answer Key:** `1`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -94,7 +94,7 @@
 
 > Analog Electronics : Diode Circuits & Applications In the circuit shown below, 1 2 and D D are silicon diodes with cut-in voltage of 0.7 V. and IN OUT V V are inp ut and output voltages in volts. The transfer characteristic is 1 R 2 R + – EE V EE V - 3 R + – 1 R 2 R 3 R 4 R out V EE V EE V - EE V EE V in V + – 1 O V 2 O V 1 kΩ VOUT D1 D2 VIN +– 1 V ] (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q40_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Analog_Circuits/Q040.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -119,7 +119,7 @@
 
 > The circuit shown is a - + + + - - +5V -5V Input Output C R1 R2 (A) low pass filter with f3dB = C R R ) ( 1 2 1 + rad/s (B) high pass filter with f3dB = C R1 1 rad/s (C) low pass filter with f3dB = C R1 1 rad/s (D) high pass filter with f3dB = C R R ) ( 1 2 1 + rad/s
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q41_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Analog_Circuits/Q041.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -142,7 +142,7 @@
 
 > The voltage gain v A of the circuit shown below is vo 13.7 Volts 12kΩ β=100 100kΩ 10kΩ vi C C (A) 200 ≈ v A (B) 100 ≈ v A (C) 20 ≈ v A (D) 10 ≈ v A
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q44_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Analog_Circuits/Q044.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -165,7 +165,7 @@
 
 > In the circuit shown below what is the output voltage (Vout) if a silicon transistor Q and an ideal op-amp are used? +15 V – 15 V 5V 1 kΩ Vout + – Q (A) 15 V (B) 0.7 V (C) 0.7 V (D) 15 V
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q10_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Analog_Circuits/Q010.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -209,7 +209,7 @@
 
 > In the circuit shown below the op-amps are ideal. Then Vout in Volts is (A) 4 (B) 6 (C) 8 (D) 10
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q41_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Analog_Circuits/Q041.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -231,7 +231,7 @@
 
 > In the circuit shown below, Q1 has negligible collector-to-emitter saturation voltage and the diode drops negligible voltage across it under forward bias. If Vcc is +5 V, X and Y are digital signals with 0 V as logic 0 and Vcc as logic 1, then the Boolean expression for Z is (A) Y X (B) Y X (C) Y X (D) XY
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q42_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Analog_Circuits/Q042.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -296,7 +296,7 @@
 
 > In the ac equivalent circuit shown in the figure, if 𝑖𝑖𝑖𝑖𝑖𝑖 is the input current and 𝑅𝑅𝐹𝐹 is very large, the type of feedback is (A) voltage-voltage feedback (B) voltage-current feedback (C) current-voltage feedback (D) current-current feedback RF vout M1 RD RD M2 small signal input iin
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q22_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Analog_Circuits/Q022.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -319,7 +319,7 @@
 
 > In the voltage regulator circuit shown in the figure, the op-amp is ideal. The BJT has VBE = 0.7 V and β = 100, and the zener voltage is 4.7 V. For a regulated output of 9 V, the value of R (in Ω) is _______. 1 kΩ 1 kΩ R VO = 9 V VI = 12 V VZ = 4.7 V + –
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q47_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Analog_Circuits/Q047.png)
 
 > **Official Answer Key:** `1092 to 1094`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -342,7 +342,7 @@
 
 > In the circuit shown, the op-amp has finite input impedance, infinite voltage gain and zero input offset voltage. The output voltage Vout is (A) -I2(R1 + R2) (B) I2 R2 (C) I1 R2 (D) -I1(R1 + R2)
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q48_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Analog_Circuits/Q048.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -365,7 +365,7 @@
 
 > For the amplifier shown in the figure, the BJT parameters are VBE = 0.7 V, β = 200, and thermal voltage VT = 25 mV. The voltage gain (vo/vi) of the amplifier is _______ . vi RE 1 kΩ VCC = +12 V R1 33 kΩ • RC 5 kΩ vo CE 1 mF R2 11 kΩ RS 10 Ω 1 µF 1 µF
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q49_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Analog_Circuits/Q049.png)
 
 > **Official Answer Key:** `‐240 to ‐230`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -386,7 +386,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q40_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S1_Q040_diagram.png)
 
 > **Official Answer Key:** `15`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -407,7 +407,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q41_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S1_Q041_diagram.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -428,7 +428,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q42_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S1_Q042_diagram.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -449,7 +449,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q43_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S1_Q043_diagram.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -470,7 +470,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q44_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S1_Q044_diagram.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -491,7 +491,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q45_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S1_Q045_diagram.png)
 
 > **Official Answer Key:** `25`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -512,7 +512,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q46_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S1_Q046_diagram.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -533,7 +533,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q40_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S2_Q040_diagram.png)
 
 > **Official Answer Key:** `20`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -554,7 +554,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q41_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S2_Q041_diagram.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -575,7 +575,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q42_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S2_Q042_diagram.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -596,7 +596,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q43_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S2_Q043_diagram.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -617,7 +617,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q44_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S2_Q044_diagram.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -638,7 +638,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q45_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S2_Q045_diagram.png)
 
 > **Official Answer Key:** `30`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -659,7 +659,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q46_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S2_Q046_diagram.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -680,7 +680,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q40_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S3_Q040_diagram.png)
 
 > **Official Answer Key:** `25`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -701,7 +701,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q41_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S3_Q041_diagram.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -722,7 +722,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q42_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S3_Q042_diagram.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -743,7 +743,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q43_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S3_Q043_diagram.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -764,7 +764,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q44_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S3_Q044_diagram.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -785,7 +785,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q45_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S3_Q045_diagram.png)
 
 > **Official Answer Key:** `40`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -806,7 +806,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q46_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Analog_Circuits/S3_Q046_diagram.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -829,7 +829,7 @@
 
 > Consider the constant current source shown in the figure below. Let 𝛽 represent the current gain of the transistor. The load current 𝐼0 through RL is (A) 𝐼0 = ቀ 𝛽+1 𝛽ቁ 𝑉𝑟𝑒 𝑓 𝑅 (B) 𝐼0 = ቀ 𝛽 𝛽+1ቁ 𝑉𝑟𝑒𝑓 𝑅 (C) 𝐼0 = ቀ 𝛽+1 𝛽ቁ 𝑉𝑟𝑒 𝑓 2𝑅 (D) 𝐼0 = ቀ 𝛽 𝛽+1ቁ 𝑉𝑟𝑒𝑓 2𝑅 Vref
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q23_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Analog_Circuits/Q023.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -873,7 +873,7 @@
 
 > Consider the oscillator circuit shown in the figure. The function of the network (shown in dotted lines) consisting of the 100 kΩ resistor in series with the two diodes connected back-to-back is to: (A) introduce amplitude stabilization by preventing the op amp from saturating and thus producing sinusoidal oscillations of fixed amplitude (B) introduce amplitude stabilization by forcing the opamp to swing between positive and negative saturation and thus producing square wave oscillations of fixed amplitude (C) introduce frequency stabilization by forcing the circuit to oscillate at a single frequency (D) enable the loop gain to take on a value that produces square wave oscillations
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q25_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Analog_Circuits/Q025.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -896,7 +896,7 @@
 
 > An ideal opamp has voltage sources V1, V3, V5, …, VN-1 connected to the non-inverting input and V2, V4, V6, …, VN connected to the inverting input as shown in the figure below (+VCC = 15 volt, −VCC = −15 volt). The voltages V1, V2, V3, V4, V5, V6,… are 1, − 1/2, 1/3, −1/4, 1/5, −1/6, … volt, respectively. As N approaches infinity, the output voltage (in volt) is ___________
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q50_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Analog_Circuits/Q050.png)
 
 > **Official Answer Key:** `14.9 : 15.5`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -917,7 +917,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q40.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S1_Q040.png)
 
 > **Official Answer Key:** `18`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -938,7 +938,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q41.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S1_Q041.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -959,7 +959,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q42.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S1_Q042.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -980,7 +980,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q43.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S1_Q043.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1001,7 +1001,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q44.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S1_Q044.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1022,7 +1022,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q45.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S1_Q045.png)
 
 > **Official Answer Key:** `24`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1043,7 +1043,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q46.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S1_Q046.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1064,7 +1064,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q40.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S2_Q040.png)
 
 > **Official Answer Key:** `22`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1085,7 +1085,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q41.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S2_Q041.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1106,7 +1106,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q42.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S2_Q042.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1127,7 +1127,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q43.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S2_Q043.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1148,7 +1148,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q44.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S2_Q044.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1169,7 +1169,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q45.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S2_Q045.png)
 
 > **Official Answer Key:** `28`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1190,7 +1190,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q46.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Analog_Circuits/S2_Q046.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1274,7 +1274,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q40.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Analog_Circuits/Q040.png)
 
 > **Official Answer Key:** `24`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1295,7 +1295,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q41.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Analog_Circuits/Q041.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1316,7 +1316,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q42.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Analog_Circuits/Q042.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1337,7 +1337,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q43.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Analog_Circuits/Q043.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1358,7 +1358,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q44.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Analog_Circuits/Q044.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1379,7 +1379,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q45.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Analog_Circuits/Q045.png)
 
 > **Official Answer Key:** `32`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1400,7 +1400,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q46.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Analog_Circuits/Q046.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1423,7 +1423,7 @@
 
 > The components in the circuit shown below are ideal. If the op-amp is in positive feedback and the input voltage iV is a sine wave of amplitude 1 V, the output voltage 0 V is (A) a constant of either +5V or –5V. (B) a non-inverted sine wave of 2 V amplitude. (C) an inverted sine wave of 1 V amplitude. (D) a square wave of 5 V amplitude.
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q18_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Analog_Circuits/Q018.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1446,7 +1446,7 @@
 
 > The base of an npn BJT 1 T has a linear doping profile ( ) B N x as shown below. The base of another npn BJT 2 T has a uniform doping B N of 17 3 10 cm-. All other parameters are identical for both the devices. Assuming that the hole density profile is the same as that of doping, the common - emitter current gain of 2 T is (A) approximately 2.5 times that of 1 T . (B) approximately 2.0 times that of 1 T . (C) approximately 3.0 times that of 1 T . (D) approximately 0.7 times that of 1 T .
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q37_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Analog_Circuits/Q037.png)
 
 > **Official Answer Key:** `2.25`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1469,7 +1469,7 @@
 
 > For the BJT in the amplifier shown below, 0.7V BE V = , 26mV kT q = . Assume that the BJT output resistance 0 ( ) r is very high and the base current is negligible. The capacitors are also assumed to be short circuited at signal frequencies. The input iV is direct coupled. The low frequency voltage gain 0 i V V of the amplifier is (A) 256.42 - (B) 128 .21 - (C) 89. 42 - (D) 178 .85 - 10 V CC V = E R 20 kΩ E C =10 0 F µ 10 V EE V =- 10 k C R = Ω 1 F µ 1 C = iV 10 k L R = Ω 0 V ]
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q44_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Analog_Circuits/Q044.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1555,7 +1555,7 @@
 
 > (MSQ) Analog Electronics An ideal OPAMP circuit with a sinusoidal input is shown in the figure. The 3 dB frequency is the frequency at which the magnitude of the voltage gain decreases by 3 dB from the maximum value. Which of the options is/are correct? (A) The circuit is a low pass filter (B) The 3-dB frequency is 1000 3 rad/s (C) The 3-dB frequency is 1000 rad/s (D) The circuit is a high pass filter
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q26_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Analog_Circuits/Q026.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1578,7 +1578,7 @@
 
 > Analog Electronics For the following circuit with an ideal OPAMP, the difference between the maximum and the minimum values of the capacitor voltage ( ) C V is (A) 15 V (B) 27 V (C) 14 V (D) 13 V
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q41_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Analog_Circuits/Q041.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1601,7 +1601,7 @@
 
 > Analog Electronics A circuit with an ideal OPAMP is shown. The Bode plot for the magnitude (in dB) of the gain transfer function ( ) ( ) ( ) out V in V j A j V j ( ) ω ω= ( ) ω ( ) of the circuit is also provided (here, ω is the angular frequency in rad/sec). The values of R and C are (A) 3k , 1 F R C = Ω =µ (B) 3k , 2 F R C = Ω =µ (C) 1k , 3 F R C = Ω =µ (D) 4k , 1 F R C = Ω =µ
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q42_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Analog_Circuits/Q042.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1624,7 +1624,7 @@
 
 > Analog Electronics A circuit and the characteristics of the diode (D) in it are shown. The ratio of the minimum to the maximum small signal voltage gain out in V V ∂ ∂ is _______. (round off to two decimal places)
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q57_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Analog_Circuits/Q057.png)
 
 > **Official Answer Key:** `0.75`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1647,7 +1647,7 @@
 
 > Analog Electronics Consider the circuit shown with an ideal OPAMP. The output voltage 0 V is _______V. (round off to two decimal places) 1 k R = Ω
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q58_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Analog_Circuits/Q058.png)
 
 > **Official Answer Key:** `-0.5`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1691,7 +1691,7 @@
 
 > In the circuit shown, the 𝑛: 1 step-down transformer and the diodes are ideal. The diodes have no voltage drop in forward biased condition. If the input voltage (in Volts) is 𝑉𝑠(𝑡) = 10sin𝜔𝑡 and the average value of load voltage 𝑉𝐿(𝑡) (in Volts) is 2.5/𝜋 , the value of 𝑛 is ______. (A) 4 (B) 8 (C) 12 (D) 16
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q23_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Analog_Circuits/Q023.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1714,7 +1714,7 @@
 
 > The opamps in the circuit shown are ideal, but have saturation voltages of ±10 V. Assume that the initial inductor current is 0 A. The input voltage (Vi) is a triangular signal with peak voltages of ±2 V and time period of 8 µs. Which one of the following statements is true? (A) V01 is delayed by 2 µs relative to Vi, and V02 is a triangular waveform. (B) V01 is not delayed relative to Vi, and V02 is a trapezoidal waveform. (C) V01 is not delayed relative to Vi, and V02 is a triangular waveform. (D) V01 is delayed by 1 µs relative to Vi, and V02 is a trapezoidal waveform.
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q49_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Analog_Circuits/Q049.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1737,7 +1737,7 @@
 
 > In the circuit below, the opamp is ideal. _ + R1 R R C C R If the circuit is to show sustained oscillations, the respective values of 𝑅1 and the corresponding frequency of oscillation are _____. (A) 29𝑅 and 1 (2𝜋√6𝑅𝐶) ⁄ (B) 2𝑅 and 1 (2𝜋𝑅𝐶) ⁄ (C) 29𝑅 and 1 (2𝜋𝑅𝐶) ⁄ (D) 2𝑅 and 1 (2𝜋√6𝑅𝐶) ⁄
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q50_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Analog_Circuits/Q050.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1760,7 +1760,7 @@
 
 > A simplified small-signal equivalent circuit of a BJT-based amplifier is given below. The small-signal voltage gain 0/ s v v (in V/V) is ______. 2Ω 1Ω 8V X 2Ω 2Ω 2Ω 2Ω 3Ω 9V 1A Ci Li Ri 0.2 5S j + - 0 1 90 V ∠ 0.1 j S - 0.2S (A) L S R R rπ -β + (B) L S R R +β (C) L S R R -β (D) L S R R rπ +β +
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q21_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Analog_Circuits/Q021.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1846,7 +1846,7 @@
 
 > The ideal OP-AMP circuit shown in the Figure produces output voltage 0 V x = when the switch, S is open. Which of the options represents the output voltage when S is closed? (A) x (B) 2 3 x (C) 3 4 x (D) 1 2 x
 
-![Diagram](../../08_VISUAL_ASSETS/2026/MAIN/GATE_2026_MAIN_Q17_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2026/Analog_Circuits/Q017.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1869,7 +1869,7 @@
 
 > A circuit using an ideal OP-AMP is shown in the figure. Which of the following options gives the correct value of the current X I ? (A) 2.0 mA (B) 1.5 mA (C) 3.0 mA (D) 0 mA
 
-![Diagram](../../08_VISUAL_ASSETS/2026/MAIN/GATE_2026_MAIN_Q53_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2026/Analog_Circuits/Q053.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1892,7 +1892,7 @@
 
 > Consider an ideal OP-AMP circuit as shown in the figure. The resistances 1 2 3 4 50k R R R R = = = = Ω The magnitude of the closed loop gain is_______. (rounded off to two decimal places)
 
-![Diagram](../../08_VISUAL_ASSETS/2026/MAIN/GATE_2026_MAIN_Q62_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2026/Analog_Circuits/Q062.png)
 
 > **Official Answer Key:** `2.90 to 3.10`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1938,7 +1938,7 @@
 
 > Analog Electronics : Operational Amplifiers The out in V V of the circuit shown below is (A) 4 3 R R - (B) 4 3 R R (C) 4 3 1 R R + (D) 4 3 1 R R - 1R 2 R CC V EE V - 3 R CC V EE V - 1 R 2 R 3 R CC V EE V - 4 R out V IN V ]
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q39_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Analog_Circuits/Q039.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1961,7 +1961,7 @@
 
 > Analog Electronics : Operational Amplifiers A sample and hold circuit is implemented using a resistive switch and a capacitor with a time constant of 1 s µ. The time for the sampling switch to stay closed to charge a capacitor adequately to a full-scale voltage of 1V with 12-bit accuracy is _______ s µ(rounded off to two decimal places).
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q62_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Analog_Circuits/Q062.png)
 
 > **Official Answer Key:** `8.317`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1984,7 +1984,7 @@
 
 > As shown in the circuit, the initial voltage across the capacitor is 10 V, with the switch being open. The switch is then closed at 𝑡= 0. The total energy dissipated in the ideal Zener diode (𝑉𝑍= 5 𝑉) after the switch is closed (in mJ, rounded off to three decimal places) is __________. 10 kΩ 10 μF 𝑉𝑍= 5 V + − 𝑉(0−) = 10 V 𝑡= 0
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q35_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Analog_Circuits/Q035.png)
 
 > **Official Answer Key:** `0.250 to 0.250`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2030,7 +2030,7 @@
 
 > A BJT is biased in forward active mode. Assume VBE = 0.7 V, kT/q = 25 mV and reverse saturation current IS = 10^-13 A. The transconductance of the BJT (in mA/V) is __________.
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q44_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Analog_Circuits/Q044.png)
 
 > **Official Answer Key:** `5.7 to 5.9`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2094,7 +2094,7 @@
 
 > Analog Electronics : JFET and MOSFET Amplifier with Biasing In the circuit shown below, 1 2 and V V are bias voltages. Based on input and output impedances, the circuit behaves as a (A) voltage controlled voltage source (B) voltage controlled current source (C) current controlled voltage source (D) current controlled current source
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q21_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Analog_Circuits/Q021.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2138,7 +2138,7 @@
 
 > The ideal BJT in the circuit given below is biased in the active region with a β of 100. If BI is 10μA, then CE V (in Volts, rounded off to two decimal places) is ______. (A) 4.95 (B) 3.03 (C) 1.92 (D) 3.73
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q22_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Analog_Circuits/Q022.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2161,7 +2161,7 @@
 
 > The identical MOSFETs 1 M and 2 M in the circuit given below are ideal and biased in the saturation region. 1 M and 2 M have a transconductance m g of 5 mS. The input signals (in Volts) are : 1 2.5 0.01sin V t = + ω 2 2.5 0.01sin V t = - ω ] Ele ctronics Engineering The output signal 3V (in Volts) is _______. (A) 3 0.05sin t + ω (B) 3 0.1sin t - ω (C) 4 0.1sin t + ω (D) 4 0.05sin t - ω
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q43_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Analog_Circuits/Q043.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage

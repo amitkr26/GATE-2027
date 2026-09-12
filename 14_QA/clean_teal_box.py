@@ -62,5 +62,5 @@ def clean_teal_boxed_image(path):
     res_im.save(path)
     print(f"Cleaned {path}: {w}x{h} -> {res_im.size}")
 
-for f in ['08_VISUAL_ASSETS/GATE_2020_Q57.png', '08_VISUAL_ASSETS/GATE_2020_Q62.png', '08_VISUAL_ASSETS/GATE_2020_Q63.png', '08_VISUAL_ASSETS/GATE_2020_Q65.png']:
+for f in ['08_VISUAL_ASSETS/2020/Engineering_Mathematics/Q057.png', '08_VISUAL_ASSETS/2020/Electronic_Devices/Q062.png', '08_VISUAL_ASSETS/2020/Digital_Circuits/Q063.png', '08_VISUAL_ASSETS/2020/Network_Theory/Q065.png']:
     clean_teal_boxed_image(f)

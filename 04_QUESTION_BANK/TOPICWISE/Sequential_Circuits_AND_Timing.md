@@ -11,7 +11,7 @@
 
 > Consider the given circuit. A B CLK In this circuit, the race around (A) does not occur (B) occurs when CLK = 0 (C) occurs when CLK = 1 and A = B = 1 (D) occurs when CLK = 1 and A = B = 0
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q06_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Digital_Circuits/Q006.png)
 
 > **Answer:** `A`
 
@@ -44,7 +44,7 @@
 
 > The block diagram of a frequency synthesizer consisting of a Phase Locked Loop (PLL) and a divide-by-𝑁 counter (comprising ÷ 2 ,÷ 4, ÷ 8, ÷ 16 outputs) is sketched below. The synthesizer is excited with a 5 kHz signal (Input 1). The free-running frequency of the PLL is set to 20 kHz. Assume that the commutator switch makes contacts repeatedly in the order 1-2-3-4. The corresponding frequencies synthesized are: (A) 10 kHz, 20 kHz, 40 kHz, 80 kHz (B) 20 kHz, 40 kHz, 80 kHz, 160 kHz (C) 80 kHz, 40 kHz, 20 kHz, 10 kHz (D) 160 kHz, 80 kHz, 40 kHz, 20 kHz
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q26_CLASS_V4_LOGIC_BLOCK_DIAGRAM.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Digital_Circuits/Q026.png)
 
 > **Answer:** `A`
 
@@ -78,7 +78,7 @@
 
 > Digital Electronics : Sequential Circuits The synchronous sequential circuit shown below works at a clock frequency of 1 GHz. The throughput, in Mbits/s, and the latency, in ns, respectively, are (A) 1000, 3 (B) 333.33, 1 (C) 2000, 3 (D) 333.33, 3
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q24_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Digital_Circuits/Q024.png)
 
 > **Answer:** `A`
 
@@ -96,7 +96,7 @@
 
 > Digital Electronics : Sequential Circuits In a given sequential circuit, initial states are 1 1 Q = and 2 0 Q = . For a clock frequency of 1 MHz, the frequency of signal at 2 Q in kHz, is _________ (rounded off to the nearest integer).
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q63_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Digital_Circuits/Q063.png)
 
 > **Answer:** `250`
 
@@ -114,7 +114,7 @@
 
 > Electronic Devices & Circuits : MOSFET In the circuit below, the voltage VL is _______ V (rounded off to two decimal places). D1 Q1 Q1 D2 Q2 Q2 CLK = 1 MHz D Flip Flop D Flip Flop
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q64_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Digital_Circuits/Q064.png)
 
 > **Answer:** `2`
 

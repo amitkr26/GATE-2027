@@ -25,7 +25,7 @@
 
 > The diodes and capacitors in the circuit shown are ideal. The voltage v(t) across the diode D1 is v(t) cos(wt) + - D2 C1 C2 D1 (A) 1 ) ( cos - t w (B) ) ( sin t w (C) ) ( cos 1 t w - (D) ) ( sin 1 t w -
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q13_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Network_Theory/Q013.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -47,7 +47,7 @@
 
 > In the circuit shown 5 Volts A A B B C C Y (A) C B A Y + = (B) C B A Y ) ( + = (C) C B A Y ) ( + = (D) C B A Y + =
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q14_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Network_Theory/Q014.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -69,7 +69,7 @@
 
 > The impedance looking into nodes 1 and 2 in the given circuit is ib 99ib 9kΩ 100Ω 1kΩ 1 2 (A) 50 Ω (B) 100 Ω (C) 5 kΩ (D) 10.1 kΩ
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q21_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Network_Theory/Q021.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -91,7 +91,7 @@
 
 > In the circuit shown below, the current through the inductor is 1 Ω 1 Ω j1 Ω - j1 Ω A A V + - - + V 1 0 1 0 1 0 1 0 (A) A 1 2 j + (B) A 1 1 j + - (C) A 1 1 j + (D) 0 A
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q22_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Network_Theory/Q022.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -260,7 +260,7 @@
 
 > In the circuit shown below, if the source voltage VS = 100∠53.13° V then the Thevenin’s equivalent voltage in Volts as seen by the load resistance RL is Ω VS j4 Ω j6 Ω 5Ω 5Ω 5Ω 5Ω 3Ω 3Ω 3Ω 3Ω RL=10 10VL1 j40I2 I2 I1 VL1 (A) 100∠90° (B) 800∠0° (C) 800∠90° (D) 100∠60°
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q28_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Network_Theory/Q028.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -283,7 +283,7 @@
 
 > In the circuit shown below, the knee current of the ideal Zener diode is 10 mA. To maintain 5 V across RL, the minimum value of RL in Ω and the minimum power rating of the Zener diode in mW, respectively, are (A) 125 and 125 (B) 125 and 250 (C) 250 and 125 (D) 250 and 250
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q30_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Network_Theory/Q030.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -306,7 +306,7 @@
 
 > The following arrangement consists of an ideal transformer and an attenuator which attenuates by a factor of 0.8. An ac voltage 1 WX V = 100V is applied across WX to get an open circuit voltage 1 YZ V across YZ. Next, an ac voltage 2 YZ V = 100V is applied across YZ to get an open circuit voltage 2 WX V across WX. Then, 1 1 / YZ WX V V , 2 2 / WX YZ V V are respectively, W X Y Z 1:1.25 (A) 125/100 and 80/100 (B) 100/100 and 80/100 (C) 100/100 and 100/100 (D) 80/100 and 80/100
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q31_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Network_Theory/Q031.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -371,7 +371,7 @@
 
 > In the circuit shown below, the silicon npn transistor Q has a very high value of β . The required value of R2 in kΩ to produce IC = 1 mA is IC R1 60 kΩ RE 500 Ω VCC 3 V R2 Q (A) 20 (B) 30 (C) 40 (D) 50
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q46_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Network_Theory/Q046.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -434,7 +434,11 @@
 
 **Problem Statement:**
 
-> Choose the most appropriate phrase from the options given below to complete the following sentence. The aircraft take off as soon as its flight plan was filed. (A) is allowed to (B) will be allowed to (C) was allowed to (D) has been allowed to
+> For matrices of same dimension M, N and scalar c, which one of these properties DOES NOT ALWAYS hold?
+> (A) (M^T)^T = M
+> (B) (cM)^T = c(M)^T
+> (C) (M + N)^T = M^T + N^T
+> (D) MN = NM
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -646,7 +650,7 @@
 
 > In the circuit shown in the figure, the value of capacitor C (in mF) needed to have critically damped response i(t) is________. 40 Ω 4 H C V + - o i(t)
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q43_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Network_Theory/Q043.png)
 
 > **Official Answer Key:** `9.99 to 10.01`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -669,7 +673,7 @@
 
 > The output 𝐹𝐹 in the digital logic circuit shown in the figure is (A) 𝐹𝐹= 𝑋𝑋ത𝑌𝑌𝑌𝑌+ 𝑋𝑋𝑌𝑌ത𝑍𝑍 (B) 𝐹𝐹= 𝑋𝑋ത𝑌𝑌𝑍𝑍̅ + 𝑋𝑋𝑌𝑌ത𝑍𝑍̅ (C) 𝐹𝐹= 𝑋𝑋ത𝑌𝑌ത𝑍𝑍+ 𝑋𝑋𝑋𝑋𝑋𝑋 (D) 𝐹𝐹= 𝑋𝑋ത𝑌𝑌ത𝑍𝑍̅ + 𝑋𝑋𝑋𝑋𝑋𝑋
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q50_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Network_Theory/Q050.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -713,7 +717,7 @@
 
 > Consider the plot of 𝑓(𝑥) versus 𝑥 as shown below. Suppose 𝐹(𝑥) = ∫ 𝑓(𝑦)𝑑𝑦 𝑥 −5 . Which one of the following is a graph of 𝐹(𝑥)? (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q15_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Network_Theory/Q015.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -757,7 +761,7 @@
 
 > The output of the combinational circuit given below is (A) A+B+C (B) A(B+C) (C) B(C+A) (D) C(A+B)
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q27_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Network_Theory/Q027.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -884,7 +888,7 @@
 
 > In the circuit shown in the figure, the maximum power (in watt) delivered to the resistor R is __________ 2 kΩ 3 kΩ 10 kΩ 40 kΩ R v0 100 v0 5 V
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q44_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Network_Theory/Q044.png)
 
 > **Official Answer Key:** `0.78 : 0.82`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -907,7 +911,7 @@
 
 > Identify the circuit below. (A) Binary to Gray code converter (B) Binary to XS3 converter (C) Gray to Binary converter (D) XS3 to Binary converter
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q52_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Network_Theory/Q052.png)
 
 > **Official Answer Key:** `MTA`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1077,7 +1081,7 @@
 
 > For the circuit given in the figure, the voltage C V (in volts) across the capacitor is (A) 1.25 2 sin(5 0.25 ) t π - (B) 1.25 2 sin(5 0.125 ) t π - (C) 2.5 2 sin(5 0.25 ) t π - (D) 2.5 2 sin(5 0.125 ) t π -
 
-![Diagram](../../08_VISUAL_ASSETS/2018/MAIN/GATE_2018_MAIN_Q35_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2018/Network_Theory/Q035.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1100,7 +1104,7 @@
 
 > For the circuit given in the figure, the magnitude of the loop current (in amperes, correct to three decimal places) 0.5 second after closing the switch is _______. 1Ω 1H 1V 1Ω
 
-![Diagram](../../08_VISUAL_ASSETS/2018/MAIN/GATE_2018_MAIN_Q36_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2018/Analog_Circuits/Q036.png)
 
 > **Official Answer Key:** `0.284 to 0.348`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1164,7 +1168,7 @@
 
 > Consider the network shown below with 𝑅1 = 1Ω, 𝑅2 = 2Ω and 𝑅3 = 3Ω. The network is connected to a constant voltage source of 11V. The magnitude of the current (in amperes, accurate to two decimal places) through the source is _______. 17/17
 
-![Diagram](../../08_VISUAL_ASSETS/2018/MAIN/GATE_2018_MAIN_Q53_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2018/Electronic_Devices/Q053.png)
 
 > **Official Answer Key:** `7.9 to 8.1`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1187,7 +1191,7 @@
 
 > A band limited low-pass signal 𝑥(𝑡) of bandwidth 5 kHz is sampled at a sampling rate 𝑓𝑠. The signal 𝑥(𝑡) is reconstructed using the reconstruction filter 𝐻(𝑓) whose magnitude response is shown below: The minimum sampling rate 𝑓𝑠 (in kHz) for perfect reconstruction of 𝑥(𝑡) is _______.
 
-![Diagram](../../08_VISUAL_ASSETS/2018/MAIN/GATE_2018_MAIN_Q54_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2018/Electronic_Devices/Q054.png)
 
 > **Official Answer Key:** `13 to 13`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1231,7 +1235,7 @@
 
 > In the given circuit, the two-port network has the impedance matrix [] 40 60 . 60 120 Z [ ] =[ ] [ ] The value of L Z for which maximum power is transferred to the load is ______ Ω.
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q23_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Network_Theory/Q023.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1254,7 +1258,7 @@
 
 > In the circuit shown below, the Thevenin voltage th V is 1 1A 2A 2 2V 2 4 th V + – ] (A) 4.5 V (B) 3.6 V (C) 2.4 V (D) 2.8 V
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q25_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Network_Theory/Q025.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1277,7 +1281,7 @@
 
 > In the circuit shown below, all the components are ideal. If iV is 2V, + the current 0I sourced by the Op- Amp is _________ mA.
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q29_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Network_Theory/Q029.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1300,7 +1304,7 @@
 
 > The current in the RL - circuit shown below is ( ) 10cos(5 / 4) A i t t = -π . The value of the inductor (rounded off to two decimal places) is ________ H.
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q30_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Network_Theory/Q030.png)
 
 > **Official Answer Key:** `800`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1323,7 +1327,7 @@
 
 > In the circuit shown below, all the components are ideal and the input voltage is sinusoidal. The magnitude of the steady - state output 0 V (rounded off to two decimal places) is ______V.
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q31_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Network_Theory/Q031.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1346,7 +1350,7 @@
 
 > Using the incremental low frequency small - signal model of the MOS device, the Norton equivalent resistance of the following circuit is (A) dsr R + (B) 1 ds m ds r R g r + + (C) ds m ds r R g r R + + (D) 1 ds m r R g + +
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q36_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Network_Theory/Q036.png)
 
 > **Official Answer Key:** `3`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1369,7 +1373,7 @@
 
 > The components in the circuit given below are ideal. If 2k R = Ω and 1 F C =µ, the 3 dB - cut-off frequency of the circuit in Hz is (A) 79.58 (B) 14.92 (C) 59.68 (D) 34.46
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q42_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Network_Theory/Q042.png)
 
 > **Official Answer Key:** `0.28 to 0.32`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1434,7 +1438,7 @@
 
 > ( ) Xf x 2 - 10 x 1/1 2 ( ) Xf x 2 - 5 6.5 10 x 1/12 ( ) PM S t and ( ) FM S t are defined below, are the phase modulated and the frequency modulated waveforms, respectively, corresponding to the message signal ( ) m t shown in the figure. ( ) cos 1000 ( ) PM p S t t k m t [ ] = π+ [ ] ( ) cos 1000 ( ) t FM f S t t k m d -∞ [ ] = π+ τ τ [ ] [ ] [ ] ∫ Where p k is the phase deviation constant in radians/volt and fk is the frequency deviation constant in radians/second/volt. If the highest instantaneous frequencies of ( ) PM S t and ( ) FM S t are same, then the value of the ratio p f k k is _________seconds.
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q53_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Network_Theory/Q053.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1478,7 +1482,7 @@
 
 > For the modulated signal ( ) ( )cos(2 ) c x t m t f t = π , the message signal ( ) 4cos(1000 ) m t t = π and the carrier frequency cf is 1 MHz. The signal ( ) x t is passed through a demodulator, as shown in figure below. The output ( ) y t of the demodulator is (A) cos(540 )tπ (B) cos(1000 )tπ (C) cos(920 )tπ (D) cos(460 )tπ
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2020_Q65.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Network_Theory/Q065.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1668,7 +1672,7 @@
 
 > Network Theory The current I in the circuit shown is (A) 3 1.1 6 10 A - × (B) 3 0.75 10 A - × (C) 3 0.5 10 A - - × (D) 3 1.2 5 10 A - ×
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q13_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Network_Theory/Q013.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1691,7 +1695,7 @@
 
 > Network Theory Consider the circuit shown in the figure. The current I flowing through the 10 Ω resistor is (A) 1 A (B) – 0.1 A (C) 0 A (D) 0.1 A
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q14_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Network_Theory/Q014.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1714,7 +1718,7 @@
 
 > Mathematics A simple closed path C in the complex plane is shown in figure. If 2 2 1 z C dz i A z =-π - ∫ , where 1, i =- then the value of A is _______. (rounded off to two decimal places) 0 1 2 3 4 5 6 7 8 9 10 1 2 3 4 8 17 20 25 8 7 5 ]
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q32_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Network_Theory/Q032.png)
 
 > **Official Answer Key:** `0.5`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1758,7 +1762,7 @@
 
 > Network Theory For the circuit shown, the locus of the impedance ( ) Z jω is plotted as ω increases from zero to infinity. The values of 1R and 2 R are : (A) 1 2 2k , 5k R R = Ω = Ω (B) 1 2 5k , 2.5k R R = Ω = Ω (C) 1 2 2k , 3k R R = Ω = Ω (D) 1 2 5k , 2k R R = Ω = Ω
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q38_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Network_Theory/Q038.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1781,7 +1785,7 @@
 
 > Network Theory Consider the circuit shown in the figure with input ( ) V t in volts. The sinusoidal steady state current ( ) I t flowing through the circuit is shown graphically (where 𝑡 is in seconds). The circuit element 𝑍 can be (A) a capacitor of 1 F (B) an inductor of 3 H (C) a capacitor of 3 F (D) an inductor of 1 H
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q39_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Network_Theory/Q039.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1846,7 +1850,7 @@
 
 > Mathematics The value of the integral 2 2 3( ) D x y dxdy + ∫∫ , where D is the shaded triangular region shown in the diagram, is _______. (round off to the nearest integer)
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q53_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Network_Theory/Q053.png)
 
 > **Official Answer Key:** `512`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1869,7 +1873,7 @@
 
 > Network Theory A linear 2-port network is shown in Fig. (a). An ideal DC voltage source of 10 V is connected across Port 1. A variable resistance 𝑅 is connected across Port 2. As 𝑅 is varied, the measured voltage and current at Port 2 is shown in Fig. (b) as a 2 V versus 2I - plo t. Note that for 2 V = 5 V, 2I = 0 mA, and for 2 V = 4 V, 2I = − 4 mA. When the variable resistance 𝑅 at Port 2 is replaced by the load shown in Fig. (c), the current 2I is _______ mA (round off to one decimal place). Fig. (a) Fig. (b) Fig. (c)
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q54_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Network_Theory/Q054.png)
 
 > **Official Answer Key:** `4`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1892,7 +1896,7 @@
 
 > Electronic Devices Consider the circuit shown with an ideal long channel nMOSFET (enhancement-mode, substrate is connected to the source). The transistor is appropriately biased in the saturation region with GG V and DD V such that it acts as a linear amplifier. iv is the small-signal ac input voltage. A v and Bv represent the small- signal voltages at the nodes A and B, respectively. The value of A B v v is _______. (round off to one decimal place)
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q59_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Network_Theory/Q059.png)
 
 > **Official Answer Key:** `-2`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1915,7 +1919,7 @@
 
 > Communication The transition diagram of a discrete memoryless channel with three input symbols and three output symbols is shown in the figure. The transition probabilities are as marked. The parameter α lies in the interval [0.25, 1]. The value of αfor which the capacity of this channel is maximized is ________ (round off to two decimal places).
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q61_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Network_Theory/Q061.png)
 
 > **Official Answer Key:** `1`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1938,7 +1942,7 @@
 
 > Network Theory : Resonance A series RLC circuit has a quality factor Q of 1000 at a center frequency of 10^6 rad/sec. The possible value of R, L and C are (A) 1 , 1 H and 1 F R L C =Ω =µ =µ (B) 0.1 , 1 H and 1 F R L C = Ω =µ =µ (C) 0.01 , 1 H and 1 F R L C = Ω =µ =µ (D) 0.001 , 1 H and 1 F R L C = Ω =µ =µ
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q18_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Network_Theory/Q018.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1961,7 +1965,7 @@
 
 > Network Theory : Basic Concepts of Networks In the circuit shown below, the current i flowing through 200Ω resistor is ________ mA (rounded off to two decimal places).
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q32_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Network_Theory/Q032.png)
 
 > **Official Answer Key:** `1.36`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2005,7 +2009,7 @@
 
 > Network Theory : Transient Analysis In the circuit shown below, switch S was closed for a long time. If switch is opened at t = 0, the maximum magnitude of the voltage VR, in volts, is ______ (rounded off to the nearest integer). A B Q Q A B Q Q A B ns 1 ns 1 2V s V = R V + – 1 H +– S 1 Ω 2 Ω
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q35_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Network_Theory/Q035.png)
 
 > **Official Answer Key:** `4`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2049,7 +2053,7 @@
 
 > In the given circuit, the current Ix (in mA) is ______. Ix 1 k 1 k 5 mA 1000 I0 I0 2 mA 1 k + -
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q31_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Network_Theory/Q031.png)
 
 > **Official Answer Key:** `2 to 2`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2072,7 +2076,7 @@
 
 > In the circuit given below, the switch S was kept open for a sufficiently long time and is closed at time 𝑡= 0. The time constant (in seconds) of the circuit for 𝑡> 0 is _______. 5 A 3H 4 4 S t = 0 2
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q32_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Network_Theory/Q032.png)
 
 > **Official Answer Key:** `0.75 to 0.75`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2095,7 +2099,7 @@
 
 > The sequence of states (𝑄1𝑄0) of the given synchronous sequential circuit is _______. T1 CLK Q1 Q0 T0 Q0 Q1 (A) 00 → 10 → 11 → 00 (B) 11 → 00 → 10 → 01 → 00 (C) 01 → 10 → 11 → 00 → 01 (D) 00 → 01 → 10 → 00
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q42_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Network_Theory/Q042.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2223,7 +2227,7 @@
 
 > Let , C L i i and Ri be the currents flowing through the capacitor, inductor, and resistor, respectively, in the circuit given below. The AC admittances are given in Siemens (S). Which one of the following is TRUE? (A) 0 0 0 0.25 180 A, 0.1 0 A, 0.2 90 A C L R i i i = ∠ = ∠ = ∠ (B) 0 0 0 4 180 A, 10 0 A, 5 90 A C L R i i i =∠ = ∠ =∠ (C) 0 0 0 0.2 5 270 A, 0.1 90 A, 0.2 90 A C L R i i i = ∠ = ∠ = ∠ (D) 0 0 0 4 90 A, 10 270 A, 5 0 A C L R i i i =∠ = ∠ =∠
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q20_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Network_Theory/Q020.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2246,7 +2250,7 @@
 
 > In the circuit below, 1 M is an ideal AC voltmeter and 2 M is an ideal AC ammeter. The source voltage (in Volts) is ) 100c ( ( os 200 ). sv t t = Wha t should be the value of the variable capacitor C such that the RMS readings on 1 M and 2 M are 25 V and 5 A, respectively? (A) 25 F µ (B) 4 F µ (C) 0.25 F µ (D) Insufficient information to find C
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q39_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Network_Theory/Q039.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2269,7 +2273,7 @@
 
 > A positive-edge-triggered sequential circuit is shown below. There are no timing violations in the circuit. Input 0 P is set to logic ‘0’ and 1 P is set to logic ‘1’ at all times. The timing diagram of the inputs SEL and S are also shown below. The sequence of output Y from time 0T to 3T is ______. (A) 1011 (B) 0100 (C) 0010 (D) 1101 5V DD V = 1 kΩ 1 kΩ 3V 4 V 2V 2 M 1 M 1V 2 mA SEL S 0 P 1 0 1 D Q Q CLK SEL 2 D Q Q CLK Y 1 P 1 0 CLK SEL S 0T 1T 2T 3T ] Ele ctronics Engineering
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q45_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Network_Theory/Q045.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2292,7 +2296,7 @@
 
 > In the circuit shown, the identical transistors 1 Q and 2 Q are biased in the active region with 120. β= The Zener diode is in the breakdown region with 5V Z V = and 25mA. ZI = If 12mA LI = and 1 2 0.7V, EB EB V V = = the n the values of 1R and 2 R (in kΩ, rounded off to one decimal place) are ______, respectively. (A) 0.6 and 0.4 (B) 1.4 and 2.5 (C) 14.0 and 25.0 (D) 6.0 and 4.0
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q47_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Network_Theory/Q047.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2315,7 +2319,7 @@
 
 > A square metal sheet of 4 m × 4 m is placed on the x-y plane as shown in the figure below. If the surface charge density (in 2 C/m µ ) on the sheet is ( , ) 4 , s x y y ρ = then the total charge (in C, µ rounded off to the nearest integer) on the sheet is ______. 2 Q 2 EB V 1 Q 1 EB V 2 R L R 1R LI ZI EI Z V 20V BI ] (A) 16 (B) 85 (C) 64 (D) 256
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q49_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Network_Theory/Q049.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2380,7 +2384,7 @@
 
 > All the diodes in the circuit given below are ideal. Which of the following plots is/are correct when IV (in Volts) is swept from – M to M? (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q57_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Network_Theory/Q057.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2403,7 +2407,7 @@
 
 > The diode in the circuit shown below is ideal. The input voltage (in Volts) is given by 10sin100 , IV t = π where time t is in seconds. The time duration (in ms, rounded off to two decimal places) for which the diode is forward biased during one period of the input is ______. R 5V IV ]
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q61_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Network_Theory/Q061.png)
 
 > **Official Answer Key:** `13.32 to 13.34`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2426,7 +2430,7 @@
 
 > Consider the circuit shown in the figure with 3V iV = and 12V cc V = . Assume 0.7V BE V = and 99 dc β = for the BJT. Which of the following options are the correct value of the current 0I ? (A) 60 A µ (B) 6 A µ (C) 3 A µ (D) 30 A µ
 
-![Diagram](../../08_VISUAL_ASSETS/2026/MAIN/GATE_2026_MAIN_Q18_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2026/Network_Theory/Q018.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2449,7 +2453,7 @@
 
 > In the circuit shown in the Figure, A and B are logic inputs and γ is the logic output. Which of the following logic operations is realized by the circuit? CC V 2kΩ 1kΩ iV 0I + – 1 ( 4) s + 1 ( 4) s + + – ( ) C s ( ) R s tronics & Communication Engineering (A) NOR (B) OR (C) XOR (D) AND
 
-![Diagram](../../08_VISUAL_ASSETS/2026/MAIN/GATE_2026_MAIN_Q20_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2026/Network_Theory/Q020.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2472,7 +2476,7 @@
 
 > The relation between the input current (I) and the output voltage (V) of a circuit is governed by the equation : ( ) ( ) dV C I t m t dt = = - . The circuit is excited by ( ) ( ) I t q t =δ , where q is a real valued constant V at 0 t - = is 0 V . Which of the following is an equivalent representation of the above case? A B Y DD V + tro nics & Communication Engineering (A) ( ) dV C m t dt =- , with 0 ( 0 ) q V t V C - = = + (B) ( ) dV C m t dt =- , with 0 ( 0 ) ( 0 ) q V t V m t C - - = = + + = (C) ( ) dV C m t dt =- , with 0 ( 0 ) ( 0 ) q V t V m t C - - = = - + = (D) ( ) dV C m t dt =- , with ( 0 ) q V t C - = =
 
-![Diagram](../../08_VISUAL_ASSETS/2026/MAIN/GATE_2026_MAIN_Q23_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2026/Network_Theory/Q023.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2495,7 +2499,7 @@
 
 > Figure shows the output characteristics of two different Bipolar Junction Transistors (BJT), BJT 1 with magnitude of Early voltage 1 A V and BJT 2 with magnitude of Early voltage 2 A V . Which of the following options is/are correct regarding the Early voltages? (A) 1 2 A A V V > (B) 1 A V in infinitely large (C) 1 2 A A V A < (D) 2 A V is finite
 
-![Diagram](../../08_VISUAL_ASSETS/2026/MAIN/GATE_2026_MAIN_Q29_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2026/Network_Theory/Q029.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2539,7 +2543,7 @@
 
 > Consider the circuit shown in the figure, where the input ( ) iV t is in Volt. The average power (in mW) dissipated in the load resistance of 1kΩ at the resonant frequency is_______. (rounded off to two decimal places)
 
-![Diagram](../../08_VISUAL_ASSETS/2026/MAIN/GATE_2026_MAIN_Q31_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2026/Network_Theory/Q031.png)
 
 > **Official Answer Key:** `71.50 to 72.50`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2583,7 +2587,7 @@
 
 > In the given circuit, 1 H L =µ and 1 F C =µ. The phasor diagram for CI and LI is also shown. Assume that the phase 1 2 ( ) θ+θ is 0 90 at a frequency of 159.15 kHz. Among the following options, what is the nearest integer value of C L R R × ? tro nics & Communication Engineering (A) 0 (B) 1 (C) 2 (D) 10
 
-![Diagram](../../08_VISUAL_ASSETS/2026/MAIN/GATE_2026_MAIN_Q39_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2026/Network_Theory/Q039.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2690,7 +2694,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q19_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q019_diagram.png)
 
 > **Official Answer Key:** `1.414`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2711,7 +2715,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q20_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q020_diagram.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2732,7 +2736,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q21_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q021_diagram.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2753,7 +2757,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q22_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q022_diagram.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2774,7 +2778,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q23_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q023_diagram.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2795,7 +2799,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q24_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q024_diagram.png)
 
 > **Official Answer Key:** `0.25`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2816,7 +2820,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q25_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q025_diagram.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2837,7 +2841,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q19_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q019_diagram.png)
 
 > **Official Answer Key:** `2.0`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2858,7 +2862,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q20_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q020_diagram.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2879,7 +2883,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q21_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q021_diagram.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2900,7 +2904,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q22_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q022_diagram.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2921,7 +2925,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q23_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q023_diagram.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2942,7 +2946,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q24_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q024_diagram.png)
 
 > **Official Answer Key:** `0.5`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2963,7 +2967,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q25_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q025_diagram.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2984,7 +2988,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q19_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q019_diagram.png)
 
 > **Official Answer Key:** `3.0`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3005,7 +3009,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q20_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q020_diagram.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3026,7 +3030,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q21_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q021_diagram.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3047,7 +3051,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q22_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q022_diagram.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3068,7 +3072,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q23_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q023_diagram.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3089,7 +3093,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q24_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q024_diagram.png)
 
 > **Official Answer Key:** `0.8`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3110,7 +3114,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q25.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q025.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3131,7 +3135,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q19.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q019.png)
 
 > **Official Answer Key:** `4.0`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3152,7 +3156,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q20.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q020.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3173,7 +3177,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q21.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q021.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3194,7 +3198,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q22.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q022.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3215,7 +3219,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q23.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q023.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3236,7 +3240,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q24.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q024.png)
 
 > **Official Answer Key:** `0.33`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3257,7 +3261,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q25.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q025.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3278,7 +3282,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q19.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q019.png)
 
 > **Official Answer Key:** `3.5`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3299,7 +3303,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q20.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q020.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3320,7 +3324,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q21.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q021.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3341,7 +3345,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q22.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q022.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3362,7 +3366,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q23.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q023.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3383,7 +3387,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q24.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q024.png)
 
 > **Official Answer Key:** `0.45`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3404,7 +3408,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q25.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q025.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3425,7 +3429,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q19.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q019.png)
 
 > **Official Answer Key:** `1.732`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3446,7 +3450,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q20.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q020.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3467,7 +3471,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q21.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q021.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3488,7 +3492,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q22.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q022.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3509,7 +3513,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q23.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q023.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3530,7 +3534,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q24.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q024.png)
 
 > **Official Answer Key:** `0.82`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3551,7 +3555,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q25.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q025.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3576,7 +3580,7 @@
 
 > Assuming both the voltage sources are in phase, the value of R for which maximum power is transferred from circuit A to circuit B is 2 Ω R Circuit A + - Cir cuit B + - 10 V 3 V - j1 Ω (A) 0.8 Ω (B) 1.4 Ω (C) 2 Ω (D) 2.8 Ω
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q33_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Network_Theory/Q033.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -3708,7 +3712,7 @@
 
 > What is the voltage Vout in the following circuit? (A) 0 V (B) (|VT of PMOS| + VT of NMOS) / 2 (C) Switching threshold of inverter (D) VDD
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q28_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Network_Theory/Q028.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage

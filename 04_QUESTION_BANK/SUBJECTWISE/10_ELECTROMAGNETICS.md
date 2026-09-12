@@ -26,7 +26,7 @@
 
 > The far-zone power density radiated by a helical antenna is approximated as: W_rad = W_average ≈ a_r C_0 (1 / r^2) cos^4 θ The radiated power density is symmetrical with respect to φ and exists only in the upper hemisphere: 0 ≤ θ ≤ π/2; 0 ≤ φ ≤ 2π; C_0 is a constant. The power radiated by the antenna (in watts) and the maximum directivity of the antenna, respectively, are (A) 1.5C0 , 10dB (B) 1.256C0 , 10dB (C) 1.256C0 , 12dB (D) 1.5C0 , 12dB
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2016_Q65.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Electromagnetics/Q065.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -120,7 +120,7 @@
 
 > The input impedance of a λ/8 section of a lossless transmission line of characteristic impedance 50 Ω is found to be real when the other end is terminated by a load Z_L = (R + jX) Ω. If X is 30 Ω, the value of R (in Ω) is _______
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2014_Q65.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Electromagnetics/Q065.png)
 
 > **Official Answer Key:** `39 to 41`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -351,7 +351,7 @@
 
 > The current in the 1Ωresistor in Amps is (A) 2 (B) 3.33 (C) 10 (D) 12 Linked Answer Questions Statement for Linked Answer Questions 52 and 53: A monochromatic plane wave of wavelength 600 m λ µ = is propagating in the direction as shown in the figure below. iE r , r E r , and tE r den ote incident, reflected, and transmitted electric field vectors associated with the wave. 4.5 rε = 1.0 rε = 19.2 0 iθ rθ x z 0 ki Hi kr kt Hr Et Er Ei Ht
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q51_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Electromagnetics/Q051.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -395,7 +395,7 @@
 
 > The force on a point charge +𝑞𝑞 kept at a distance 𝑑𝑑 from the surface of an infinite grounded metal plate in a medium of permittivity 𝜖𝜖 is (A) 0 (B) 𝑞𝑞2 16𝜋𝜋𝜋𝜋𝑑𝑑2 away from the plate (C) 𝑞𝑞2 16𝜋𝜋𝜋𝜋𝑑𝑑2 towards the plate (D) 𝑞𝑞2 4𝜋𝜋𝜋𝜋𝑑𝑑2 towards the plate
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q35_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Electromagnetics/Q035.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -458,7 +458,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q62.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Electromagnetics/S1_Q062.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -479,7 +479,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q63.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Electromagnetics/S1_Q063.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -500,7 +500,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q64.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Electromagnetics/S1_Q064.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -521,7 +521,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q65.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Electromagnetics/S1_Q065.png)
 
 > **Official Answer Key:** `1`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -542,7 +542,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q62.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Electromagnetics/S2_Q062.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -563,7 +563,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q63.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Electromagnetics/S2_Q063.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -584,7 +584,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q64.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Electromagnetics/S2_Q064.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -605,7 +605,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q65.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Electromagnetics/S2_Q065.png)
 
 > **Official Answer Key:** `4`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -626,7 +626,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q62.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Electromagnetics/S3_Q062.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -647,7 +647,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q63.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Electromagnetics/S3_Q063.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -668,7 +668,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q64.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Electromagnetics/S3_Q064.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -689,7 +689,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q65.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Electromagnetics/S3_Q065.png)
 
 > **Official Answer Key:** `10`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -733,7 +733,7 @@
 
 > The propagation constant of a lossy transmission line is (2 + 𝑗5) m−1 and its characteristic impedance is (50 + 𝑗0) Ω at 𝜔= 10^6 rad s−1. The values of the line constants L, C, R, G are, respectively, (A) L = 200 µH/m, C = 0.1 µF/m, R = 50 Ω/m, G = 0.02 S/m (B) L = 250 µH/m, C = 0.1 µF/m, R = 100 Ω/m, G = 0.04 S/m (C) L = 200 µH/m, C = 0.2 µF/m, R = 100 Ω/m, G = 0.02 S/m (D) L = 250 µH/m, C = 0.2 µF/m, R = 50 Ω/m, G = 0.04 S/m
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q35_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Electromagnetics/Q035.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -795,7 +795,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q62.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Electromagnetics/S1_Q062.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -816,7 +816,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q63.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Electromagnetics/S1_Q063.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -837,7 +837,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q64.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Electromagnetics/S1_Q064.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -858,7 +858,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q65.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Electromagnetics/S1_Q065.png)
 
 > **Official Answer Key:** `16`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -879,7 +879,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q62.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Electromagnetics/S2_Q062.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -900,7 +900,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q63.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Electromagnetics/S2_Q063.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -921,7 +921,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q64.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Electromagnetics/S2_Q064.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -942,7 +942,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q65.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Electromagnetics/S2_Q065.png)
 
 > **Official Answer Key:** `8`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1047,7 +1047,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q62.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Electromagnetics/Q062.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1068,7 +1068,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q63.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Electromagnetics/Q063.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1089,7 +1089,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q64.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Electromagnetics/Q064.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1110,7 +1110,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q65.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Electromagnetics/Q065.png)
 
 > **Official Answer Key:** `12`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1343,7 +1343,7 @@
 
 > The impedance matching network shown in the figure is to match a lossless line having characteristic impedance Z0 = 50 Ω with a load impedance Z_L. A quarter-wave line having a characteristic impedance Z1 = 75 Ω is connected to Z_L. Two stubs having characteristic impedance of 75 Ω each are connected to this quarter-wave line. One is a short-circuited (S.C.) stub of length 0.25λ connected across PS and the other one is an open-circuited (O.C.) stub of length 0.5λ connected across QR. The impedance matching is achieved when the real part of Z_L is (A) 112.5 Ω (B) 75.0 Ω (C) 50.0 Ω (D) 33.3 Ω
 
-![Diagram](../../08_VISUAL_ASSETS/2021/MAIN/GATE_2021_MAIN_Q26_DIAGRAM_CLEAN.png)
+![Diagram](../../08_VISUAL_ASSETS/2021/Electromagnetics/Q026_clean.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1387,7 +1387,7 @@
 
 > Electromagnetic Theory In a circuit, there is a series connection of an ideal resistor and an ideal capacitor. The conduction current (in Amperes) through the resistor is 2sin 2 t π ( ) + ( ) ( ) . The displacement current (in Amperes) through the capacitor is (A) 0 (B) 2sin ( )t (C) 2sin( ) t +π (D) 2sin 2 t π ( ) + ( ) ( )
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q24_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Electromagnetics/Q024.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1557,7 +1557,7 @@
 
 > Electromagnetic Theory : Transmission Lines The following circuit(s) representing a lumped element equivalent of an infinitesimal section of a transmission line is/are ] (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q54_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Electromagnetics/Q054.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1601,7 +1601,7 @@
 
 > Consider a lossless transmission line terminated with a short circuit as shown in the figure below. As one moves towards the generator from the load, the normalized impedances inA z , inB z , inC z , and inD z (in dicated in the figure) are _______. λ/8 0 z -l inA z inB z inC z inD z λ/8 λ/8 λ/8 (A) inA z = +1𝑗 Ω , inB z = ∞ , inC z = −1𝑗 Ω , inD z = 0 (B) inA z = ∞ , inB z = +0.4𝑗 Ω , inC z = 0 , inD z = +0.4𝑗 Ω (C) inA z = −1𝑗 Ω , inB z = 0, inC z = +1𝑗 Ω , inD z = ∞ (D) inA z = +0.4𝑗 Ω , inB z = ∞, inC z = −0.4𝑗 Ω , inD z = 0
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q15_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Electromagnetics/Q015.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1666,7 +1666,7 @@
 
 > Two resistors are connected in a circuit loop of area 5 2 m , as shown in the figure below. The circuit loop is placed on the x-y plane. When a time-varying magnetic flux, with flux-density 5 ( ) 0. B t t = (in Tesla), is applied along the positive z-axis, the magnitude of current I (in Amperes, rounded off to two decimal places) in the loop is ______.
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q65_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Electromagnetics/Q065.png)
 
 > **Official Answer Key:** `0.62 to 0.63`  
 > **Validation:** IIT Master Evaluation Table Lineage

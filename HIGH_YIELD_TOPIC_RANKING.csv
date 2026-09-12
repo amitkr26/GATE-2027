@@ -1,54 +1,64 @@
-rank,subject,topic,total_questions,total_marks,mark_share_percentage,cumulative_marks,cumulative_percentage,recent_5yr_appearances
-1,General Aptitude,Numerical Ability,132,203.0,11.28%,203.0,11.28%,28
-2,Networks,Basic Circuit Analysis & Laws,122,191.0,10.61%,394.0,21.89%,46
-3,Analog Circuits,Op-Amps & Transistor Amplifiers,85,151.0,8.39%,545.0,30.28%,18
-4,Digital Circuits,Combinational & Sequential Circuits,81,145.0,8.06%,690.0,38.33%,20
-5,Electromagnetics,Uniform Plane Waves & Boundary Conditions,76,126.0,7.00%,816.0,45.33%,18
-6,Control Systems,Time & Frequency Response Stability,61,109.0,6.06%,925.0,51.39%,11
-7,Communications,Digital Modulation & Performance,62,97.0,5.39%,1022.0,56.78%,29
-8,Electronic Devices,Semiconductor Physics & PN Junctions,62,95.0,5.28%,1117.0,62.06%,29
-9,Engineering Mathematics,Linear Algebra & Calculus,71,84.0,4.67%,1201.0,66.72%,11
-10,Electronic Devices,Semiconductor Physics & MOSFETs,42,66.0,3.67%,1267.0,70.39%,0
-11,Signals and Systems,Signal Classification & LTI System Properties,43,63.0,3.50%,1330.0,73.89%,19
-12,Signals and Systems,LTI Systems & Fourier Transforms,55,62.0,3.44%,1392.0,77.33%,4
-13,Communications,Digital Modulation & Information Theory,24,48.0,2.67%,1440.0,80.00%,0
-14,Networks,Circuit Analysis & Transients,42,42.0,2.33%,1482.0,82.33%,0
-15,Engineering Mathematics,Probability & Statistics,23,37.0,2.06%,1519.0,84.39%,6
-16,General Aptitude,Verbal Ability,27,34.0,1.89%,1553.0,86.28%,8
-17,General Aptitude,Spatial/Analytical Reasoning,21,33.0,1.83%,1586.0,88.11%,14
-18,Digital Circuits,Boolean Algebra & K-Maps,18,25.0,1.39%,1611.0,89.50%,11
-19,Engineering Mathematics,Differential Equations,14,24.0,1.33%,1635.0,90.83%,3
-20,Engineering Mathematics,Linear Algebra,14,22.0,1.22%,1657.0,92.06%,6
-21,Control Systems,"Transfer Functions, Block Diagrams & SFG",9,13.0,0.72%,1670.0,92.78%,4
-22,Signals and Systems,"Fourier Analysis (CTFT, DTFT & Fourier Series)",8,13.0,0.72%,1683.0,93.50%,4
-23,Analog Circuits,Transistor Amplifiers & Biasing,8,11.0,0.61%,1694.0,94.11%,5
-24,Engineering Mathematics,Complex Analysis & Vector Calculus,8,11.0,0.61%,1705.0,94.72%,7
-25,Digital Circuits,Sequential Circuits & Timing,7,9.0,0.50%,1714.0,95.22%,3
-26,Networks,Transient Analysis,6,8.0,0.44%,1722.0,95.67%,2
-27,Engineering Mathematics,Complex Analysis,4,8.0,0.44%,1730.0,96.11%,2
-28,Control Systems,State Space Analysis,3,6.0,0.33%,1736.0,96.44%,1
-29,Analog Circuits,Diode Circuits & Power Supplies,3,5.0,0.28%,1741.0,96.72%,1
-30,Control Systems,Transfer Functions & Block Diagrams,3,5.0,0.28%,1746.0,97.00%,2
-31,Networks,Network Theorems,3,5.0,0.28%,1751.0,97.28%,1
-32,Communications,Information Theory & Error Control Coding,3,5.0,0.28%,1756.0,97.56%,2
-33,Analog Circuits,Operational Amplifiers & Applications,3,5.0,0.28%,1761.0,97.83%,3
-34,Communications,Random Processes & Noise in Receivers,2,4.0,0.22%,1765.0,98.06%,0
-35,Networks,Sinusoidal Steady-State & Resonance,2,3.0,0.17%,1768.0,98.22%,0
-36,Signals and Systems,Laplace Transform & Continuous Systems,2,3.0,0.17%,1771.0,98.39%,0
-37,Digital Circuits,Microprocessors & Logic Families,2,3.0,0.17%,1774.0,98.56%,0
-38,Electromagnetics,Maxwell Equations & Plane Waves,1,2.0,0.11%,1776.0,98.67%,0
-39,Electronic Devices,MOSFET & BJT Physics,1,2.0,0.11%,1778.0,98.78%,0
-40,Electronic Devices,PN Junction Electrostatics & Diodes,1,2.0,0.11%,1780.0,98.89%,0
-41,Electronic Devices,Semiconductor Physics & Carrier Transport,2,2.0,0.11%,1782.0,99.00%,0
-42,Signals and Systems,Discrete Fourier Transform & FFT,1,2.0,0.11%,1784.0,99.11%,0
-43,Analog Circuits,Transistor Biasing & Small-Signal Amplifiers,2,2.0,0.11%,1786.0,99.22%,1
-44,Control Systems,Frequency Domain Analysis,2,2.0,0.11%,1788.0,99.33%,2
-45,Communications,Pulse Code Modulation & Digital Baseband,1,2.0,0.11%,1790.0,99.44%,1
-46,Networks,Two-Port Networks,1,2.0,0.11%,1792.0,99.56%,1
-47,Control Systems,Compensators & Controllers,1,2.0,0.11%,1794.0,99.67%,1
-48,Signals and Systems,Sampling Theorem & Reconstruction,1,1.0,0.06%,1795.0,99.72%,0
-49,Electromagnetics,Transmission Lines & Waveguides,1,1.0,0.06%,1796.0,99.78%,0
-50,Communications,Information Theory & Digital Baseband,1,1.0,0.06%,1797.0,99.83%,0
-51,Analog Circuits,Diode Applications & Power Circuits,1,1.0,0.06%,1798.0,99.89%,0
-52,Engineering Mathematics,Calculus & Differential Equations,1,1.0,0.06%,1799.0,99.94%,0
-53,Electromagnetics,Antennas & Radiation Mechanisms,1,1.0,0.06%,1800.0,100.00%,1
+topic,subject,priority_score,priority_tier,recent_5yr_marks,total_marks
+Basic Circuit Analysis & Laws,Network_Theory,265.3,TIER 1 (MUST DO - HIGHEST ROI),72,191
+Numerical Ability,General_Aptitude,198.4,TIER 1 (MUST DO - HIGHEST ROI),42,203
+Digital Modulation & Performance,Communications,166.8,TIER 1 (MUST DO - HIGHEST ROI),44,96
+Semiconductor Physics & PN Junctions,Electronic_Devices,164.0,TIER 1 (MUST DO - HIGHEST ROI),43,95
+Combinational & Sequential Circuits,Digital_Circuits,161.0,TIER 1 (MUST DO - HIGHEST ROI),34,145
+Core Technical Concepts,Network_Theory,145.5,TIER 1 (MUST DO - HIGHEST ROI),0,460
+Op-Amps & Transistor Amplifiers,Analog_Circuits,144.7,TIER 1 (MUST DO - HIGHEST ROI),27,149
+Uniform Plane Waves & Boundary Conditions,Electromagnetics,142.8,TIER 1 (MUST DO - HIGHEST ROI),29,126
+Linear Algebra & Calculus,Engineering_Mathematics,118.2,TIER 1 (MUST DO - HIGHEST ROI),17,124
+Signal Classification & LTI System Properties,Signals_and_Systems,115.7,TIER 1 (MUST DO - HIGHEST ROI),28,59
+Time & Frequency Response Stability,Control_Systems,105.2,TIER 1 (MUST DO - HIGHEST ROI),16,109
+Spatial/Analytical Reasoning,General_Aptitude,86.9,TIER 1 (MUST DO - HIGHEST ROI),22,33
+Boolean Algebra & K-Maps,Digital_Circuits,72.5,TIER 1 (MUST DO - HIGHEST ROI),16,25
+Verbal Ability,General_Aptitude,63.6,TIER 1 (MUST DO - HIGHEST ROI),11,32
+LTI Systems & Fourier Transforms,Signals_and_Systems,61.6,TIER 1 (MUST DO - HIGHEST ROI),6,62
+Probability & Statistics,Engineering_Mathematics,60.1,TIER 1 (MUST DO - HIGHEST ROI),9,37
+Linear Algebra,Engineering_Mathematics,51.4,TIER 1 (MUST DO - HIGHEST ROI),9,18
+"Transfer Functions, Block Diagrams & SFG",Control_Systems,41.9,TIER 2 (HIGH YIELD),7,13
+"Fourier Analysis (CTFT, DTFT & Fourier Series)",Signals_and_Systems,40.9,TIER 2 (HIGH YIELD),6,13
+Complex Analysis & Vector Calculus,Engineering_Mathematics,40.3,TIER 2 (HIGH YIELD),9,11
+Transistor Amplifiers & Biasing,Analog_Circuits,39.8,TIER 2 (HIGH YIELD),7,11
+Differential Equations,Engineering_Mathematics,38.0,TIER 2 (HIGH YIELD),4,20
+Complex Analysis,Engineering_Mathematics,28.4,TIER 2 (HIGH YIELD),4,8
+Sequential Circuits & Timing,Digital_Circuits,26.2,TIER 2 (HIGH YIELD),5,9
+Semiconductor Physics & MOSFETs,Electronic_Devices,24.3,TIER 3 (MEDIUM PRIORITY),0,66
+Transfer Functions & Block Diagrams,Control_Systems,23.5,TIER 3 (MEDIUM PRIORITY),3,5
+Information Theory & Error Control Coding,Communications,23.5,TIER 3 (MEDIUM PRIORITY),3,5
+Transient Analysis,Network_Theory,22.4,TIER 3 (MEDIUM PRIORITY),3,8
+Operational Amplifiers & Applications,Analog_Circuits,22.0,TIER 3 (MEDIUM PRIORITY),5,5
+Digital Modulation & Information Theory,Communications,18.9,TIER 3 (MEDIUM PRIORITY),0,48
+Frequency Domain Analysis,Control_Systems,18.6,TIER 3 (MEDIUM PRIORITY),2,2
+Sampling & Reconstruction,Signals_and_Systems,17.1,TIER 3 (MEDIUM PRIORITY),2,2
+Compensators & Controllers,Control_Systems,17.1,TIER 3 (MEDIUM PRIORITY),2,2
+Circuit Analysis & Transients,Network_Theory,17.1,TIER 3 (MEDIUM PRIORITY),0,42
+State Space Analysis,Control_Systems,16.3,TIER 3 (MEDIUM PRIORITY),2,6
+Transistor Biasing & Small-Signal Amplifiers,Analog_Circuits,16.1,TIER 3 (MEDIUM PRIORITY),1,2
+Diode Circuits & Power Supplies,Analog_Circuits,16.0,TIER 3 (MEDIUM PRIORITY),2,5
+Network Theorems,Network_Theory,16.0,TIER 3 (MEDIUM PRIORITY),2,5
+Analog Modulation & Demodulation,Communications,14.3,TIER 3 (MEDIUM PRIORITY),1,1
+Antennas & Radiation Mechanisms,Electromagnetics,14.3,TIER 3 (MEDIUM PRIORITY),1,1
+Pulse Code Modulation & Digital Baseband,Communications,12.1,TIER 3 (MEDIUM PRIORITY),2,2
+Two-Port Networks,Network_Theory,12.1,TIER 3 (MEDIUM PRIORITY),2,2
+Random Processes & Noise in Receivers,Communications,4.2,TIER 4 (LOW PRIORITY),0,4
+DFT & FFT Algorithms,Signals_and_Systems,4.2,TIER 4 (LOW PRIORITY),0,4
+Sinusoidal Steady-State & Resonance,Network_Theory,3.9,TIER 4 (LOW PRIORITY),0,3
+Laplace Transform & Continuous Systems,Signals_and_Systems,3.9,TIER 4 (LOW PRIORITY),0,3
+Microprocessors & Logic Families,Digital_Circuits,3.9,TIER 4 (LOW PRIORITY),0,3
+Semiconductor Physics & Carrier Transport,Electronic_Devices,3.6,TIER 4 (LOW PRIORITY),0,2
+General Aptitude,General_Aptitude,2.7,TIER 4 (LOW PRIORITY),0,4
+Maxwell Equations & Plane Waves,Electromagnetics,2.1,TIER 4 (LOW PRIORITY),0,2
+MOSFET & BJT Physics,Electronic_Devices,2.1,TIER 4 (LOW PRIORITY),0,2
+PN Junction Electrostatics & Diodes,Electronic_Devices,2.1,TIER 4 (LOW PRIORITY),0,2
+Quantitative Aptitude,General_Aptitude,2.1,TIER 4 (LOW PRIORITY),0,2
+Discrete Fourier Transform & FFT,Signals_and_Systems,2.1,TIER 4 (LOW PRIORITY),0,2
+Transmission Lines & Smith Chart,Electromagnetics,2.1,TIER 4 (LOW PRIORITY),0,2
+Antennas & Radiation,Electromagnetics,2.1,TIER 4 (LOW PRIORITY),0,2
+Semiconductor Memories (ROM/RAM),Digital_Circuits,2.1,TIER 4 (LOW PRIORITY),0,2
+Plane Waves & Poynting Vector,Electromagnetics,2.1,TIER 4 (LOW PRIORITY),0,2
+Sampling Theorem & Reconstruction,Signals_and_Systems,1.8,TIER 4 (LOW PRIORITY),0,1
+Transmission Lines & Waveguides,Electromagnetics,1.8,TIER 4 (LOW PRIORITY),0,1
+Information Theory & Digital Baseband,Communications,1.8,TIER 4 (LOW PRIORITY),0,1
+Diode Applications & Power Circuits,Analog_Circuits,1.8,TIER 4 (LOW PRIORITY),0,1
+Calculus & Differential Equations,Engineering_Mathematics,1.8,TIER 4 (LOW PRIORITY),0,1

@@ -169,7 +169,7 @@
 
 > The Z-parameter matrix of a two port network relates the port voltages and port currents as follows : 1 1 2 2 V I Z V I [ ] [ ] = [ ] [ ] [ ] [ ] The Z-parameter matrix (with each entry in Ohms) of the network shown below is ______. 5 Ω Linear Time Invariant Circuit + ( ) sv t 2 M 1 M + 1 H C 2I 1I 2 Ω 2 Ω 2 Ω 2 Ω 2 Ω + - 1V + - 2 V ] (A) 10/3 2/3 2/3 10/ 3 [ ] [ ] [ ] (B) 2/3 10/3 10/3 2/3 [ ] [ ] [ ] (C) 10 2 2 10 [ ] [ ] [ ] (D) 10/3 1/3 1/3 10/ 3 [ ] [ ] [ ]
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q40_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Engineering_Mathematics/Q040.png)
 
 > **Answer:** `A`
 

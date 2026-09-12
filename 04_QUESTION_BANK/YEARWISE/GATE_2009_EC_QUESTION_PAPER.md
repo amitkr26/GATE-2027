@@ -13,7 +13,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q1](../../08_VISUAL_ASSETS/GATE_2009_Q1.png)
+![GATE_2009_Q1](../../08_VISUAL_ASSETS/2009/Engineering_Mathematics/Q001.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -31,7 +31,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q2](../../08_VISUAL_ASSETS/GATE_2009_Q2.png)
+![GATE_2009_Q2](../../08_VISUAL_ASSETS/2009/Engineering_Mathematics/Q002.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -49,7 +49,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q3](../../08_VISUAL_ASSETS/GATE_2009_Q3.png)
+![GATE_2009_Q3](../../08_VISUAL_ASSETS/2009/Engineering_Mathematics/Q003.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -67,7 +67,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q4](../../08_VISUAL_ASSETS/GATE_2009_Q4.png)
+![GATE_2009_Q4](../../08_VISUAL_ASSETS/2009/Engineering_Mathematics/Q004.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -85,7 +85,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q5](../../08_VISUAL_ASSETS/GATE_2009_Q5.png)
+![GATE_2009_Q5](../../08_VISUAL_ASSETS/2009/Engineering_Mathematics/Q005.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -103,7 +103,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q6](../../08_VISUAL_ASSETS/GATE_2009_Q6.png)
+![GATE_2009_Q6](../../08_VISUAL_ASSETS/2009/Engineering_Mathematics/Q006.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -121,7 +121,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q7](../../08_VISUAL_ASSETS/GATE_2009_Q7.png)
+![GATE_2009_Q7](../../08_VISUAL_ASSETS/2009/Engineering_Mathematics/Q007.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -139,7 +139,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q8](../../08_VISUAL_ASSETS/GATE_2009_Q8.png)
+![GATE_2009_Q8](../../08_VISUAL_ASSETS/2009/Engineering_Mathematics/Q008.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -157,7 +157,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q9](../../08_VISUAL_ASSETS/GATE_2009_Q9.png)
+![GATE_2009_Q9](../../08_VISUAL_ASSETS/2009/Engineering_Mathematics/Q009.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -175,7 +175,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q10](../../08_VISUAL_ASSETS/GATE_2009_Q10.png)
+![GATE_2009_Q10](../../08_VISUAL_ASSETS/2009/Engineering_Mathematics/Q010.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -193,7 +193,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q11](../../08_VISUAL_ASSETS/GATE_2009_Q11.png)
+![GATE_2009_Q11](../../08_VISUAL_ASSETS/2009/Network_Theory/Q011.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -211,7 +211,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q12](../../08_VISUAL_ASSETS/GATE_2009_Q12.png)
+![GATE_2009_Q12](../../08_VISUAL_ASSETS/2009/Network_Theory/Q012.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -229,7 +229,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q13](../../08_VISUAL_ASSETS/GATE_2009_Q13.png)
+![GATE_2009_Q13](../../08_VISUAL_ASSETS/2009/Network_Theory/Q013.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -247,7 +247,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q14](../../08_VISUAL_ASSETS/GATE_2009_Q14.png)
+![GATE_2009_Q14](../../08_VISUAL_ASSETS/2009/Network_Theory/Q014.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -265,7 +265,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q15](../../08_VISUAL_ASSETS/GATE_2009_Q15.png)
+![GATE_2009_Q15](../../08_VISUAL_ASSETS/2009/Network_Theory/Q015.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -283,7 +283,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q16](../../08_VISUAL_ASSETS/GATE_2009_Q16.png)
+![GATE_2009_Q16](../../08_VISUAL_ASSETS/2009/Network_Theory/Q016.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -301,7 +301,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q17](../../08_VISUAL_ASSETS/GATE_2009_Q17.png)
+![GATE_2009_Q17](../../08_VISUAL_ASSETS/2009/Network_Theory/Q017.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -319,7 +319,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q18](../../08_VISUAL_ASSETS/GATE_2009_Q18.png)
+![GATE_2009_Q18](../../08_VISUAL_ASSETS/2009/Network_Theory/Q018.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -337,7 +337,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q19](../../08_VISUAL_ASSETS/GATE_2009_Q19.png)
+![GATE_2009_Q19](../../08_VISUAL_ASSETS/2009/Network_Theory/Q019.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -355,7 +355,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q20](../../08_VISUAL_ASSETS/GATE_2009_Q20.png)
+![GATE_2009_Q20](../../08_VISUAL_ASSETS/2009/Network_Theory/Q020.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -373,7 +373,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q21](../../08_VISUAL_ASSETS/GATE_2009_Q21.png)
+![GATE_2009_Q21](../../08_VISUAL_ASSETS/2009/Network_Theory/Q021.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -391,7 +391,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q22](../../08_VISUAL_ASSETS/GATE_2009_Q22.png)
+![GATE_2009_Q22](../../08_VISUAL_ASSETS/2009/Network_Theory/Q022.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -409,7 +409,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q23](../../08_VISUAL_ASSETS/GATE_2009_Q23.png)
+![GATE_2009_Q23](../../08_VISUAL_ASSETS/2009/Network_Theory/Q023.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -427,7 +427,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q24](../../08_VISUAL_ASSETS/GATE_2009_Q24.png)
+![GATE_2009_Q24](../../08_VISUAL_ASSETS/2009/Network_Theory/Q024.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -445,7 +445,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q25](../../08_VISUAL_ASSETS/GATE_2009_Q25.png)
+![GATE_2009_Q25](../../08_VISUAL_ASSETS/2009/Network_Theory/Q025.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -463,7 +463,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q26](../../08_VISUAL_ASSETS/GATE_2009_Q26.png)
+![GATE_2009_Q26](../../08_VISUAL_ASSETS/2009/Network_Theory/Q026.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -481,7 +481,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q27](../../08_VISUAL_ASSETS/GATE_2009_Q27.png)
+![GATE_2009_Q27](../../08_VISUAL_ASSETS/2009/Network_Theory/Q027.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -499,7 +499,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q28](../../08_VISUAL_ASSETS/GATE_2009_Q28.png)
+![GATE_2009_Q28](../../08_VISUAL_ASSETS/2009/Network_Theory/Q028.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -517,7 +517,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q29](../../08_VISUAL_ASSETS/GATE_2009_Q29.png)
+![GATE_2009_Q29](../../08_VISUAL_ASSETS/2009/Network_Theory/Q029.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -535,7 +535,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q30](../../08_VISUAL_ASSETS/GATE_2009_Q30.png)
+![GATE_2009_Q30](../../08_VISUAL_ASSETS/2009/Network_Theory/Q030.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -553,7 +553,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q31](../../08_VISUAL_ASSETS/GATE_2009_Q31.png)
+![GATE_2009_Q31](../../08_VISUAL_ASSETS/2009/Network_Theory/Q031.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -571,7 +571,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q32](../../08_VISUAL_ASSETS/GATE_2009_Q32.png)
+![GATE_2009_Q32](../../08_VISUAL_ASSETS/2009/Network_Theory/Q032.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -589,7 +589,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q33](../../08_VISUAL_ASSETS/GATE_2009_Q33.png)
+![GATE_2009_Q33](../../08_VISUAL_ASSETS/2009/Network_Theory/Q033.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -607,7 +607,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q34](../../08_VISUAL_ASSETS/GATE_2009_Q34.png)
+![GATE_2009_Q34](../../08_VISUAL_ASSETS/2009/Network_Theory/Q034.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -625,7 +625,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q35](../../08_VISUAL_ASSETS/GATE_2009_Q35.png)
+![GATE_2009_Q35](../../08_VISUAL_ASSETS/2009/Network_Theory/Q035.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -643,7 +643,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q36](../../08_VISUAL_ASSETS/GATE_2009_Q36.png)
+![GATE_2009_Q36](../../08_VISUAL_ASSETS/2009/Network_Theory/Q036.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -661,7 +661,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q37](../../08_VISUAL_ASSETS/GATE_2009_Q37.png)
+![GATE_2009_Q37](../../08_VISUAL_ASSETS/2009/Network_Theory/Q037.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -679,7 +679,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q38](../../08_VISUAL_ASSETS/GATE_2009_Q38.png)
+![GATE_2009_Q38](../../08_VISUAL_ASSETS/2009/Network_Theory/Q038.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -697,7 +697,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q39](../../08_VISUAL_ASSETS/GATE_2009_Q39.png)
+![GATE_2009_Q39](../../08_VISUAL_ASSETS/2009/Network_Theory/Q039.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -715,7 +715,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q40](../../08_VISUAL_ASSETS/GATE_2009_Q40.png)
+![GATE_2009_Q40](../../08_VISUAL_ASSETS/2009/Network_Theory/Q040.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -733,7 +733,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q41](../../08_VISUAL_ASSETS/GATE_2009_Q41.png)
+![GATE_2009_Q41](../../08_VISUAL_ASSETS/2009/Network_Theory/Q041.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table
@@ -751,7 +751,7 @@
 
 **Official Question Problem Card:**
 
-![GATE_2009_Q42](../../08_VISUAL_ASSETS/GATE_2009_Q42.png)
+![GATE_2009_Q42](../../08_VISUAL_ASSETS/2009/Network_Theory/Q042.png)
 
 > **Validation Standard:** Official IIT Examination Master Evaluation Lineage  
 > **Answer Key:** Refer to official problem card and answer key lineage table

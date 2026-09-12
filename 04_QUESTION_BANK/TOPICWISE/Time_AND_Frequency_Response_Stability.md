@@ -43,7 +43,7 @@
 
 > The Bode plot of a transfer function ) (s G is shown in the figure below. Gain (dB) The gain ) ) ( log 20 ( s G is 32 dB and 8 − dB at 1 rad/s and 10 rad/s respectively. The phase is negative for all ω. Then ) (s G is (A) s 8. 39 (B) 2 8. 39 s (C) s 32 (D) 2 32 s
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q09_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Control_Systems/Q009.png)
 
 > **Answer:** `B`
 
@@ -76,7 +76,7 @@
 
 > The signal flow graph for a system is given below. The transfer function ) ( ) ( s U s Y for this system is (A) 2 6 5 1 2 + + + s s s (B) 2 6 1 2 + + + s s s (C) 2 4 1 2 + + + s s s (D) 2 6 5 1 2 + + s s
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q40_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Control_Systems/Q040.png)
 
 > **Answer:** `D`
 
@@ -125,7 +125,7 @@
 
 > Consider the feedback system shown in the figure. The Nyquist plot of 𝐺𝐺(𝑠𝑠) is also shown. Which one of the following conclusions is correct? (A) 𝐺𝐺(𝑠𝑠) is an all-pass filter (B) 𝐺𝐺(𝑠𝑠) is a strictly proper transfer function (C) 𝐺𝐺(𝑠𝑠) is a stable and minimum-phase transfer function (D) The closed-loop system is unstable for sufficiently large and positive 𝑘𝑘
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q31_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Control_Systems/Q031.png)
 
 > **Answer:** `D`
 
@@ -159,7 +159,7 @@
 
 > The phase margin in degrees of 𝐺𝐺(𝑠𝑠) = 10 (𝑠𝑠+0.1)(𝑠𝑠+1)(𝑠𝑠+10) calculated using the asymptotic Bode plot is ________.
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2014_Q57.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Control_Systems/Q057.png)
 
 > **Answer:** `42 to 48`
 
@@ -191,7 +191,7 @@
 ### [GATE_2015_S1_Q53] GATE 2015 • Q.53 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q53.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S1_Q053.png)
 
 > **Answer:** `C`
 
@@ -207,7 +207,7 @@
 ### [GATE_2015_S1_Q54] GATE 2015 • Q.54 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q54.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S1_Q054.png)
 
 > **Answer:** `D`
 
@@ -223,7 +223,7 @@
 ### [GATE_2015_S1_Q55] GATE 2015 • Q.55 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q55.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S1_Q055.png)
 
 > **Answer:** `100`
 
@@ -239,7 +239,7 @@
 ### [GATE_2015_S1_Q56] GATE 2015 • Q.56 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q56.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S1_Q056.png)
 
 > **Answer:** `A`
 
@@ -255,7 +255,7 @@
 ### [GATE_2015_S1_Q57] GATE 2015 • Q.57 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q57.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S1_Q057.png)
 
 > **Answer:** `B`
 
@@ -271,7 +271,7 @@
 ### [GATE_2015_S2_Q53] GATE 2015 • Q.53 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q53.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S2_Q053.png)
 
 > **Answer:** `D`
 
@@ -287,7 +287,7 @@
 ### [GATE_2015_S2_Q54] GATE 2015 • Q.54 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q54.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S2_Q054.png)
 
 > **Answer:** `A`
 
@@ -303,7 +303,7 @@
 ### [GATE_2015_S2_Q55] GATE 2015 • Q.55 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q55.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S2_Q055.png)
 
 > **Answer:** `120`
 
@@ -319,7 +319,7 @@
 ### [GATE_2015_S2_Q56] GATE 2015 • Q.56 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q56.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S2_Q056.png)
 
 > **Answer:** `B`
 
@@ -335,7 +335,7 @@
 ### [GATE_2015_S2_Q57] GATE 2015 • Q.57 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q57.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S2_Q057.png)
 
 > **Answer:** `C`
 
@@ -351,7 +351,7 @@
 ### [GATE_2015_S3_Q53] GATE 2015 • Q.53 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q53.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S3_Q053.png)
 
 > **Answer:** `A`
 
@@ -367,7 +367,7 @@
 ### [GATE_2015_S3_Q54] GATE 2015 • Q.54 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q54.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S3_Q054.png)
 
 > **Answer:** `B`
 
@@ -383,7 +383,7 @@
 ### [GATE_2015_S3_Q55] GATE 2015 • Q.55 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q55.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S3_Q055.png)
 
 > **Answer:** `150`
 
@@ -399,7 +399,7 @@
 ### [GATE_2015_S3_Q56] GATE 2015 • Q.56 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q56.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S3_Q056.png)
 
 > **Answer:** `C`
 
@@ -415,7 +415,7 @@
 ### [GATE_2015_S3_Q57] GATE 2015 • Q.57 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q57.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Control_Systems/S3_Q057.png)
 
 > **Answer:** `D`
 
@@ -433,7 +433,7 @@
 
 > A closed-loop control system is stable if the Nyquist plot of the corresponding open-loop transfer function (A) encircles the s-plane point (−1 + j0) in the counterclockwise direction as many times as the number of right-half s-plane poles. (B) encircles the s-plane point (0 − j1) in the clockwise direction as many times as the number of right-half s-plane poles. (C) encircles the s-plane point (−1 + j0) in the counterclockwise direction as many times as the number of left-half s-plane poles. (D) encircles the s-plane point (−1 + j0) in the counterclockwise direction as many times as the number of right-half s-plane zeros.
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q30_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Control_Systems/Q030.png)
 
 > **Answer:** `A`
 
@@ -451,7 +451,7 @@
 
 > The open-loop transfer function of a unity-feedback control system is 𝐺(𝑠) = 𝐾 𝑠2+5𝑠+5 The value of K at the breakaway point of the feedback control system’s root-locus plot is ________
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q55_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Control_Systems/Q055.png)
 
 > **Answer:** `1.2 : 1.3 ; -1.3 : -1.2`
 
@@ -483,7 +483,7 @@
 ### [GATE_2017_S1_Q53] GATE 2017 • Q.53 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q53.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Control_Systems/S1_Q053.png)
 
 > **Answer:** `A`
 
@@ -499,7 +499,7 @@
 ### [GATE_2017_S1_Q54] GATE 2017 • Q.54 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q54.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Control_Systems/S1_Q054.png)
 
 > **Answer:** `B`
 
@@ -515,7 +515,7 @@
 ### [GATE_2017_S1_Q55] GATE 2017 • Q.55 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q55.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Control_Systems/S1_Q055.png)
 
 > **Answer:** `96`
 
@@ -531,7 +531,7 @@
 ### [GATE_2017_S1_Q56] GATE 2017 • Q.56 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q56.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Control_Systems/S1_Q056.png)
 
 > **Answer:** `C`
 
@@ -547,7 +547,7 @@
 ### [GATE_2017_S1_Q57] GATE 2017 • Q.57 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q57.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Control_Systems/S1_Q057.png)
 
 > **Answer:** `D`
 
@@ -563,7 +563,7 @@
 ### [GATE_2017_S2_Q53] GATE 2017 • Q.53 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q53.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Control_Systems/S2_Q053.png)
 
 > **Answer:** `B`
 
@@ -579,7 +579,7 @@
 ### [GATE_2017_S2_Q54] GATE 2017 • Q.54 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q54.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Control_Systems/S2_Q054.png)
 
 > **Answer:** `C`
 
@@ -595,7 +595,7 @@
 ### [GATE_2017_S2_Q55] GATE 2017 • Q.55 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q55.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Control_Systems/S2_Q055.png)
 
 > **Answer:** `112`
 
@@ -611,7 +611,7 @@
 ### [GATE_2017_S2_Q56] GATE 2017 • Q.56 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q56.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Control_Systems/S2_Q056.png)
 
 > **Answer:** `D`
 
@@ -627,7 +627,7 @@
 ### [GATE_2017_S2_Q57] GATE 2017 • Q.57 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q57.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Control_Systems/S2_Q057.png)
 
 > **Answer:** `A`
 
@@ -675,7 +675,7 @@
 ### [GATE_2019_Q53] GATE 2019 • Q.53 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q53.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Control_Systems/Q053.png)
 
 > **Answer:** `C`
 
@@ -691,7 +691,7 @@
 ### [GATE_2019_Q54] GATE 2019 • Q.54 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q54.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Control_Systems/Q054.png)
 
 > **Answer:** `D`
 
@@ -707,7 +707,7 @@
 ### [GATE_2019_Q55] GATE 2019 • Q.55 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q55.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Control_Systems/Q055.png)
 
 > **Answer:** `128`
 
@@ -723,7 +723,7 @@
 ### [GATE_2019_Q56] GATE 2019 • Q.56 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q56.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Control_Systems/Q056.png)
 
 > **Answer:** `A`
 
@@ -739,7 +739,7 @@
 ### [GATE_2019_Q57] GATE 2019 • Q.57 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q57.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Control_Systems/Q057.png)
 
 > **Answer:** `B`
 
@@ -757,7 +757,7 @@
 
 > The characteristic equation of a system is 3 2 3 ( 2) 3 0 s s K s K + + + + = In the root locus plot for the given system, as K varies from 0 to ∞, the break-away or break-in point(s) lie within (A) , 3 -∞- (B) 3, 2 - - (C) 1, 0 - (D) 2, 1 - -
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q48_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Control_Systems/Q048.png)
 
 > **Answer:** `D`
 
@@ -823,7 +823,7 @@
 
 > Control Systems Consider a closed-loop control system with unity negative feedback and ( ) KG s in the forward path, where the gain 𝐾 = 2. The complete Nyquist plot of the transfer function ( ) G s is shown in the figure. Note that the Nyquist contour has been chosen to have the clockwise sense. Assume ( ) G s has no poles on the closed right-half of the complex plane. The number of poles of the closed-loop transfer function in the closed right-half of the complex plane is (A) 1 (B) 3 (C) 2 (D) 0
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q21_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Control_Systems/Q021.png)
 
 > **Answer:** `C`
 
@@ -841,7 +841,7 @@
 
 > Control System The root-locus plot of a closed-loop system with unity negative feedback and transfer function ( ) KG s in the forward path is shown in the figure. Note that 𝐾 is varied from 0 to ∞. Select the transfer function ( ) G s that results in the root-locus plot of the closed-loop system as shown in the figure. 0.8 1.6 Im[ ( )] KG jω 1 0 j -+ Re[ ( )] KG jω 2(C.W.) N = Re( )s Im( )s 72 0 72 0 36 0 36 0 72 0 72 0 1.0 (0, 0) ] (A) 6 1 ( ) 1 s G s s + = + (B) 6 1 ( ) ( 1) s G s s - = + (C) 5 1 ( ) 1 G s s = + (D) 5 1 ( ) ( 1) G s s = +
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q22_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Control_Systems/Q022.png)
 
 > **Answer:** `D`
 
@@ -859,7 +859,7 @@
 
 > Control Systems : Polar Plot The open loop transfer function of a unity negative feedback system is 1 2 ( ) (1 )(1 ) K G s s sT sT = + + , where K, T1 and T2 are positive constants. The phase cross-over frequency, in rad/sec, is (A) 1 2 1 TT (B) 1 2 1 TT (C) 1 2 1 T T (D) 2 1 1 T T
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q25_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Control_Systems/Q025.png)
 
 > **Answer:** `A`
 
@@ -893,7 +893,7 @@
 
 > Control Systems : Block Diagram & Signal Flow Graph In the following block diagram, R(s) and D(s) are two inputs. The output Y(s) is expressed as 1 2 ( ) ( ) ( ) ( ) ( ) Y s G s R s G s D s = + . 1( ) G s and 2( ) G s are given by (A) 1 2 ( ) ( ) ( ) and ( ) 1 ( ) ( ) ( ) 1 ( ) ( ) ( ) G s G s G s G s G s G s H s G s G s H s = = + + + + (B) 1 2 ( ) ( ) ( ) and ( ) 1 ( ) ( ) 1 ( ) ( ) G s G s G s G s G s H s G s H s = = + + + + (C) 1 2 ( ) ( ) ( ) and ( ) 1 ( ) ( ) 1 ( ) ( ) ( ) G s G s G s G s G s H s G s G s H s = = + + + + (D) 1 2 ( ) ( ) ( ) and ( ) 1 ( ) ( ) ( ) 1 ( ) ( ) G s G s G s G s G s G s H s G s H s = = + + + + ( 2) K s s + + ( ) Y s ( ) E s - 2 ( ) R s s α = ]
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q42_CLASS_V4_LOGIC_BLOCK_DIAGRAM.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Control_Systems/Q042.png)
 
 > **Answer:** `A`
 
@@ -911,7 +911,7 @@
 
 > Control Systems : Bode Plot y=-x y=-x+2 y=x+2 y=x y 2 1R 2 R x 1 The asymptotic magnitude Bode plot of a minimum phase system is shown in the figure. The transfer function of the system is ( ) ( ) ( ) a b c K s z G s s s p + = + , where K, z, p, a, b and c are positive constants. The value of (a + b + c) is _______ (rounded off to the nearest integer).
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q57_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Control_Systems/Q057.png)
 
 > **Answer:** `4`
 
@@ -929,7 +929,7 @@
 
 > In the context of Bode magnitude plots, 40 dB/decade is the same as _______. (A) 12 dB/octave (B) 6 dB/octave (C) 20 dB/octave (D) 10 dB/octave
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q12_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Control_Systems/Q012.png)
 
 > **Answer:** `A`
 
@@ -947,7 +947,7 @@
 
 > In the feedback control system shown in the figure below 6 ( ) ( 1)( 2) G s s s s = + + . + - ( ) G s ( ) Y s ( ) R s + ( ) E s ( ), ( ), and ( ) R s Y s E s are the Laplace transforms of ( ), ( ), and ( ) r t y t e t , respectively. If the input ( ) r t is a unit step function, then __________. (A) lim ( ) 0 t e t →∞ = (B) 1 lim ( ) 3 t e t →∞ = (C) 1 lim ( ) 4 t e t →∞ = (D) lim ( ) t e t →∞ does not exist, ( ) e t is oscillatory
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q13_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Control_Systems/Q013.png)
 
 > **Answer:** `D`
 
@@ -981,7 +981,7 @@
 
 > The Nyquist plot of a system is given in the figure below. Let , , P Q R ω ω ω and S ω be the positive frequencies at the points P, Q, R and S, respectively. Which one of the following statements is TRUE? C 0 W C 0 W C 0 W C 0 W 0 45 ω=+ ∞ ω=-∞ P Q R S j 1 j - 0 + ω= 0 - ω= 1 - Real axis Imaginary axis 0 45 ] (A) S ω is the gain crossover frequency and P ω is the phase crossover frequency (B) Q ω is the gain crossover frequency and R ω is the phase crossover frequency (C) Q ω is the gain crossover frequency and S ω is the phase crossover frequency (D) S ω is the gain crossover frequency and Q ω is the phase crossover frequency
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q16_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Control_Systems/Q016.png)
 
 > **Answer:** `D`
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { X, CheckCircle, AlertTriangle, HelpCircle } from 'lucide-react';
+import { X } from 'lucide-react';
 
 export default function InstructionsModal({ isOpen, onClose }) {
   if (!isOpen) return null;

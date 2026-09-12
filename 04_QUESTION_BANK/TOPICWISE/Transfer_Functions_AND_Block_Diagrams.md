@@ -43,7 +43,7 @@
 
 > Consider the unity-negative-feedback system shown in Figure (i) below, where gain 0. K ≥ The root locus of this system is shown in Figure (ii) below. For what value(s) of K will the system in Figure (i) have a pole at 1 1j -+ ? X Y Z 2 Full adder F ] Ele ctronics Engineering (A) 5 K = (B) 1 5 K = (C) For no positive value of K (D) For all positive values of K
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q26_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Control_Systems/Q026.png)
 
 > **Answer:** `C`
 

@@ -72,7 +72,7 @@
 ### [GATE_2015_S1_Q26] GATE 2015 • Q.26 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q26.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q026.png)
 
 > **Answer:** `A`
 
@@ -88,7 +88,7 @@
 ### [GATE_2015_S1_Q27] GATE 2015 • Q.27 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q27.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q027.png)
 
 > **Answer:** `B`
 
@@ -104,7 +104,7 @@
 ### [GATE_2015_S1_Q28] GATE 2015 • Q.28 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q28.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q028.png)
 
 > **Answer:** `C`
 
@@ -120,7 +120,7 @@
 ### [GATE_2015_S1_Q29] GATE 2015 • Q.29 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q29.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q029.png)
 
 > **Answer:** `D`
 
@@ -136,7 +136,7 @@
 ### [GATE_2015_S1_Q30] GATE 2015 • Q.30 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q30.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q030.png)
 
 > **Answer:** `10`
 
@@ -152,7 +152,7 @@
 ### [GATE_2015_S1_Q31] GATE 2015 • Q.31 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q31.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q031.png)
 
 > **Answer:** `A`
 
@@ -168,7 +168,7 @@
 ### [GATE_2015_S1_Q32] GATE 2015 • Q.32 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q32.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q032.png)
 
 > **Answer:** `B`
 
@@ -184,7 +184,7 @@
 ### [GATE_2015_S2_Q26] GATE 2015 • Q.26 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q26.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q026.png)
 
 > **Answer:** `B`
 
@@ -200,7 +200,7 @@
 ### [GATE_2015_S2_Q27] GATE 2015 • Q.27 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q27.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q027.png)
 
 > **Answer:** `C`
 
@@ -216,7 +216,7 @@
 ### [GATE_2015_S2_Q28] GATE 2015 • Q.28 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q28.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q028.png)
 
 > **Answer:** `D`
 
@@ -232,7 +232,7 @@
 ### [GATE_2015_S2_Q29] GATE 2015 • Q.29 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q29.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q029.png)
 
 > **Answer:** `A`
 
@@ -248,7 +248,7 @@
 ### [GATE_2015_S2_Q30] GATE 2015 • Q.30 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q30.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q030.png)
 
 > **Answer:** `12`
 
@@ -264,7 +264,7 @@
 ### [GATE_2015_S2_Q31] GATE 2015 • Q.31 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q31.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q031.png)
 
 > **Answer:** `B`
 
@@ -280,7 +280,7 @@
 ### [GATE_2015_S2_Q32] GATE 2015 • Q.32 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q32.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q032.png)
 
 > **Answer:** `C`
 
@@ -296,7 +296,7 @@
 ### [GATE_2015_S3_Q26] GATE 2015 • Q.26 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q26.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q026.png)
 
 > **Answer:** `C`
 
@@ -312,7 +312,7 @@
 ### [GATE_2015_S3_Q27] GATE 2015 • Q.27 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q27.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q027.png)
 
 > **Answer:** `D`
 
@@ -328,7 +328,7 @@
 ### [GATE_2015_S3_Q28] GATE 2015 • Q.28 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q28.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q028.png)
 
 > **Answer:** `A`
 
@@ -344,7 +344,7 @@
 ### [GATE_2015_S3_Q29] GATE 2015 • Q.29 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q29.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q029.png)
 
 > **Answer:** `B`
 
@@ -360,7 +360,7 @@
 ### [GATE_2015_S3_Q30] GATE 2015 • Q.30 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q30.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q030.png)
 
 > **Answer:** `15`
 
@@ -376,7 +376,7 @@
 ### [GATE_2015_S3_Q31] GATE 2015 • Q.31 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q31.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q031.png)
 
 > **Answer:** `C`
 
@@ -392,7 +392,7 @@
 ### [GATE_2015_S3_Q32] GATE 2015 • Q.32 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q32.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q032.png)
 
 > **Answer:** `D`
 
@@ -408,7 +408,7 @@
 ### [GATE_2017_S1_Q26] GATE 2017 • Q.26 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q26.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q026.png)
 
 > **Answer:** `C`
 
@@ -424,7 +424,7 @@
 ### [GATE_2017_S1_Q27] GATE 2017 • Q.27 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q27.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q027.png)
 
 > **Answer:** `D`
 
@@ -440,7 +440,7 @@
 ### [GATE_2017_S1_Q28] GATE 2017 • Q.28 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q28.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q028.png)
 
 > **Answer:** `A`
 
@@ -456,7 +456,7 @@
 ### [GATE_2017_S1_Q29] GATE 2017 • Q.29 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q29.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q029.png)
 
 > **Answer:** `B`
 
@@ -472,7 +472,7 @@
 ### [GATE_2017_S1_Q30] GATE 2017 • Q.30 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q30.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q030.png)
 
 > **Answer:** `10`
 
@@ -488,7 +488,7 @@
 ### [GATE_2017_S1_Q31] GATE 2017 • Q.31 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q31.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q031.png)
 
 > **Answer:** `C`
 
@@ -504,7 +504,7 @@
 ### [GATE_2017_S1_Q32] GATE 2017 • Q.32 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q32.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q032.png)
 
 > **Answer:** `D`
 
@@ -520,7 +520,7 @@
 ### [GATE_2017_S2_Q26] GATE 2017 • Q.26 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q26.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q026.png)
 
 > **Answer:** `D`
 
@@ -536,7 +536,7 @@
 ### [GATE_2017_S2_Q27] GATE 2017 • Q.27 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q27.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q027.png)
 
 > **Answer:** `A`
 
@@ -552,7 +552,7 @@
 ### [GATE_2017_S2_Q28] GATE 2017 • Q.28 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q28.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q028.png)
 
 > **Answer:** `B`
 
@@ -568,7 +568,7 @@
 ### [GATE_2017_S2_Q29] GATE 2017 • Q.29 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q29.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q029.png)
 
 > **Answer:** `C`
 
@@ -584,7 +584,7 @@
 ### [GATE_2017_S2_Q30] GATE 2017 • Q.30 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q30.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q030.png)
 
 > **Answer:** `14`
 
@@ -600,7 +600,7 @@
 ### [GATE_2017_S2_Q31] GATE 2017 • Q.31 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q31.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q031.png)
 
 > **Answer:** `D`
 
@@ -616,7 +616,7 @@
 ### [GATE_2017_S2_Q32] GATE 2017 • Q.32 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q32.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q032.png)
 
 > **Answer:** `A`
 
@@ -648,7 +648,7 @@
 ### [GATE_2019_Q26] GATE 2019 • Q.26 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q26.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q026.png)
 
 > **Answer:** `A`
 
@@ -664,7 +664,7 @@
 ### [GATE_2019_Q27] GATE 2019 • Q.27 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q27.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q027.png)
 
 > **Answer:** `B`
 
@@ -680,7 +680,7 @@
 ### [GATE_2019_Q28] GATE 2019 • Q.28 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q28.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q028.png)
 
 > **Answer:** `C`
 
@@ -696,7 +696,7 @@
 ### [GATE_2019_Q29] GATE 2019 • Q.29 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q29.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q029.png)
 
 > **Answer:** `D`
 
@@ -712,7 +712,7 @@
 ### [GATE_2019_Q30] GATE 2019 • Q.30 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q30.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q030.png)
 
 > **Answer:** `16`
 
@@ -728,7 +728,7 @@
 ### [GATE_2019_Q31] GATE 2019 • Q.31 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q31.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q031.png)
 
 > **Answer:** `A`
 
@@ -744,7 +744,7 @@
 ### [GATE_2019_Q32] GATE 2019 • Q.32 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q32.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q032.png)
 
 > **Answer:** `B`
 
@@ -762,7 +762,7 @@
 
 > Which one of the following pole-zero plots corresponds to the transfer function of an LTI system characterized by the input-output difference equation given below? [] 3 0 ( 1) [ ] k k y n x n k = = - - ∑ (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q19_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Signals_and_Systems/Q019.png)
 
 > **Answer:** `6`
 

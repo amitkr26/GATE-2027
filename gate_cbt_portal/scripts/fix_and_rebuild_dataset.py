@@ -231,7 +231,7 @@ def main():
     # 1. Generate precision crops
     repaired_crops = generate_repaired_crops()
     
-    # 2. Visual manifest
+    # 2. Visual manifest & Path Map
     manifest = {}
     if os.path.exists(MANIFEST_PATH):
         with open(MANIFEST_PATH, "r", encoding="utf-8", errors="ignore") as f:
@@ -239,6 +239,17 @@ def main():
                 p = r.get("asset_path") or r.get("relative_path")
                 if p:
                     manifest[r["question_id"]] = p
+
+    path_map_csv = os.path.join(ASSETS_DIR, "IMAGE_PATH_MAP.csv")
+    if os.path.exists(path_map_csv):
+        with open(path_map_csv, "r", encoding="utf-8", errors="ignore") as f:
+            for r in csv.DictReader(f):
+                qid = r["question_id"]
+                np = r["new_path"]
+                if qid not in manifest:
+                    manifest[qid] = np
+                elif not np.endswith("_diagram.png") and not np.endswith("_clean.png"):
+                    manifest[qid] = np
 
     # 3. Verified solutions
     solutions = {}
@@ -312,19 +323,6 @@ def main():
             img_url = ""
             if qid in repaired_crops:
                 img_url = repaired_crops[qid]
-            elif year == 2015:
-                sess = row.get("session", "")
-                sp = "S1" if "1" in sess else ("S2" if "2" in sess else "S3")
-                card_cand = f"08_VISUAL_ASSETS/GATE_2015_{sp}_Q{qn}.png"
-                img_url = copy_and_get_rel(card_cand)
-            elif year == 2017:
-                sess = row.get("session", "")
-                sp = "S1" if "1" in sess else "S2"
-                card_cand = f"08_VISUAL_ASSETS/GATE_2017_{sp}_Q{qn}.png"
-                img_url = copy_and_get_rel(card_cand)
-            elif year == 2019:
-                card_cand = f"08_VISUAL_ASSETS/GATE_2019_Single_Session_Q{qn}.png"
-                img_url = copy_and_get_rel(card_cand)
             elif qid in manifest:
                 img_url = copy_and_get_rel(manifest[qid])
             
@@ -382,8 +380,8 @@ def main():
         q_count = 85 if y <= 2009 else 65
         for qn in range(1, q_count + 1):
             qid = f"GATE_{y}_Q{qn}"
-            card_rel = f"08_VISUAL_ASSETS/GATE_{y}_Q{qn}.png"
-            if not os.path.exists(os.path.join(PREP_ROOT, card_rel)):
+            card_rel = manifest.get(qid, "")
+            if not card_rel or not os.path.exists(os.path.join(PREP_ROOT, card_rel.replace('/', os.sep))):
                 continue
 
             subj = "Engineering Mathematics" if qn <= (10 if y <= 2009 else 5) else (

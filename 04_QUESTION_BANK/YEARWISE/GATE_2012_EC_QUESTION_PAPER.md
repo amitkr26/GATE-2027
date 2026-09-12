@@ -7,77 +7,16 @@
 
 ### Question 1 (`GA-GEN-001`)
 
-**Year:** GATE 2012 | **Session:** Main | **Type:** MCQ | **Marks:** 1 | **Topic:** Digital Modulation & Performance
+**Year:** GATE 2012 | **Session:** Main | **Type:** MCQ | **Marks:** 1 | **Topic:** Transistor Amplifiers & Biasing
 
 **Problem Statement:**
 
-– Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks 
-questions include two pairs of common data questions and two pairs of linked answer questions. The 
-answer to the second question of the linked answer questions depends on the answer to the first 
-question of the pair. If the first question in the linked pair is wrongly answered or is unattempted, then 
-the answer to the second question in the pair will not be evaluated. 
- 
-8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks. 
-Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each.  
- 
- 
-9. Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks.  
-For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks questions, 
-⅔ mark will be deducted for each wrong answer.  However, in the case of the linked answer question 
-pair, there will be negative marks only for wrong answer to the first question and no negative marks 
-for wrong answer to the second question.  
- 
-10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall. 
- 
-11. Rough work can be done on the question paper itself. Blank pages are provided at the end of the 
-question paper for rough work. 
- 
-12. Before the start of the examination, write your name and registration number in the space provided 
-below using a black ink ball point pen. 
- 
-Name 
- 
- 
-Registration Number 
-EC  
- 
- 
- 
- 
- 
- 
- 
-A 
+The current $i_b$ through the base of a silicon npn transistor is $(1 + 0.1 \cos(10000\pi t))\text{ mA}$. At $300\text{ K}$, the $r_\pi$ in the small signal model of the transistor is:
 
-2012                                                                                                                                  ELECTRONICS & COMMN. ENGG. - EC                     
- 
-EC-A 
-2/20
-Q. 1 – Q. 25 carry one mark each. 
-Q.1 
-The current ib through the base of a silicon npn transistor is 
-mA
-)
-10000
-(
-cos
-1.0
-1
-t
-
-
-. At 300 K, 
-the r  in the small signal model of the transistor is 
-ib
-r
-r0
-B
-C
-E
-(A)  250    
-(B)  27.5  
-(C)  25  
-(D)  22.5 
+(A) $250\ \Omega$  
+(B) $27.5\ \Omega$  
+(C) $25\ \Omega$  
+(D) $22.5\ \Omega$
 
 > **Answer Key:** `C`  
 > **Status:** SOURCE_AND_MATH_VERIFIED | **Source:** EC2012.pdf

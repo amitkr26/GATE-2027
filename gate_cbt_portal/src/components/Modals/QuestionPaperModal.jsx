@@ -2,9 +2,9 @@ import React, { useState } from 'react';
 import { X, Printer, Eye, EyeOff } from 'lucide-react';
 
 export default function QuestionPaperModal({ isOpen, onClose, questions }) {
-  if (!isOpen) return null;
-
   const [showKeys, setShowKeys] = useState(false);
+
+  if (!isOpen) return null;
 
   const handlePrint = () => {
     window.print();

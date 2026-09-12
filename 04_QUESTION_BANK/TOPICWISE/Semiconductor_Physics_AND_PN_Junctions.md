@@ -11,7 +11,7 @@
 
 > For the same network, with 6 V dc connected at port A, 1 Ω connected at port B draws 7/3 A. If 8 V dc is connected to port A, the open circuit voltage at port B is (A) 6 V (B) 7 V (C) 8 V (D) 9 V Common Data for Questions 50 and 51: In the three dimensional view of a silicon n-channel MOS transistor shown below, d = 20 nm. The transistor is of width 1 µm. The depletion width formed at every p-n junction is 10 nm. The relative permittivities of Si and SiO2, respectively, are 11.7 and 3.9, and ε0 = 8.9 × 10^-12 F/m. G D S B 0.2µm 0.2µm 0.2µm 0.2µm 1µm 1nm d d D 1µm p substrate
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q49_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Electronic_Devices/Q049.png)
 
 > **Answer:** `B`
 
@@ -45,7 +45,7 @@
 
 > In a MOSFET operating in the saturation region, the channel length modulation effect causes (A) an increase in the gate-source capacitance (B) a decrease in the transconductance (C) a decrease in the unity-gain cutoff frequency (D) a decrease in the output resistance
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q17_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Electronic_Devices/Q017.png)
 
 > **Answer:** `D`
 
@@ -62,7 +62,7 @@
 
 > The small-signal resistance (i.e., dVB/dID) in kΩ offered by the n-channel MOSFET M shown in the figure below, at a bias point of VB = 2 V is (device data for M: device transconductance parameter kN = ( ) n ox C W L µ ′ = 40 µA/V2, threshold voltage VTN = 1 V, and neglect body effect and channel length modulation effects) ID M VB (A) 12.5 (B) 25 (C) 50 (D) 100
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q34_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Electronic_Devices/Q034.png)
 
 > **Answer:** `C`
 
@@ -80,7 +80,7 @@
 
 > The ac schematic of an NMOS common-source stage is shown in the figure below, where part of the biasing circuits has been omitted for simplicity. For the n -channel MOSFET M, the transconductance gm = 1 mA/V, and body effect and channel length modulation effect are to be neglected. The lower cutoff frequency in Hz of the circuit is approximately at M vi v0 RD 10 kΩ RL 10 kΩ C 1 µF (A) 8 (B) 32 (C) 50 (D) 200
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q35_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Electronic_Devices/Q035.png)
 
 > **Answer:** `B`
 
@@ -113,7 +113,7 @@
 
 > In the figure, assume that the forward voltage drops of the PN diode D1 and Schottky diode D2 are 0.7 V and 0.3 V, respectively. If ON denotes conducting state of the diode and OFF denotes non- conducting state of the diode, then in the circuit, D1 D2 10 V 1 kΩ 20 Ω (A) both D1 and D2 are ON (B) D1 is ON and D2 is OFF (C) both D1 and D2 are OFF (D) D1 is OFF and D2 is ON
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q19_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Electronic_Devices/Q019.png)
 
 > **Answer:** `D`
 
@@ -131,7 +131,7 @@
 
 > If fixed positive charges are present in the gate oxide of an n-channel enhancement type MOSFET, it will lead to (A) a decrease in the threshold voltage (B) channel length modulation (C) an increase in substrate leakage current (D) an increase in accumulation capacitance
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q20_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Electronic_Devices/Q020.png)
 
 > **Answer:** `A`
 
@@ -149,7 +149,7 @@
 
 > In the following circuit employing pass transistor logic, all NMOS transistors are identical with a threshold voltage of 1 V. Ignoring the body-effect, the output voltages at P, Q and R are, (A) 4 V, 3 V, 2 V (B) 5 V, 5 V, 5 V (C) 4 V, 4 V, 4 V (D) 5 V, 4 V, 3 V
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q24_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Electronic_Devices/Q024.png)
 
 > **Answer:** `C`
 
@@ -182,7 +182,7 @@
 
 > A depletion type N-channel MOSFET is biased in its linear region for use as a voltage controlled resistor. Assume threshold voltage VTH = -0.5 V, VGS = 2.0 V, VDS = 5 V, W/L = 100, Cox = 10^-8 F/cm2 and µn = 800 cm2/V-s. The value of the resistance of the voltage controlled resistor (in Ω) is __________.
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q46_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Electronic_Devices/Q046.png)
 
 > **Answer:** `499 to 501`
 
@@ -199,7 +199,7 @@
 
 > Consider the following statements for a metal oxide semiconductor field effect transistor (MOSFET): P: As channel length reduces, OFF-state current increases. Q: As channel length reduces, output resistance increases. R: As channel length reduces, threshold voltage remains constant. S: As channel length reduces, ON current increases. Which of the above statements are INCORRECT? (A) P and Q (B) P and S (C) Q and R (D) R and S
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q22_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Electronic_Devices/Q022.png)
 
 > **Answer:** `C`
 
@@ -233,7 +233,7 @@
 
 > Consider an n-channel metal oxide semiconductor field effect transistor (MOSFET) with a gate-to- source voltage of 1.8 V. Assume that 𝑊 𝐿= 4, 𝜇𝑁𝐶𝑜𝑥= 70 × 10−6AV−2, the threshold voltage is 0.3V, and the channel length modulation parameter is 0.09 V−1. In the saturation region, the drain conductance (in micro seimens) is ________
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q47_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Electronic_Devices/Q047.png)
 
 > **Answer:** `28 : 29`
 
@@ -251,7 +251,7 @@
 
 > The figure below shows the doping distribution in a p-type semiconductor in log scale. The magnitude of the electric field (in kV/cm) in the semiconductor due to non uniform doping is _________
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q48_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Electronic_Devices/Q048.png)
 
 > **Answer:** `1.10 : 1.25`
 
@@ -413,7 +413,7 @@
 
 > A pn junction solar cell of area 2 1.0cm , illuminated uniformly with 2 100 mWcm ; - has the following parameter : Efficiency 15%, = open circuit voltage 0.7V = , fill factor 0.8, = and thickness 200 m. = µ The charge of an electron is 19 1.6 10 C. - × The average optical generation rate 3 1 (in cm s ) - - is (A) 19 0.8 4 10 × (B) 19 83.60 10 × (C) 19 1.04 10 × (D) 19 5.57 10 ×
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q54_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Electronic_Devices/Q054.png)
 
 > **Answer:** `D`
 
@@ -431,7 +431,7 @@
 
 > A one-sided abrupt pn junction diode has a depletion capacitance D C of 50 pF at a reverse bias 0.2 V. The plot of 2 1 D C versus the applied voltage V for this diode is a straight line as shown in the figure below. The slope of the plot is ___________ 20 2 1 10 F V - - × . (A) – 1.2 (B) – 5.7 (C) – 0.4 (D) – 3.8
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q55_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Electronic_Devices/Q055.png)
 
 > **Answer:** `C`
 
@@ -449,7 +449,7 @@
 
 > The band diagram of p-type semiconductor with a bandgap of the 1 eV is shown. Using this semiconductor, a MOS capacitor having TH V of ' 0.16V, ox C - of 2 100 nF/cm and metal work function of 3.87eV is fabricated. There is no charge within the oxide. If the voltage across the capacitor is , TH V the magnitude of depletion charge per unit area (in C/cm2) is C s( ) G s( ) - ( ) R s ( ) Y s ] (A) 8 1.41 10- × (B) 8 0.52 10- × (C) 8 0.93 10- × (D) 8 1.70 10- ×
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2020_Q62.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Electronic_Devices/Q062.png)
 
 > **Answer:** `D`
 
@@ -595,7 +595,7 @@
 
 > Electronic Devices Consider the CMOS circuit shown in the figure (substrates are connected to their respective sources). The gate width (W) to gate length (L) ratios W L ( ) ( ) ( ) of the transistors are as shown. Both the transistors have the same gate oxide capacitance per unit area. For the p MOSFET, the threshold voltage is –1 V and the mobility of holes is 2 cm 40 V-s . For the n MOSFET, the threshold voltage is 1 V the mobility of electrons is 2 cm 300 . V-s The steady state output voltage 0 V is (A) Equal to 0 V (B) Equal to 2 V (C) More than 2 V (D) Less than 2 V
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q18_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Electronic_Devices/Q018.png)
 
 > **Answer:** `D`
 
@@ -613,7 +613,7 @@
 
 > Electronic Devices The ideal long channel n MOSFET and p MOSFET devices shown in the circuits have threshold voltages of 1 V and −1 V, respectively. The MOSFET substrates are connected to their respective sources. Ignore leakage currents and assume that the capacitors are initially discharged. For the applied voltages as shown, the steady state voltages are (A) 1 2 5V, 4V V V = = (B) 1 2 4V, 5V V V = = (C) 1 2 4V, 5V V V = =- (D) 1 2 5V, 5V V V = =
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q20_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Electronic_Devices/Q020.png)
 
 > **Answer:** `B`
 
@@ -695,7 +695,7 @@
 
 > Electronic Devices & Circuits : MOS Capacitor For a MOS capacitor fb V and tV are the flat-band voltage and threshold voltage, respectively. The variation of depletion width ( ) dep W for varying gate voltage ( ) g V is best represented by (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q19_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Electronic_Devices/Q019.png)
 
 > **Answer:** `B`
 
@@ -745,7 +745,7 @@
 
 > In the circuit below, assume that the long channel NMOS transistor is biased in saturation. The small signal trans-conductance of the transistor is m g . Neglect body effect, channel length modulation and intrinsic device capacitances. The small signal input impedance ) ( in Z jω is _______. CL C1 ) ( in Z jω (A) 2 1 1 1 1 m L L C C g C C j j ω ω ω − + + (B) 2 1 1 1 1 m L L g C C j C j C ω ω ω + + (C) 1 1 1 L C C j j ω ω + (D) 2 1 1 1 m L L g C j C C j C ω ω ω − + +
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q17_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Electronic_Devices/Q017.png)
 
 > **Answer:** `A`
 
@@ -763,7 +763,7 @@
 
 > For the closed loop amplifier circuit shown below, the magnitude of open loop low frequency small signal voltage gain is 40. All the transistors are biased in saturation. The current source ISS is ideal. Neglect body effect, channel length modulation and intrinsic device capacitances. The closed loop low frequency small signal voltage gain 𝑣𝑜𝑢𝑡 𝑣𝑖𝑛 (rounded off to three decimal places) is ____. ISS VDD vou t vin (A) 0.9 76 (B) 1.000 (C) 1.025 (D) 0.488
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q18_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Electronic_Devices/Q018.png)
 
 > **Answer:** `A`
 
@@ -781,7 +781,7 @@
 
 > For non-degenerately doped n-type silicon, which one of the following plots represents the temperature (𝑇) dependence of free electron concentration (𝑛)? (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q22_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Electronic_Devices/Q022.png)
 
 > **Answer:** `A`
 
@@ -815,7 +815,7 @@
 
 > In the circuit shown below, the transistors 1 M and 2 M are biased in saturation. Their small signal transconductances are 1 m g and 2 m g respectively. Neglect body effect, channel length modulation and intrinsic device capacitances. VDD VDD RD vin C1 RS RB Iref M1 M2 vou t Assuming that capacitor 1 C is a short circuit for AC analysis, the exact magnitude of small signal voltage gain | 𝑣𝑜𝑢𝑡 𝑣𝑖𝑛| is ______. (A) 2 m D g R (B) 2 1 1 1 1 m D B m B s m g R g R g R R ( ) + ( ) + + ( ) (C) 2 1 1 1 1 m D B s m B m g R R R g R g ( ) ( ) ( ) + + + (D) 2 1 1 1 1 m D m s m g g R g R ( ) ( ) + ( )
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q51_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Electronic_Devices/Q051.png)
 
 > **Answer:** `B`
 
@@ -1009,7 +1009,7 @@
 
 > An n-channel MOSFET is connected as shown in the figure. Assume 1V TH V = , 5V DD V = and 2 0 2mAV x W C L - ( ) µ = ( ) ( ) and neglect channel length modulation effects. The gate voltage ( ) G V of the n-channel MOSFET (in Volt) is________. (rounded off to two decimal places)
 
-![Diagram](../../08_VISUAL_ASSETS/2026/MAIN/GATE_2026_MAIN_Q60_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2026/Electronic_Devices/Q060.png)
 
 > **Answer:** `2.50 to 2.60`
 

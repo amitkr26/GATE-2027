@@ -11,7 +11,7 @@
 
 > The far-zone power density radiated by a helical antenna is approximated as: W_rad = W_average ≈ a_r C_0 (1 / r^2) cos^4 θ The radiated power density is symmetrical with respect to φ and exists only in the upper hemisphere: 0 ≤ θ ≤ π/2; 0 ≤ φ ≤ 2π; C_0 is a constant. The power radiated by the antenna (in watts) and the maximum directivity of the antenna, respectively, are (A) 1.5C0 , 10dB (B) 1.256C0 , 10dB (C) 1.256C0 , 12dB (D) 1.5C0 , 12dB
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2016_Q65.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Electromagnetics/Q065.png)
 
 > **Answer:** `B`
 

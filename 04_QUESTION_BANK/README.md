@@ -92,6 +92,6 @@ Chronological examination question papers containing sliced question cards and d
 
 All circuit diagrams, waveforms, truth tables, and block diagrams are stored as individual lossless PNGs in `08_VISUAL_ASSETS/` and linked via standard relative Markdown syntax:
 ```markdown
-![Circuit Schematic](../../08_VISUAL_ASSETS/GATE_2024_Q49.png)
+![Circuit Schematic](../08_VISUAL_ASSETS/2007/Network_Theory/Q017.png)
 ```
 Every question card in the archive is guaranteed to reference only clean, watermark-free visual assets.

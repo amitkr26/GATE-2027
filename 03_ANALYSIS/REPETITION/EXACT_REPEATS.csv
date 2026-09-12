@@ -1,0 +1,2 @@
+repeat_type,question_ids,years,subject,topic,evidence
+LEVEL_1_EXACT_REPEAT,GATE_2014_Q1; GATE_2014_Q11,2014; 2014,General_Aptitude,Verbal Ability,Identical normalized question text across 2 questions.

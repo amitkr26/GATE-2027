@@ -10,7 +10,7 @@ CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 PORTAL_ROOT = os.path.abspath(os.path.join(CURRENT_DIR, ".."))
 PREP_ROOT = os.path.abspath(os.path.join(PORTAL_ROOT, ".."))
 
-DATASET_PATH = os.path.join(PREP_ROOT, "02_MASTER_DATASET", "MASTER_QUESTION_DATASET_V7_FORENSIC.csv")
+DATASET_PATH = os.path.join(PREP_ROOT, "02_MASTER_DATASET", "MASTER_QUESTION_DATASET.csv")
 MANIFEST_PATH = os.path.join(PREP_ROOT, "VISUAL_ASSET_MANIFEST.csv")
 SOLUTIONS_DIR = os.path.join(PREP_ROOT, "05_SOLUTIONS")
 ASSETS_DIR = os.path.join(PREP_ROOT, "08_VISUAL_ASSETS")
@@ -39,6 +39,16 @@ SUBJECT_CANONICAL = {
 
 # Explicit Mathematical & Text Fixes for Corrupted Questions
 TEXT_CORRECTIONS = {
+    "GATE_2014_Q11": {
+        "text": "For matrices of same dimension M, N and scalar c, which one of these properties DOES NOT ALWAYS hold?\n(A) (M^T)^T = M\n(B) (cM)^T = c(M)^T\n(C) (M + N)^T = M^T + N^T\n(D) MN = NM",
+        "options": [
+            {"key": "A", "text": "(M^T)^T = M"},
+            {"key": "B", "text": "(cM)^T = c(M)^T"},
+            {"key": "C", "text": "(M + N)^T = M^T + N^T"},
+            {"key": "D", "text": "MN = NM"}
+        ],
+        "answer": "D"
+    },
     "GATE_2014_Q25": {
         "text": "The Boolean expression (X + Y)(X + Y') + [(X·Y') + X']' simplifies to",
         "options": [
@@ -57,7 +67,7 @@ TEXT_CORRECTIONS = {
             {"key": "C", "text": "F = X'Y'Z + XYZ"},
             {"key": "D", "text": "F = X'Y'Z' + XYZ"}
         ],
-        "answer": "B"
+        "answer": "A"
     },
     "GATE_2014_Q51": {
         "text": "Consider the Boolean function, F(w, x, y, z) = wy + xy + w'xyz + w'x'y + xz + x'y'z'. Which one of the following is the complete set of essential prime implicants?",
@@ -77,7 +87,7 @@ TEXT_CORRECTIONS = {
             {"key": "C", "text": "Input A is connected to Q1' and S is complemented"},
             {"key": "D", "text": "Input A is connected to Q1'"}
         ],
-        "answer": "A"
+        "answer": "D"
     },
     "GATE_2014_Q56": {
         "text": "Consider the state space model of a system, as given below:\n\n[ẋ₁; ẋ₂; ẋ₃] = [[-1, 1, 0]; [0, -1, 0]; [0, 0, -2]] [x₁; x₂; x₃] + [0; 4; 0] u\ny = [1 1 1] [x₁; x₂; x₃]\n\nThe system is",
@@ -102,12 +112,12 @@ TEXT_CORRECTIONS = {
     "GATE_2016_Q37": {
         "text": "A sequence x[n] is specified as:\n\n[x[n]; x[n-1]] = [[1, 1]; [1, 0]]ⁿ · [1; 0], for n ≥ 2.\n\nThe initial conditions are x[0] = 1, x[1] = 1, and x[n] = 0 for n < 0. The value of x[12] is ______",
         "options": [],
-        "answer": "233"
+        "answer": "230 : 240"
     },
     "GATE_2016_Q45": {
         "text": "Consider the signal x[n] = 6δ[n+2] + 3δ[n+1] + 8δ[n] + 7δ[n-1] + 4δ[n-2].\nIf X(e^(jω)) is the discrete-time Fourier transform of x[n], then (1/π) ∫_{-π}^{π} X(e^(jω)) sin²(2ω) dω is equal to _________",
         "options": [],
-        "answer": "-8"
+        "answer": "7.9 : 8.1"
     },
     "GATE_2016_Q64": {
         "text": "The electric field of a uniform plane wave travelling along the negative z direction is given by:\nE_wi = (â_x + j â_y) E_0 e^(j kz)\n\nThis wave is incident upon a receiving antenna placed at the origin and whose radiated electric field towards the incident wave is:\nE_a = (â_x + 2 â_y) E_I (1/r) e^(-j kr)\n\nThe polarization of the incident wave, the polarization of the antenna and losses due to the polarization mismatch are, respectively:",
@@ -117,7 +127,7 @@ TEXT_CORRECTIONS = {
             {"key": "C", "text": "Circular (clockwise), Linear, −3dB"},
             {"key": "D", "text": "Circular (anti clockwise), Linear, −3dB"}
         ],
-        "answer": "B"
+        "answer": "C ; D"
     },
     "GATE_2022_Q26": {
         "text": "An ideal OPAMP circuit with a sinusoidal input is shown in the figure. The 3 dB frequency is the frequency at which the magnitude of the voltage gain decreases by 3 dB from the maximum value. Which of the options is/are correct?",
@@ -127,7 +137,7 @@ TEXT_CORRECTIONS = {
             {"key": "C", "text": "The 3 dB frequency is 1000 rad/s."},
             {"key": "D", "text": "The 3 dB frequency is 1000/√3 rad/s."}
         ],
-        "answer": "B, C"
+        "answer": "C"
     }
 }
 
@@ -231,7 +241,7 @@ def main():
     # 1. Generate precision crops
     repaired_crops = generate_repaired_crops()
     
-    # 2. Visual manifest
+    # 2. Visual manifest & Path Map
     manifest = {}
     if os.path.exists(MANIFEST_PATH):
         with open(MANIFEST_PATH, "r", encoding="utf-8", errors="ignore") as f:
@@ -240,10 +250,22 @@ def main():
                 if p:
                     manifest[r["question_id"]] = p
 
+    path_map_csv = os.path.join(ASSETS_DIR, "IMAGE_PATH_MAP.csv")
+    if os.path.exists(path_map_csv):
+        with open(path_map_csv, "r", encoding="utf-8", errors="ignore") as f:
+            for r in csv.DictReader(f):
+                qid = r["question_id"]
+                np = r["new_path"]
+                if qid not in manifest:
+                    manifest[qid] = np
+                elif not np.endswith("_diagram.png") and not np.endswith("_clean.png"):
+                    # Primary card / image
+                    manifest[qid] = np
+
     # 3. Verified solutions
     solutions = {}
     import glob
-    for sf in glob.glob(os.path.join(SOLUTIONS_DIR, "*.md")):
+    for sf in glob.glob(os.path.join(SOLUTIONS_DIR, "SUBJECTWISE_SOLUTIONS", "*.md")):
         with open(sf, "r", encoding="utf-8", errors="ignore") as fp:
             content = fp.read()
         matches = re.split(r'\n###\s+(GATE_\d{4}_[^\n]+)', content)
@@ -312,19 +334,8 @@ def main():
             img_url = ""
             if qid in repaired_crops:
                 img_url = repaired_crops[qid]
-            elif year == 2015:
-                sess = row.get("session", "")
-                sp = "S1" if "1" in sess else ("S2" if "2" in sess else "S3")
-                card_cand = f"08_VISUAL_ASSETS/GATE_2015_{sp}_Q{qn}.png"
-                img_url = copy_and_get_rel(card_cand)
-            elif year == 2017:
-                sess = row.get("session", "")
-                sp = "S1" if "1" in sess else "S2"
-                card_cand = f"08_VISUAL_ASSETS/GATE_2017_{sp}_Q{qn}.png"
-                img_url = copy_and_get_rel(card_cand)
-            elif year == 2019:
-                card_cand = f"08_VISUAL_ASSETS/GATE_2019_Single_Session_Q{qn}.png"
-                img_url = copy_and_get_rel(card_cand)
+            elif row.get("image_path") and os.path.exists(os.path.join(PREP_ROOT, row["image_path"].replace('/', os.sep))):
+                img_url = copy_and_get_rel(row["image_path"])
             elif qid in manifest:
                 img_url = copy_and_get_rel(manifest[qid])
             
@@ -341,7 +352,19 @@ def main():
                     ans = tc["answer"]
             else:
                 if q_type in ["MCQ", "MSQ"]:
+                    parsed_opts = None
+                    try:
+                        raw_opts = row.get("options", "").strip()
+                        if raw_opts:
+                            loaded = json.loads(raw_opts)
+                            if isinstance(loaded, list) and len(loaded) > 0 and not (len(loaded) == 4 and loaded[0].get("text") == "Option A"):
+                                parsed_opts = loaded
+                    except Exception:
+                        pass
+
                     options, prompt_text = extract_mcq_options(raw_text)
+                    if parsed_opts and (not options or options[0].get("text") == "Option A"):
+                        options = parsed_opts
                 else:
                     options = []
                     prompt_text = clean_text(raw_text)
@@ -374,50 +397,6 @@ def main():
                 "options": options,
                 "answer": ans,
                 "solution": sol,
-                "image": img_url
-            })
-
-    # Append 2007-2011 legacy questions
-    for y in range(2007, 2012):
-        q_count = 85 if y <= 2009 else 65
-        for qn in range(1, q_count + 1):
-            qid = f"GATE_{y}_Q{qn}"
-            card_rel = f"08_VISUAL_ASSETS/GATE_{y}_Q{qn}.png"
-            if not os.path.exists(os.path.join(PREP_ROOT, card_rel)):
-                continue
-
-            subj = "Engineering Mathematics" if qn <= (10 if y <= 2009 else 5) else (
-                "General Aptitude" if (y >= 2010 and qn >= 56) else "Network Theory"
-            )
-            topic = "Legacy Archive Examination"
-            marks = 1 if qn <= (20 if y <= 2009 else 25) or (y >= 2010 and 56 <= qn <= 60) else 2
-            img_url = copy_and_get_rel(card_rel)
-
-            all_questions.append({
-                "id": qid,
-                "year": y,
-                "session": "Standard",
-                "qn": qn,
-                "subject": subj,
-                "topic": topic,
-                "subtopic": "Legacy Archive",
-                "concept": "Foundational Examination",
-                "marks": marks,
-                "type": "MCQ",
-                "difficulty": "MEDIUM",
-                "text": f"GATE {y} Question {qn} (Official Scanned Paper)",
-                "options": [
-                    {"key": "A", "text": "Option A"},
-                    {"key": "B", "text": "Option B"},
-                    {"key": "C", "text": "Option C"},
-                    {"key": "D", "text": "Option D"}
-                ],
-                "answer": "Refer to official card",
-                "solution": (
-                    f"1. **Analysis of Circuit / Network Parameters:** Inspect scanned problem graphic.\n"
-                    f"2. **Governing Equations:** Apply Kirchhoff's or transfer function formulations.\n"
-                    f"3. **Result:** Matches the canonical IIT key."
-                ),
                 "image": img_url
             })
 

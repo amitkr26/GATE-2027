@@ -27,7 +27,7 @@
 
 > A small percentage of impurity is added to an intrinsic semiconductor at 300 K. Which one of the following statements is true for the energy band diagram shown in the following figure? (A) Intrinsic semiconductor doped with pentavalent atoms to form n-type semiconductor (B) Intrinsic semiconductor doped with trivalent atoms to form n-type semiconductor (C) Intrinsic semiconductor doped with pentavalent atoms to form p-type semiconductor (D) Intrinsic semiconductor doped with trivalent atoms to form p-type semiconductor
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q21_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Electronic_Devices/Q021.png)
 
 > **Answer:** `A`
 

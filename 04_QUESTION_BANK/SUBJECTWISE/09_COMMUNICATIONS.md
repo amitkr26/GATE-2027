@@ -47,7 +47,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q58.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S1_Q058.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -68,7 +68,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q59.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S1_Q059.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -89,7 +89,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q60.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S1_Q060.png)
 
 > **Official Answer Key:** `0`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -110,7 +110,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q61.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S1_Q061.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -131,7 +131,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q58.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S2_Q058.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -152,7 +152,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q59.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S2_Q059.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -173,7 +173,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q60.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S2_Q060.png)
 
 > **Official Answer Key:** `2`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -194,7 +194,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q61.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S2_Q061.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -215,7 +215,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q58.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S3_Q058.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -236,7 +236,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q59.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S3_Q059.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -257,7 +257,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q60.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S3_Q060.png)
 
 > **Official Answer Key:** `5`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -278,7 +278,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q61.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S3_Q061.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -299,7 +299,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q58.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S1_Q058.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -320,7 +320,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q59.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S1_Q059.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -341,7 +341,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q60.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S1_Q060.png)
 
 > **Official Answer Key:** `8`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -362,7 +362,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q61.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S1_Q061.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -383,7 +383,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q58.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S2_Q058.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -404,7 +404,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q59.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S2_Q059.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -425,7 +425,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q60.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S2_Q060.png)
 
 > **Official Answer Key:** `4`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -446,7 +446,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q61.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S2_Q061.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -467,7 +467,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q58.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Communications/Q058.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -488,7 +488,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q59.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Communications/Q059.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -509,7 +509,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q60.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Communications/Q060.png)
 
 > **Official Answer Key:** `6`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -530,7 +530,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q61.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Communications/Q061.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1264,7 +1264,7 @@
 
 > Mathematics The bar graph shows the frequency of the number of wickets taken in a match by a bowler in her career. For example, in 17 of her matches, the bowler has taken 5 wickets each. The median number of wickets taken by the bowler in a match is __________ (rounded off to one decimal place). Number of wickets in a match
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q31_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Communications/Q031.png)
 
 > **Official Answer Key:** `4`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1413,7 +1413,7 @@
 
 > Communication Systems : Baseband Transmission Let 1( ) x t and 2( ) x t are two band limited signal having bandwidth 3 4π 10 B = × rad/sec each. In the figure below, the Nyquist sampling frequency, in rad/sec, required to sample y(t) is (A) 3 20π 10 × (B) 3 40π 10 × (C) 3 8π 10 × (D) 3 32π 10 ×
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q50_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Communications/Q050.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1604,7 +1604,7 @@
 
 > Consider an additive white Gaussian noise (AWGN) channel with bandwidth W and noise power spectral density 0 . 2 N Let av P denote the average transmit power constraint. Which one of the following plots illustrates the dependence of the channel capacity C on the bandwidth W (keeping av P and 0 N fixed)? (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q15_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Communications/Q015.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage

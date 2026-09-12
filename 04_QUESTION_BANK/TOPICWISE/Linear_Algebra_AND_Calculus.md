@@ -89,7 +89,7 @@
 ### [GATE_2015_S1_Q11] GATE 2015 • Q.11 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q11.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q011.png)
 
 > **Answer:** `2`
 
@@ -105,7 +105,7 @@
 ### [GATE_2015_S1_Q12] GATE 2015 • Q.12 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q12.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q012.png)
 
 > **Answer:** `B`
 
@@ -121,7 +121,7 @@
 ### [GATE_2015_S1_Q13] GATE 2015 • Q.13 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q13.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q013.png)
 
 > **Answer:** `A`
 
@@ -137,7 +137,7 @@
 ### [GATE_2015_S1_Q14] GATE 2015 • Q.14 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q14.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q014.png)
 
 > **Answer:** `C`
 
@@ -153,7 +153,7 @@
 ### [GATE_2015_S1_Q15] GATE 2015 • Q.15 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q15.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q015.png)
 
 > **Answer:** `0.5`
 
@@ -169,7 +169,7 @@
 ### [GATE_2015_S1_Q16] GATE 2015 • Q.16 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q16.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q016.png)
 
 > **Answer:** `D`
 
@@ -185,7 +185,7 @@
 ### [GATE_2015_S1_Q17] GATE 2015 • Q.17 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q17.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q017.png)
 
 > **Answer:** `A`
 
@@ -201,7 +201,7 @@
 ### [GATE_2015_S1_Q18] GATE 2015 • Q.18 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q18.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q018.png)
 
 > **Answer:** `B`
 
@@ -217,7 +217,7 @@
 ### [GATE_2015_S2_Q11] GATE 2015 • Q.11 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q11.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q011.png)
 
 > **Answer:** `1`
 
@@ -233,7 +233,7 @@
 ### [GATE_2015_S2_Q12] GATE 2015 • Q.12 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q12.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q012.png)
 
 > **Answer:** `A`
 
@@ -249,7 +249,7 @@
 ### [GATE_2015_S2_Q13] GATE 2015 • Q.13 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q13.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q013.png)
 
 > **Answer:** `B`
 
@@ -265,7 +265,7 @@
 ### [GATE_2015_S2_Q14] GATE 2015 • Q.14 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q14.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q014.png)
 
 > **Answer:** `D`
 
@@ -281,7 +281,7 @@
 ### [GATE_2015_S2_Q15] GATE 2015 • Q.15 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q15.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q015.png)
 
 > **Answer:** `0.75`
 
@@ -297,7 +297,7 @@
 ### [GATE_2015_S2_Q16] GATE 2015 • Q.16 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q16.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q016.png)
 
 > **Answer:** `C`
 
@@ -313,7 +313,7 @@
 ### [GATE_2015_S2_Q17] GATE 2015 • Q.17 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q17.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q017.png)
 
 > **Answer:** `B`
 
@@ -329,7 +329,7 @@
 ### [GATE_2015_S2_Q18] GATE 2015 • Q.18 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q18.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q018.png)
 
 > **Answer:** `A`
 
@@ -345,7 +345,7 @@
 ### [GATE_2015_S3_Q11] GATE 2015 • Q.11 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q11.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q011.png)
 
 > **Answer:** `3`
 
@@ -361,7 +361,7 @@
 ### [GATE_2015_S3_Q12] GATE 2015 • Q.12 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q12.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q012.png)
 
 > **Answer:** `C`
 
@@ -377,7 +377,7 @@
 ### [GATE_2015_S3_Q13] GATE 2015 • Q.13 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q13.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q013.png)
 
 > **Answer:** `D`
 
@@ -393,7 +393,7 @@
 ### [GATE_2015_S3_Q14] GATE 2015 • Q.14 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q14.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q014.png)
 
 > **Answer:** `A`
 
@@ -409,7 +409,7 @@
 ### [GATE_2015_S3_Q15] GATE 2015 • Q.15 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q15.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q015.png)
 
 > **Answer:** `1.25`
 
@@ -425,7 +425,7 @@
 ### [GATE_2015_S3_Q16] GATE 2015 • Q.16 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q16.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q016.png)
 
 > **Answer:** `B`
 
@@ -441,7 +441,7 @@
 ### [GATE_2015_S3_Q17] GATE 2015 • Q.17 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q17.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q017.png)
 
 > **Answer:** `C`
 
@@ -457,7 +457,7 @@
 ### [GATE_2015_S3_Q18] GATE 2015 • Q.18 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q18.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q018.png)
 
 > **Answer:** `D`
 
@@ -473,7 +473,7 @@
 ### [GATE_2017_S1_Q11] GATE 2017 • Q.11 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q11.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q011.png)
 
 > **Answer:** `0.5`
 
@@ -489,7 +489,7 @@
 ### [GATE_2017_S1_Q12] GATE 2017 • Q.12 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q12.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q012.png)
 
 > **Answer:** `A`
 
@@ -505,7 +505,7 @@
 ### [GATE_2017_S1_Q13] GATE 2017 • Q.13 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q13.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q013.png)
 
 > **Answer:** `B`
 
@@ -521,7 +521,7 @@
 ### [GATE_2017_S1_Q14] GATE 2017 • Q.14 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q14.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q014.png)
 
 > **Answer:** `C`
 
@@ -537,7 +537,7 @@
 ### [GATE_2017_S1_Q15] GATE 2017 • Q.15 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q15.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q015.png)
 
 > **Answer:** `1.5`
 
@@ -553,7 +553,7 @@
 ### [GATE_2017_S1_Q16] GATE 2017 • Q.16 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q16.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q016.png)
 
 > **Answer:** `D`
 
@@ -569,7 +569,7 @@
 ### [GATE_2017_S1_Q17] GATE 2017 • Q.17 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q17.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q017.png)
 
 > **Answer:** `C`
 
@@ -585,7 +585,7 @@
 ### [GATE_2017_S1_Q18] GATE 2017 • Q.18 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q18.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q018.png)
 
 > **Answer:** `B`
 
@@ -601,7 +601,7 @@
 ### [GATE_2017_S2_Q11] GATE 2017 • Q.11 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q11.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q011.png)
 
 > **Answer:** `1.2`
 
@@ -617,7 +617,7 @@
 ### [GATE_2017_S2_Q12] GATE 2017 • Q.12 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q12.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q012.png)
 
 > **Answer:** `B`
 
@@ -633,7 +633,7 @@
 ### [GATE_2017_S2_Q13] GATE 2017 • Q.13 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q13.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q013.png)
 
 > **Answer:** `C`
 
@@ -649,7 +649,7 @@
 ### [GATE_2017_S2_Q14] GATE 2017 • Q.14 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q14.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q014.png)
 
 > **Answer:** `D`
 
@@ -665,7 +665,7 @@
 ### [GATE_2017_S2_Q15] GATE 2017 • Q.15 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q15.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q015.png)
 
 > **Answer:** `0.8`
 
@@ -681,7 +681,7 @@
 ### [GATE_2017_S2_Q16] GATE 2017 • Q.16 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q16.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q016.png)
 
 > **Answer:** `A`
 
@@ -697,7 +697,7 @@
 ### [GATE_2017_S2_Q17] GATE 2017 • Q.17 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q17.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q017.png)
 
 > **Answer:** `B`
 
@@ -713,7 +713,7 @@
 ### [GATE_2017_S2_Q18] GATE 2017 • Q.18 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q18.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q018.png)
 
 > **Answer:** `C`
 
@@ -747,7 +747,7 @@
 
 > The figure below shows the Bode magnitude and phase plots of a stable transfer function 𝐺(𝑠) = 𝑛0 𝑠3+𝑑2𝑠2+𝑑1𝑠+𝑑0 . Consider the negative unity feedback configuration with gain 𝑘 in the feedforward path. The closed loop is stable for 𝑘< 𝑘0 . The maximum value of 𝑘0 is ______.
 
-![Diagram](../../08_VISUAL_ASSETS/2018/MAIN/GATE_2018_MAIN_Q42_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2018/Digital_Circuits/Q042.png)
 
 > **Answer:** `0.1 to 0.1`
 
@@ -763,7 +763,7 @@
 ### [GATE_2019_Q11] GATE 2019 • Q.11 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q11.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q011.png)
 
 > **Answer:** `2.5`
 
@@ -779,7 +779,7 @@
 ### [GATE_2019_Q12] GATE 2019 • Q.12 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q12.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q012.png)
 
 > **Answer:** `C`
 
@@ -795,7 +795,7 @@
 ### [GATE_2019_Q13] GATE 2019 • Q.13 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q13.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q013.png)
 
 > **Answer:** `A`
 
@@ -811,7 +811,7 @@
 ### [GATE_2019_Q14] GATE 2019 • Q.14 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q14.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q014.png)
 
 > **Answer:** `B`
 
@@ -827,7 +827,7 @@
 ### [GATE_2019_Q15] GATE 2019 • Q.15 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q15.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q015.png)
 
 > **Answer:** `0.6`
 
@@ -843,7 +843,7 @@
 ### [GATE_2019_Q16] GATE 2019 • Q.16 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q16.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q016.png)
 
 > **Answer:** `D`
 
@@ -859,7 +859,7 @@
 ### [GATE_2019_Q17] GATE 2019 • Q.17 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q17.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q017.png)
 
 > **Answer:** `A`
 
@@ -875,7 +875,7 @@
 ### [GATE_2019_Q18] GATE 2019 • Q.18 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q18.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q018.png)
 
 > **Answer:** `C`
 
@@ -909,7 +909,7 @@
 
 > An enhancement MOSFET of threshold voltage 3 V is being used in the sample and hold circuit given below. Assume that the substrate of the MOS device is connected to 10V - . If the input voltage 1v lies between 10V ± , the minimum and the maximum value of G v required for proper sampling and holding respectively, are (A) 10 V and – 10V (B) 13 V and – 7V (C) 10 V and – 13V (D) 3 V and – 3V
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2020_Q57.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Engineering_Mathematics/Q057.png)
 
 > **Answer:** `B`
 

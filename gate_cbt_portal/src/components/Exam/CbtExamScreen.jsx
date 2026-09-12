@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import ExamHeader from '../Header/ExamHeader';
 import SectionNav from '../Header/SectionNav';
 import QuestionView from '../Question/QuestionView';
@@ -45,14 +45,47 @@ export default function CbtExamScreen({
 
   const [timeLeft, setTimeLeft] = useState(totalSeconds);
 
-  // Countdown timer effect
+  // Synchronized refs to avoid stale closure state-loss during auto-submit
+  const userAnswersRef = useRef(userAnswers);
+  const questionStatesRef = useRef(questionStates);
+  const timeLeftRef = useRef(timeLeft);
+
+  useEffect(() => {
+    userAnswersRef.current = userAnswers;
+  }, [userAnswers]);
+
+  useEffect(() => {
+    questionStatesRef.current = questionStates;
+  }, [questionStates]);
+
+  useEffect(() => {
+    timeLeftRef.current = timeLeft;
+  }, [timeLeft]);
+
+  const doSubmit = useCallback(() => {
+    setIsSubmitModalOpen(false);
+    onCompleteTest({
+      title,
+      questions,
+      userAnswers: userAnswersRef.current,
+      questionStates: questionStatesRef.current,
+      timeTakenSeconds: totalSeconds - timeLeftRef.current
+    });
+  }, [title, questions, totalSeconds, onCompleteTest]);
+
+  const doSubmitRef = useRef(doSubmit);
+  useEffect(() => {
+    doSubmitRef.current = doSubmit;
+  }, [doSubmit]);
+
+  // Countdown timer effect with zero stale-state capture
   useEffect(() => {
     if (isUntimed) return;
     const timer = setInterval(() => {
       setTimeLeft(prev => {
         if (prev <= 1) {
           clearInterval(timer);
-          handleSubmitTestFinal();
+          doSubmitRef.current();
           return 0;
         }
         return prev - 1;
@@ -81,15 +114,15 @@ export default function CbtExamScreen({
   }, []);
 
   // Answer change handler
-  const handleAnswerChange = (val) => {
+  const handleAnswerChange = useCallback((val) => {
     setUserAnswers(prev => ({
       ...prev,
       [currentIndex]: val
     }));
-  };
+  }, [currentIndex]);
 
   // 1. Save & Next action
-  const handleSaveAndNext = () => {
+  const handleSaveAndNext = useCallback(() => {
     setQuestionStates(prev => ({
       ...prev,
       [currentIndex]: hasAnswer ? 'answered' : 'not-answered'
@@ -98,10 +131,10 @@ export default function CbtExamScreen({
     if (currentIndex < questions.length - 1) {
       visitQuestion(currentIndex + 1);
     }
-  };
+  }, [currentIndex, hasAnswer, questions.length, visitQuestion]);
 
   // 2. Clear Response action
-  const handleClearResponse = () => {
+  const handleClearResponse = useCallback(() => {
     setUserAnswers(prev => {
       const updated = { ...prev };
       delete updated[currentIndex];
@@ -112,10 +145,10 @@ export default function CbtExamScreen({
       ...prev,
       [currentIndex]: 'not-answered'
     }));
-  };
+  }, [currentIndex]);
 
   // 3. Mark for Review & Next action
-  const handleMarkForReview = () => {
+  const handleMarkForReview = useCallback(() => {
     setQuestionStates(prev => ({
       ...prev,
       [currentIndex]: hasAnswer ? 'answered-marked' : 'marked'
@@ -124,20 +157,20 @@ export default function CbtExamScreen({
     if (currentIndex < questions.length - 1) {
       visitQuestion(currentIndex + 1);
     }
-  };
+  }, [currentIndex, hasAnswer, questions.length, visitQuestion]);
 
   // Navigation Previous / Next
-  const handlePrev = () => {
+  const handlePrev = useCallback(() => {
     if (currentIndex > 0) {
       visitQuestion(currentIndex - 1);
     }
-  };
+  }, [currentIndex, visitQuestion]);
 
-  const handleNext = () => {
+  const handleNext = useCallback(() => {
     if (currentIndex < questions.length - 1) {
       visitQuestion(currentIndex + 1);
     }
-  };
+  }, [currentIndex, questions.length, visitQuestion]);
 
   // Keyboard Shortcuts for Rapid Practice
   useEffect(() => {
@@ -170,7 +203,7 @@ export default function CbtExamScreen({
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [currentIndex, hasAnswer, currentQuestion, isSubmitModalOpen, isInstructionsOpen, isPaperOpen, isCalcOpen]);
+  }, [currentQuestion?.type, isSubmitModalOpen, isInstructionsOpen, isPaperOpen, isCalcOpen, handleAnswerChange, handleSaveAndNext, handleMarkForReview, handleClearResponse, handlePrev, handleNext]);
 
   // Live Summary calculation
   const summary = useMemo(() => {
@@ -201,14 +234,7 @@ export default function CbtExamScreen({
 
   // Submit test confirmation
   const handleSubmitTestFinal = () => {
-    setIsSubmitModalOpen(false);
-    onCompleteTest({
-      title,
-      questions,
-      userAnswers,
-      questionStates,
-      timeTakenSeconds: totalSeconds - timeLeft
-    });
+    doSubmit();
   };
 
   // Group sections (e.g. by Subject)

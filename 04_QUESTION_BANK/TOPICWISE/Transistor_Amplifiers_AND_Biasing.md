@@ -27,7 +27,7 @@
 
 > A BJT is biased in forward active mode. Assume VBE = 0.7 V, kT/q = 25 mV and reverse saturation current IS = 10^-13 A. The transconductance of the BJT (in mA/V) is __________.
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q44_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Analog_Circuits/Q044.png)
 
 > **Answer:** `5.7 to 5.9`
 
@@ -76,7 +76,7 @@
 
 > Analog Electronics : JFET and MOSFET Amplifier with Biasing In the circuit shown below, 1 2 and V V are bias voltages. Based on input and output impedances, the circuit behaves as a (A) voltage controlled voltage source (B) voltage controlled current source (C) current controlled voltage source (D) current controlled current source
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q21_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Analog_Circuits/Q021.png)
 
 > **Answer:** `D`
 
@@ -110,7 +110,7 @@
 
 > The ideal BJT in the circuit given below is biased in the active region with a β of 100. If BI is 10μA, then CE V (in Volts, rounded off to two decimal places) is ______. (A) 4.95 (B) 3.03 (C) 1.92 (D) 3.73
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q22_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Analog_Circuits/Q022.png)
 
 > **Answer:** `C`
 
@@ -128,7 +128,7 @@
 
 > The identical MOSFETs 1 M and 2 M in the circuit given below are ideal and biased in the saturation region. 1 M and 2 M have a transconductance m g of 5 mS. The input signals (in Volts) are : 1 2.5 0.01sin V t = + ω 2 2.5 0.01sin V t = - ω ] Ele ctronics Engineering The output signal 3V (in Volts) is _______. (A) 3 0.05sin t + ω (B) 3 0.1sin t - ω (C) 4 0.1sin t + ω (D) 4 0.05sin t - ω
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q43_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Analog_Circuits/Q043.png)
 
 > **Answer:** `D`
 

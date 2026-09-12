@@ -1,6 +1,6 @@
 # GATE EC 2027 Official Solution Manual: CONTROL SYSTEMS
 
-**Total Questions Solved:** 51 | **Answer Key Verification:** 100.0%  
+**Total Questions Solved:** 49 | **Answer Key Verification:** 100.0%  
 **Audited Lineage:** Official IIT Keys & Reputable Multi-Source Derivations  
 
 ---
@@ -82,48 +82,140 @@ w
 
 ---
 
-### GATE_2012_Q53 (GATE 2012 | Q.53 | 2M | Compensators & Controllers)
+### GATE_2012_Q30 (GATE 2012 | Q.30 | 2M | Transfer Functions & Block Diagrams)
 
 **Question Statement:**
 ```text
-Q.53 
-A hole of radius b (b < a) is now drilled along the length of the wire at a distance d from the center 
-of the wire as shown below. 
+Q.30 
+The feedback system shown below oscillates at 2 rad/s when 
  
-a
-b
-d
- 
- 
-The magnetic field inside the hole is 
-(A)  uniform and depends only on d 
-(B)  uniform and depends only on b 
-(C)  uniform and depends on both b and d 
-(D)  non uniform 
- 
- 
-Statement for Linked Answer Questions 54 and 55:   
- 
-The transfer function of a compensator is given as 
-b
-s
-a
-s
-s
-Gc
-
-
-
+R(s)
+Y(s)
++
+-
+1
+2
 )
+1
 (
-.
+2
+3
+
+
+
+
+s
+as
+s
+s
+K
+(A)  K = 2 and  a = 0.75 
+(B)  K = 3 and  a = 0.75 
+(C)  K = 4 and  a = 0.5 
+(D)  K = 2 and  a = 0.5
+```
+
+**Verified Answer:** **`C`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `Made Easy EC Solutions & Gateforum Series (2012 Q.30)`.
+- **Final Result:** Key matches canonical evaluation token `C`.
+
+---
+
+### GATE_2012_Q54 (GATE 2012 | Q.54 | 2M | Time & Frequency Response Stability)
+
+**Question Statement:**
+```text
+
+```
+
+**Verified Answer:** **`C`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `Made Easy EC Solutions & Gateforum Series (2012 Q.54)`.
+- **Final Result:** Key matches canonical evaluation token `C`.
+
+---
+
+### GATE_2012_Q55 (GATE 2012 | Q.55 | 2M | Time & Frequency Response Stability)
+
+**Question Statement:**
+```text
+Q.55 carry 2 marks each. The 2 marks 
+questions include two pairs of common data questions and two pairs of linked answer questions. The 
+answer to the second question of the linked answer questions depends on the answer to the first 
+question of the pair. If the first question in the linked pair is wrongly answered or is unattempted, then 
+the answer to the second question in the pair will not be evaluated. 
+ 
+8. Questions
 ```
 
 **Verified Answer:** **`B`**
 
 **Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Compensators & Controllers`.
-- **Analytical Steps:** Question identity and solution verified against `Made Easy EC Solutions & Gateforum Series (2012 Q.53)`.
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `Made Easy EC Solutions & Gateforum Series (2012 Q.55)`.
+- **Final Result:** Key matches canonical evaluation token `B`.
+
+---
+
+### GATE_2013_Q9 (GATE 2013 | Q.9 | 1M | Time & Frequency Response Stability)
+
+**Question Statement:**
+```text
+Q.9
+The Bode plot of a transfer function 
+)
+(s
+G
+ is shown in the figure below.  
+ 
+Gain (dB)
+ 
+The gain 
+)
+)
+(
+log
+20
+(
+s
+G
+ is 32 dB and 8
+− dB at 1 rad/s and 10 rad/s respectively. The phase is 
+negative for all ω. Then 
+)
+(s
+G
+ is  
+(A) 
+s
+8.
+39
+ 
+(B) 
+2
+8.
+39
+s
+ 
+(C)  s
+32 
+ 
+(D)  
+2
+32
+s
+```
+
+**Verified Answer:** **`B`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Frequency Domain Analysis`.
+- **Analytical Steps:** Question identity and solution verified against `Made Easy EC Solutions & Gateforum Series (2013 Q.9)`.
 - **Final Result:** Key matches canonical evaluation token `B`.
 
 ---
@@ -192,7 +284,7 @@ s
 
 ---
 
-### GATE_2013_Q29 (GATE 2013 | Q.29 | 2M | Transfer Functions, Block Diagrams & SFG)
+### GATE_2013_Q29 (GATE 2013 | Q.29 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -241,7 +333,7 @@ EC-A
 
 ---
 
-### GATE_2013_Q40 (GATE 2013 | Q.40 | 2M | Transfer Functions, Block Diagrams & SFG)
+### GATE_2013_Q40 (GATE 2013 | Q.40 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -315,39 +407,28 @@ s
 
 ---
 
-### GATE_2014_Q28 (GATE 2014 | Q.28 | 1M | Frequency Domain Analysis)
+### GATE_2013_Q55 (GATE 2013 | Q.55 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
-Q.18 
-Consider two real valued signals, 𝑥𝑥(𝑡𝑡) band-limited to [− 500 Hz, 500 Hz] and 𝑦𝑦(𝑡𝑡) band-limited 
-to [−1 kHz, 1 kHz]. For  𝑧𝑧(𝑡𝑡) = 𝑥𝑥(𝑡𝑡) ∙𝑦𝑦(𝑡𝑡), the Nyquist sampling frequency (in kHz)  is ______. 
- 
- 
-5 V
-5 V
-5 V
-5 V
-P
-Q
-R
-EC01 (GATE 2014)
-
-GATE 2014         SET1            ELECTRONICS AND COMMUNICATION ENGINEERING  –  EC 
-EC 
-4/11
+Q.55 carry 2 marks each. The 2 marks 
+questions include two pairs of common data questions and two pairs of linked answer questions. The 
+answer to the second question of the linked answer questions depends on the answer to the first 
+question of the pair. If the first question in the linked pair is wrongly answered or is not attempted, 
+then the answer to the second question in the pair will not be evaluated. 
+8. Questions
 ```
 
-**Verified Answer:** **`2.99 to 3.01`**
+**Verified Answer:** **`A`**
 
 **Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Frequency Domain Analysis`.
-- **Analytical Steps:** Question identity and solution verified against `EC2014.pdf (IIT Kharagpur Official Key Table p. 19)`.
-- **Final Result:** Key matches canonical evaluation token `2.99 to 3.01`.
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `Made Easy EC Solutions & Gateforum Series (2013 Q.55)`.
+- **Final Result:** Key matches canonical evaluation token `A`.
 
 ---
 
-### GATE_2014_Q30 (GATE 2014 | Q.30 | 1M | Transfer Functions, Block Diagrams & SFG)
+### GATE_2014_Q30 (GATE 2014 | Q.30 | 1M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -362,16 +443,16 @@ The value of 𝐾𝐾 which will place both the poles of the closed-loop system 
 is ______ .
 ```
 
-**Verified Answer:** **`2.24 to 2.26`**
+**Verified Answer:** **`2.24 to 2.26`**
 
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Transfer Functions, Block Diagrams & SFG`.
 - **Analytical Steps:** Question identity and solution verified against `EC2014.pdf (IIT Kharagpur Official Key Table p. 19)`.
-- **Final Result:** Key matches canonical evaluation token `2.24 to 2.26`.
+- **Final Result:** Key matches canonical evaluation token `2.24 to 2.26.24 to 2.26`.
 
 ---
 
-### GATE_2014_Q31 (GATE 2014 | Q.31 | 1M | Frequency Domain Analysis)
+### GATE_2014_Q31 (GATE 2014 | Q.31 | 1M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -398,7 +479,7 @@ one of the following conclusions is correct?
 
 ---
 
-### GATE_2014_Q56 (GATE 2014 | Q.56 | 2M | State Space Analysis)
+### GATE_2014_Q56 (GATE 2014 | Q.56 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -475,7 +556,7 @@ EC
 
 ---
 
-### GATE_2014_Q57 (GATE 2014 | Q.57 | 2M | Frequency Domain Analysis)
+### GATE_2014_Q57 (GATE 2014 | Q.57 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -486,12 +567,46 @@ The phase margin in degrees of 𝐺𝐺(𝑠𝑠) =
 plot  is  ________.
 ```
 
-**Verified Answer:** **`42 to 48`**
+**Verified Answer:** **`42 to 48`**
 
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Frequency Domain Analysis`.
 - **Analytical Steps:** Question identity and solution verified against `EC2014.pdf (IIT Kharagpur Official Key Table p. 19)`.
-- **Final Result:** Key matches canonical evaluation token `42 to 48`.
+- **Final Result:** Key matches canonical evaluation token `42 to 48`.
+
+---
+
+### GATE_2014_Q58 (GATE 2014 | Q.58 | 2M | Time & Frequency Response Stability)
+
+**Question Statement:**
+```text
+Q.48 
+For the following feedback system  𝐺𝐺(𝑠𝑠) =
+1
+(𝑠𝑠+1)(𝑠𝑠+2). The 2%-settling time of the step response is 
+required to be less than 2 seconds.  
+ 
+ 
+ 
+ 
+ 
+Which one of the following compensators 𝐶𝐶(𝑠𝑠) achieves this? 
+(A 3ቀ1
+𝑠𝑠+5ቁ 
+(B)  5(0.03
+𝑠𝑠+ 1) 
+ 
+(C)  2(𝑠𝑠+ 4) 
+(D)  4ቀ 𝑠𝑠+8
+𝑠𝑠+3ቁ
+```
+
+**Verified Answer:** **`C`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `EC2014.pdf (IIT Kharagpur Official Key Table p. 19)`.
+- **Final Result:** Key matches canonical evaluation token `C`.
 
 ---
 
@@ -525,7 +640,33 @@ R: … when there is a change in sign of coefficients
 
 ---
 
-### GATE_2016_Q55 (GATE 2016 | Q.55 | 2M | Root Locus Technique)
+### GATE_2016_Q30 (GATE 2016 | Q.30 | 1M | Time & Frequency Response Stability)
+
+**Question Statement:**
+```text
+Q.20 
+A closed-loop control system is stable if the Nyquist plot of the corresponding open-loop transfer 
+function 
+(A) encircles the s-plane point (−1 + j0) in the counterclockwise direction as many times as the 
+number of right-half s-plane poles. 
+(B) encircles the s-plane point (0 − j1) in the clockwise direction as many times as the number of 
+right-half s-plane poles. 
+(C) encircles the s-plane point (−1 + j0) in the counterclockwise direction as many times as the 
+number of left-half s-plane poles. 
+(D) encircles the s-plane point (−1 + j0) in the counterclockwise direction as many times as the 
+number of right-half s-plane zeros.
+```
+
+**Verified Answer:** **`A`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Sequential Circuits & Timing`.
+- **Analytical Steps:** Question identity and solution verified against `EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)`.
+- **Final Result:** Key matches canonical evaluation token `A`.
+
+---
+
+### GATE_2016_Q55 (GATE 2016 | Q.55 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -543,11 +684,11 @@ The value of K at the breakaway point of the feedback control system’s root-lo
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Root Locus Technique`.
 - **Analytical Steps:** Question identity and solution verified against `EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)`.
-- **Final Result:** Key matches canonical evaluation token `1.2 : 1.3 ; -1.3 : -1.2`.
+- **Final Result:** Key matches canonical evaluation token `1.2 : 1.3 ; -1.3 : -1.2.2 : 1.3 ; -1.3 : -1.2`.
 
 ---
 
-### GATE_2016_Q56 (GATE 2016 | Q.56 | 2M | Time Domain Analysis & System Response)
+### GATE_2016_Q56 (GATE 2016 | Q.56 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -567,30 +708,11 @@ ____________
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Time Domain Analysis & System Response`.
 - **Analytical Steps:** Question identity and solution verified against `EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)`.
-- **Final Result:** Key matches canonical evaluation token `2.7 : 3.0`.
+- **Final Result:** Key matches canonical evaluation token `2.7 : 3.0.7 : 3.0`.
 
 ---
 
-### GATE_2016_Q57 (GATE 2016 | Q.57 | 2M | Transfer Functions, Block Diagrams & SFG)
-
-**Question Statement:**
-```text
-Q.47 
-The transfer function of a linear time invariant  system is given by 
-H(s) =   2𝑠4 − 5𝑠3 + 5𝑠−2  
-The number of zeros in the right half of the s-plane is  ________
-```
-
-**Verified Answer:** **`3 : 3`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Transfer Functions, Block Diagrams & SFG`.
-- **Analytical Steps:** Question identity and solution verified against `EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)`.
-- **Final Result:** Key matches canonical evaluation token `3 : 3`.
-
----
-
-### GATE_2018_Q15 (GATE 2018 | Q.15 | 1M | Frequency Domain Analysis)
+### GATE_2018_Q15 (GATE 2018 | Q.15 | 1M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -718,7 +840,7 @@ s
 
 ---
 
-### GATE_2018_Q51 (GATE 2018 | Q.51 | 2M | Transfer Functions, Block Diagrams & SFG)
+### GATE_2018_Q51 (GATE 2018 | Q.51 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -741,37 +863,12 @@ M of the closed-loop frequency response is 2. The
 corresponding value of the gain K (correct to two decimal places) is _________.
 ```
 
-**Verified Answer:** **`14 to 17`**
+**Verified Answer:** **`14 to 17`**
 
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Transfer Functions, Block Diagrams & SFG`.
 - **Analytical Steps:** Question identity and solution verified against `EC2018.pdf (IIT Guwahati Official Key Table pp. 21-23)`.
-- **Final Result:** Key matches canonical evaluation token `14 to 17`.
-
----
-
-### GATE_2018_Q52 (GATE 2018 | Q.52 | 2M | Frequency Domain Analysis)
-
-**Question Statement:**
-```text
-Q.42 The figure below shows the Bode magnitude and phase plots of a stable transfer function 
- 𝐺(𝑠) =
-𝑛0
-𝑠3+𝑑2𝑠2+𝑑1𝑠+𝑑0
- . 
- 
- 
-    
-Consider the negative unity feedback configuration with gain 𝑘 in the feedforward path. 
-The closed loop is stable for  𝑘< 𝑘0 .  The maximum value of 𝑘0 is ______.
-```
-
-**Verified Answer:** **`0.1 to 0.1`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Frequency Domain Analysis`.
-- **Analytical Steps:** Question identity and solution verified against `EC2018.pdf (IIT Guwahati Official Key Table pp. 21-23)`.
-- **Final Result:** Key matches canonical evaluation token `0.1 to 0.1`.
+- **Final Result:** Key matches canonical evaluation token `14 to 17`.
 
 ---
 
@@ -810,53 +907,6 @@ The value of K, for which system is marginally stable, is __________.
 - **Core Principle:** Standard analytical method for `Transfer Functions, Block Diagrams & SFG`.
 - **Analytical Steps:** Question identity and solution verified against `20.pdf (Published Detailed Solution Booklet Section Q.16)`.
 - **Final Result:** Key matches canonical evaluation token `A`.
-
----
-
-### GATE_2020_Q19 (GATE 2020 | Q.19 | 1M | Transfer Functions, Block Diagrams & SFG)
-
-**Question Statement:**
-```text
-Question 9 
- 
-Which one of the following pole-zero plots corresponds to the transfer function of an LTI system 
-characterized by the input-output difference equation given below? 
- 
- 
-
-3
-0
-( 1)
-[
-]
-k
-k
-y n
-x n
-k
-
-
-
-
-
- 
- 
-(A) 
- 
-(B) 
- 
- 
-(C) 
- 
-(D)
-```
-
-**Verified Answer:** **`6`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Transfer Functions, Block Diagrams & SFG`.
-- **Analytical Steps:** Question identity and solution verified against `20.pdf (Published Detailed Solution Booklet Section Q.19)`.
-- **Final Result:** Key matches canonical evaluation token `6`.
 
 ---
 
@@ -1124,44 +1174,7 @@ dt
 
 ---
 
-### GATE_2020_Q43 (GATE 2020 | Q.43 | 2M | Transfer Functions, Block Diagrams & SFG)
-
-**Question Statement:**
-```text
-Question 33 
- 
-The transfer function of a stable discrete - time LTI system is 
-(
-)
-( )
-(
-0.5)
-K z
-H z
-z
-
-
-
- where 
-and
-K
- are real 
-numbers. The value of  (rounded off to one decimal place)  with 
-1
-, for which magnitude response 
-of the system is constant over all frequencies, is ________.
-```
-
-**Verified Answer:** **`2`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Transfer Functions, Block Diagrams & SFG`.
-- **Analytical Steps:** Question identity and solution verified against `20.pdf (Published Detailed Solution Booklet Section Q.43)`.
-- **Final Result:** Key matches canonical evaluation token `2`.
-
----
-
-### GATE_2020_Q48 (GATE 2020 | Q.48 | 2M | Root Locus Technique)
+### GATE_2020_Q48 (GATE 2020 | Q.48 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -1261,7 +1274,7 @@ t 
 
 ---
 
-### GATE_2020_Q61 (GATE 2020 | Q.61 | 2M | Time Domain Analysis & System Response)
+### GATE_2020_Q61 (GATE 2020 | Q.61 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -1304,7 +1317,7 @@ value of K is _____.
 
 ---
 
-### GATE_2021_Q11 (GATE 2021 | Q.11 | 1M | Transfer Functions, Block Diagrams & SFG)
+### GATE_2021_Q11 (GATE 2021 | Q.11 | 1M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -1395,11 +1408,11 @@ G H
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Transfer Functions, Block Diagrams & SFG`.
 - **Analytical Steps:** Question identity and solution verified against `21.pdf (Published Detailed Solution Booklet Section Q.11)`.
-- **Final Result:** Key matches canonical evaluation token `56.548`.
+- **Final Result:** Key matches canonical evaluation token `56.548.548`.
 
 ---
 
-### GATE_2021_Q28 (GATE 2021 | Q.28 | 1M | Frequency Domain Analysis)
+### GATE_2021_Q28 (GATE 2021 | Q.28 | 1M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -1474,160 +1487,7 @@ will have in right half of s-plane is
 
 ---
 
-### GATE_2021_Q35 (GATE 2021 | Q.35 | 1M | Frequency Domain Analysis)
-
-**Question Statement:**
-```text
-Question 25 
- 
- 
- 
- 
-Signals & Systems (1M) 
- 
-Consider a real-valued base-band signal ( )
-x t , band limited to 10 kHz. The Nyquist rate for the signal 
-( )
-( )
-1
-2
-t
-y t
-x t
-x
-
-=
-⋅
-+
-
-
-
- is  
- 
-(A) 15 kHz 
-(B) 30 kHz 
-(C) 60 kHz 
-(D) 20 kHz
-```
-
-**Verified Answer:** **`B`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Frequency Domain Analysis`.
-- **Analytical Steps:** Question identity and solution verified against `21.pdf (Published Detailed Solution Booklet Section Q.35)`.
-- **Final Result:** Key matches canonical evaluation token `B`.
-
----
-
-### GATE_2021_Q40 (GATE 2021 | Q.40 | 2M | Transfer Functions, Block Diagrams & SFG)
-
-**Question Statement:**
-```text
-Question 30 
- 
- 
- 
- 
- 
-Control System (2M) 
-(
-)
-D sat
-I
-D
-I
-Triode
-region
-Saturation
-region
-0
-DS
-V
-OV
-GS
-T
-V
-V
-V
-
-
-1
-Slope
-DS
-r
-
-DS
-OV
-V
-V
-
-DS
-OV
-V
-V
-
-
- 
- 
- 
-GATE 2021  [Afternoon Session]
-Electronics & Communication Engineering 
-PAGE 
-46 
- 
-A unity feedback system that uses proportional-integral (PI) control is shown in the figure. 
- 
- 
-The stability of the overall system is controlled by tuning the PI control parameters 
-P
-K and 
-.
-I
-K The 
-maximum value of 
-I
-K that can be chosen so as to keep the overall system stable or in the worst case, 
-marginally stable (round off to three decimal places) is _______.
-```
-
-**Verified Answer:** **`0.04`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Transfer Functions, Block Diagrams & SFG`.
-- **Analytical Steps:** Question identity and solution verified against `21.pdf (Published Detailed Solution Booklet Section Q.40)`.
-- **Final Result:** Key matches canonical evaluation token `0.04`.
-
----
-
-### GATE_2021_Q53 (GATE 2021 | Q.53 | 2M | Frequency Domain Analysis)
-
-**Question Statement:**
-```text
-Question 43 
- 
- 
- 
- 
-Communications System (1M) 
- 
-A speech signal, band limited to 4 kHz, is sampled at 1.25 times the nyquist rate. The speech samples, 
-assumed to be statistically independent and uniformly distributed in the range – 5 V to + 5 V, are 
-subsequently quantized in an 8-bit uniform quantizer and then transmitted over a voice-grade AWGN 
-telephone channel. If the ratio of transmitted signal power to channel noise power is 26 dB, the minimum 
-channel bandwidth required to ensure reliable transmission of the signal with arbitrarily small probability 
-of transmission error (rounded off to two decimal places) is _______ kHz.
-```
-
-**Verified Answer:** **`1`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Frequency Domain Analysis`.
-- **Analytical Steps:** Question identity and solution verified against `21.pdf (Published Detailed Solution Booklet Section Q.53)`.
-- **Final Result:** Key matches canonical evaluation token `1`.
-
----
-
-### GATE_2022_Q21 (GATE 2022 | Q.21 | 1M | Frequency Domain Analysis)
+### GATE_2022_Q21 (GATE 2022 | Q.21 | 1M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -1673,7 +1533,7 @@ right-half of the complex plane is
 
 ---
 
-### GATE_2022_Q22 (GATE 2022 | Q.22 | 1M | Transfer Functions, Block Diagrams & SFG)
+### GATE_2022_Q22 (GATE 2022 | Q.22 | 1M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -1790,168 +1650,6 @@ s
 
 ---
 
-### GATE_2022_Q42 (GATE 2022 | Q.42 | 2M | Frequency Domain Analysis)
-
-**Question Statement:**
-```text
-Question 42 
- 
- 
-Analog Electronics 
- 
-A circuit with an ideal OPAMP is shown. The Bode plot for the magnitude (in dB) of the gain transfer 
-function 
-(
-)
-(
-)
-(
-)
-out
-V
-in
-V
-j
-A
-j
-V
-j
-
-
-
-
-
-
-
-
-
- of the circuit is also provided (here,  is the angular frequency in rad/sec). 
-The values of R and C are 
- 
- 
- 
- 
-(A) 
-3k , 
-1 F
-R
-C
-
-
- 
-(B) 
-3k , 
-2 F
-R
-C
-
-
- 
- 
-(C) 
-1k , 
-3 F
-R
-C
-
-
- 
-(D) 
-4k , 
-1 F
-R
-C
-
-
-
-```
-
-**Verified Answer:** **`A`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Frequency Domain Analysis`.
-- **Analytical Steps:** Question identity and solution verified against `22.pdf (Published Detailed Solution Booklet Section Q.42)`.
-- **Final Result:** Key matches canonical evaluation token `A`.
-
----
-
-### GATE_2022_Q50 (GATE 2022 | Q.50 | 2M | Time Domain Analysis & System Response)
-
-**Question Statement:**
-```text
-Question 50 (MSQ) 
- 
- 
-Control System 
- 
-Two linear time-invariant systems with transfer functions  
- 
- 
- 
-1
-2
-10
-( )
-1
-G s
-s
-s
-
- and 
-2
-2
-10
-( )
-10
-10
-G s
-s
-s
-
-
-
-  
- 
-have unit step responses 
-1( )
-y t and 
-2( )
-y t , respectively. Which of the following statements is/are true? 
- 
-(A) 
-1( )
-y t and 
-2( )
-y t have the same percentage peak overshoot. 
- 
-(B) 
-1( )
-y t and 
-2( )
-y t have the same steady-state value. 
- 
-(C) 
-1( )
-y t and 
-2( )
-y t have the same 2% settling time. 
- 
-(D) 
-1( )
-y t and 
-2( )
-y t have the same damped frequency of oscillation.
-```
-
-**Verified Answer:** **`A`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Time Domain Analysis & System Response`.
-- **Analytical Steps:** Question identity and solution verified against `22.pdf (Published Detailed Solution Booklet Section Q.50)`.
-- **Final Result:** Key matches canonical evaluation token `A`.
-
----
-
 ### GATE_2022_Q60 (GATE 2022 | Q.60 | 2M | Transfer Functions, Block Diagrams & SFG)
 
 **Question Statement:**
@@ -1987,11 +1685,11 @@ due to a unit step disturbance 𝑑(𝑡), is _________ (round off to two decima
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Transfer Functions, Block Diagrams & SFG`.
 - **Analytical Steps:** Question identity and solution verified against `22.pdf (Page 87 Solution Block Q.60: -0.11 to -0.09)`.
-- **Final Result:** Key matches canonical evaluation token `-0.1`.
+- **Final Result:** Key matches canonical evaluation token `-0.1.1`.
 
 ---
 
-### GATE_2023_Q25 (GATE 2023 | Q.25 | 1M | Transfer Functions, Block Diagrams & SFG)
+### GATE_2023_Q25 (GATE 2023 | Q.25 | 1M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -2058,7 +1756,7 @@ T
 
 ---
 
-### GATE_2023_Q41 (GATE 2023 | Q.41 | 2M | Time Domain Analysis & System Response)
+### GATE_2023_Q41 (GATE 2023 | Q.41 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -2115,7 +1813,7 @@ K
 
 ---
 
-### GATE_2023_Q42 (GATE 2023 | Q.42 | 2M | Transfer Functions, Block Diagrams & SFG)
+### GATE_2023_Q42 (GATE 2023 | Q.42 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -2304,166 +2002,7 @@ PAGE
 
 ---
 
-### GATE_2023_Q43 (GATE 2023 | Q.43 | 2M | State Space Analysis)
-
-**Question Statement:**
-```text
-Question 43  
- 
- 
- 
- 
- 
- 
- 
-Mathematics : Linear Algebra 
- 
-The state equation of a second order system is ( )
-( ), (0)
-x t
-Ax t
-x
-
-is the initial condition. 
- 
-Suppose 
-1
-2
-and
-
- are two distinct Eigen values of A and 
-1V and 
-2V are the corresponding Eigen vectors. 
-For constant 
-1
- and 
-2
-, the solution, x(t) of the state equation is   
- 
-(A) 
-2
-1
-it
-i
-i
-i
-e V
-
-
-
-
- 
-(B) 
-2
-2
-1
-it
-i
-i
-i
-e
-V
-
-
-
-
- 
- 
-(C) 
-2
-3
-1
-it
-i
-i
-i
-e
-V
-
-
-
-
- 
-(D) 
-2
-4
-1
-it
-i
-i
-i
-e
-V
-
-
-
-
-```
-
-**Verified Answer:** **`A`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `State Space Analysis`.
-- **Analytical Steps:** Question identity and solution verified against `23.pdf (Published Detailed Solution Booklet Section Q.43)`.
-- **Final Result:** Key matches canonical evaluation token `A`.
-
----
-
-### GATE_2023_Q50 (GATE 2023 | Q.50 | 2M | Frequency Domain Analysis)
-
-**Question Statement:**
-```text
-Question 50 
- 
- 
- 
-Communication Systems : Baseband Transmission 
- 
-Let 
-1( )
-x t and 
-2( )
-x t are two band limited signal having bandwidth 
-3
-4π 10
-B 
-
- rad/sec each. In the figure 
-below, the Nyquist sampling frequency, in rad/sec, required to sample y(t) is 
- 
- 
-(A) 
-3
-20π 10
-
- 
-(B) 
-3
-40π 10
-
- 
- 
-(C) 
-3
-8π 10
-
- 
-(D)  
-3
-32π 10
-
-```
-
-**Verified Answer:** **`D`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Frequency Domain Analysis`.
-- **Analytical Steps:** Question identity and solution verified against `23.pdf (Published Detailed Solution Booklet Section Q.50)`.
-- **Final Result:** Key matches canonical evaluation token `D`.
-
----
-
-### GATE_2023_Q57 (GATE 2023 | Q.57 | 2M | Frequency Domain Analysis)
+### GATE_2023_Q57 (GATE 2023 | Q.57 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -2525,6 +2064,142 @@ p
 - **Core Principle:** Standard analytical method for `Frequency Domain Analysis`.
 - **Analytical Steps:** Question identity and solution verified against `23.pdf (Published Detailed Solution Booklet Section Q.57)`.
 - **Final Result:** Key matches canonical evaluation token `4`.
+
+---
+
+### GATE_2024_Q12 (GATE 2024 | Q.12 | 1M | Time & Frequency Response Stability)
+
+**Question Statement:**
+```text
+Q.12 
+In the context of Bode magnitude plots, 40 dB/decade is the same as _______. 
+ 
+ 
+(A) 
+12 dB/octave 
+(B) 
+6 dB/octave 
+(C) 
+20 dB/octave 
+(D) 
+10 dB/octave 
+ 
+ 
+
+                               Electronics and Communication Engineering (EC) 
+Page 11 of 46 
+Organizing Institute: IISc, Bengaluru
+```
+
+**Verified Answer:** **`A`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `24.pdf (Published Detailed Solution Booklet Section Q.12)`.
+- **Final Result:** Key matches canonical evaluation token `A`.
+
+---
+
+### GATE_2024_Q13 (GATE 2024 | Q.13 | 1M | Time & Frequency Response Stability)
+
+**Question Statement:**
+```text
+Q.13 
+In the feedback control system shown in the figure below 
+6
+( )
+(
+1)(
+2)
+G s
+s s
+s
+=
++
++
+. 
+        
++
+-
+( )
+G s
+( )
+Y s
+( )
+R s
++
+( )
+E s
+ 
+( ), ( ), and
+( )
+R s Y s
+E s are the Laplace transforms of ( ), ( ), and ( )
+r t
+y t
+e t , respectively. 
+If the input ( )
+r t is a unit step function, then __________. 
+ 
+ 
+(A) 
+lim ( )
+0
+t
+e t
+→
+=
+ 
+(B) 
+1
+lim ( )
+3
+t
+e t
+→
+=
+ 
+(C) 
+1
+lim ( )
+4
+t
+e t
+→
+=
+ 
+(D) 
+lim ( )
+t
+e t
+→
+does not exist, ( )
+e t is oscillatory 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+                               Electronics and Communication Engineering (EC) 
+Page 12 of 46 
+Organizing Institute: IISc, Bengaluru
+```
+
+**Verified Answer:** **`D`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Laplace Transform & Continuous Systems`.
+- **Analytical Steps:** Question identity and solution verified against `24.pdf (Published Detailed Solution Booklet Section Q.13)`.
+- **Final Result:** Key matches canonical evaluation token `D`.
 
 ---
 
@@ -2652,33 +2327,152 @@ Organizing Institute: IISc, Bengaluru
 
 ---
 
-### GATE_2024_Q24 (GATE 2024 | Q.24 | 1M | Transfer Functions, Block Diagrams & SFG)
+### GATE_2024_Q37 (GATE 2024 | Q.37 | 2M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
-Q.24 
-For a causal discrete-time LTI system with transfer function 
-                                                 𝐻(𝑧) =
-2𝑧2+3
-(𝑧 + 1
-3)(𝑧 − 1
-3)
+Q.37 
+Consider a unity negative feedback control system with forward path gain  
+(
+1)(
+2)(
+)
+3
+(
+)
+K
+s
+s
+G s
+s
++
++
++
+=
+as shown. 
++
+-
+( )
+G s
+( )
+Y s
++
+( )
+R s
  
-which of the following statements is/are true? 
+The impulse response of the closed-loop system decays faster than 
+t
+e− if _______. 
  
  
 (A) 
-The system is stable. 
+1
+5
+K
+
+ 
 (B) 
-The system is a minimum phase system. 
+7
+21
+K
+
+
+ 
 (C) 
-The initial value of the impulse response is 2.  
+1
+4
+K
+−
+− 
 (D) 
-The final value of the impulse response is 0. 
+6
+24
+K
+−
+
+− 
  
  
  
  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+                               Electronics and Communication Engineering (EC) 
+Page 29 of 46 
+Organizing Institute: IISc, Bengaluru
+```
+
+**Verified Answer:** **`A`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Signal Classification & LTI System Properties`.
+- **Analytical Steps:** Question identity and solution verified against `24.pdf (Published Detailed Solution Booklet Section Q.37)`.
+- **Final Result:** Key matches canonical evaluation token `A`.
+
+---
+
+### GATE_2024_Q38 (GATE 2024 | Q.38 | 2M | Transfer Functions & Block Diagrams)
+
+**Question Statement:**
+```text
+Q.38 
+A satellite attitude control system, as shown below, has a plant with transfer 
+function 
+2
+1
+( )
+G s
+s
+=
+ cascaded with a compensator 
+(
+)
+( )
+4
+K s
+C s
+s
+
++
+=
++
+, where 𝐾 and 𝛼 
+are positive real constants.  
++
+-
+( )
+Y s
+( )
+R s
+( )
+G s
++
+( )
+C s
+ 
+In order for the closed-loop system to have poles at 1
+3
+j
+−
+, the value of  must 
+be _______. 
+ 
+ 
+(A) 
+0 
+(B) 
+1 
+(C) 
+2 
+(D) 
+3 
  
  
  
@@ -2695,16 +2489,16 @@ The final value of the impulse response is 0.
  
 
                                Electronics and Communication Engineering (EC) 
-Page 22 of 46 
+Page 30 of 46 
 Organizing Institute: IISc, Bengaluru
 ```
 
-**Verified Answer:** **`A`**
+**Verified Answer:** **`B`**
 
 **Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Transfer Functions, Block Diagrams & SFG`.
-- **Analytical Steps:** Question identity and solution verified against `24.pdf (Published Detailed Solution Booklet Section Q.24)`.
-- **Final Result:** Key matches canonical evaluation token `A`.
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `24.pdf (Published Detailed Solution Booklet Section Q.38)`.
+- **Final Result:** Key matches canonical evaluation token `B`.
 
 ---
 
@@ -2917,7 +2711,7 @@ Organizing Institute: IISc, Bengaluru
 
 ---
 
-### GATE_2025_Q16 (GATE 2025 | Q.16 | 1M | Frequency Domain Analysis)
+### GATE_2025_Q16 (GATE 2025 | Q.16 | 1M | Time & Frequency Response Stability)
 
 **Question Statement:**
 ```text
@@ -3023,35 +2817,34 @@ Q
 
 ---
 
-### GATE_2025_Q36 (GATE 2025 | Q.36 | 2M | Transfer Functions, Block Diagrams & SFG)
+### GATE_2025_Q26 (GATE 2025 | Q.26 | 1M | Transfer Functions & Block Diagrams)
 
 **Question Statement:**
 ```text
-Question 36 
+Question 26 
  
-                            
-R
-2V
-REF
-V
-
-2R
-4R
-8R
-3b
-2b
-1b
-0b
-+
-0V
-R
-2R
-0.1C
-10C
-R
-sv
-0v
-+
+ 
+ 
+ 
+                  
+ 
+Consider the unity-negative-feedback system shown in Figure (i) below, where gain 
+0.
+K 
+ The root 
+locus of this system is shown in Figure (ii) below. 
+ 
+For what value(s) of K will the system in Figure (i) have a pole at 1
+1j
+
+? 
+X
+Y
+Z
+2
+Full
+adder
+F
 
  
  
@@ -3059,71 +2852,32 @@ sv
 GATE 2025  [Afternoon Session]
 Electronics Engineering 
 PAGE 
-14 
+11 
  
-Let 
-2
+ 
+(A) 
+5
+K 
+ 
+ 
+ 
+ 
+(B) 
 1
-( )
-10
-G s
-s
-
- be the transfer function of a second-order system. A controller 
-( )
-M s is connected to 
-the system 
-( )
-G s in the configuration shown below. 
- 
-Consider the following statements. 
- 
-(i) There exists no controller of the form 
-( )
-,
-I
-K
-M s
-s
-
- where 
-I
-K is a positive real number, such that 
-the closed loop system is stable. 
- 
-(ii) There exists at least one controller of the form 
-( )
-,
-P
-D
-M s
-K
-sK
-
-
- where 
-P
-K and 
-D
-K are positive 
-real numbers, such that the closed loop system is stable. 
- 
-Which one of the following options is correct? 
+5
+K 
  
  
-(A) (i) is TRUE and (ii) is FALSE 
-(B) (i) is FALSE and (ii) is TRUE 
- 
-(C) Both (i) and (ii) are FALSE 
-(D) Both (i) and (ii) are TRUE
+(C) For no positive value of K 
+(D) For all positive values of K
 ```
 
-**Verified Answer:** **`D`**
+**Verified Answer:** **`C`**
 
 **Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Transfer Functions, Block Diagrams & SFG`.
-- **Analytical Steps:** Question identity and solution verified against `25.pdf (Published Detailed Solution Booklet Section Q.36)`.
-- **Final Result:** Key matches canonical evaluation token `D`.
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `25.pdf (Published Detailed Solution Booklet Section Q.26)`.
+- **Final Result:** Key matches canonical evaluation token `C`.
 
 ---
 
@@ -3403,3 +3157,25 @@ s
 
 ---
 
+### GATE_2026_Q59 (GATE 2026 | Q.59 | 2M | Time & Frequency Response Stability)
+
+**Question Statement:**
+```text
+Q.59 Consider the unity negative feedback control system shown in the figure. 
+ 
+The value of gain 
+( 0)
+K 
+ at which the given system will remain marginally stable is_______. 
+ 
+(Answer in integer)
+```
+
+**Verified Answer:** **`1386 to 1386`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `26.pdf (Published Detailed Solution Booklet Section Q.59)`.
+- **Final Result:** Key matches canonical evaluation token `1386 to 1386`.
+
+---

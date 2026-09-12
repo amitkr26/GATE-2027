@@ -267,7 +267,7 @@
 
 > Which one of the following plots represents ( ) , x f x x =- whe re x is a non-zero real number? Note : The figures shown are representative. (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q05_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/General_Aptitude/Q005.png)
 
 > **Answer:** `A`
 
@@ -317,7 +317,7 @@
 
 > The figure below has exactly three intersecting line segments with a rectangular portion WXYZ missing. Which one of the following options P, Q, R and S is the missing portion WXYZ? (P) (Q) (R) (S) (A) P (B) Q (C) R (D) S
 
-![Diagram](../../08_VISUAL_ASSETS/2026/MAIN/GATE_2026_MAIN_Q03_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2026/General_Aptitude/Q003.png)
 
 > **Answer:** `D`
 

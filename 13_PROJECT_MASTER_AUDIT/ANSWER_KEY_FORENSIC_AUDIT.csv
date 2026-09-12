@@ -1,0 +1,7 @@
+question_id,master_answer,cbt_answer,solution_answer,qb_answer,classification,reason
+GATE_2014_Q50,A,B,NOT_IN_SOL_INDEX,NOT_IN_QB,A,Official 2014 key is A. Master is correct. CBT assigned B.
+GATE_2014_Q52,D,A,NOT_IN_SOL_INDEX,NOT_IN_QB,A,Official 2014 key is D. Master is correct. CBT assigned A.
+GATE_2016_Q37,230 : 240,233,NOT_IN_SOL_INDEX,NOT_IN_QB,A,Official 2016 range is 230:240. Master has range; CBT has point value 233.
+GATE_2016_Q45,7.9 : 8.1,-8,NOT_IN_SOL_INDEX,NOT_IN_QB,A,Official 2016 range is 7.9:8.1. Master has range; CBT has sign error -8.
+GATE_2016_Q64,C ; D,B,NOT_IN_SOL_INDEX,NOT_IN_QB,A,Official key accepts both C and D. Master has 'C ; D'; CBT has B.
+GATE_2022_Q26,C,"B, C",NOT_IN_SOL_INDEX,NOT_IN_QB,A,"Official key is C. Master has C; CBT has 'B, C'."

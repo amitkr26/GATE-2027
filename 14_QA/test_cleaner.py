@@ -94,10 +94,10 @@ def clean_diagram(img_path, out_path):
 
 # Test on 4 samples
 samples = [
-    ("08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q07_CLASS_V5_COMPLEX_GRAPH.png", "scratch_test_clean_2023_q7.png"),
-    ("08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q31_CLASS_V4_CIRCUIT_SCHEMATIC.png", "scratch_test_clean_2020_q31.png"),
-    ("08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q40_CLASS_V4_CIRCUIT_SCHEMATIC.png", "scratch_test_clean_2023_q40.png"),
-    ("08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q49_CLASS_V4_CIRCUIT_SCHEMATIC.png", "scratch_test_clean_2024_q49.png"),
+    ("08_VISUAL_ASSETS/2023/General_Aptitude/Q007.png", "scratch_test_clean_2023_q7.png"),
+    ("08_VISUAL_ASSETS/2020/Network_Theory/Q031.png", "scratch_test_clean_2020_q31.png"),
+    ("08_VISUAL_ASSETS/2023/Analog_Circuits/Q040.png", "scratch_test_clean_2023_q40.png"),
+    ("08_VISUAL_ASSETS/2024/Analog_Circuits/Q049.png", "scratch_test_clean_2024_q49.png"),
 ]
 
 for src, out in samples:

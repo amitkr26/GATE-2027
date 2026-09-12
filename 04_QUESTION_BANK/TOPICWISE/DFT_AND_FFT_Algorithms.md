@@ -11,7 +11,7 @@
 
 > Let X[k] = k + 1, 0 ≤ k ≤ 7 be 8-point DFT of a sequence x[n], where X[k] = ∑_{n=0}^{N-1} x[n] e^{-j2πnk/N}. The value (correct to two decimal places) of ∑_{n=0}^3 x[2n] is ______.
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2018_Q65.png)
+![Diagram](../../08_VISUAL_ASSETS/2018/Signals_and_Systems/Q065.png)
 
 > **Answer:** `2.90 to 3.10`
 

@@ -1,15 +1,13 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { X, Minus, RefreshCw } from 'lucide-react';
+import { X } from 'lucide-react';
 import '../../styles/calculator.css';
 
 export default function VirtualCalculator({ isOpen, onClose }) {
-  if (!isOpen) return null;
-
   const [display, setDisplay] = useState('0');
   const [subDisplay, setSubDisplay] = useState('');
   const [angleMode, setAngleMode] = useState('deg'); // 'deg' or 'rad'
   const [memory, setMemory] = useState(0);
-  const [pos, setPos] = useState({ x: window.innerWidth - 520, y: 70 });
+  const [pos, setPos] = useState({ x: typeof window !== 'undefined' ? window.innerWidth - 520 : 100, y: 70 });
   const isDragging = useRef(false);
   const dragStart = useRef({ x: 0, y: 0 });
 
@@ -19,6 +17,7 @@ export default function VirtualCalculator({ isOpen, onClose }) {
   };
 
   useEffect(() => {
+    if (!isOpen) return;
     const handleMouseMove = (e) => {
       if (!isDragging.current) return;
       setPos({
@@ -35,7 +34,9 @@ export default function VirtualCalculator({ isOpen, onClose }) {
       window.removeEventListener('mousemove', handleMouseMove);
       window.removeEventListener('mouseup', handleMouseUp);
     };
-  }, [pos]);
+  }, [isOpen, pos]);
+
+  if (!isOpen) return null;
 
   const handleNum = (n) => {
     if (display === '0' || display === 'Error') {

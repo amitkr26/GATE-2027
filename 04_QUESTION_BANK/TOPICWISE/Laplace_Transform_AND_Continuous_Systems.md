@@ -26,7 +26,7 @@
 
 > The Laplace transform of the causal periodic square wave of period T shown in the figure below is (A) 𝐹(𝑠) = 1 1+𝑒−𝑠𝑇/2 (B) 𝐹(𝑠) = 1 𝑠ቆ1+𝑒−𝑠𝑇 2 ቇ (C) 𝐹(𝑠) = 1 𝑠(1−𝑒−𝑠𝑇) (D) 𝐹(𝑠) = 1 1−𝑒−𝑠𝑇
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q40_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Signals_and_Systems/Q040.png)
 
 > **Answer:** `MTA`
 

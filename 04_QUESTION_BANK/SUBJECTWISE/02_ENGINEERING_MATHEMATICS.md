@@ -764,7 +764,7 @@
 
 > The Z-parameter matrix of a two port network relates the port voltages and port currents as follows : 1 1 2 2 V I Z V I [ ] [ ] = [ ] [ ] [ ] [ ] The Z-parameter matrix (with each entry in Ohms) of the network shown below is ______. 5 Ω Linear Time Invariant Circuit + ( ) sv t 2 M 1 M + 1 H C 2I 1I 2 Ω 2 Ω 2 Ω 2 Ω 2 Ω + - 1V + - 2 V ] (A) 10/3 2/3 2/3 10/ 3 [ ] [ ] [ ] (B) 2/3 10/3 10/3 2/3 [ ] [ ] [ ] (C) 10 2 2 10 [ ] [ ] [ ] (D) 10/3 1/3 1/3 10/ 3 [ ] [ ] [ ]
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q40_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Engineering_Mathematics/Q040.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -913,7 +913,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q11.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q011.png)
 
 > **Official Answer Key:** `2`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -934,7 +934,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q12.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q012.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -955,7 +955,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q13.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q013.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -976,7 +976,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q14.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q014.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -997,7 +997,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q15.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q015.png)
 
 > **Official Answer Key:** `0.5`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1018,7 +1018,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q16.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q016.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1039,7 +1039,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q17.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q017.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1060,7 +1060,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q18.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S1_Q018.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1081,7 +1081,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q11.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q011.png)
 
 > **Official Answer Key:** `1`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1102,7 +1102,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q12.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q012.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1123,7 +1123,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q13.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q013.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1144,7 +1144,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q14.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q014.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1165,7 +1165,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q15.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q015.png)
 
 > **Official Answer Key:** `0.75`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1186,7 +1186,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q16.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q016.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1207,7 +1207,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q17.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q017.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1228,7 +1228,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q18.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S2_Q018.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1249,7 +1249,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q11.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q011.png)
 
 > **Official Answer Key:** `3`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1270,7 +1270,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q12.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q012.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1291,7 +1291,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q13.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q013.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1312,7 +1312,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q14.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q014.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1333,7 +1333,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q15.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q015.png)
 
 > **Official Answer Key:** `1.25`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1354,7 +1354,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q16.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q016.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1375,7 +1375,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q17.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q017.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1396,7 +1396,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q18.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Engineering_Mathematics/S3_Q018.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1417,7 +1417,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q11.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q011.png)
 
 > **Official Answer Key:** `0.5`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1438,7 +1438,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q12.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q012.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1459,7 +1459,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q13.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q013.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1480,7 +1480,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q14.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q014.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1501,7 +1501,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q15.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q015.png)
 
 > **Official Answer Key:** `1.5`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1522,7 +1522,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q16.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q016.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1543,7 +1543,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q17.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q017.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1564,7 +1564,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q18.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S1_Q018.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1585,7 +1585,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q11.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q011.png)
 
 > **Official Answer Key:** `1.2`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1606,7 +1606,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q12.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q012.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1627,7 +1627,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q13.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q013.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1648,7 +1648,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q14.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q014.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1669,7 +1669,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q15.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q015.png)
 
 > **Official Answer Key:** `0.8`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1690,7 +1690,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q16.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q016.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1711,7 +1711,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q17.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q017.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1732,7 +1732,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q18.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Engineering_Mathematics/S2_Q018.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1776,7 +1776,7 @@
 
 > The figure below shows the Bode magnitude and phase plots of a stable transfer function 𝐺(𝑠) = 𝑛0 𝑠3+𝑑2𝑠2+𝑑1𝑠+𝑑0 . Consider the negative unity feedback configuration with gain 𝑘 in the feedforward path. The closed loop is stable for 𝑘< 𝑘0 . The maximum value of 𝑘0 is ______.
 
-![Diagram](../../08_VISUAL_ASSETS/2018/MAIN/GATE_2018_MAIN_Q42_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2018/Digital_Circuits/Q042.png)
 
 > **Official Answer Key:** `0.1 to 0.1`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1797,7 +1797,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q11.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q011.png)
 
 > **Official Answer Key:** `2.5`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1818,7 +1818,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q12.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q012.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1839,7 +1839,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q13.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q013.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1860,7 +1860,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q14.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q014.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1881,7 +1881,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q15.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q015.png)
 
 > **Official Answer Key:** `0.6`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1902,7 +1902,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q16.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q016.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1923,7 +1923,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q17.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q017.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1944,7 +1944,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q18.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Engineering_Mathematics/Q018.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1988,7 +1988,7 @@
 
 > An enhancement MOSFET of threshold voltage 3 V is being used in the sample and hold circuit given below. Assume that the substrate of the MOS device is connected to 10V - . If the input voltage 1v lies between 10V ± , the minimum and the maximum value of G v required for proper sampling and holding respectively, are (A) 10 V and – 10V (B) 13 V and – 7V (C) 10 V and – 13V (D) 3 V and – 3V
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2020_Q57.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Engineering_Mathematics/Q057.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2535,7 +2535,7 @@
 
 > The random variable ( ) ( ) , Y W t t dt ∞ -∞ = φ ∫ where 1, 5 7 ( ) 0, otherwise t t ≤≤ { φ ={ { and ( ) W t is a real white Gaussian noise process with two-sided power spectral density ( ) 3 W/Hz W S f = , for all .f The variance of Y is ________.
 
-> **Official Answer Key:** `b`  
+> **Official Answer Key:** `6 to 6`  
 > **Validation:** IIT Master Evaluation Table Lineage
 
 **Step-by-Step Derivation:**
@@ -2543,7 +2543,7 @@
 1. **Core Concept Identified:** Tested under *Probability & Statistics* in *Probability & Statistics*.
 2. **Governing Law / Formulation:** Formulate equilibrium relations from foundational principles.
 3. **Analytical Simplification:** Substitute parameters into the governing equations and evaluate boundary constraints.
-4. **Exact Evaluation:** Consistent with IIT examination standards, target evaluation yields `b`.
+4. **Exact Evaluation:** Consistent with IIT examination standards, target evaluation yields `6 to 6`.
 5. **Key Takeaway:** For NAT problems (1 Mark), verify algebraic sign conventions and dimensional consistency.
 
 ---

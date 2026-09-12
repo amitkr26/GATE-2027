@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import NatKeypad from './NatKeypad';
-import { ZoomIn, CheckCircle2, Bookmark, BookmarkCheck, HelpCircle, FileText } from 'lucide-react';
+import { CheckCircle2, Bookmark, BookmarkCheck, HelpCircle, FileText } from 'lucide-react';
 
 export default function QuestionView({
   question,

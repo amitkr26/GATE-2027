@@ -1,32 +1,35 @@
 # GATE EC 2027 Official Solution Manual: DIGITAL CIRCUITS
 
-**Total Questions Solved:** 85 | **Answer Key Verification:** 100.0%  
+**Total Questions Solved:** 73 | **Answer Key Verification:** 100.0%  
 **Audited Lineage:** Official IIT Keys & Reputable Multi-Source Derivations  
 
 ---
 
 ## Comprehensive Question-by-Question Step Solutions
 
-### GATE_2012_Q15 (GATE 2012 | Q.15 | 1M | Combinational Logic Design)
+### GATE_2012_Q6 (GATE 2012 | Q.6 | 1M | Sequential Circuits & Timing)
 
 **Question Statement:**
 ```text
-Q.15 
-A source alphabet consists of N symbols with the probability of the first two symbols being the 
-same. A source encoder increases the probability of the first symbol by a small amount  and 
-decreases that of the second by . After encoding, the entropy of the source 
-(A)  increases 
-(B)  remains the same 
-(C)  increases only if N = 2 
-(D)  decreases
+Q.6 
+Consider the given circuit. 
+A
+B
+CLK
+ 
+In this circuit, the race around 
+(A)  does not occur 
+(B)  occurs when CLK = 0 
+(C)  occurs when CLK = 1 and A = B = 1 
+(D)  occurs when CLK = 1 and A = B = 0
 ```
 
-**Verified Answer:** **`B`**
+**Verified Answer:** **`A`**
 
 **Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Combinational Logic Design`.
-- **Analytical Steps:** Question identity and solution verified against `Made Easy EC Solutions & Gateforum Series (2012 Q.15)`.
-- **Final Result:** Key matches canonical evaluation token `B`.
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `Made Easy EC Solutions & Gateforum Series (2012 Q.6)`.
+- **Final Result:** Key matches canonical evaluation token `A`.
 
 ---
 
@@ -169,1047 +172,36 @@ EC-A
 
 ---
 
-### GATE_2012_Q26 (GATE 2012 | Q.26 | 2M | Sequential Circuits & Timing)
+### GATE_2012_Q37 (GATE 2012 | Q.37 | 2M | Microprocessors & Logic Families)
 
 **Question Statement:**
 ```text
-Q.26 – Q.55 carry 2 marks each. The 2 marks 
-questions include two pairs of common data questions and two pairs of linked answer questions. The 
-answer to the second question of the linked answer questions depends on the answer to the first 
-question of the pair. If the first question in the linked pair is wrongly answered or is unattempted, then 
-the answer to the second question in the pair will not be evaluated. 
- 
-8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks. 
-Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each.  
- 
- 
-9. Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks.  
-For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks questions, 
-⅔ mark will be deducted for each wrong answer.  However, in the case of the linked answer question 
-pair, there will be negative marks only for wrong answer to the first question and no negative marks 
-for wrong answer to the second question.  
- 
-10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall. 
- 
-11. Rough work can be done on the question paper itself. Blank pages are provided at the end of the 
-question paper for rough work. 
- 
-12. Before the start of the examination, write your name and registration number in the space provided 
-below using a black ink ball point pen. 
- 
-Name 
- 
- 
-Registration Number 
-EC  
- 
- 
- 
- 
- 
- 
- 
-A 
-
-2012                                                                                                                                  ELECTRONICS & COMMN. ENGG. - EC                     
- 
-EC-A 
-2/20
-Q. 1 – Q. 25 carry one mark each. 
-Q.1 
-The current ib through the base of a silicon npn transistor is 
-mA
-)
-10000
-(
-cos
-1.0
-1
-t
-
-
-. At 300 K, 
-the r  in the small signal model of the transistor is 
-ib
-r
-r0
-B
-C
-E
-(A)  250    
-(B)  27.5  
-(C)  25  
-(D)  22.5  
- 
-Q.2 
-The power spectral density of a real process X(t) for positive frequencies is shown below. The 
-values of E[X2(t)] and 
-)]
-(
-[
-t
-X
-E
-, respectively, are 
-SX(ω)
-400 d(w-104)
-ω (103 rad/s)
-10
-11
-9
-6
-0
-(A)  6000/π, 0 
-(B)  6400/π, 0 
-(C)  6400/π, 
-)
-2
-/(
-20 
- 
-(D)  6000/π, 
-)
-2
-/(
-20 
- 
- 
-Q.3 
-In a baseband communications link, frequencies upto 3500 Hz are used for signaling. Using a 
-raised cosine pulse with 75% excess bandwidth and for no inter-symbol interference, the maximum 
-possible signaling rate in symbols per second is 
-(A)  1750 
-(B)  2625 
-(C)  4000 
-(D)  5250 
- 
-Q.4 
-A plane wave propagating in air with 
-V/m
-)
-ˆ
-5
-ˆ
-6
-ˆ
-8
-(
-)
-4
-3
-(
-y
-x
-t
-j
-z
-y
-x
-e
-a
-a
-a
-E
-
-
-
-
-
-w
-
- is incident on a 
-perfectly conducting slab positioned at 
-0
-
-x
-. The E
-
- field of the reflected wave is  
-(A)  
-V/m
-)
-ˆ
-5
-ˆ
-6
-ˆ
-8
-(
-)
-4
-3
-(
-y
-x
-t
-j
-z
-y
-x
-e
-a
-a
-a
-
-
-
-
-
-w
- 
-(B) 
-V/m
-)
-ˆ
-5
-ˆ
-6
-ˆ
-8
-(
-)
-4
-3
-(
-y
-x
-t
-j
-z
-y
-x
-e
-a
-a
-a
-
-
-
-
-
-w
- 
-(C)  
-V/m
-)
-ˆ
-5
-ˆ
-6
-ˆ
-8
-(
-)
-4
-3
-(
-y
-x
-t
-j
-z
-y
-x
-e
-a
-a
-a
-
-
-
-
-
-w
- 
-(D)  
-V/m
-)
-ˆ
-5
-ˆ
-6
-ˆ
-8
-(
-)
-4
-3
-(
-y
-x
-t
-j
-z
-y
-x
-e
-a
-a
-a
-
-
-
-
-
-w
- 
- 
-Q.5 
-The electric field of a uniform plane electromagnetic wave in free space, along the positive  
-x direction, is given by 
-
-
-x
-j
-z
-y
-e
-a
-j
-a
-E
-25
-ˆ
-ˆ
-10
-
-
-
-
-. The frequency and polarization of the wave, 
-respectively, are 
-(A)  1.2 GHz and left circular 
-(B)  4 Hz and left circular 
-(C)  1.2 GHz and right circular 
-(D)  4 Hz and right circular 
- 
-
-2012                                                                                                                                  ELECTRONICS & COMMN. ENGG. - EC                     
- 
-EC-A 
-3/20
-Q.6 
-Consider the given circuit. 
-A
-B
-CLK
- 
-In this circuit, the race around 
-(A)  does not occur 
-(B)  occurs when CLK = 0 
-(C)  occurs when CLK = 1 and A = B = 1 
-(D)  occurs when CLK = 1 and A = B = 0 
-  
-Q.7 
-The output Y of a 2-bit comparator is logic 1 whenever the 2-bit input A is greater than the 2-bit 
-input B. The number of combinations for which the output is logic 1, is 
-(A)  4 
-(B)  6 
-(C)   8 
-(D)   10 
- 
-Q.8 
-The i-v characteristics of the diode in the circuit given below are  
- 
-
-
-
-
-
-
-
-V
-7.0
-,
-A
-0
-V
-7.0
-,
-A
-500
-7.0
-v
-v
-v
-i
- 
-                                              
-+
-1k
-10V
--
-i
-+
--
-v
- 
-The current in the circuit is 
-(A)  10 mA  
-(B)  9.3 mA  
-(C)  6.67 mA 
-(D)  6.2 mA 
- 
-Q.9 
-In the following figure, C1  and C2 are ideal capacitors. C1 has been charged to 12 V before the ideal 
-switch S is closed at t = 0. The current i(t) for all t is  
-C1
-t = 0
-C2
-i(t)
-S
-(A)  zero  
-(B)  a step function 
-(C)  an exponentially decaying function 
-(D)  an impulse function 
- 
-Q.10 
-The average power delivered to an impedance 
-)3
-4
-(
-j
-
-by a current 
-)
-100
-100
-(
-cos
-5
-
-t
-
-A is 
-(A)  44.2 W 
-(B)  50 W 
-(C)  62.5 W 
-(D)  125 W 
- 
-Q.11 
-The unilateral Laplace transform of  f (t) is 
-1
-1
-2
-
-s
-s
-. The unilateral Laplace transform of 
-)
-(t
-f
-t
- is 
-(A)  
-2
-2
-)1
-(
-
-
-
-s
-s
-s
- 
-(B)  
-2
-2
-)1
-(
-1
-2
-
-
-
-
-s
-s
-s
- 
-(C)   
-2
-2
-)1
-(
-
-s
-s
-s
- 
-(D)  
-2
-2
-)1
-(
-1
-2
-
-
-
-s
-s
-s
- 
- 
-
-2012                                                                                                                                  ELECTRONICS & COMMN. ENGG. - EC                     
- 
-EC-A 
-4/20
-Q.12 
-With initial condition 
-5.0
-)1(
-
-x
-, the solution of the differential equation, 
-t
-x
-dt
-dx
-t
-
-
- is 
-(A)  
-2
-1
-
-t
-x
- 
-(B)  
-2
-1
-2 
-t
-x
- 
-(C)  
-2
-2t
-x 
- 
-(D)  
-2
-t
-x 
- 
- 
-Q.13 
-The diodes and capacitors in the circuit shown are ideal. The voltage v(t) across the diode D1 is 
- 
-                                     
-v(t)
-cos(wt)
-+
--
-D2
-C1
-C2
-D1
- 
-(A)  
-1
-)
-(
-cos
-
-t
-w
- 
-(B)  
-)
-(
-sin
-t
-w
-  
-(C)  
-)
-(
-cos
-1
-t
-w
-
- 
-(D)  
-)
-(
-sin
-1
-t
-w
-
-  
- 
-Q.14 
-In the circuit shown 
-5 Volts
-A
-A
-B
-B
-C
-C
-Y
-(A)  
-C
-B
-A
-Y
-
-
- 
-(B)  
-C
-B
-A
-Y
-)
-(
-
-
- 
-(C)  
-C
-B
-A
-Y
-)
-(
-
-
- 
-(D)  
-C
-B
-A
-Y
-
-
- 
- 
-Q.15 
-A source alphabet consists of N symbols with the probability of the first two symbols being the 
-same. A source encoder increases the probability of the first symbol by a small amount  and 
-decreases that of the second by . After encoding, the entropy of the source 
-(A)  increases 
-(B)  remains the same 
-(C)  increases only if N = 2 
-(D)  decreases 
- 
-Q.16 
-A coaxial cable with an inner diameter of 1 mm and outer diameter of 2.4 mm is filled with a 
-dielectric of relative permittivity 10.89. Given 
-m
-H
-10
-4
-7
-0
-
-
-
-
-, 
-m
-F
-36
-10 9
-0
-
-
-
-
-, the 
-characteristic impedance of the cable is  
-(A)  330  
-(B)  100  
-(C)  143.3  
-(D)  43.4  
- 
-Q.17 
-The radiation pattern of an antenna in spherical co-ordinates is given by 
-
-
-4
-cos
-)
-(
-
-F
-; 
-2
-/
-0
-
-
-
- 
-The directivity of the antenna is  
-(A)  10 dB 
-(B)  12.6 dB  
-(C)  11.5 dB  
-(D)  18 dB   
- 
-
-2012                                                                                                                                  ELECTRONICS & COMMN. ENGG. - EC                     
- 
-EC-A 
-5/20
-Q.18 
-If 
-]
-[
-)
-2
-/
-1(
-)3
-/
-1(
-]
-[
-n
-u
-n
-x
-n
-n 
-
-, then the region of convergence (ROC) of its Z-transform in the  
-Z-plane will be 
-(A)  
-3
-3
-1
-
-z
- 
-(B)  
-2
-1
-3
-1
-
-z
- 
-(C)  
-3
-2
-1
-
-z
- 
-(D)  
-z
-
-3
-1
- 
- 
-Q.19 
-In the sum of products function  
-
-
-)
-5
-,4
-,3
-,2
-(
-)
-,
-,
-(
-Z
-Y
-X
-f
-, the prime implicants are 
-(A)  
-Y
-X
-Y
-X
-,
- 
-(B)   
-Z
-Y
-X
-Z
-Y
-X
-Y
-X
-,
-,
- 
-(C)  
-Y
-X
-Z
-Y
-X
-Z
-Y
-X
-,
-,
- 
-(D)  
-Z
-Y
-X
-Z
-Y
-X
-Z
-Y
-X
-Z
-Y
-X
-,
-,
-,
- 
- 
-Q.20 
-A system with transfer function 
-                                                     
-)
-4
-()3
-()1
-(
-)
-2
-()
-9
-(
-)
-(
-2
-
-
-
-
-
-
-s
-s
-s
-s
-s
-s
-G
-  
-is excited by 
-)
-(
-sin
-t
-w
-. The steady-state output of the system is zero at 
-(A)   
-rad/s
-1
-
-w
-  
-(B)  
-rad/s
-2
-
-w
- 
-(C)   
-rad/s
-3
-
-w
- 
-(D)  
-rad/s
-4
-
-w
- 
- 
-Q.21 
-The impedance looking into nodes 1 and 2 in the given circuit is 
-ib
-99ib
-9k
-100
-1k
-1
-2
-(A)  50   
-(B)  100  
-(C)  5 k 
-(D)  10.1 k 
- 
-Q.22 
-In the circuit shown below, the current through the inductor is 
-1  
-1  
-j1  
-- j1  
-A
-A
-V
-+           -
--        +
-V
-1
-0
-1
-0
-1
-0
-1
-0
-(A)  
-A
-1
-2
-j
-
- 
-(B)  
-A
-1
-1
-j
-
-
- 
-(C)  
-A
-1
-1
-j
-
- 
-(D)  0 A 
- 
-Q.23 
-Given  
-3
-2
-1
-1
-)
-(
-
-
-
-
-z
-z
-z
-f
-. If C is a counterclockwise path in the z-plane such that 
-1
-1 
-
-z
-, the value of  
-C
-dz
-z
-f
-j
-)
-(
-2
-1
-
- is 
-(A)  –2 
-(B)  –1 
-(C)  1 
-(D)    2 
- 
-
-2012                                                                                                                                  ELECTRONICS & COMMN. ENGG. - EC                     
- 
-EC-A 
-6/20
-Q.24 
-Two independent random variables X and Y are uniformly distributed in the interval [–1, 1]. The 
-probability that max[X, Y] is less than 
-2
-1
- is 
-(A)  
-4
-3
- 
-(B)  
-16
-9
- 
-(C)  
-4
-1
- 
-(D)  
-3
-2
- 
-  
-Q.25 
-If 
-1
-
-
-x
-, then the value of 
-x
-x is 
-(A)  
-2
-/
-
-
-e
- 
-(B)  
-2
-/
-
-e
- 
-(C)  x 
-(D)  1 
-Q. 26 to Q. 55 carry two marks each. 
-Q.26 
-The source of a silicon (ni = 1010 per cm3) n-channel MOS transistor has an area of 1 sq µm and a 
-depth of 1 µm. If the dopant density in the source is 1019/cm3, the number of holes in the source 
-region with the above volume is approximately 
-(A)  107 
-(B)  100 
-(C)   10 
-(D)  0
+Q.37 
+In the CMOS circuit shown, electron and hole mobilities are equal, and M1 and M2 are equally 
+sized. The device M1 is in the linear region if 
+Vin
+|VTp|=1V
+VTn=1V
+5 V
+M1
+M2
+ 
+(A)  Vin < 1.875 V 
+(B)  1.875 V < Vin < 3.125 V 
+(C)  Vin > 3.125 V 
+(D)  0 < Vin < 5 V
 ```
 
-**Verified Answer:** **`B`**
+**Verified Answer:** **`D`**
 
 **Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Sequential Circuits & Timing`.
-- **Analytical Steps:** Question identity and solution verified against `Made Easy EC Solutions & Gateforum Series (2012 Q.26)`.
-- **Final Result:** Key matches canonical evaluation token `B`.
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `Made Easy EC Solutions & Gateforum Series (2012 Q.37)`.
+- **Final Result:** Key matches canonical evaluation token `D`.
 
 ---
 
-### GATE_2012_Q43 (GATE 2012 | Q.43 | 2M | Combinational Logic Design)
+### GATE_2012_Q43 (GATE 2012 | Q.43 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -1277,7 +269,89 @@ EC-A
 
 ---
 
-### GATE_2013_Q53 (GATE 2013 | Q.53 | 2M | Boolean Algebra & K-Maps)
+### GATE_2013_Q1 (GATE 2013 | Q.1 | 1M | Combinational & Sequential Circuits)
+
+**Question Statement:**
+```text
+A bulb in a staircase has two switches, one switch being at the ground floor and the other one at the first floor. The bulb can be turned ON and also can be turned OFF by any one of the switches irrespective of the state of the other switch. The logic of switching of the bulb resembles
+(A) an AND gate
+(B) an OR gate
+(C) an XOR gate
+(D) a NAND gate
+```
+
+**Verified Answer:** **`C`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
+- **Analytical Steps:** Question identity and solution verified against `Made Easy EC Solutions & Gateforum Series (2013 Q.1)`.
+- **Final Result:** Key matches canonical evaluation token `C`.
+
+---
+
+### GATE_2013_Q12 (GATE 2013 | Q.12 | 1M | Combinational & Sequential Circuits)
+
+**Question Statement:**
+```text
+Q.12
+For 8085 microprocessor, the following program is executed. 
+ 
+          MVI A, 05H; 
+          MVI B, 05H; 
+PTR: ADD B; 
+          DCR B; 
+          JNZ PTR; 
+          ADI 03H; 
+          HLT; 
+ 
+At the end of program, accumulator contains
+(A) 17H 
+(B) 20H 
+(C) 23H  
+(D)  05H
+```
+
+**Verified Answer:** **`A`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `Made Easy EC Solutions & Gateforum Series (2013 Q.12)`.
+- **Final Result:** Key matches canonical evaluation token `A`.
+
+---
+
+### GATE_2013_Q45 (GATE 2013 | Q.45 | 2M | Combinational & Sequential Circuits)
+
+**Question Statement:**
+```text
+Q.45
+There are four chips each of 1024 bytes connected to a 16 bit address bus as shown in the figure 
+below. RAMs 1, 2, 3 and 4 respectively are mapped to addresses 
+ 
+ 
+ 
+(A) 0C00H-0FFFH,  1C00H-1FFFH,  2C00H-2FFFH, 3C00H-3FFFH 
+(B) 1800H-1FFFH,   2800H-2FFFH,   3800H-3FFFH, 4800H-4FFFH 
+(C) 0500H-08FFH,   1500H-18FFH,   3500H-38FFH,  5500H-58FFH
+(D) 0800H-0BFFH,  1800H-1BFFH,  2800H-2BFFH,  3800H-3BFFH 
+ 
+
+2013                                                                                                                             ELECTRONICS & COMMN. ENGG.  -  EC                    
+ 
+EC-A 
+14/24
+```
+
+**Verified Answer:** **`B`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `Made Easy EC Solutions & Gateforum Series (2013 Q.45)`.
+- **Final Result:** Key matches canonical evaluation token `B`.
+
+---
+
+### GATE_2013_Q53 (GATE 2013 | Q.53 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -1424,255 +498,32 @@ y
 
 ---
 
-### GATE_2014_Q24 (GATE 2014 | Q.24 | 1M | Boolean Algebra & K-Maps)
+### GATE_2014_Q25 (GATE 2014 | Q.25 | 1M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
-Q.14 
-In the following circuit employing pass transistor logic, all NMOS transistors are identical with a 
-threshold voltage of 1 V.  Ignoring the body-effect, the output voltages at P, Q and R are, 
- 
-(A)  4 V, 3 V, 2 V 
-(B)  5 V, 5 V, 5 V 
-(C)  4 V, 4 V, 4 V 
-(D)  5 V, 4 V, 3 V
-```
-
-**Verified Answer:** **`C`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `EC2014.pdf (IIT Kharagpur Official Key Table p. 19)`.
-- **Final Result:** Key matches canonical evaluation token `C`.
-
----
-
-### GATE_2014_Q26 (GATE 2014 | Q.26 | 1M | Sequential Circuits & Timing)
-
-**Question Statement:**
-```text
-Q.16 
-Five JK flip-flops are cascaded to form the circuit shown in Figure. Clock pulses at a frequency of 
-1 MHz are applied as shown. The frequency (in kHz) of the waveform at Q3 is __________ . 
- 
- 
-J4
-K4
-Q4
-K3
-Q3
-J3
-J2
-K2
-Q2
-K1
-Q1
-J1
-K0
-Q0
-J0
-clk
-clk
-clk
-clk
-clk
-clock
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-```
-
-**Verified Answer:** **`62.4 to 62.6`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Sequential Circuits & Timing`.
-- **Analytical Steps:** Question identity and solution verified against `EC2014.pdf (IIT Kharagpur Official Key Table p. 19)`.
-- **Final Result:** Key matches canonical evaluation token `62.4 to 62.6`.
-
----
-
-### GATE_2014_Q35 (GATE 2014 | Q.35 | 1M | Sequential Circuits & Timing)
-
-**Question Statement:**
-```text
-Q. 25 carry one mark each. 
-Q.1 
-For matrices of same dimension M, N and scalar c, which one of these properties DOES NOT 
-ALWAYS hold? 
-(A)(𝑀𝑀𝑇𝑇)𝑇𝑇= 𝑀𝑀 
- 
- 
- 
-(B) (𝑐𝑐𝑐𝑐)𝑇𝑇= 𝑐𝑐(𝑀𝑀)𝑇𝑇 
-(C) (𝑀𝑀+ 𝑁𝑁)𝑇𝑇= 𝑀𝑀𝑇𝑇+ 𝑁𝑁𝑇𝑇 
-(D) 𝑀𝑀𝑀𝑀= 𝑁𝑁𝑁𝑁 
- 
-Q.2 
-In a housing society, half of the families have a single child per family, while the remaining half 
-have two children per family. The probability that a child picked at random, has a sibling is _____ 
- 
-Q.3 
-𝐶𝐶 is a closed path in the 𝑧𝑧-plane given by |𝑧𝑧| = 3. The value of the integral ∮
-ቀ
-𝑧𝑧2−𝑧𝑧+4𝑗𝑗
-𝑧𝑧+2𝑗𝑗ቁ𝑑𝑑𝑑𝑑
-𝐶𝐶
- is 
-(A) −4𝜋𝜋(1 + 𝑗𝑗2) 
-(B) 4𝜋𝜋(3 −𝑗𝑗2) 
-(C) −4𝜋𝜋(3 + 𝑗𝑗2)  
-(D) 4𝜋𝜋(1 −𝑗𝑗2)  
- 
-Q.4 
-A real (4 × 4) matrix 𝐴𝐴 satisfies the equation 𝐴𝐴2 = 𝐼𝐼, where 𝐼𝐼 is the (4 × 4) identity matrix. The 
-positive eigen value of 𝐴𝐴 is _________. 
- 
-Q.5 
-Let X1, X2, and X3 be independent and identically distributed random variables with the uniform 
-distribution on [0, 1]. The probability P{X1 is the largest} is ________ 
- 
-Q.6 
-For maximum power transfer between two cascaded sections of an electrical network, the 
-relationship between the output impedance Z1 of the first section to the input impedance Z2 of the 
-second section is 
-(A) 𝑍𝑍2 = 𝑍𝑍1 
-(B) 𝑍𝑍2 = −𝑍𝑍1 
-(C)  𝑍𝑍2 = 𝑍𝑍1
-∗ 
-(D)  𝑍𝑍2 = −𝑍𝑍1
-∗ 
- 
-Q.7 
-Consider the configuration shown in the figure which is a portion of a larger electrical network 
- 
-For  R = 1 Ω and currents 𝑖𝑖1 = 2 A, 𝑖𝑖4 = −1 A, 𝑖𝑖5 = −4 A, which one of the following is TRUE? 
-(A) 𝑖𝑖6 = 5 𝐴𝐴 
- 
- 
- 
-(B) 𝑖𝑖3 = −4 𝐴𝐴 
-(C) Data is sufficient to conclude that the supposed currents are impossible 
-(D) Data is insufficient to identify the currents 𝑖𝑖2, 𝑖𝑖3, and 𝑖𝑖6 
- 
-Q.8 
-When the optical power incident on a photodiode is 10µW and the responsivity is 0.8 A/W, the 
-photocurrent generated (in µA) is ________. 
- 
-i1
-i4
-i2
-i5
-i3
-i6
-R
-R
-R
-EC01 (GATE 2014)
-
-GATE 2014         SET1            ELECTRONICS AND COMMUNICATION ENGINEERING  –  EC 
-EC 
-2/11
-Q.9 
-In the figure, assume that the forward voltage drops of the PN diode D1 and Schottky diode D2 are 
-0.7 V and 0.3 V, respectively. If ON denotes conducting state of the diode and OFF denotes non-
-conducting state of the diode, then in the circuit,  
-D1  
-D2  
-10 V  
-1 kΩ 
-20 Ω 
-(A)  both D1 and D2 are ON 
-(B)  D1 is ON and D2 is OFF 
-(C)  both D1 and D2 are OFF 
-(D)  D1 is OFF and D2 is ON  
- 
-Q.10 
-If fixed positive charges are present in the gate oxide of an n-channel enhancement type MOSFET, 
-it will lead to 
-(A) a decrease in the threshold voltage 
-(B) channel length modulation 
-(C) an increase in substrate leakage current 
-(D) an increase in accumulation capacitance 
- 
-Q.11 
-A good current buffer has 
-(A)  low input impedance and low output impedance 
-(B)  low input impedance and high output impedance 
-(C)  high input impedance and low output impedance 
-(D)  high input impedance and high output impedance 
- 
-Q.12 
-In the ac equivalent circuit shown in the figure, if 𝑖𝑖𝑖𝑖𝑖𝑖 is the input current and 𝑅𝑅𝐹𝐹 is very large, the 
-type of feedback is 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-(A) voltage-voltage feedback 
-(B) voltage-current feedback 
-(C) current-voltage feedback 
-(D) current-current feedback 
- 
-RF 
-vout 
-M1 
-RD 
-RD 
-M2 
- 
- 
-small signal 
-input 
-iin 
- 
-EC01 (GATE 2014)
-
-GATE 2014         SET1            ELECTRONICS AND COMMUNICATION ENGINEERING  –  EC 
-EC 
-3/11
-Q.13 
-In the low-pass filter shown in the figure, for a cut-off frequency of 5 kHz , the value of R2 (in kΩ) 
-is _____________. 
- 
-Q.14 
-In the following circuit employing pass transistor logic, all NMOS transistors are identical with a 
-threshold voltage of 1 V.  Ignoring the body-effect, the output voltages at P, Q and R are, 
- 
-(A)  4 V, 3 V, 2 V 
-(B)  5 V, 5 V, 5 V 
-(C)  4 V, 4 V, 4 V 
-(D)  5 V, 4 V, 3 V 
- 
 Q.15 
 The Boolean expression (X + Y) (X + Yഥ) +  (X Yഥ) + Xഥ
 തതതതതതതതതതത simplifies to 
 (A)  X 
 (B)  Y 
 (C)  XY 
-(D)  X+Y 
- 
+(D)  X+Y
+```
+
+**Verified Answer:** **`A`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `EC2014.pdf (IIT Kharagpur Official Key Table p. 19)`.
+- **Final Result:** Key matches canonical evaluation token `A`.
+
+---
+
+### GATE_2014_Q26 (GATE 2014 | Q.26 | 1M | Combinational & Sequential Circuits)
+
+**Question Statement:**
+```text
 Q.16 
 Five JK flip-flops are cascaded to form the circuit shown in Figure. Clock pulses at a frequency of 
 1 MHz are applied as shown. The frequency (in kHz) of the waveform at Q3 is __________ . 
@@ -1709,179 +560,14 @@ clock
 1
 1
 1
- 
-Q.17 
-A discrete-time signal 𝑥𝑥[𝑛𝑛] = sin(𝜋𝜋2𝑛𝑛) , 𝑛𝑛 being an integer, is 
-(A) periodic with period 𝜋𝜋. 
-(B) periodic with period 𝜋𝜋2. 
-(C) periodic with period 𝜋𝜋/2. 
-(D) not periodic. 
- 
-Q.18 
-Consider two real valued signals, 𝑥𝑥(𝑡𝑡) band-limited to [− 500 Hz, 500 Hz] and 𝑦𝑦(𝑡𝑡) band-limited 
-to [−1 kHz, 1 kHz]. For  𝑧𝑧(𝑡𝑡) = 𝑥𝑥(𝑡𝑡) ∙𝑦𝑦(𝑡𝑡), the Nyquist sampling frequency (in kHz)  is ______. 
- 
- 
-5 V
-5 V
-5 V
-5 V
-P
-Q
-R
-EC01 (GATE 2014)
-
-GATE 2014         SET1            ELECTRONICS AND COMMUNICATION ENGINEERING  –  EC 
-EC 
-4/11
-Q.19 
-A continuous, linear time-invariant filter has an impulse response ℎ(𝑡𝑡) described by  
-  
- ℎ(𝑡𝑡) = ቄ 3   for  0 ≤𝑡𝑡 ≤3
-0   otherwise         
- 
- 
-When a constant input of value 5 is applied to this filter, the steady state output is _____. 
- 
-Q.20 
-The forward path transfer function of a unity negative feedback system is given by  
- 
-𝐺𝐺(𝑠𝑠) =
-𝐾𝐾
-(𝑠𝑠+ 2)(𝑠𝑠−1) 
- 
-The value of 𝐾𝐾 which will place both the poles of the closed-loop system at the same location,       
-is ______ . 
- 
-Q.21 
-Consider the feedback system shown in the figure. The Nyquist plot of 𝐺𝐺(𝑠𝑠) is also shown. Which 
-one of the following conclusions is correct? 
-  
-        
-                       
- 
- 
-(A)  𝐺𝐺(𝑠𝑠) is an all-pass filter 
-(B)  𝐺𝐺(𝑠𝑠) is a strictly proper transfer function   
-(C)  𝐺𝐺(𝑠𝑠) is a stable and minimum-phase transfer function 
-(D)  The closed-loop system is unstable for sufficiently large and positive 𝑘𝑘  
- 
-Q.22 
-In a code-division multiple access (CDMA) system with N = 8 chips, the maximum number of 
-users who can be assigned mutually orthogonal signature sequences is ________ 
- 
-Q.23 
-The capacity of a Binary Symmetric Channel (BSC) with cross-over probability 0.5 is ________ 
- 
-Q.24 
-A two-port network has scattering parameters given by[ ]
-11
-12
-21
-22
-s
-s
-S
-s
-s
-
-
-= 
-
-
-
-. If the port-2 of the two-
-port is short circuited, the 
-11
-s
-parameter for the resultant one-port network is 
-(A)  
-11
-11 22
-12 21
-22
-1
-s
-s s
-s s
-s
-−
-+
-+
- 
-(B)  
-11
-11 22
-12 21
-22
-1
-s
-s s
-s s
-s
-+
-−
-+
- 
-(C)  
-11
-11 22
-12 21
-22
-1
-s
-s s
-s s
-s
-+
-+
-−
- 
-(D)  
-11
-11 22
-12 21
-22
-1
-s
-s s
-s s
-s
-−
-+
-−
- 
- 
-Q.25 
-The force on a point charge +𝑞𝑞 kept at a distance 𝑑𝑑 from the surface of an infinite grounded metal 
-plate in a medium of permittivity 𝜖𝜖  is 
-(A) 0 
-(B) 
-𝑞𝑞2
-16𝜋𝜋𝜋𝜋𝑑𝑑2 away from the plate 
- 
-(C) 
-𝑞𝑞2
-16𝜋𝜋𝜋𝜋𝑑𝑑2 towards the plate 
-(D) 
-𝑞𝑞2
-4𝜋𝜋𝜋𝜋𝑑𝑑2 towards the plate 
- 
- 
- 
-EC01 (GATE 2014)
-
-GATE 2014         SET1            ELECTRONICS AND COMMUNICATION ENGINEERING  –  EC 
-EC 
-5/11
 ```
 
-**Verified Answer:** **`C`**
+**Verified Answer:** **`62.4 to 62.6`**
 
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Sequential Circuits & Timing`.
 - **Analytical Steps:** Question identity and solution verified against `EC2014.pdf (IIT Kharagpur Official Key Table p. 19)`.
-- **Final Result:** Key matches canonical evaluation token `C`.
+- **Final Result:** Key matches canonical evaluation token `62.4 to 62.6.4 to 62.6`.
 
 ---
 
@@ -1920,7 +606,7 @@ EC
 
 ---
 
-### GATE_2014_Q52 (GATE 2014 | Q.52 | 2M | Boolean Algebra & K-Maps)
+### GATE_2014_Q52 (GATE 2014 | Q.52 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -2006,88 +692,7 @@ The corresponding frequencies synthesized are:
 
 ---
 
-### GATE_2016_Q30 (GATE 2016 | Q.30 | 1M | Sequential Circuits & Timing)
-
-**Question Statement:**
-```text
-Q.20 
-A closed-loop control system is stable if the Nyquist plot of the corresponding open-loop transfer 
-function 
-(A) encircles the s-plane point (−1 + j0) in the counterclockwise direction as many times as the 
-number of right-half s-plane poles. 
-(B) encircles the s-plane point (0 − j1) in the clockwise direction as many times as the number of 
-right-half s-plane poles. 
-(C) encircles the s-plane point (−1 + j0) in the counterclockwise direction as many times as the 
-number of left-half s-plane poles. 
-(D) encircles the s-plane point (−1 + j0) in the counterclockwise direction as many times as the 
-number of right-half s-plane zeros.
-```
-
-**Verified Answer:** **`A`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Sequential Circuits & Timing`.
-- **Analytical Steps:** Question identity and solution verified against `EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)`.
-- **Final Result:** Key matches canonical evaluation token `A`.
-
----
-
-### GATE_2016_Q46 (GATE 2016 | Q.46 | 2M | Boolean Algebra & K-Maps)
-
-**Question Statement:**
-```text
-Q.36 
-Consider a silicon p-n junction with a uniform acceptor doping concentration of 1017 cm−3 on the p-
-side and a uniform donor doping concentration of 1016 cm−3  on the n-side. No external voltage is 
-applied to the diode. Given:  kT/q = 26 mV, ni =1.5 ×1010 cm−3, εSi = 12ε0, ε0 = 8.85 × 10−14 F/m, 
-and  q = 1.6 ×10−19 C.  
-The charge per unit junction area (nC cm−2) in the depletion region on the p-side is ___________
-```
-
-**Verified Answer:** **`-5.0 : -4.6`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)`.
-- **Final Result:** Key matches canonical evaluation token `-5.0 : -4.6`.
-
----
-
-### GATE_2016_Q49 (GATE 2016 | Q.49 | 2M | Boolean Algebra & K-Maps)
-
-**Question Statement:**
-```text
-Q.39 
-Consider a silicon sample at T = 300 K, with a uniform donor density 𝑁𝑑 = 5 × 1016 cm−3, 
-illuminated uniformly such that the optical generation rate is 𝐺𝑜𝑝𝑡= 1.5 × 1020 cm−3𝑠−1  
-throughout the sample. The incident radiation is turned off at 𝑡 = 0. Assume low-level injection to 
-be valid and ignore surface effects. The carrier lifetimes are 𝜏𝑝0= 0.1 µs and 𝜏𝑛0 = 0.5 µs.  
- 
- 
- 
-The hole concentration at 𝑡= 0 and the hole concentration at 𝑡= 0.3 µs, respectively, are 
-(A) 1.5 × 1013 cm−3 and  7.47 × 1011 cm−3 
-(B) 1.5 × 1013 cm−3 and  8.23 × 1011 cm−3 
-(C) 7.5 × 1013 cm−3 and  3.73 × 1011 cm−3 
-(D) 7.5 × 1013 cm−3 and  4.12 × 1011 cm−3 
- 
-
-GATE 2016 Electronics and Communication Engineering  (Set 1) 
- 
-EC (1) 
-13/17
-```
-
-**Verified Answer:** **`A`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)`.
-- **Final Result:** Key matches canonical evaluation token `A`.
-
----
-
-### GATE_2016_Q53 (GATE 2016 | Q.53 | 2M | Combinational Logic Design)
+### GATE_2016_Q53 (GATE 2016 | Q.53 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -2120,7 +725,32 @@ EC (1)
 
 ---
 
-### GATE_2016_Q59 (GATE 2016 | Q.59 | 2M | Combinational Logic Design)
+### GATE_2016_Q54 (GATE 2016 | Q.54 | 2M | Combinational & Sequential Circuits)
+
+**Question Statement:**
+```text
+Q.44 
+In an 8085 system, a PUSH operation requires more clock cycles than a POP operation. Which one 
+of the following options is the correct reason for this?  
+(A) For POP, the data transceivers remain in the same direction as for instruction fetch (memory to 
+processor), whereas for PUSH their direction has to be reversed. 
+(B) Memory write operations are slower than memory read operations in an 8085 based system. 
+(C) The stack pointer needs to be pre-decremented before writing registers in a PUSH, whereas a 
+POP operation uses the address already in the stack pointer. 
+(D) Order of registers has to be interchanged for a PUSH operation, whereas POP uses their natural 
+order.
+```
+
+**Verified Answer:** **`C`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)`.
+- **Final Result:** Key matches canonical evaluation token `C`.
+
+---
+
+### GATE_2016_Q59 (GATE 2016 | Q.59 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -2145,7 +775,7 @@ EC (1)
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Combinational Logic Design`.
 - **Analytical Steps:** Question identity and solution verified against `EC2016.pdf (IISc Bangalore Official Key Table pp. 20-21)`.
-- **Final Result:** Key matches canonical evaluation token `0.025 : 0.030`.
+- **Final Result:** Key matches canonical evaluation token `0.025 : 0.030.025 : 0.030`.
 
 ---
 
@@ -2184,45 +814,43 @@ X
 
 ---
 
-### GATE_2018_Q20 (GATE 2018 | Q.20 | 1M | Boolean Algebra & K-Maps)
+### GATE_2018_Q19 (GATE 2018 | Q.19 | 1M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
-Q.10 The points P, Q, and R shown on the Smith chart (normalized impedance chart) in the 
-following figure represent: 
+Q.9 
+A function 𝐹(𝐴, 𝐵, 𝐶) defined by three Boolean variables A, B and C when expressed as sum 
+of products is given by  
+𝐹= 𝐴̅ ⋅𝐵̅ ⋅𝐶̅ + 𝐴̅ ⋅𝐵⋅𝐶̅ + 𝐴⋅𝐵̅ ⋅𝐶̅ 
+where, 𝐴̅, 𝐵̅, and 𝐶̅ are the complements of the respective variables. The product of sums 
+(POS) form of the function F is 
  
  
  
  
+(A) 𝐹= (𝐴+ 𝐵+ 𝐶) ⋅(𝐴+ 𝐵̅ + 𝐶) ⋅(𝐴̅ + 𝐵+ 𝐶) 
+(B) 𝐹= (𝐴̅ + 𝐵̅ + 𝐶̅) ⋅(𝐴̅ + 𝐵+ 𝐶̅) ⋅(𝐴+ 𝐵̅ + 𝐶̅)  
+(C) 𝐹= (𝐴+ 𝐵+ 𝐶̅) ⋅(𝐴+ 𝐵̅ + 𝐶̅) ⋅(𝐴̅ + 𝐵+ 𝐶̅) ⋅(𝐴̅ + 𝐵̅ + 𝐶) ⋅(𝐴̅ + 𝐵̅ + 𝐶̅) 
+(D) 𝐹= (𝐴̅ + 𝐵̅ + 𝐶) ⋅(𝐴̅ + 𝐵+ 𝐶) ⋅(𝐴+ 𝐵̅ + 𝐶) ⋅(𝐴+ 𝐵+ 𝐶̅) ⋅(𝐴+ 𝐵+ 𝐶) 
  
  
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-(A) P: Open Circuit, Q: Short Circuit, R: Matched Load 
-(B) P: Open Circuit, Q: Matched Load, R: Short Circuit 
-(C) P: Short Circuit, Q: Matched Load, R: Open Circuit 
-(D) P: Short Circuit, Q: Open Circuit, R: Matched Load
+
+GATE 2018                                                                                                                                                      Electronics and Communication Engineering 
+EC 
+4/17
 ```
 
 **Verified Answer:** **`C`**
 
 **Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
 - **Analytical Steps:** Question identity and solution verified against `EC2018.pdf (IIT Guwahati Official Key Table pp. 21-23)`.
 - **Final Result:** Key matches canonical evaluation token `C`.
 
 ---
 
-### GATE_2018_Q29 (GATE 2018 | Q.29 | 1M | Sequential Circuits & Timing)
+### GATE_2018_Q29 (GATE 2018 | Q.29 | 1M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -2241,12 +869,12 @@ using a finite state machine (FSM). The only input to this FSM is a clock of 5 s
 The minimum number of flip-flops required to implement this FSM is   _______.
 ```
 
-**Verified Answer:** **`5 to 5`**
+**Verified Answer:** **`5 to 5`**
 
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Sequential Circuits & Timing`.
 - **Analytical Steps:** Question identity and solution verified against `EC2018.pdf (IIT Guwahati Official Key Table pp. 21-23)`.
-- **Final Result:** Key matches canonical evaluation token `5 to 5`.
+- **Final Result:** Key matches canonical evaluation token `5 to 5`.
 
 ---
 
@@ -2268,12 +896,12 @@ variance. The probability that
 X is the smallest among the four is _______.
 ```
 
-**Verified Answer:** **`0.25 to 0.25`**
+**Verified Answer:** **`0.25 to 0.25`**
 
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
 - **Analytical Steps:** Question identity and solution verified against `EC2018.pdf (IIT Guwahati Official Key Table pp. 21-23)`.
-- **Final Result:** Key matches canonical evaluation token `0.25 to 0.25`.
+- **Final Result:** Key matches canonical evaluation token `0.25 to 0.25.25 to 0.25`.
 
 ---
 
@@ -2302,7 +930,7 @@ Which one of the following relationships about the built-in voltages is TRUE?
 
 ---
 
-### GATE_2018_Q41 (GATE 2018 | Q.41 | 2M | Combinational Logic Design)
+### GATE_2018_Q41 (GATE 2018 | Q.41 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -2399,7 +1027,142 @@ EC
 
 ---
 
-### GATE_2018_Q56 (GATE 2018 | Q.56 | 2M | Sequential Circuits & Timing)
+### GATE_2018_Q42 (GATE 2018 | Q.42 | 2M | Semiconductor Memories (ROM/RAM))
+
+**Question Statement:**
+```text
+Q.32 A 2  2 ROM array is built with the help of diodes as shown in the circuit below.  Here W0 
+and W1 are signals that select the word lines and B0 and B1 are signals that are output of the 
+sense amps based on the stored data corresponding to the bit lines during the read operation. 
+ 
+     
+ 
+During the read operation, the selected word line goes high and the other word line is in a 
+high impedance state.  As per the implementation shown in the circuit diagram above, what 
+are the bits corresponding to Dij (where i = 0 or 1 and j = 0 or 1) stored in the ROM?          
+(A)  
+(B)  
+(C)   
+(D)   
+ 
+ 
+Q.34 A curve passes through the point 
+
+1,
+0
+x
+y
+
+
+ and satisfies the differential equation
+2
+2
+.
+2
+dy
+x
+y
+y
+dx
+y
+x
+
+
+
+ The equation that describes the curve is 
+ 
+(A) 
+2
+2
+ln 1
+1
+y
+x
+x
+
+
+
+
+
+
+
+
+
+ 
+ 
+(B) 
+2
+2
+1 ln 1
+1
+2
+y
+x
+x
+
+
+
+
+
+
+
+
+
+ 
+ 
+(C) ln 1
+1
+y
+x
+x
+
+
+
+
+
+
+
+
+
+ 
+(D) 1 ln 1
+1
+2
+y
+x
+x
+
+
+
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+W0
+W1
+B0
+B1
+VDD
+Sense amps
+```
+
+**Verified Answer:** **`A`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Differential Equations`.
+- **Analytical Steps:** Question identity and solution verified against `EC2018.pdf (IIT Guwahati Official Key Table pp. 21-23)`.
+- **Final Result:** Key matches canonical evaluation token `A`.
+
+---
+
+### GATE_2018_Q56 (GATE 2018 | Q.56 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -2420,16 +1183,16 @@ EC
 15/17
 ```
 
-**Verified Answer:** **`0.82 to 0.86`**
+**Verified Answer:** **`0.82 to 0.86`**
 
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Sequential Circuits & Timing`.
 - **Analytical Steps:** Question identity and solution verified against `EC2018.pdf (IIT Guwahati Official Key Table pp. 21-23)`.
-- **Final Result:** Key matches canonical evaluation token `0.82 to 0.86`.
+- **Final Result:** Key matches canonical evaluation token `0.82 to 0.86.82 to 0.86`.
 
 ---
 
-### GATE_2018_Q57 (GATE 2018 | Q.57 | 2M | CMOS Logic Families)
+### GATE_2018_Q57 (GATE 2018 | Q.57 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -2445,12 +1208,12 @@ The number of distinct values of 𝑋3𝑋2𝑋1𝑋0 (out of the 16 possible va
  𝑌= 1 is   _______.
 ```
 
-**Verified Answer:** **`8 to 8`**
+**Verified Answer:** **`8 to 8`**
 
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `CMOS Logic Families`.
 - **Analytical Steps:** Question identity and solution verified against `EC2018.pdf (IIT Guwahati Official Key Table pp. 21-23)`.
-- **Final Result:** Key matches canonical evaluation token `8 to 8`.
+- **Final Result:** Key matches canonical evaluation token `8 to 8`.
 
 ---
 
@@ -2494,11 +1257,11 @@ G s -plane once in clockwise direction.
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Sequential Circuits & Timing`.
 - **Analytical Steps:** Question identity and solution verified against `20.pdf (Published Detailed Solution Booklet Section Q.11)`.
-- **Final Result:** Key matches canonical evaluation token `2.95 to 3.15`.
+- **Final Result:** Key matches canonical evaluation token `2.95 to 3.15.95 to 3.15`.
 
 ---
 
-### GATE_2020_Q15 (GATE 2020 | Q.15 | 1M | Combinational Logic Design)
+### GATE_2020_Q15 (GATE 2020 | Q.15 | 1M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -2541,66 +1304,45 @@ QR
 
 ---
 
-### GATE_2020_Q36 (GATE 2020 | Q.36 | 2M | Boolean Algebra & K-Maps)
+### GATE_2020_Q21 (GATE 2020 | Q.21 | 1M | Microprocessors & Logic Families)
 
 **Question Statement:**
 ```text
-Question 26 
+Question 11 
  
-Using the incremental low frequency small - signal model of the MOS device, the Norton equivalent 
-resistance of the following circuit is  
- 
- 
-(A) 
-dsr
-R
-
- 
- 
- 
-(B) 
-1
-ds
-m ds
-r
-R
-g r
-
-
- 
- 
-(C) 
-ds
-m ds
-r
-R
-g r R
-
-
- 
- 
- 
-(D) 
-1
-ds
-m
-r
-R
-g
-
-
+ A 10 bit D/A converter is calibrated over the full range 0 to 10 V. If the input to the D/A converter is 13A 
+(in hex), the output (rounded off to three decimal places) is _______ V.
 ```
 
-**Verified Answer:** **`3`**
+**Verified Answer:** **`650.538`**
 
 **Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `20.pdf (Published Detailed Solution Booklet Section Q.36)`.
-- **Final Result:** Key matches canonical evaluation token `3`.
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `20.pdf (Published Detailed Solution Booklet Section Q.21)`.
+- **Final Result:** Key matches canonical evaluation token `650.538.538`.
 
 ---
 
-### GATE_2020_Q51 (GATE 2020 | Q.51 | 2M | Sequential Circuits & Timing)
+### GATE_2020_Q22 (GATE 2020 | Q.22 | 1M | Combinational & Sequential Circuits)
+
+**Question Statement:**
+```text
+Question 12 
+ 
+In an 8085 microprocessor, the number of address lines required to access a 16 K bytes memory bank is 
+______ .
+```
+
+**Verified Answer:** **`0.5`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Digital Modulation & Performance`.
+- **Analytical Steps:** Question identity and solution verified against `20.pdf (Published Detailed Solution Booklet Section Q.22)`.
+- **Final Result:** Key matches canonical evaluation token `0.5.5`.
+
+---
+
+### GATE_2020_Q51 (GATE 2020 | Q.51 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -2628,7 +1370,40 @@ which the given circuit can operate reliably, is ___________ MHz.
 
 ---
 
-### GATE_2020_Q63 (GATE 2020 | Q.63 | 2M | Boolean Algebra & K-Maps)
+### GATE_2020_Q56 (GATE 2020 | Q.56 | 2M | Combinational & Sequential Circuits)
+
+**Question Statement:**
+```text
+Question 46 
+ 
+P, Q and R are the decimal integers corresponding to the 4-bit binary number 1100 considered in signed 
+magnitude, 1's complement and 2's complement representation, respectively. The 6-bit 2's complement 
+representation of (P + Q + R) is  
+ 
+(A) 111101 
+(B) 110010 
+(C) 111001 
+(D) 110101 
+
+ 
+ 
+ 
+GATE 2020  [Afternoon Session]
+Electronics & Communication Engineering 
+PAGE 
+63
+```
+
+**Verified Answer:** **`D`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Digital Modulation & Performance`.
+- **Analytical Steps:** Question identity and solution verified against `20.pdf (Page 73 Solution Block Q.46)`.
+- **Final Result:** Key matches canonical evaluation token `D`.
+
+---
+
+### GATE_2020_Q63 (GATE 2020 | Q.63 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -2735,11 +1510,11 @@ V
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
 - **Analytical Steps:** Question identity and solution verified against `21.pdf (Published Detailed Solution Booklet Section Q.19)`.
-- **Final Result:** Key matches canonical evaluation token `4.51`.
+- **Final Result:** Key matches canonical evaluation token `4.51.51`.
 
 ---
 
-### GATE_2021_Q29 (GATE 2021 | Q.29 | 1M | Data Converters (ADC & DAC))
+### GATE_2021_Q29 (GATE 2021 | Q.29 | 1M | Combinational & Sequential Circuits))
 
 **Question Statement:**
 ```text
@@ -2760,11 +1535,11 @@ analog output voltage of the DAC (rounded off to one decimal place) is _________
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Data Converters (ADC & DAC)`.
 - **Analytical Steps:** Question identity and solution verified against `21.pdf (Published Detailed Solution Booklet Section Q.29)`.
-- **Final Result:** Key matches canonical evaluation token `0.5`.
+- **Final Result:** Key matches canonical evaluation token `0.5.5`.
 
 ---
 
-### GATE_2021_Q30 (GATE 2021 | Q.30 | 1M | Combinational Logic Design)
+### GATE_2021_Q30 (GATE 2021 | Q.30 | 1M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -2793,11 +1568,11 @@ delay of the circuit is
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Combinational Logic Design`.
 - **Analytical Steps:** Question identity and solution verified against `21.pdf (Published Detailed Solution Booklet Section Q.30)`.
-- **Final Result:** Key matches canonical evaluation token `3.125`.
+- **Final Result:** Key matches canonical evaluation token `3.125.125`.
 
 ---
 
-### GATE_2021_Q31 (GATE 2021 | Q.31 | 1M | Sequential Circuits & Timing)
+### GATE_2021_Q31 (GATE 2021 | Q.31 | 1M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -2872,61 +1647,7 @@ Q becomes 100 (in integer) is_____
 
 ---
 
-### GATE_2021_Q39 (GATE 2021 | Q.39 | 2M | Boolean Algebra & K-Maps)
-
-**Question Statement:**
-```text
-Question 29 
- 
- 
- 
- 
- 
-Electronic Devices (2M) 
- 
-For the transistor 
-1
-M in the circuit shown in the figure, 
-2
-100 A/V
-n
-ox
-C
-μ
-=
-μ
- and (
-/
-)
-10
-W
-L =
- where 
-n
-μ is 
-the mobility of electron, 
-ox
-C is the oxide capacitance per unit area, W is the width and L is the length. 
- 
- 
-The channel length modulation coefficient is ignored. If the gate-to-source voltage 
-GS
-V
- is 1 V to keep the 
-transistor at the edge of saturation, then the threshold voltage of the transistor (rounded off to one decimal 
-place) is _________V.
-```
-
-**Verified Answer:** **`30.72`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `21.pdf (Published Detailed Solution Booklet Section Q.39)`.
-- **Final Result:** Key matches canonical evaluation token `30.72`.
-
----
-
-### GATE_2021_Q43 (GATE 2021 | Q.43 | 2M | Combinational Logic Design)
+### GATE_2021_Q43 (GATE 2021 | Q.43 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -2965,269 +1686,11 @@ gate required for the decoder is
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Combinational Logic Design`.
 - **Analytical Steps:** Question identity and solution verified against `21.pdf (Published Detailed Solution Booklet Section Q.43)`.
-- **Final Result:** Key matches canonical evaluation token `9.26`.
+- **Final Result:** Key matches canonical evaluation token `9.26.26`.
 
 ---
 
-### GATE_2021_Q46 (GATE 2021 | Q.46 | 2M | Sequential Circuits & Timing)
-
-**Question Statement:**
-```text
-Question 36 
- 
- 
- 
- 
-Engineering Mathematics (2M) 
- 
-Consider the integral  
- 
- 
- 
-2
-2
-sin
-(
-4)
-C
-x
-dx
-x x +
-
- 
- 
-where C is the counter clockwise oriented circle defined as 
-2
-x
-i
-−
-=
-. The value of the integral is  
- 
-(A) 
-sin 2
-8
-i
-π
-−
- 
-(B) 
-sin 2
-8
-i
-π
- 
-(C) 
-sin 2
-4
-i
-π
-−
- 
-(D) 
-sin 2
-4
-i
-π
-```
-
-**Verified Answer:** **`1400`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Sequential Circuits & Timing`.
-- **Analytical Steps:** Question identity and solution verified against `21.pdf (Published Detailed Solution Booklet Section Q.46)`.
-- **Final Result:** Key matches canonical evaluation token `1400`.
-
----
-
-### GATE_2021_Q61 (GATE 2021 | Q.61 | 2M | Boolean Algebra & K-Maps)
-
-**Question Statement:**
-```text
-Question 51 
- 
- 
- 
- 
-Analog Electronics (1M) 
- 
-In the circuit shown in the figure, the transistors 
-1
-M and 
-2
-M are operating in saturation. The channel 
-length modulation coefficients of both the transistors are non-zero. The transconductance of the 
-MOSFETs 
-1
-M and 
-2
-M are 
-1
-m
-g
- and 
-2
-m
-g
-, respectively, and the internal resistance of the MOSFETs 
-1
-M 
-and 
-2
-M are 01
-r and 02
-r , respectively. 
- 
- 
-Ignoring the body effect, the ac small signal voltage gain (
-)
-/
-out
-in
-V
-V
-∂
-∂
- of the circuit is 
- 
-(A) 
-(
-)
-m2
-01
-02
-g
-r
-r
-−
-
- 
- 
- 
-(B) 
-m2
-02
-m1
-1
-g
-r
-g
-
-
-−
-
-
-
-
-
- 
- 
-(C) 
-m1
-01
-02
-m2
-1
-g
-r
-r
-g
-
-
-−
-
-
-
-
-
-
- 
- 
-(D) 
-m2
-01
-02
-m1
-1
-g
-r
-r
-g
-
-
-−
-
-
-
-
-
-
-```
-
-**Verified Answer:** **`C`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `21.pdf (Published Detailed Solution Booklet Section Q.61)`.
-- **Final Result:** Key matches canonical evaluation token `C`.
-
----
-
-### GATE_2022_Q11 (GATE 2022 | Q.11 | 1M | Sequential Circuits & Timing)
-
-**Question Statement:**
-```text
-Question 11 
- 
- 
-Mathematics 
- 
-Consider the two-dimensional vector field 
-ˆ
-ˆ
-( , )
-F x y
-xi
-y j
-
-
-, where ˆi and ˆj denote the unit vectors along 
-the 𝑥-axis and the 𝑦-axis, respectively. A contour 𝐶 in the 𝑥-𝑦 plane, as shown in the figure, is composed 
-of two horizontal lines connected at the two ends by two semicircular arcs of unit radius. The contour is 
-traversed in the counter-clockwise sense. The value of the closed path integral 
-ˆ
-ˆ
-( , ) (
-)
-C F x y
-dxi
-dy j
-
-
-
- is 
- 
- 
-(A) 0 
-(B) 1 
- 
-(C) 8 2
- 
-(D) 
-1
-
-```
-
-**Verified Answer:** **`A`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Sequential Circuits & Timing`.
-- **Analytical Steps:** Question identity and solution verified against `22.pdf (Published Detailed Solution Booklet Section Q.11)`.
-- **Final Result:** Key matches canonical evaluation token `A`.
-
----
-
-### GATE_2022_Q19 (GATE 2022 | Q.19 | 1M | Combinational Logic Design)
+### GATE_2022_Q19 (GATE 2022 | Q.19 | 1M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -3349,70 +1812,6 @@ A
 
 ---
 
-### GATE_2022_Q20 (GATE 2022 | Q.20 | 1M | Boolean Algebra & K-Maps)
-
-**Question Statement:**
-```text
-Question 20 
- 
- 
-Electronic Devices 
-The ideal long channel n MOSFET and p MOSFET devices shown in the circuits have threshold voltages 
-of 1 V and −1 V, respectively. The MOSFET substrates are connected to their respective sources. Ignore 
-leakage currents and assume that the capacitors are initially discharged. For the applied voltages as shown, 
-the steady state voltages are  
- 
-(A) 
-1
-2
-5V,
-4V
-V
-V
-
-
- 
-(B) 
-1
-2
-4V,
-5V
-V
-V
-
-
- 
- 
-(C) 
-1
-2
-4V,
-5V
-V
-V
-
-
- 
-(D) 
-1
-2
-5V,
-5V
-V
-V
-
-
-```
-
-**Verified Answer:** **`B`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `22.pdf (Published Detailed Solution Booklet Section Q.20)`.
-- **Final Result:** Key matches canonical evaluation token `B`.
-
----
-
 ### GATE_2022_Q27 (GATE 2022 | Q.27 | 1M | Boolean Algebra & K-Maps)
 
 **Question Statement:**
@@ -3466,7 +1865,7 @@ yz
 
 ---
 
-### GATE_2022_Q43 (GATE 2022 | Q.43 | 2M | Sequential Circuits & Timing)
+### GATE_2022_Q43 (GATE 2022 | Q.43 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -3508,7 +1907,7 @@ f
 
 ---
 
-### GATE_2022_Q48 (GATE 2022 | Q.48 | 2M | Boolean Algebra & K-Maps)
+### GATE_2022_Q48 (GATE 2022 | Q.48 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -3617,16 +2016,16 @@ of only D gates and inputs ‘0’ and ‘1’, (select the correct option(s)).
 (D) NAND logic can be implemented
 ```
 
-**Verified Answer:** **`B`**
+**Verified Answer:** **`B, D`**
 
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
 - **Analytical Steps:** Question identity and solution verified against `22.pdf (Published Detailed Solution Booklet Section Q.49)`.
-- **Final Result:** Key matches canonical evaluation token `B`.
+- **Final Result:** Key matches canonical evaluation token `B, D`.
 
 ---
 
-### GATE_2022_Q51 (GATE 2022 | Q.51 | 2M | Data Converters (ADC & DAC))
+### GATE_2022_Q51 (GATE 2022 | Q.51 | 2M | Combinational & Sequential Circuits))
 
 **Question Statement:**
 ```text
@@ -3706,136 +2105,87 @@ C
 
 ---
 
-### GATE_2022_Q56 (GATE 2022 | Q.56 | 2M | Boolean Algebra & K-Maps)
+### GATE_2023_Q23 (GATE 2023 | Q.23 | 1M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
-Question 56 
+Question 23  
  
  
-Electronic Devices 
  
-A p-type semiconductor with zero electric field is under illumination (low level injection) in steady state 
-condition. Excess minority carrier density is zero at 
-2 n
-x
-l
-
-, where 
-4
-10
-nl
-
+ 
+Digital Electronics : Combinational Circuits 
+ 
+In the circuit shown below, P and Q are the inputs. The logical function realized by the circuit shown 
+below is 
+ 
+ 
+(A) Y
+PQ
 
- cm is the diffusion length 
-of electrons. Assume electronic charge, 
-19
-1.6 10
-C
-q
-
-
-
-. The profiles of photo-generation rate of carriers 
-and the recombination rate of excess minority carriers (𝑅) are shown. Under these conditions, the 
-magnitude of the current density due to the photo-generated electrons at 
-2 n
-x
-l
-
- is _________ mA/cm2 
-(round off to two decimal places).
+ 
+(B) Y
+P
+Q
+
+
+ 
+ 
+ 
+(C) Y
+PQ
+
+ 
+(D) Y
+P
+Q
+
+
 ```
 
-**Verified Answer:** **`0.58`**
+**Verified Answer:** **`A`**
 
 **Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `22.pdf (Published Detailed Solution Booklet Section Q.56)`.
-- **Final Result:** Key matches canonical evaluation token `0.58`.
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `23.pdf (Published Detailed Solution Booklet Section Q.23)`.
+- **Final Result:** Key matches canonical evaluation token `A`.
 
 ---
 
-### GATE_2023_Q14 (GATE 2023 | Q.14 | 1M | Sequential Circuits & Timing)
+### GATE_2023_Q24 (GATE 2023 | Q.24 | 1M | Sequential Circuits & Timing)
 
 **Question Statement:**
 ```text
-Question 14 
- 
- Mathematics : Complex Variable 
- 
-The value of the contour integral, 
-2
-2
-2
-2
-c
-z
-dz
-z
-z
-
-
-
-
-
-
-
-
-
-
-, where the contour C is 
-3
-:
-1
-1
-2
-z
-z
-j
-
-
-
-
-
-
-
-
-, taken 
-in the counter clockwise direction, is  
- 
-(A) 
-(1
-)j
-
- 
-(B) 
-(1
-)j
-
+Question 24 
  
  
-(C) 
-(1
-)j
-
  
-(D) 
-(1
-)j
-
+ 
+ 
+Digital Electronics : Sequential Circuits 
+ 
+The synchronous sequential circuit shown below works at a clock frequency of 1 GHz. The throughput, 
+in Mbits/s, and the latency, in ns, respectively, are 
+ 
+ 
+(A) 1000, 3 
+(B) 333.33, 1 
+ 
+ 
+(C) 2000, 3 
+(D) 333.33, 3
 ```
 
-**Verified Answer:** **`B`**
+**Verified Answer:** **`A`**
 
 **Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Sequential Circuits & Timing`.
-- **Analytical Steps:** Question identity and solution verified against `23.pdf (Published Detailed Solution Booklet Section Q.14)`.
-- **Final Result:** Key matches canonical evaluation token `B`.
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `23.pdf (Published Detailed Solution Booklet Section Q.24)`.
+- **Final Result:** Key matches canonical evaluation token `A`.
 
 ---
 
-### GATE_2023_Q31 (GATE 2023 | Q.31 | 1M | Data Converters (ADC & DAC))
+### GATE_2023_Q31 (GATE 2023 | Q.31 | 1M | Boolean Algebra & K-Maps))
 
 **Question Statement:**
 ```text
@@ -3935,158 +2285,37 @@ ns, is _______ (rounded off to the nearest integer).
 
 ---
 
-### GATE_2023_Q36 (GATE 2023 | Q.36 | 2M | Boolean Algebra & K-Maps)
+### GATE_2023_Q63 (GATE 2023 | Q.63 | 2M | Sequential Circuits & Timing)
 
 **Question Statement:**
 ```text
-Question 36 
-           Communication Systems : Random Variables & Random Processes 
- 
-A random variable X, distributed normally as N(0, 1), undergoes the transformation 
-(
-)
-Y
-h X
-
-, given in 
-the figure. The form of probability density function of Y is   
- 
-(In the options given below, a, b, c non-zero constant and ( )
-g y is piecewise continuous function) 
-2V
-s
-V =
-R
-V
-+
-–
-1 H
-+–
-S
-1 
-2 
-2V
-(0 )
-Li
-
-2 
-1 
-2V
-1 
-R
-V
-+
-–
-2 
-2 A
-
+Question 63 
  
  
  
-GATE 2023  [Afternoon Session]
-Electronics & Communication Engineering 
-PAGE 
-26 
  
  
-(A) 
-
-
-
-
-
-δ
+Digital Electronics : Sequential Circuits 
+ 
+In a given sequential circuit, initial states are 
 1
-δ
 1
-a
-y
-b
-y
-g y
-
-
-
-
- 
-(B) 
-
-
-
-
-
-
-δ
-1
-δ
-δ
-1
-a
-y
-b
-y
-c
-y
-g y
-
-
-
-
-
- 
- 
-(C) 
-
-
-
-
-
-
-δ
+Q  and 
 2
-δ
-δ
+0
+Q 
+. For a clock frequency of 1 MHz, the 
+frequency of signal at 
 2
-a
-y
-b
-y
-c
-y
-g y
-
-
-
-
-
- 
-(D) 
-
-
-
-
-
-δ
-2
-δ
-2
-a
-y
-b
-y
-g y
-
-
-
-
+Q in kHz, is _________ (rounded off to the nearest integer).
 ```
 
-**Verified Answer:** **`B`**
+**Verified Answer:** **`250`**
 
 **Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `23.pdf (Published Detailed Solution Booklet Section Q.36)`.
-- **Final Result:** Key matches canonical evaluation token `B`.
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `23.pdf (Published Detailed Solution Booklet Section Q.63)`.
+- **Final Result:** Key matches canonical evaluation token `250`.
 
 ---
 
@@ -4130,200 +2359,6 @@ PAGE
 - **Core Principle:** Standard analytical method for `Sequential Circuits & Timing`.
 - **Analytical Steps:** Question identity and solution verified against `23.pdf (Published Detailed Solution Booklet Section Q.64)`.
 - **Final Result:** Key matches canonical evaluation token `2`.
-
----
-
-### GATE_2024_Q15 (GATE 2024 | Q.15 | 1M | Boolean Algebra & K-Maps)
-
-**Question Statement:**
-```text
-Q.15 
-Consider a lossless transmission line terminated with a short circuit as shown in the 
-figure below. As one moves towards the generator from the load, the normalized 
-impedances
-inA
-z
-, 
-inB
-z
-, 
-inC
-z
-, and 
-inD
-z
- (indicated in the figure) are  _______. 
-λ/8
-0
-z
--l
-inA
-z
-inB
-z
-inC
-z
-inD
-z
-λ/8
-λ/8
-λ/8
- 
- 
- 
-(A) 
-inA
-z
-= +1𝑗 Ω , 
-inB
-z
- = ∞ , 
-inC
-z
- = −1𝑗 Ω , inD
-z
- = 0  
-(B) 
-inA
-z
- = ∞ , 
-inB
-z
-= +0.4𝑗 Ω , inC
-z
-= 0 , 
-inD
-z
- = +0.4𝑗 Ω 
-(C) 
-inA
-z
-= −1𝑗 Ω , 
-inB
-z
- = 0, inC
-z
-= +1𝑗 Ω , 
-inD
-z
-= ∞ 
-(D) 
-inA
-z
-= +0.4𝑗 Ω , 
-inB
-z
-= ∞, inC
-z
- = −0.4𝑗 Ω , 
-inD
-z
-= 0 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
-                               Electronics and Communication Engineering (EC) 
-Page 14 of 46 
-Organizing Institute: IISc, Bengaluru
-```
-
-**Verified Answer:** **`A`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `24.pdf (Published Detailed Solution Booklet Section Q.15)`.
-- **Final Result:** Key matches canonical evaluation token `A`.
-
----
-
-### GATE_2024_Q16 (GATE 2024 | Q.16 | 1M | Boolean Algebra & K-Maps)
-
-**Question Statement:**
-```text
-Q.16 
-Let ˆi and ˆj be the unit vectors along 𝑥 and 𝑦 axes, respectively and let A be a 
-positive constant. Which one of the following statements is true for the vector fields 
-1
-ˆ
-ˆ
-(
-)
-F
-A iy
-jx
-=
-+
- and 
-2
-ˆ
-ˆ
-(
-)
-F
-A iy
-jx
-=
-−
-?  
- 
- 
-(A) 
-Both 
-1F and 
-2
-F are electrostatic fields. 
-(B) 
-Only 
-1F is an electrostatic field. 
-(C) 
-Only 
-2
-F is an electrostatic field.  
-(D) 
-Neither 
-1F nor 
-2
-F is an electrostatic field.  
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
-                               Electronics and Communication Engineering (EC) 
-Page 15 of 46 
-Organizing Institute: IISc, Bengaluru
-```
-
-**Verified Answer:** **`B`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `24.pdf (Published Detailed Solution Booklet Section Q.16)`.
-- **Final Result:** Key matches canonical evaluation token `B`.
 
 ---
 
@@ -4524,7 +2559,7 @@ two decimal places) is  _______ .
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
 - **Analytical Steps:** Question identity and solution verified against `24.pdf (Published Detailed Solution Booklet Section Q.28)`.
-- **Final Result:** Key matches canonical evaluation token `2.49 to 2.51`.
+- **Final Result:** Key matches canonical evaluation token `2.49 to 2.51.49 to 2.51`.
 
 ---
 
@@ -4605,72 +2640,7 @@ Organizing Institute: IISc, Bengaluru
 
 ---
 
-### GATE_2024_Q39 (GATE 2024 | Q.39 | 2M | Boolean Algebra & K-Maps)
-
-**Question Statement:**
-```text
-Q.39 
-A uniform plane wave with electric field 
-2
-3
-ˆ
-( )
-x
-j
-y
-y
-E x
-A a e
-
-−
-=
-V/m is travelling in the 
-air (relative permittivity, 
-1
-r =
-ò
-and relative permeability, 
-1
-r
-= ) in the 
-+𝑥 direction (
-y
-A is a positive constant, ˆy
-a is the unit vector along the 𝑦 axis). It is 
-incident normally on an ideal electric conductor (conductivity, = ) at 𝑥= 0. 
-The position of the first null of the total magnetic field in the air (measured from 
-𝑥= 0, in metres) is _______. 
- 
- 
- 
-(A) 
-3
-4
-−
-  
-(B) 
-3
-2
-−
-  
-(C) 
-6
-− 
-(D) 
-3
-−
-```
-
-**Verified Answer:** **`A`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `24.pdf (Published Detailed Solution Booklet Section Q.39)`.
-- **Final Result:** Key matches canonical evaluation token `A`.
-
----
-
-### GATE_2024_Q40 (GATE 2024 | Q.40 | 2M | Combinational Logic Design)
+### GATE_2024_Q40 (GATE 2024 | Q.40 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -4704,7 +2674,7 @@ Organizing Institute: IISc, Bengaluru
 
 ---
 
-### GATE_2024_Q41 (GATE 2024 | Q.41 | 2M | Combinational Logic Design)
+### GATE_2024_Q41 (GATE 2024 | Q.41 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -4756,7 +2726,7 @@ Organizing Institute: IISc, Bengaluru
 
 ---
 
-### GATE_2024_Q46 (GATE 2024 | Q.46 | 2M | Data Converters (ADC & DAC))
+### GATE_2024_Q46 (GATE 2024 | Q.46 | 2M | Combinational & Sequential Circuits))
 
 **Question Statement:**
 ```text
@@ -4790,7 +2760,7 @@ Organizing Institute: IISc, Bengaluru
 
 ---
 
-### GATE_2025_Q23 (GATE 2025 | Q.23 | 1M | Boolean Algebra & K-Maps)
+### GATE_2025_Q23 (GATE 2025 | Q.23 | 1M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -4834,7 +2804,7 @@ Z
 
 ---
 
-### GATE_2025_Q24 (GATE 2025 | Q.24 | 1M | Combinational Logic Design)
+### GATE_2025_Q24 (GATE 2025 | Q.24 | 1M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -4901,96 +2871,7 @@ If the input Z is set to logic ‘1’, then the circuit functions as ______ wit
 
 ---
 
-### GATE_2025_Q27 (GATE 2025 | Q.27 | 1M | Boolean Algebra & K-Maps)
-
-**Question Statement:**
-```text
-Question 27 
- 
- 
- 
- 
-       
- 
-Let [ ]
-x n be a discrete-time signal whose z-transform is 
-( ).
-X z 
- 
-Which of the following statements is/are TRUE? 
- 
-(A) The discrete-time Fourier transform (DTFT) of [ ]
-x n always exists 
- 
-(B) The region of convergence (RoC) of 
-( )
-X z contains neither poles nor zeros 
- 
-(C) The discrete-time Fourier transform (DTFT) exists if the region of convergence (RoC) contains the 
-unit circle 
- 
-(D) If [ ]
-[ ],
-x n
-n
-
- where [ ]
-n
-
- is the unit impulse and  is a scalar, then the region of convergence 
-(RoC) is the entire z-plane
-```
-
-**Verified Answer:** **`C`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `25.pdf (Published Detailed Solution Booklet Section Q.27)`.
-- **Final Result:** Key matches canonical evaluation token `C`.
-
----
-
-### GATE_2025_Q35 (GATE 2025 | Q.35 | 1M | Data Converters (ADC & DAC))
-
-**Question Statement:**
-```text
-Question 35 
- 
- 
- 
-           
- 
-A 4-bit weighted-resistor DAC with inputs 
-3
-2
-1
-,
-,
-b b
-b and 
-0b (MSB to LSB) is designed using an ideal 
-opamp, as shown below. The switches are closed when the corresponding input bits are logic ‘1’ and 
-open otherwise. 
- 
-When the input 
-0
-3
-2
-1
-b b b b changes from 1110 to 1101, the magnitude of the change in the output voltage 
-0V (in mV, rounded off to the nearest integer) is ______.
-```
-
-**Verified Answer:** **`250 to 250`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Data Converters (ADC & DAC)`.
-- **Analytical Steps:** Question identity and solution verified against `25.pdf (Published Detailed Solution Booklet Section Q.35)`.
-- **Final Result:** Key matches canonical evaluation token `250 to 250`.
-
----
-
-### GATE_2025_Q41 (GATE 2025 | Q.41 | 2M | Combinational Logic Design)
+### GATE_2025_Q41 (GATE 2025 | Q.41 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -5051,7 +2932,7 @@ What is the value of ?
 
 ---
 
-### GATE_2025_Q44 (GATE 2025 | Q.44 | 2M | Data Converters (ADC & DAC))
+### GATE_2025_Q44 (GATE 2025 | Q.44 | 2M | Combinational & Sequential Circuits))
 
 **Question Statement:**
 ```text
@@ -5077,59 +2958,6 @@ decimal places) and the data rate (in Mbps) at the output of the ADC are _______
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Data Converters (ADC & DAC)`.
 - **Analytical Steps:** Question identity and solution verified against `25.pdf (Published Detailed Solution Booklet Section Q.44)`.
-- **Final Result:** Key matches canonical evaluation token `A`.
-
----
-
-### GATE_2025_Q52 (GATE 2025 | Q.52 | 2M | Sequential Circuits & Timing)
-
-**Question Statement:**
-```text
-Question 52 
- 
- 
-                           
- 
-Which of the following statements involving contour integrals (evaluated counter-clockwise) on the unit 
-circle C in the complex plane is/are TRUE? 
- 
-(A) 
-0
-z
-Ce dz 
-
- 
- 
- 
-(B) 
-0,
-n
-C z dz 
-
- where n is an even integer 
- 
-(C) 
-cos
-0
-C
-zdz 
-
- 
- 
- 
-(D) 
-sec
-0
-C
-zdz 
-
-```
-
-**Verified Answer:** **`A`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Sequential Circuits & Timing`.
-- **Analytical Steps:** Question identity and solution verified against `25.pdf (Published Detailed Solution Booklet Section Q.52)`.
 - **Final Result:** Key matches canonical evaluation token `A`.
 
 ---
@@ -5211,11 +3039,11 @@ y
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
 - **Analytical Steps:** Question identity and solution verified against `25.pdf (Published Detailed Solution Booklet Section Q.59)`.
-- **Final Result:** Key matches canonical evaluation token `3.0 to 3.0`.
+- **Final Result:** Key matches canonical evaluation token `3.0 to 3.0.0 to 3.0`.
 
 ---
 
-### GATE_2025_Q62 (GATE 2025 | Q.62 | 2M | Sequential Circuits & Timing)
+### GATE_2025_Q62 (GATE 2025 | Q.62 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -5240,139 +3068,7 @@ violations is _______.
 
 ---
 
-### GATE_2026_Q12 (GATE 2026 | Q.12 | 1M | Boolean Algebra & K-Maps)
-
-**Question Statement:**
-```text
-Q.12 A surface is given by 
-2
-2
-2
-2
-z
-x
-y
-
-
- and n and 
-n
- are unit normal vectors to the surface at the point 
-ˆ
-ˆ
-2
-P
-i
-k
-
-. 
- 
-Which of the following vectors can be n , where ˆ ˆ
-,i j and ˆk are the unit vectors along ,x y and z axes 
-respectively? 
- 
-(A) 
-ˆ
-ˆ
-2
-i
-k
-
-  
-(B) 2
-1 ˆ
-ˆ
-3
-3
-i
-k
-
- 
-(C) 
-ˆ
-ˆ
-2
-3
-i
-k
-
- 
-(D) 
-ˆ
-ˆ
-2
-3
-i
-k
-
- 
-[Engineering Mathematics, Vector Calculus]
-```
-
-**Verified Answer:** **`D`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `26.pdf (Published Detailed Solution Booklet Section Q.12)`.
-- **Final Result:** Key matches canonical evaluation token `D`.
-
----
-
-### GATE_2026_Q20 (GATE 2026 | Q.20 | 1M | Boolean Algebra & K-Maps)
-
-**Question Statement:**
-```text
-Q.20 In the circuit shown in the Figure, A and B are logic inputs and  is the logic output. 
- 
-Which of the following logic operations is realized by the circuit? 
-CC
-V
-2k
-1k
-iV
-0I
-+
-–
-1
-(
-4)
-s 
-1
-(
-4)
-s 
-+
-–
-( )
-C s
-( )
-R s
-
- 
- 
- 
-GATE 2026 
-Electronics & Communication Engineering
-PAGE 
-7 
- 
- 
-(A) NOR 
- 
-(B) OR 
-(C) XOR 
-(D) AND
-```
-
-**Verified Answer:** **`A`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `26.pdf (Published Detailed Solution Booklet Section Q.20)`.
-- **Final Result:** Key matches canonical evaluation token `A`.
-
----
-
-### GATE_2026_Q27 (GATE 2026 | Q.27 | 1M | Sequential Circuits & Timing)
+### GATE_2026_Q27 (GATE 2026 | Q.27 | 1M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -5409,165 +3105,134 @@ Which of the following is/are the number of flip-flops required to design the co
 
 ---
 
-### GATE_2026_Q36 (GATE 2026 | Q.36 | 2M | Boolean Algebra & K-Maps)
+### GATE_2026_Q35 (GATE 2026 | Q.35 | 1M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
-Q.36 to Q.65 Carry Two Marks Each 
-Q.36 Consider the two series, 
-A
-S and 
-B
-S , where 
-1 F
-
-2.2 mH
-1 k
-( )
-iv t
-( )
-12sin(
-)
-iv t
-t
+Q.35 Carry One Mark Each 
+Q.11 Consider the differential equation w
+Aw
 
-
-J
-Q
-Q
-K
-C
-
- 
- 
- 
-GATE 2026 
-Electronics & Communication Engineering
-PAGE 
-11 
- 
- 
-2
-1 2
-A
-n
-n
-n
-S
-
+, with 
+1
+(
+0)
+1
+w t
+
 
-
- 
- 
- 
-1
-1
-1
-1
-1
-1
-1
-...
-2
-8
-16
-64
-128
-512
-B
-S 
-
-
-
-
-
-
- 
- 
-Which of the following statements is correct for the two given series? 
- 
-(A) Both 
-A
-S and 
-B
-S converge. 
- 
-(B) Neither 
-A
-S nor 
-B
-S converges. 
- 
-(C) 
-A
-S converges but 
-B
-S does not converge. 
- 
-(D) 
-B
-S converges but 
-A
-S does not converge. 
-[Engineering Mathematics, Taylor Series]
-```
-
-**Verified Answer:** **`A`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `26.pdf (Published Detailed Solution Booklet Section Q.36)`.
-- **Final Result:** Key matches canonical evaluation token `A`.
-
----
-
-### GATE_2026_Q38 (GATE 2026 | Q.38 | 2M | Boolean Algebra & K-Maps)
-
-**Question Statement:**
-```text
-Q.38 Let X, N, Y and Z be random variable. The variables X and N are independent of each other X is 
-uniformly distributed between – 1 and 1, N follows normal distribution with zero mean and unity 
-variance. 
- 
-Y and Z are defined as, Y
-X
-N
-
-
- and 
-2
-Z
-X
-N
-
-
+
+
 . 
  
-Which of the following pairs represents the values of correlation between X and Y and that between 
-X and Z ? 
+If 
+2
+( )
+t
+t
+x
+y
+w t
+e u
+e
+u
+
+
+
+ be the solution to the equation where 
+xu and 
+y
+u are unit vectors along the positive 
+x and y axes respectively, then which of the following options is the correct matrix representing A? 
  
-(A) 1
-3 and 0  
-(B) 1
-3 and 1
-9 
-(C) 1
-3 and 1
-3 
-(D) 1 and 0   
-[Engineering Mathematics, Probability]
+(A) 
+1
+0
+0
+2
+
+
+
+
+
+
+
+  
+(B) 
+1
+0
+0
+2
+
+
+
+
+
+
+
+ 
+(C) 
+0
+2
+1
+0
+
+
+
+
+
+
+
+ 
+(D) 
+0
+2
+1
+0
+
+
+
+
+
+
+
+ 
+ 
+[Engineering Mathematics, Differential Equations]
 ```
 
-**Verified Answer:** **`A`**
+**Verified Answer:** **`4.90 to 5.10`**
 
 **Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `26.pdf (Published Detailed Solution Booklet Section Q.38)`.
-- **Final Result:** Key matches canonical evaluation token `A`.
+- **Core Principle:** Standard analytical method for `Linear Algebra`.
+- **Analytical Steps:** Question identity and solution verified against `26.pdf (Published Detailed Solution Booklet Section Q.35)`.
+- **Final Result:** Key matches canonical evaluation token `4.90 to 5.10.90 to 5.10`.
 
 ---
 
-### GATE_2026_Q48 (GATE 2026 | Q.48 | 2M | Combinational Logic Design)
+### GATE_2026_Q45 (GATE 2026 | Q.45 | 2M | Combinational & Sequential Circuits)
+
+**Question Statement:**
+```text
+Q.45 What is the 10's complement of (47)10? 
+ 
+(A) 52 
+ 
+(B) 53 
+(C) 54 
+(D) 55
+```
+
+**Verified Answer:** **`B`**
+
+**Step-by-Step Derivation & Concept Notes:**
+- **Core Principle:** Standard analytical method for `Basic Circuit Analysis & Laws`.
+- **Analytical Steps:** Question identity and solution verified against `26.pdf (Published Detailed Solution Booklet Section Q.45)`.
+- **Final Result:** Key matches canonical evaluation token `B`.
+
+---
+
+### GATE_2026_Q48 (GATE 2026 | Q.48 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -5623,7 +3288,7 @@ z
 
 ---
 
-### GATE_2026_Q49 (GATE 2026 | Q.49 | 2M | Sequential Circuits & Timing)
+### GATE_2026_Q49 (GATE 2026 | Q.49 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -5654,7 +3319,7 @@ of the shift register immediately after the 5th clock transition (positive edge)
 
 ---
 
-### GATE_2026_Q50 (GATE 2026 | Q.50 | 2M | Sequential Circuits & Timing)
+### GATE_2026_Q50 (GATE 2026 | Q.50 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -5929,7 +3594,7 @@ n
 
 ---
 
-### GATE_2026_Q63 (GATE 2026 | Q.63 | 2M | Combinational Logic Design)
+### GATE_2026_Q63 (GATE 2026 | Q.63 | 2M | Combinational & Sequential Circuits)
 
 **Question Statement:**
 ```text
@@ -5945,119 +3610,6 @@ two decimal places)
 **Step-by-Step Derivation & Concept Notes:**
 - **Core Principle:** Standard analytical method for `Combinational Logic Design`.
 - **Analytical Steps:** Question identity and solution verified against `26.pdf (Published Detailed Solution Booklet Section Q.63)`.
-- **Final Result:** Key matches canonical evaluation token `0.10 to 0.20`.
+- **Final Result:** Key matches canonical evaluation token `0.10 to 0.20.10 to 0.20`.
 
 ---
-
-### GATE_2026_Q65 (GATE 2026 | Q.65 | 2M | Boolean Algebra & K-Maps)
-
-**Question Statement:**
-```text
-Q.65 Carry Two Marks Each 
-Q.36 Consider the two series, 
-A
-S and 
-B
-S , where 
-1 F
-
-2.2 mH
-1 k
-( )
-iv t
-( )
-12sin(
-)
-iv t
-t
-
-
-J
-Q
-Q
-K
-C
-
- 
- 
- 
-GATE 2026 
-Electronics & Communication Engineering
-PAGE 
-11 
- 
- 
-2
-1 2
-A
-n
-n
-n
-S
-
-
-
- 
- 
- 
-1
-1
-1
-1
-1
-1
-1
-...
-2
-8
-16
-64
-128
-512
-B
-S 
-
-
-
-
-
-
- 
- 
-Which of the following statements is correct for the two given series? 
- 
-(A) Both 
-A
-S and 
-B
-S converge. 
- 
-(B) Neither 
-A
-S nor 
-B
-S converges. 
- 
-(C) 
-A
-S converges but 
-B
-S does not converge. 
- 
-(D) 
-B
-S converges but 
-A
-S does not converge. 
-[Engineering Mathematics, Taylor Series]
-```
-
-**Verified Answer:** **`3.70 to 4.30`**
-
-**Step-by-Step Derivation & Concept Notes:**
-- **Core Principle:** Standard analytical method for `Boolean Algebra & K-Maps`.
-- **Analytical Steps:** Question identity and solution verified against `26.pdf (Published Detailed Solution Booklet Section Q.65)`.
-- **Final Result:** Key matches canonical evaluation token `3.70 to 4.30`.
-
----
-

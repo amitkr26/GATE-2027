@@ -11,7 +11,7 @@
 
 > Analog Electronics : Operational Amplifiers The out in V V of the circuit shown below is (A) 4 3 R R - (B) 4 3 R R (C) 4 3 1 R R + (D) 4 3 1 R R - 1R 2 R CC V EE V - 3 R CC V EE V - 1 R 2 R 3 R CC V EE V - 4 R out V IN V ]
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q39_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Analog_Circuits/Q039.png)
 
 > **Answer:** `A`
 
@@ -29,7 +29,7 @@
 
 > Analog Electronics : Operational Amplifiers A sample and hold circuit is implemented using a resistive switch and a capacitor with a time constant of 1 s µ. The time for the sampling switch to stay closed to charge a capacitor adequately to a full-scale voltage of 1V with 12-bit accuracy is _______ s µ(rounded off to two decimal places).
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q62_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Analog_Circuits/Q062.png)
 
 > **Answer:** `8.317`
 
@@ -47,7 +47,7 @@
 
 > As shown in the circuit, the initial voltage across the capacitor is 10 V, with the switch being open. The switch is then closed at 𝑡= 0. The total energy dissipated in the ideal Zener diode (𝑉𝑍= 5 𝑉) after the switch is closed (in mJ, rounded off to three decimal places) is __________. 10 kΩ 10 μF 𝑉𝑍= 5 V + − 𝑉(0−) = 10 V 𝑡= 0
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q35_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Analog_Circuits/Q035.png)
 
 > **Answer:** `0.250 to 0.250`
 

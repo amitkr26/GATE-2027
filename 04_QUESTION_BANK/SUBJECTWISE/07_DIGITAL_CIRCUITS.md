@@ -233,7 +233,7 @@
 
 > Digital Electronics : Logic Gates [ ] Y 10 Ω + – 1 V 1I + – 2 V 2I I +– 1 V 1 L Z I = ] For the circuit shown below, the propagation delay of each NAND gate is 1 ns. The critical path delay, in ns, is _______ (rounded off to the nearest integer).
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q34_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Digital_Circuits/Q034.png)
 
 > **Official Answer Key:** `2`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -405,7 +405,7 @@
 
 > The state transition diagram for the logic circuit shown is D Q CLK Select 2-1 MUX X1 X0 Y A Q (A) A=1 A=0 A=0 A=1 Q=1 Q=0 (B) A=0 A=1 A=0 A=1 Q=1 Q=0 (C) A=0 A=1 A=1 A=0 Q=1 Q=0 (D) A=1 A=0 A=1 A=0 Q=1 Q=0
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q43_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Digital_Circuits/Q043.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -490,7 +490,7 @@
 
 > The expression for r E r is (A) ( ) 4 10 ( ) 0 3 2 ˆ ˆ 0.2 3 V/m 2 x z j x z E a a e π × − − + (B) ( ) 4 10 0 3 ˆ ˆ V/m 2 z j x z E a a e π × − + (C) ( ) 4 10 ( ) 0 3 2 ˆ ˆ 0.4 4 V/m 2 x z j x z E a a e π × − − + (D) ( ) 4 10 ( ) 0 3 ˆ ˆ V/m 2 x z j x z E a a e π × + − + Statement for Linked Answer Questions 54 and 55: The state diagram of a system is shown below. A system is described by the state-variable equations ; u y u • = + X =AX+B CX D 1 1 -1 1 1 s 1 s u y -1
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q53_CLASS_V4_LOGIC_BLOCK_DIAGRAM.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Digital_Circuits/Q053.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -534,7 +534,7 @@
 
 > Five JK flip-flops are cascaded to form the circuit shown in Figure. Clock pulses at a frequency of 1 MHz are applied as shown. The frequency (in kHz) of the waveform at Q3 is __________ . J4 K4 Q4 K3 Q3 J3 J2 K2 Q2 K1 Q1 J1 K0 Q0 J0 clk clk clk clk clk clock 1 1 1 1 1 1 1 1 1 1
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q26_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Digital_Circuits/Q026.png)
 
 > **Official Answer Key:** `62.4 to 62.6`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -557,7 +557,7 @@
 
 > The digital logic shown in the figure satisfies the given state diagram when Q1 is connected to input A of the XOR gate. Suppose the XOR gate is replaced by an XNOR gate. Which one of the following options preserves the state diagram? (A) Input A is connected to 𝑄𝑄2 തതതത (B) Input A is connected to 𝑄𝑄2 (C) Input A is connected to 𝑄𝑄1 തതതത and S is complemented (D) Input A is connected to 𝑄𝑄1 തതതത
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q52_CLASS_V4_LOGIC_BLOCK_DIAGRAM.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Digital_Circuits/Q052.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -578,7 +578,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q47_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S1_Q047_diagram.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -599,7 +599,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q48_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S1_Q048_diagram.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -620,7 +620,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q49_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S1_Q049_diagram.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -641,7 +641,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q50_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S1_Q050_diagram.png)
 
 > **Official Answer Key:** `50`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -662,7 +662,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q51_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S1_Q051_diagram.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -683,7 +683,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q52_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S1_Q052_diagram.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -704,7 +704,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q47_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S2_Q047_diagram.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -725,7 +725,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q48_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S2_Q048_diagram.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -746,7 +746,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q49_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S2_Q049_diagram.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -767,7 +767,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q50_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S2_Q050_diagram.png)
 
 > **Official Answer Key:** `60`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -788,7 +788,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q51_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S2_Q051_diagram.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -809,7 +809,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q52_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S2_Q052_diagram.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -830,7 +830,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q47_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S3_Q047_diagram.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -851,7 +851,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q48_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S3_Q048_diagram.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -872,7 +872,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q49_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S3_Q049_diagram.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -893,7 +893,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q50_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S3_Q050_diagram.png)
 
 > **Official Answer Key:** `80`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -914,7 +914,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q51_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S3_Q051_diagram.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -935,7 +935,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q52_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Digital_Circuits/S3_Q052_diagram.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -958,7 +958,7 @@
 
 > The functionality implemented by the circuit below is (A) 2-to-1 multiplexer (B) 4-to-1 multiplexer (C) 7-to-1 multiplexer (D) 6-to-1 multiplexer
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q53_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Digital_Circuits/Q053.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1021,7 +1021,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q47.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Digital_Circuits/S1_Q047.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1042,7 +1042,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q48.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Digital_Circuits/S1_Q048.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1063,7 +1063,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q49.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Digital_Circuits/S1_Q049.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1084,7 +1084,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q50.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Digital_Circuits/S1_Q050.png)
 
 > **Official Answer Key:** `48`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1105,7 +1105,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q51.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Digital_Circuits/S1_Q051.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1126,7 +1126,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q52.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Digital_Circuits/S1_Q052.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1147,7 +1147,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q47.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Digital_Circuits/S2_Q047.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1168,7 +1168,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q48.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Digital_Circuits/S2_Q048.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1189,7 +1189,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q49.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Digital_Circuits/S2_Q049.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1210,7 +1210,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q50.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Digital_Circuits/S2_Q050.png)
 
 > **Official Answer Key:** `56`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1231,7 +1231,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q51.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Digital_Circuits/S2_Q051.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1252,7 +1252,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q52.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Digital_Circuits/S2_Q052.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1338,7 +1338,7 @@
 
 > In the circuit shown below, a positive edge-triggered D Flip-Flop is used for sampling input data 𝐷𝑖𝑛 using clock 𝐶𝐾. The XOR gate outputs 3.3 volts for logic HIGH and 0 volts for logic LOW levels. The data bit and clock periods are equal and the value of Δ𝑇/𝑇𝐶𝐾= 0.15, where the parameters Δ𝑇 and 𝑇𝐶𝐾 are shown in the figure. Assume that the Flip-Flop and the XOR gate are ideal. If the probability of input data bit (𝐷𝑖𝑛) transition in each clock period is 0.3, the average value (in volts, accurate to two decimal places) of the voltage at node 𝑋, is _______. 15/17
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2018_Q56.png)
+![Diagram](../../08_VISUAL_ASSETS/2018/Digital_Circuits/Q056.png)
 
 > **Official Answer Key:** `0.82 to 0.86`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1361,7 +1361,7 @@
 
 > The logic gates shown in the digital circuit below use strong pull-down nMOS transistors for LOW logic level at the outputs. When the pull-downs are off, high-value resistors set the output logic levels to HIGH (i.e. the pull-ups are weak). Note that some nodes are intentionally shorted to implement “wired logic”. Such shorted nodes will be HIGH only if the outputs of all the gates whose outputs are shorted are HIGH. The number of distinct values of 𝑋3𝑋2𝑋1𝑋0 (out of the 16 possible values) that give 𝑌= 1 is _______.
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2018_Q57.png)
+![Diagram](../../08_VISUAL_ASSETS/2018/Digital_Circuits/Q057.png)
 
 > **Official Answer Key:** `8 to 8`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1382,7 +1382,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q47.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Digital_Circuits/Q047.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1403,7 +1403,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q48.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Digital_Circuits/Q048.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1424,7 +1424,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q49.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Digital_Circuits/Q049.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1445,7 +1445,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q50.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Digital_Circuits/Q050.png)
 
 > **Official Answer Key:** `64`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1466,7 +1466,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q51.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Digital_Circuits/Q051.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1487,7 +1487,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q52.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Digital_Circuits/Q052.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1510,7 +1510,7 @@
 
 > The figure below shows a multiplexer where 1S and 0 S are the select lines, 0I to 3I are the input data lines, EN is the enable line, and ( , , ) F P Q R is the output. F is (A) Q PR + (B) PQR PQ + (C) P QR + (d) PQ QR +
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q15_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Digital_Circuits/Q015.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1554,7 +1554,7 @@
 
 > For the components in the sequential circuit shown below, pd t is the propagation delay, setup t is the setup time and hold t is the hold time. The maximum clock frequency (rounded off to the nearest integer), at which the given circuit can operate reliably, is ___________ MHz.
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q51_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Digital_Circuits/Q051.png)
 
 > **Official Answer Key:** `30`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1598,7 +1598,7 @@
 
 > The state diagram of a sequence detector is shown below. State 0S is the initial state of the sequence detector. If the output is 1, then 4 eV 0.5 eV 0.2 eV Fs E V E Vacuum level C E iE 4 eV 0.5 eV 0.2 eV sF E V E Vacuum level C E iE ] (A) the sequence 01110 is detected. (B) the sequence 01001 is detected. (C) the sequence 01011 is detected. (D) the sequence 01010 is detected.
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2020_Q63.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Digital_Circuits/Q063.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1726,7 +1726,7 @@
 
 > Digital Electronics For the circuit shown, the clock frequency is 0f and the duty cycle is 25%. For the signal at the Q output of the Flip-Flop. (A) Frequency is 0 / 2 f and duty cycle is 50%. (B) Frequency is 0 / 4 f and duty cycle is 50%. (C) Frequency is 0 / 4 f and duty cycle is 25%. (D) Frequency is 0f and duty cycle is 25%.
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q43_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Digital_Circuits/Q043.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1749,7 +1749,7 @@
 
 > (MSQ) Digital Electronics A state transition diagram with states A, B, and C, and transition probabilities 1 2 7 , , , p p p is shown in the figure (e.g., 1p denotes the probability of transition from state A to B). For this state diagram, select the statement(s) which is/are universally true. (A) 2 5 7 1 p p p + + = (B) 1 4 7 1 p p p + + = (C) 1 3 4 6 p p p p + = + (D) 2 3 5 6 p p p p + = +
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q48_CLASS_V4_LOGIC_BLOCK_DIAGRAM.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Digital_Circuits/Q048.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1793,7 +1793,7 @@
 
 > Digital Electronics : Combinational Circuits In the circuit shown below, P and Q are the inputs. The logical function realized by the circuit shown below is (A) Y PQ = (B) Y P Q = + (C) Y PQ = (D) Y P Q = +
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q23_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Digital_Circuits/Q023.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1837,7 +1837,7 @@
 
 > The propagation delay of the 2 × 1 MUX shown in the circuit is 10 ns. Consider the propagation delay of the inverter as 0 ns. Y 2 X 1 MUX 0 1 S If S is set to 1 then the output Y is _______. (A) a square wave of frequency 100 MHz (B) a square wave of frequency 50 MHz (C) constant at 0 (D) constant at 1
 
-![Diagram](../../08_VISUAL_ASSETS/2024/MAIN/GATE_2024_MAIN_Q41_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2024/Digital_Circuits/Q041.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1902,7 +1902,7 @@
 
 > A full adder and an XOR gate are used to design a digital circuit with inputs X, Y, and Z and output F, as shown below. The input Z is connected to the carry-in input of the full adder. sv s R bi rπ bi β L R 0v B R 3kΩ BI CE V + - 5kΩ 10V CC V = ] If the input Z is set to logic ‘1’, then the circuit functions as ______ with X and Y as inputs. (A) an adder (B) a subtractor (C) a multiplier (D) a binary to Gray code converter
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q24_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Digital_Circuits/Q024.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1967,7 +1967,7 @@
 
 > In the circuit shown below, the AND gate has a propagation delay of 1 ns. The edge-triggered flip-flops have a set-up time of 2 ns, a hold-time of 0 ns, and a clock-to-Q delay of 2 ns. The maximum clock frequency (in MHz, rounded off to the nearest integer) such that there are no setup violations is _______.
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q62_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Digital_Circuits/Q062.png)
 
 > **Official Answer Key:** `200 to 200`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2095,7 +2095,7 @@
 
 > A small signal source, 5 7 ( ) cos(10 ) sin(10 ) iV t A t B t = + is applied to a BJT circuit as shown in the figure. Assume zero source resistance, 0.7V BE V = , 99 dc β = early voltage = 100 V and Thermal voltage = 25 mV. Effect of internal parasitic capacitances of the BJT maybe neglected. Which expression is the best approximation of the output voltage 0( ) V t ? 4:1 MUX ( , , ) f x y x x z p I 1I 2I 3I x 1 S 0 S 1 0 b7 b6 b5 b4 b3 b2 b1 b0 D Q C Q 1 Clock pulse SR (Shift left) tronics & Communication Engineering (A) 5 7 9.1[ cos(10 ) sin(10 )] A t B t - + (B) 5 7 9.1[ cos(10 ) sin(10 )] A t B t - (C) 5 7 190.4[ cos(10 ) sin(10 )] A t B t - + (D) 5 7 190.4[ cos(10 ) sin(10 )] A t B t -
 
-![Diagram](../../08_VISUAL_ASSETS/2026/MAIN/GATE_2026_MAIN_Q50_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2026/Digital_Circuits/Q050.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2141,7 +2141,7 @@
 
 > In the CMOS circuit shown, electron and hole mobilities are equal, and M1 and M2 are equally sized. The device M1 is in the linear region if Vin |VTp|=1V VTn=1V 5 V M1 M2 (A) Vin < 1.875 V (B) 1.875 V < Vin < 3.125 V (C) Vin > 3.125 V (D) 0 < Vin < 5 V
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q37_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Digital_Circuits/Q037.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2187,7 +2187,7 @@
 
 > A 2 × 2 ROM array is built with the help of diodes as shown in the circuit below. Here W0 and W1 are signals that select the word lines and B0 and B1 are signals that are output of the sense amps based on the stored data corresponding to the bit lines during the read operation. During the read operation, the selected word line goes high and the other word line is in a high impedance state. As per the implementation shown in the circuit diagram above, what are the bits corresponding to Dij (where i = 0 or 1 and j = 0 or 1) stored in the ROM? (A) [1 0; 0 1] (B) [0 1; 1 0] (C) [1 0; 1 0] (D) [1 1; 0 0]
 
-![Diagram](../../08_VISUAL_ASSETS/2018/MAIN/GATE_2018_MAIN_Q32_CLASS_V3_MATH_EXPRESSION.png)
+![Diagram](../../08_VISUAL_ASSETS/2018/Communications/Q032.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2212,7 +2212,7 @@
 
 > Consider the given circuit. A B CLK In this circuit, the race around (A) does not occur (B) occurs when CLK = 0 (C) occurs when CLK = 1 and A = B = 1 (D) occurs when CLK = 1 and A = B = 0
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q06_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Digital_Circuits/Q006.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2255,7 +2255,7 @@
 
 > The block diagram of a frequency synthesizer consisting of a Phase Locked Loop (PLL) and a divide-by-𝑁 counter (comprising ÷ 2 ,÷ 4, ÷ 8, ÷ 16 outputs) is sketched below. The synthesizer is excited with a 5 kHz signal (Input 1). The free-running frequency of the PLL is set to 20 kHz. Assume that the commutator switch makes contacts repeatedly in the order 1-2-3-4. The corresponding frequencies synthesized are: (A) 10 kHz, 20 kHz, 40 kHz, 80 kHz (B) 20 kHz, 40 kHz, 80 kHz, 160 kHz (C) 80 kHz, 40 kHz, 20 kHz, 10 kHz (D) 160 kHz, 80 kHz, 40 kHz, 20 kHz
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q26_CLASS_V4_LOGIC_BLOCK_DIAGRAM.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Digital_Circuits/Q026.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2299,7 +2299,7 @@
 
 > Digital Electronics : Sequential Circuits The synchronous sequential circuit shown below works at a clock frequency of 1 GHz. The throughput, in Mbits/s, and the latency, in ns, respectively, are (A) 1000, 3 (B) 333.33, 1 (C) 2000, 3 (D) 333.33, 3
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q24_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Digital_Circuits/Q024.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2322,7 +2322,7 @@
 
 > Digital Electronics : Sequential Circuits In a given sequential circuit, initial states are 1 1 Q = and 2 0 Q = . For a clock frequency of 1 MHz, the frequency of signal at 2 Q in kHz, is _________ (rounded off to the nearest integer).
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q63_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Digital_Circuits/Q063.png)
 
 > **Official Answer Key:** `250`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2345,7 +2345,7 @@
 
 > Electronic Devices & Circuits : MOSFET In the circuit below, the voltage VL is _______ V (rounded off to two decimal places). D1 Q1 Q1 D2 Q2 Q2 CLK = 1 MHz D Flip Flop D Flip Flop
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q64_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Digital_Circuits/Q064.png)
 
 > **Official Answer Key:** `2`  
 > **Validation:** IIT Master Evaluation Table Lineage

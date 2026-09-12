@@ -27,7 +27,7 @@
 
 > Let X[k] = k + 1, 0 ≤ k ≤ 7 be 8-point DFT of a sequence x[n], where X[k] = ∑_{n=0}^{N-1} x[n] e^{-j2πnk/N}. The value (correct to two decimal places) of ∑_{n=0}^3 x[2n] is ______.
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2018_Q65.png)
+![Diagram](../../08_VISUAL_ASSETS/2018/Signals_and_Systems/Q065.png)
 
 > **Official Answer Key:** `2.90 to 3.10`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -346,7 +346,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q26.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q026.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -367,7 +367,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q27.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q027.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -388,7 +388,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q28.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q028.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -409,7 +409,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q29.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q029.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -430,7 +430,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q30.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q030.png)
 
 > **Official Answer Key:** `10`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -451,7 +451,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q31.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q031.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -472,7 +472,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q32.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S1_Q032.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -493,7 +493,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q26.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q026.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -514,7 +514,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q27.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q027.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -535,7 +535,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q28.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q028.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -556,7 +556,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q29.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q029.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -577,7 +577,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q30.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q030.png)
 
 > **Official Answer Key:** `12`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -598,7 +598,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q31.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q031.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -619,7 +619,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q32.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S2_Q032.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -640,7 +640,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q26.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q026.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -661,7 +661,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q27.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q027.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -682,7 +682,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q28.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q028.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -703,7 +703,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q29.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q029.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -724,7 +724,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q30.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q030.png)
 
 > **Official Answer Key:** `15`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -745,7 +745,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q31.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q031.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -766,7 +766,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q32.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Signals_and_Systems/S3_Q032.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -787,7 +787,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q26.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q026.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -808,7 +808,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q27.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q027.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -829,7 +829,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q28.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q028.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -850,7 +850,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q29.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q029.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -871,7 +871,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q30.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q030.png)
 
 > **Official Answer Key:** `10`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -892,7 +892,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q31.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q031.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -913,7 +913,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q32.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S1_Q032.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -934,7 +934,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q26.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q026.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -955,7 +955,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q27.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q027.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -976,7 +976,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q28.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q028.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -997,7 +997,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q29.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q029.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1018,7 +1018,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q30.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q030.png)
 
 > **Official Answer Key:** `14`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1039,7 +1039,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q31.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q031.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1060,7 +1060,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q32.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Signals_and_Systems/S2_Q032.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1102,7 +1102,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q26.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q026.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1123,7 +1123,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q27.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q027.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1144,7 +1144,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q28.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q028.png)
 
 > **Official Answer Key:** `C`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1165,7 +1165,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q29.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q029.png)
 
 > **Official Answer Key:** `D`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1186,7 +1186,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q30.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q030.png)
 
 > **Official Answer Key:** `16`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1207,7 +1207,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q31.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q031.png)
 
 > **Official Answer Key:** `A`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1228,7 +1228,7 @@
 
 **Problem Statement:**
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q32.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Signals_and_Systems/Q032.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1251,7 +1251,7 @@
 
 > Which one of the following pole-zero plots corresponds to the transfer function of an LTI system characterized by the input-output difference equation given below? [] 3 0 ( 1) [ ] k k y n x n k = = - - ∑ (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q19_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Signals_and_Systems/Q019.png)
 
 > **Official Answer Key:** `6`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1443,7 +1443,7 @@
 
 > The Laplace transform of the causal periodic square wave of period T shown in the figure below is (A) 𝐹(𝑠) = 1 1+𝑒−𝑠𝑇/2 (B) 𝐹(𝑠) = 1 𝑠ቆ1+𝑒−𝑠𝑇 2 ቇ (C) 𝐹(𝑠) = 1 𝑠(1−𝑒−𝑠𝑇) (D) 𝐹(𝑠) = 1 1−𝑒−𝑠𝑇
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q40_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Signals_and_Systems/Q040.png)
 
 > **Official Answer Key:** `MTA`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -1659,7 +1659,7 @@
 
 > Consider two real valued signals, 𝑥𝑥(𝑡𝑡) band-limited to [− 500 Hz, 500 Hz] and 𝑦𝑦(𝑡𝑡) band-limited to [−1 kHz, 1 kHz]. For 𝑧𝑧(𝑡𝑡) = 𝑥𝑥(𝑡𝑡) ∙𝑦𝑦(𝑡𝑡), the Nyquist sampling frequency (in kHz) is ______. 5 V 5 V 5 V 5 V P Q R
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q28_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Signals_and_Systems/Q028.png)
 
 > **Official Answer Key:** `2.99 to 3.01`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2123,7 +2123,7 @@
 
 > Signals & Systems : Continuous Time Fourier Transform In the table shown below, match the signal type with its spectral characteristics. Signal type Spectral characteristics (i) Continuous, aperiodic (a) Continuous, aperiodic (ii) Continuous, periodic (b) Continuous, periodic (iii) Discrete, aperiodic (c) Discrete, aperiodic (iv) Discrete, periodic (d) Discrete, periodic (A) (i)-(a), (ii)-(b), (iii)-(c), (iv)-(d) (B) (i)-(a), (ii)-(c), (iii)-(b), (iv)-(d) (C) (i)-(d), (ii)-(b), (iii)-(c), (iv)-(a) (D) (i)-(a), (ii)-(c), (iii)-(d), (iv)-(b)
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q29_CLASS_V2_DATA_TABLE.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Signals_and_Systems/Q029.png)
 
 > **Official Answer Key:** `B`  
 > **Validation:** IIT Master Evaluation Table Lineage
@@ -2209,7 +2209,7 @@
 
 > Signals & Systems : Continuous Time Convolution Let 1( ) ( 1.5) ( 1.5) x t u t u t = + - - and 2( ) x t is shown in the figure below. For 1 2 ( ) ( ) ( ) y t x t x t = * , the ( ) y t dt ∞ -∞∫ is _________ (rounded off to the nearest integer).
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q58_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Signals_and_Systems/Q058.png)
 
 > **Official Answer Key:** `15`  
 > **Validation:** IIT Master Evaluation Table Lineage

@@ -11,7 +11,7 @@
 
 > The i-v characteristics of the diode in the circuit given below are {{ {{ { < ≥ - = V 7.0 , A 0 V 7.0 , A 500 7.0 v v v i + 1kΩ 10V - i + - v The current in the circuit is (A) 10 mA (B) 9.3 mA (C) 6.67 mA (D) 6.2 mA
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q08_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Analog_Circuits/Q008.png)
 
 > **Answer:** `D`
 
@@ -29,7 +29,7 @@
 
 > In the voltage regulator shown below, I V is the unregulated input at 15 V. Assume 0.7V BE V = and the base current is negligible for both the BJTs. If the regulated output 0 V is 9 V, the value of 2 R is_____ . Ω
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q40_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Analog_Circuits/Q040.png)
 
 > **Answer:** `1`
 
@@ -47,7 +47,7 @@
 
 > Analog Electronics : Diode Circuits & Applications In the circuit shown below, 1 2 and D D are silicon diodes with cut-in voltage of 0.7 V. and IN OUT V V are inp ut and output voltages in volts. The transfer characteristic is 1 R 2 R + – EE V EE V - 3 R + – 1 R 2 R 3 R 4 R out V EE V EE V - EE V EE V in V + – 1 O V 2 O V 1 kΩ VOUT D1 D2 VIN +– 1 V ] (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q40_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Analog_Circuits/Q040.png)
 
 > **Answer:** `A`
 

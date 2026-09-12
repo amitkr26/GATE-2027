@@ -110,7 +110,7 @@ if __name__ == "__main__":
                 errors.append((f, msg))
 
     # Also clean GATE_2017_S2_Q44.png if exists
-    q44_p = "08_VISUAL_ASSETS/GATE_2017_S2_Q44.png"
+    q44_p = "08_VISUAL_ASSETS/2017/Analog_Circuits/S2_Q044.png"
     if os.path.exists(q44_p):
         ok, msg = perfect_diagram_sanitize(q44_p)
         if ok: cleaned += 1

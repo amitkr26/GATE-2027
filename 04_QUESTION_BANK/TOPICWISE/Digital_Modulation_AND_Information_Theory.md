@@ -9,7 +9,7 @@
 ### [GATE_2015_S1_Q58] GATE 2015 • Q.58 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q58.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S1_Q058.png)
 
 > **Answer:** `C`
 
@@ -25,7 +25,7 @@
 ### [GATE_2015_S1_Q59] GATE 2015 • Q.59 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q59.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S1_Q059.png)
 
 > **Answer:** `D`
 
@@ -41,7 +41,7 @@
 ### [GATE_2015_S1_Q60] GATE 2015 • Q.60 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q60.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S1_Q060.png)
 
 > **Answer:** `0`
 
@@ -57,7 +57,7 @@
 ### [GATE_2015_S1_Q61] GATE 2015 • Q.61 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q61.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S1_Q061.png)
 
 > **Answer:** `A`
 
@@ -73,7 +73,7 @@
 ### [GATE_2015_S2_Q58] GATE 2015 • Q.58 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q58.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S2_Q058.png)
 
 > **Answer:** `D`
 
@@ -89,7 +89,7 @@
 ### [GATE_2015_S2_Q59] GATE 2015 • Q.59 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q59.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S2_Q059.png)
 
 > **Answer:** `A`
 
@@ -105,7 +105,7 @@
 ### [GATE_2015_S2_Q60] GATE 2015 • Q.60 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q60.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S2_Q060.png)
 
 > **Answer:** `2`
 
@@ -121,7 +121,7 @@
 ### [GATE_2015_S2_Q61] GATE 2015 • Q.61 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q61.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S2_Q061.png)
 
 > **Answer:** `B`
 
@@ -137,7 +137,7 @@
 ### [GATE_2015_S3_Q58] GATE 2015 • Q.58 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q58.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S3_Q058.png)
 
 > **Answer:** `A`
 
@@ -153,7 +153,7 @@
 ### [GATE_2015_S3_Q59] GATE 2015 • Q.59 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q59.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S3_Q059.png)
 
 > **Answer:** `B`
 
@@ -169,7 +169,7 @@
 ### [GATE_2015_S3_Q60] GATE 2015 • Q.60 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q60.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S3_Q060.png)
 
 > **Answer:** `5`
 
@@ -185,7 +185,7 @@
 ### [GATE_2015_S3_Q61] GATE 2015 • Q.61 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q61.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Communications/S3_Q061.png)
 
 > **Answer:** `C`
 
@@ -201,7 +201,7 @@
 ### [GATE_2017_S1_Q58] GATE 2017 • Q.58 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q58.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S1_Q058.png)
 
 > **Answer:** `A`
 
@@ -217,7 +217,7 @@
 ### [GATE_2017_S1_Q59] GATE 2017 • Q.59 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q59.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S1_Q059.png)
 
 > **Answer:** `B`
 
@@ -233,7 +233,7 @@
 ### [GATE_2017_S1_Q60] GATE 2017 • Q.60 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q60.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S1_Q060.png)
 
 > **Answer:** `8`
 
@@ -249,7 +249,7 @@
 ### [GATE_2017_S1_Q61] GATE 2017 • Q.61 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q61.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S1_Q061.png)
 
 > **Answer:** `C`
 
@@ -265,7 +265,7 @@
 ### [GATE_2017_S2_Q58] GATE 2017 • Q.58 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q58.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S2_Q058.png)
 
 > **Answer:** `B`
 
@@ -281,7 +281,7 @@
 ### [GATE_2017_S2_Q59] GATE 2017 • Q.59 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q59.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S2_Q059.png)
 
 > **Answer:** `C`
 
@@ -297,7 +297,7 @@
 ### [GATE_2017_S2_Q60] GATE 2017 • Q.60 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q60.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S2_Q060.png)
 
 > **Answer:** `4`
 
@@ -313,7 +313,7 @@
 ### [GATE_2017_S2_Q61] GATE 2017 • Q.61 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q61.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Communications/S2_Q061.png)
 
 > **Answer:** `D`
 
@@ -329,7 +329,7 @@
 ### [GATE_2019_Q58] GATE 2019 • Q.58 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q58.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Communications/Q058.png)
 
 > **Answer:** `C`
 
@@ -345,7 +345,7 @@
 ### [GATE_2019_Q59] GATE 2019 • Q.59 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q59.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Communications/Q059.png)
 
 > **Answer:** `D`
 
@@ -361,7 +361,7 @@
 ### [GATE_2019_Q60] GATE 2019 • Q.60 (2 Mark)
 **Type:** NAT | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q60.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Communications/Q060.png)
 
 > **Answer:** `6`
 
@@ -377,7 +377,7 @@
 ### [GATE_2019_Q61] GATE 2019 • Q.61 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q61.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Communications/Q061.png)
 
 > **Answer:** `A`
 

@@ -11,7 +11,7 @@
 
 > In the CMOS circuit shown, electron and hole mobilities are equal, and M1 and M2 are equally sized. The device M1 is in the linear region if Vin |VTp|=1V VTn=1V 5 V M1 M2 (A) Vin < 1.875 V (B) 1.875 V < Vin < 3.125 V (C) Vin > 3.125 V (D) 0 < Vin < 5 V
 
-![Diagram](../../08_VISUAL_ASSETS/2012/MAIN/GATE_2012_MAIN_Q37_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2012/Digital_Circuits/Q037.png)
 
 > **Answer:** `D`
 

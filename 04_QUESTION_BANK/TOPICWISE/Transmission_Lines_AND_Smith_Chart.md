@@ -11,7 +11,7 @@
 
 > The input impedance of a λ/8 section of a lossless transmission line of characteristic impedance 50 Ω is found to be real when the other end is terminated by a load Z_L = (R + jX) Ω. If X is 30 Ω, the value of R (in Ω) is _______
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2014_Q65.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Electromagnetics/Q065.png)
 
 > **Answer:** `39 to 41`
 

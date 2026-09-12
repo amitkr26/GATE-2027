@@ -111,55 +111,28 @@ def load_data():
 
     print("[4] Checking 2007-2011 question images...")
     legacy_images = {}
-    for y in range(2007, 2012):
-        files = glob.glob(os.path.join(ASSETS_DIR, f"GATE_{y}_Q*.png"))
-        for f in files:
-            bname = os.path.basename(f)
-            m = re.search(r'GATE_(\d{4})_Q(\d+)\.png', bname)
-            if m:
-                legacy_images[f"GATE_{m.group(1)}_Q{m.group(2)}"] = f"08_VISUAL_ASSETS/{bname}"
-    print(f"    Found {len(legacy_images)} sliced question images for 2007-2011.")
+    legacy_images = {}
+    path_map_csv = os.path.join(ASSETS_DIR, "IMAGE_PATH_MAP.csv")
+    if os.path.exists(path_map_csv):
+        with open(path_map_csv, "r", encoding="utf-8", errors="ignore") as f:
+            for r in csv.DictReader(f):
+                np = r["new_path"]
+                if not np.endswith("_diagram.png") and not np.endswith("_clean.png"):
+                    legacy_images[r["question_id"]] = np
+    print(f"    Found {len(legacy_images)} mapped question images.")
 
     return questions, manifest, solutions, legacy_images
 
 def resolve_image(row, manifest, legacy_images):
     qid = row["question_id"]
-    year = str(row["year"])
-    session = row.get("session", "").strip()
-    q_num = str(row["question_number"])
 
     # 1. Manifest diagram asset
     if qid in manifest:
         return manifest[qid]
 
-    # 2. 2015 question-card crops
-    if year == "2015":
-        sp = "S1" if "1" in session else ("S2" if "2" in session else "S3")
-        rel = f"08_VISUAL_ASSETS/GATE_2015_{sp}_Q{q_num}.png"
-        if os.path.exists(os.path.join(PROJECT_ROOT, rel)):
-            return rel
-
-    # 3. 2017 question-card crops
-    if year == "2017":
-        sp = "S1" if "1" in session else "S2"
-        rel = f"08_VISUAL_ASSETS/GATE_2017_{sp}_Q{q_num}.png"
-        if os.path.exists(os.path.join(PROJECT_ROOT, rel)):
-            return rel
-
-    # 4. 2019 question-card crops
-    if year == "2019":
-        rel = f"08_VISUAL_ASSETS/GATE_2019_Single_Session_Q{q_num}.png"
-        if os.path.exists(os.path.join(PROJECT_ROOT, rel)):
-            return rel
-
-    # 5. 2007-2011 question images
+    # 2. Card / primary question image from path map
     if qid in legacy_images:
         return legacy_images[qid]
-
-    # 6. Check generic fallback in 08_VISUAL_ASSETS
-    gen_rel = f"08_VISUAL_ASSETS/{qid}.png"
-    if os.path.exists(os.path.join(PROJECT_ROOT, gen_rel)):
-        return gen_rel
 
     return ""
 

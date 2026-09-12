@@ -27,7 +27,7 @@
 
 > What is the voltage Vout in the following circuit? (A) 0 V (B) (|VT of PMOS| + VT of NMOS) / 2 (C) Switching threshold of inverter (D) VDD
 
-![Diagram](../../08_VISUAL_ASSETS/2016/MAIN/GATE_2016_MAIN_Q28_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2016/Network_Theory/Q028.png)
 
 > **Answer:** `C`
 

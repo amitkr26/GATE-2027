@@ -27,7 +27,7 @@
 
 > For the given circuit, which one of the following is the correct state equation? (A) 1 2 4 4 4 0 2 4 0 4 i v v d i i i dt - - [] [] [ ][] [ ] = + [] [] [ ][] [ ] - - [] [ ][] [ ][] (B) 1 2 4 4 0 4 2 4 4 0 i v v d i i i dt - [] [] [ ][] [ ] = + [] [] [ ][] [ ] - - [] [ ][] [ ][] 0 9V V = 15V I V = 0.7V BE V = 3.3V z V = 3 R + + – – C E B 1 CI 1 EI + – 1kΩ 2 CI 1T 0A 1 0A BI = 2T Loop (1) Loop (2) 2 0A BI = x V 1 EI x V 1 EI 2 R 1 1k R = Ω + 2i 1i 2 Ω 1 Ω 0.25 F 0.5 H i v ] (C) 1 2 4 4 0 4 2 4 4 4 i v v d i i i dt - [] [] [ ][] [ ] = + [] [] [ ][] [ ] - - [] [ ][] [ ][] (D) 1 2 4 4 4 4 2 4 4 0 i v v d i i i dt - - [] [] [ ][] [ ] = + [] [] [ ][] [ ] - [] [ ][] [ ][]
 
-![Diagram](../../08_VISUAL_ASSETS/2020/MAIN/GATE_2020_MAIN_Q41_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2020/Control_Systems/Q041.png)
 
 > **Answer:** `77`
 

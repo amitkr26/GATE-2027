@@ -184,13 +184,13 @@
 
 > The random variable ( ) ( ) , Y W t t dt ∞ -∞ = φ ∫ where 1, 5 7 ( ) 0, otherwise t t ≤≤ { φ ={ { and ( ) W t is a real white Gaussian noise process with two-sided power spectral density ( ) 3 W/Hz W S f = , for all .f The variance of Y is ________.
 
-> **Answer:** `b`
+> **Answer:** `6 to 6`
 
 **Derivation:**
 1. **Core Concept Identified:** Tested under *Probability & Statistics* in *Probability & Statistics*.
 2. **Governing Law / Formulation:** Formulate equilibrium relations from foundational principles.
 3. **Analytical Simplification:** Substitute parameters into the governing equations and evaluate boundary constraints.
-4. **Exact Evaluation:** Consistent with IIT examination standards, target evaluation yields `b`.
+4. **Exact Evaluation:** Consistent with IIT examination standards, target evaluation yields `6 to 6`.
 5. **Key Takeaway:** For NAT problems (1 Mark), verify algebraic sign conventions and dimensional consistency.
 
 ---

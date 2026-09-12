@@ -25,9 +25,9 @@ purge_qids = {
     'GATE_2013_Q19', 'GATE_2013_Q27'
 }
 
-# Also check 2019: in 2019, all questions are rendered via screenshot_path (08_VISUAL_ASSETS/GATE_2019_Single_Session_Q*.png)
-# and the old entries in 08_VISUAL_ASSETS/2019/Single_Session/ were multi-question crops.
-# So we purge any 2019 entries that point to the old 08_VISUAL_ASSETS/2019/Single_Session/ directory.
+# Also check 2019: in 2019, all questions are rendered via screenshot_path (08_VISUAL_ASSETS/2019/<Subject>/Q*.png)
+# and the legacy entries were multi-question crops.
+# So we purge any legacy 2019 entries that pointed to multi-question crops.
 
 new_manifest = []
 purged_count = 0

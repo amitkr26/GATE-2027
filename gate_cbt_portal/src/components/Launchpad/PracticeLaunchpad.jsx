@@ -11,13 +11,10 @@ import {
   GitBranch, 
   Compass, 
   Layers, 
-  CheckCircle,
-  FileCheck,
   BookmarkCheck,
   Sparkles,
   ArrowRight,
   Search,
-  RotateCcw,
   X
 } from 'lucide-react';
 import '../../styles/launchpad.css';
@@ -50,7 +47,7 @@ export default function PracticeLaunchpad({
   const [practiceMode, setPracticeMode] = useState('study'); // 'study' | 'exam'
   const [marksFilter, setMarksFilter] = useState('ALL');
   const [typeFilter, setTypeFilter] = useState('ALL');
-  const [yearRange, setYearRange] = useState('ALL'); // 'ALL' | 'RECENT' | 'CLASSIC'
+  const [yearRange] = useState('ALL'); // 'ALL' | 'RECENT' | 'CLASSIC'
 
   // Extract all subjects and their topic structures
   const subjectMap = useMemo(() => {

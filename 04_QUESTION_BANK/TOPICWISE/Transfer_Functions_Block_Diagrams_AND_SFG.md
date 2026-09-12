@@ -26,7 +26,7 @@
 
 > The transfer function ) ( ) ( 1 2 s V s V of the circuit shown below is (A) 1 1 5.0 + + s s (B) 2 6 3 + + s s (C) 1 2 + + s s (D) 2 1 + + s s
 
-![Diagram](../../08_VISUAL_ASSETS/2013/MAIN/GATE_2013_MAIN_Q22_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2013/Control_Systems/Q022.png)
 
 > **Answer:** `D`
 
@@ -91,7 +91,7 @@
 
 > Control System The block diagram of a closed-loop control system is shown in the figure. ( ) R s , ( ) Y s , and 𝐷(𝑠) are the Laplace transforms of the time-domain signals 𝑟(𝑡), 𝑦(𝑡), and 𝑑(𝑡), respectively. Let the error signal be defined as ( ) ( ) ( ) e t r t y t = - . Assuming the reference input ( ) 0 r t = for all 𝑡, the steady-state error ( ) e ∞, due to a unit step disturbance 𝑑(𝑡), is _________ (round off to two decimal places).
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q60_CLASS_V4_LOGIC_BLOCK_DIAGRAM.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Control_Systems/Q060.png)
 
 > **Answer:** `-0.1`
 
@@ -109,7 +109,7 @@
 
 > Consider a system represented by the block diagram shown below. Which of the following signal flow graphs represent(s) this system? Choose the correct option(s). (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q56_CLASS_V4_LOGIC_BLOCK_DIAGRAM.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Control_Systems/Q056.png)
 
 > **Answer:** `B`
 

@@ -121,7 +121,7 @@
 
 > Consider two real valued signals, 𝑥𝑥(𝑡𝑡) band-limited to [− 500 Hz, 500 Hz] and 𝑦𝑦(𝑡𝑡) band-limited to [−1 kHz, 1 kHz]. For 𝑧𝑧(𝑡𝑡) = 𝑥𝑥(𝑡𝑡) ∙𝑦𝑦(𝑡𝑡), the Nyquist sampling frequency (in kHz) is ______. 5 V 5 V 5 V 5 V P Q R
 
-![Diagram](../../08_VISUAL_ASSETS/2014/MAIN/GATE_2014_MAIN_Q28_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2014/Signals_and_Systems/Q028.png)
 
 > **Answer:** `2.99 to 3.01`
 
@@ -475,7 +475,7 @@
 
 > Signals & Systems : Continuous Time Fourier Transform In the table shown below, match the signal type with its spectral characteristics. Signal type Spectral characteristics (i) Continuous, aperiodic (a) Continuous, aperiodic (ii) Continuous, periodic (b) Continuous, periodic (iii) Discrete, aperiodic (c) Discrete, aperiodic (iv) Discrete, periodic (d) Discrete, periodic (A) (i)-(a), (ii)-(b), (iii)-(c), (iv)-(d) (B) (i)-(a), (ii)-(c), (iii)-(b), (iv)-(d) (C) (i)-(d), (ii)-(b), (iii)-(c), (iv)-(a) (D) (i)-(a), (ii)-(c), (iii)-(d), (iv)-(b)
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q29_CLASS_V2_DATA_TABLE.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Signals_and_Systems/Q029.png)
 
 > **Answer:** `B`
 
@@ -541,7 +541,7 @@
 
 > Signals & Systems : Continuous Time Convolution Let 1( ) ( 1.5) ( 1.5) x t u t u t = + - - and 2( ) x t is shown in the figure below. For 1 2 ( ) ( ) ( ) y t x t x t = * , the ( ) y t dt ∞ -∞∫ is _________ (rounded off to the nearest integer).
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q58_CLASS_V4_GENERAL_FIGURE.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Signals_and_Systems/Q058.png)
 
 > **Answer:** `15`
 

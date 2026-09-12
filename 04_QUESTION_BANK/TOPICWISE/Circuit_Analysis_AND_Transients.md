@@ -9,7 +9,7 @@
 ### [GATE_2015_S1_Q19] GATE 2015 • Q.19 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q19_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q019_diagram.png)
 
 > **Answer:** `1.414`
 
@@ -25,7 +25,7 @@
 ### [GATE_2015_S1_Q20] GATE 2015 • Q.20 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q20_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q020_diagram.png)
 
 > **Answer:** `C`
 
@@ -41,7 +41,7 @@
 ### [GATE_2015_S1_Q21] GATE 2015 • Q.21 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q21_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q021_diagram.png)
 
 > **Answer:** `D`
 
@@ -57,7 +57,7 @@
 ### [GATE_2015_S1_Q22] GATE 2015 • Q.22 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q22_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q022_diagram.png)
 
 > **Answer:** `A`
 
@@ -73,7 +73,7 @@
 ### [GATE_2015_S1_Q23] GATE 2015 • Q.23 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q23_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q023_diagram.png)
 
 > **Answer:** `B`
 
@@ -89,7 +89,7 @@
 ### [GATE_2015_S1_Q24] GATE 2015 • Q.24 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q24_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q024_diagram.png)
 
 > **Answer:** `0.25`
 
@@ -105,7 +105,7 @@
 ### [GATE_2015_S1_Q25] GATE 2015 • Q.25 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_1/GATE_2015_Session_1_Q25_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S1_Q025_diagram.png)
 
 > **Answer:** `C`
 
@@ -121,7 +121,7 @@
 ### [GATE_2015_S2_Q19] GATE 2015 • Q.19 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q19_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q019_diagram.png)
 
 > **Answer:** `2.0`
 
@@ -137,7 +137,7 @@
 ### [GATE_2015_S2_Q20] GATE 2015 • Q.20 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q20_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q020_diagram.png)
 
 > **Answer:** `D`
 
@@ -153,7 +153,7 @@
 ### [GATE_2015_S2_Q21] GATE 2015 • Q.21 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q21_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q021_diagram.png)
 
 > **Answer:** `C`
 
@@ -169,7 +169,7 @@
 ### [GATE_2015_S2_Q22] GATE 2015 • Q.22 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q22_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q022_diagram.png)
 
 > **Answer:** `B`
 
@@ -185,7 +185,7 @@
 ### [GATE_2015_S2_Q23] GATE 2015 • Q.23 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q23_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q023_diagram.png)
 
 > **Answer:** `A`
 
@@ -201,7 +201,7 @@
 ### [GATE_2015_S2_Q24] GATE 2015 • Q.24 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q24_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q024_diagram.png)
 
 > **Answer:** `0.5`
 
@@ -217,7 +217,7 @@
 ### [GATE_2015_S2_Q25] GATE 2015 • Q.25 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_2/GATE_2015_Session_2_Q25_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S2_Q025_diagram.png)
 
 > **Answer:** `B`
 
@@ -233,7 +233,7 @@
 ### [GATE_2015_S3_Q19] GATE 2015 • Q.19 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q19_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q019_diagram.png)
 
 > **Answer:** `3.0`
 
@@ -249,7 +249,7 @@
 ### [GATE_2015_S3_Q20] GATE 2015 • Q.20 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q20_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q020_diagram.png)
 
 > **Answer:** `A`
 
@@ -265,7 +265,7 @@
 ### [GATE_2015_S3_Q21] GATE 2015 • Q.21 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q21_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q021_diagram.png)
 
 > **Answer:** `B`
 
@@ -281,7 +281,7 @@
 ### [GATE_2015_S3_Q22] GATE 2015 • Q.22 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q22_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q022_diagram.png)
 
 > **Answer:** `C`
 
@@ -297,7 +297,7 @@
 ### [GATE_2015_S3_Q23] GATE 2015 • Q.23 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q23_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q023_diagram.png)
 
 > **Answer:** `D`
 
@@ -313,7 +313,7 @@
 ### [GATE_2015_S3_Q24] GATE 2015 • Q.24 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/2015/Session_3/GATE_2015_Session_3_Q24_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q024_diagram.png)
 
 > **Answer:** `0.8`
 
@@ -329,7 +329,7 @@
 ### [GATE_2015_S3_Q25] GATE 2015 • Q.25 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q25.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/Network_Theory/S3_Q025.png)
 
 > **Answer:** `A`
 
@@ -345,7 +345,7 @@
 ### [GATE_2017_S1_Q19] GATE 2017 • Q.19 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q19.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q019.png)
 
 > **Answer:** `4.0`
 
@@ -361,7 +361,7 @@
 ### [GATE_2017_S1_Q20] GATE 2017 • Q.20 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q20.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q020.png)
 
 > **Answer:** `A`
 
@@ -377,7 +377,7 @@
 ### [GATE_2017_S1_Q21] GATE 2017 • Q.21 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q21.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q021.png)
 
 > **Answer:** `B`
 
@@ -393,7 +393,7 @@
 ### [GATE_2017_S1_Q22] GATE 2017 • Q.22 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q22.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q022.png)
 
 > **Answer:** `C`
 
@@ -409,7 +409,7 @@
 ### [GATE_2017_S1_Q23] GATE 2017 • Q.23 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q23.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q023.png)
 
 > **Answer:** `D`
 
@@ -425,7 +425,7 @@
 ### [GATE_2017_S1_Q24] GATE 2017 • Q.24 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q24.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q024.png)
 
 > **Answer:** `0.33`
 
@@ -441,7 +441,7 @@
 ### [GATE_2017_S1_Q25] GATE 2017 • Q.25 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q25.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S1_Q025.png)
 
 > **Answer:** `A`
 
@@ -457,7 +457,7 @@
 ### [GATE_2017_S2_Q19] GATE 2017 • Q.19 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q19.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q019.png)
 
 > **Answer:** `3.5`
 
@@ -473,7 +473,7 @@
 ### [GATE_2017_S2_Q20] GATE 2017 • Q.20 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q20.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q020.png)
 
 > **Answer:** `D`
 
@@ -489,7 +489,7 @@
 ### [GATE_2017_S2_Q21] GATE 2017 • Q.21 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q21.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q021.png)
 
 > **Answer:** `A`
 
@@ -505,7 +505,7 @@
 ### [GATE_2017_S2_Q22] GATE 2017 • Q.22 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q22.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q022.png)
 
 > **Answer:** `B`
 
@@ -521,7 +521,7 @@
 ### [GATE_2017_S2_Q23] GATE 2017 • Q.23 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q23.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q023.png)
 
 > **Answer:** `C`
 
@@ -537,7 +537,7 @@
 ### [GATE_2017_S2_Q24] GATE 2017 • Q.24 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q24.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q024.png)
 
 > **Answer:** `0.45`
 
@@ -553,7 +553,7 @@
 ### [GATE_2017_S2_Q25] GATE 2017 • Q.25 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q25.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/Network_Theory/S2_Q025.png)
 
 > **Answer:** `B`
 
@@ -569,7 +569,7 @@
 ### [GATE_2019_Q19] GATE 2019 • Q.19 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q19.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q019.png)
 
 > **Answer:** `1.732`
 
@@ -585,7 +585,7 @@
 ### [GATE_2019_Q20] GATE 2019 • Q.20 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q20.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q020.png)
 
 > **Answer:** `B`
 
@@ -601,7 +601,7 @@
 ### [GATE_2019_Q21] GATE 2019 • Q.21 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q21.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q021.png)
 
 > **Answer:** `D`
 
@@ -617,7 +617,7 @@
 ### [GATE_2019_Q22] GATE 2019 • Q.22 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q22.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q022.png)
 
 > **Answer:** `A`
 
@@ -633,7 +633,7 @@
 ### [GATE_2019_Q23] GATE 2019 • Q.23 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q23.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q023.png)
 
 > **Answer:** `C`
 
@@ -649,7 +649,7 @@
 ### [GATE_2019_Q24] GATE 2019 • Q.24 (1 Mark)
 **Type:** NAT | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q24.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q024.png)
 
 > **Answer:** `0.82`
 
@@ -665,7 +665,7 @@
 ### [GATE_2019_Q25] GATE 2019 • Q.25 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q25.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/Network_Theory/Q025.png)
 
 > **Answer:** `D`
 

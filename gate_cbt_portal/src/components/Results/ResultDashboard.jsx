@@ -1,15 +1,11 @@
 import React, { useState, useMemo } from 'react';
 import { 
   Award, 
-  CheckCircle2, 
-  XCircle, 
-  MinusCircle, 
   RotateCcw, 
   ArrowLeft, 
   Bookmark, 
   BookmarkCheck, 
   HelpCircle,
-  BarChart2,
   Printer
 } from 'lucide-react';
 import '../../styles/results.css';
@@ -29,28 +25,38 @@ export default function ResultDashboard({
   // Evaluate scores for all questions
   const evaluatedResults = useMemo(() => {
     let totalMarks = 0;
-    let maxMarks = 0;
+    const maxMarks = questions.reduce((acc, q) => acc + (q.marks || 1), 0);
     let correctCount = 0;
     let wrongCount = 0;
     let unattemptedCount = 0;
     let negMarksTotal = 0;
 
-    const items = questions.map((q, idx) => {
+    const items = [];
+    for (let idx = 0; idx < questions.length; idx++) {
+      const q = questions[idx];
       const uAns = userAnswers[idx];
       const marks = q.marks || 1;
-      maxMarks += marks;
 
       let isAttempted = false;
       let isCorrect = false;
       let scoreAwarded = 0;
 
-      if (uAns !== undefined && uAns !== null && uAns !== '') {
+      const cleanA = String(q.answer || '').replace(/[‐–—−]/g, '-').trim();
+      const isMTA = cleanA.toUpperCase() === 'MTA' || cleanA.toLowerCase().includes('marks to all');
+      const hasAnswer = uAns !== undefined && uAns !== null && uAns !== '' && (!Array.isArray(uAns) || uAns.length > 0);
+
+      if (isMTA) {
+        // Official GATE Rule: Marks to All awards full marks to all candidates
+        isAttempted = hasAnswer;
+        isCorrect = true;
+        scoreAwarded = marks;
+      } else if (hasAnswer) {
         isAttempted = true;
 
         if (q.type === 'MCQ') {
           const cleanU = String(uAns).trim().toUpperCase();
-          const cleanA = String(q.answer).trim().toUpperCase();
-          if (cleanU === cleanA) {
+          const acceptableKeys = cleanA.split(/[\s,;]+|\bor\b/i).map(x => x.trim().toUpperCase()).filter(Boolean);
+          if (cleanU === cleanA.toUpperCase() || acceptableKeys.includes(cleanU)) {
             isCorrect = true;
             scoreAwarded = marks;
           } else {
@@ -61,7 +67,7 @@ export default function ResultDashboard({
           }
         } else if (q.type === 'MSQ') {
           const uList = Array.isArray(uAns) ? uAns.map(x => String(x).trim().toUpperCase()).sort() : [];
-          const aList = String(q.answer).split(/[,; ]+/).map(x => x.trim().toUpperCase()).sort();
+          const aList = cleanA.split(/[,; ]+/).map(x => x.trim().toUpperCase()).sort();
           if (uList.length > 0 && uList.join('') === aList.join('')) {
             isCorrect = true;
             scoreAwarded = marks;
@@ -70,19 +76,31 @@ export default function ResultDashboard({
             scoreAwarded = 0; // No negative for MSQ
           }
         } else if (q.type === 'NAT') {
-          const uNum = parseFloat(String(uAns).trim());
-          const aStr = String(q.answer).trim();
+          const cleanU = String(uAns).replace(/[‐–—−]/g, '-').trim();
+          const uNum = parseFloat(cleanU);
           
           let matched = false;
-          if (aStr.includes('to')) {
-            const [low, high] = aStr.split('to').map(x => parseFloat(x.trim()));
-            if (!isNaN(uNum) && !isNaN(low) && !isNaN(high) && uNum >= low && uNum <= high) {
-              matched = true;
-            }
-          } else {
-            const exactA = parseFloat(aStr);
-            if (!isNaN(uNum) && !isNaN(exactA) && Math.abs(uNum - exactA) < 0.05) {
-              matched = true;
+          if (!isNaN(uNum)) {
+            const subRanges = cleanA.split(';').map(s => s.trim()).filter(Boolean);
+            for (const sub of subRanges) {
+              if (sub.includes('to') || sub.includes(':')) {
+                const delimiter = sub.includes('to') ? 'to' : ':';
+                const [low, high] = sub.split(delimiter).map(x => parseFloat(x.trim()));
+                if (!isNaN(low) && !isNaN(high)) {
+                  const minVal = Math.min(low, high);
+                  const maxVal = Math.max(low, high);
+                  if (uNum >= minVal - 0.001 && uNum <= maxVal + 0.001) {
+                    matched = true;
+                    break;
+                  }
+                }
+              } else {
+                const exactA = parseFloat(sub);
+                if (!isNaN(exactA) && Math.abs(uNum - exactA) < 0.05) {
+                  matched = true;
+                  break;
+                }
+              }
             }
           }
 
@@ -102,11 +120,13 @@ export default function ResultDashboard({
       if (isAttempted) {
         if (isCorrect) correctCount++;
         else wrongCount++;
+      } else if (isMTA) {
+        correctCount++;
       }
 
       totalMarks += scoreAwarded;
 
-      return {
+      items.push({
         ...q,
         originalIndex: idx,
         userAnswer: uAns,
@@ -114,8 +134,8 @@ export default function ResultDashboard({
         isCorrect,
         scoreAwarded,
         state: questionStates[idx]
-      };
-    });
+      });
+    }
 
     const accuracy = (correctCount + wrongCount) > 0 
       ? Math.round((correctCount / (correctCount + wrongCount)) * 100) 

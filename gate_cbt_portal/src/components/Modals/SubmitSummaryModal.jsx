@@ -1,7 +1,7 @@
 import React from 'react';
 import { X, AlertCircle } from 'lucide-react';
 
-export default function SubmitSummaryModal({ isOpen, onClose, onConfirm, summary, isStudyMode }) {
+export default function SubmitSummaryModal({ isOpen, onClose, onConfirm, summary, _isStudyMode }) {
   if (!isOpen) return null;
 
   return (

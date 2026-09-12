@@ -170,7 +170,7 @@
 
 > Digital Electronics : Logic Gates [ ] Y 10 Ω + – 1 V 1I + – 2 V 2I I +– 1 V 1 L Z I = ] For the circuit shown below, the propagation delay of each NAND gate is 1 ns. The critical path delay, in ns, is _______ (rounded off to the nearest integer).
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q34_CLASS_V4_CIRCUIT_SCHEMATIC.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Digital_Circuits/Q034.png)
 
 > **Answer:** `2`
 

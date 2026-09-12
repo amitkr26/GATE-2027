@@ -7,54 +7,14 @@
 
 ### Question 1 (`GA-GEN-021`)
 
-**Year:** GATE 2013 | **Session:** Main | **Type:** MCQ | **Marks:** 1 | **Topic:** Boolean Algebra & K-Maps
+**Year:** GATE 2013 | **Session:** Main | **Type:** MCQ | **Marks:** 1 | **Topic:** Combinational & Sequential Circuits
 
 **Problem Statement:**
 
-– Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks 
-questions include two pairs of common data questions and two pairs of linked answer questions. The 
-answer to the second question of the linked answer questions depends on the answer to the first 
-question of the pair. If the first question in the linked pair is wrongly answered or is not attempted, 
-then the answer to the second question in the pair will not be evaluated. 
-8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks. 
-Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each. 
-9. Questions not attempted will result in zero mark and wrong answers will result in NEGATIVE 
-marks.  For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks 
-questions, ⅔ mark will be deducted for each wrong answer.  However, in the case of the linked 
-answer question pair, there will be negative marks only for wrong answer to the first question and no 
-negative marks for wrong answer to the second question.  
-10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall. 
-11. Rough work can be done on the Question Booklet itself. Blank pages are provided at the end of the 
-Question Booklet for rough work. 
-12. Before the start of the examination, write your name and registration number in the space provided 
-below using a black ink ballpoint pen. 
-Name 
- 
- 
-Registration Number 
-EC
- 
- 
- 
- 
- 
- 
- 
- 
- 
-A
+A bulb in a staircase has two switches, one switch being at the ground floor and the other one at the first floor. The bulb can be turned ON and also can be turned OFF by any one of the switches irrespective of the state of the other switch. The logic of switching of the bulb resembles:
 
-2013                                                                                                                             ELECTRONICS & COMMN. ENGG.  -  EC                    
- 
-EC-A 
-2/24
-Q.1 to Q.25 carry one mark each. 
-Q.1
-A bulb in a staircase has two switches, one switch being at the ground floor and the other one at the 
-first floor. The bulb can be turned ON and also can be turned OFF by any one of the switches 
-irrespective of the state of the other switch. The logic of switching of the bulb resembles 
-(A) an AND gate
-(B) an OR gate
+(A) an AND gate  
+(B) an OR gate  
 (C) an XOR gate  
 (D) a NAND gate
 

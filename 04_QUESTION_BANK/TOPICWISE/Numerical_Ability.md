@@ -299,7 +299,7 @@
 
 > Choose the most appropriate word from the options given below to complete the following sentence: The principal presented the chief guest with a _______ as token of appreciation. (A) momento (B) memento (C) momentum (D) moment
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q1.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q001.png)
 
 > **Answer:** `B`
 
@@ -315,7 +315,7 @@
 ### [GATE_2015_S1_Q2] GATE 2015 • Q.2 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q2.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q002.png)
 
 > **Answer:** `B`
 
@@ -331,7 +331,7 @@
 ### [GATE_2015_S1_Q3] GATE 2015 • Q.3 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q3.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q003.png)
 
 > **Answer:** `A`
 
@@ -347,7 +347,7 @@
 ### [GATE_2015_S1_Q4] GATE 2015 • Q.4 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q4.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q004.png)
 
 > **Answer:** `D`
 
@@ -363,7 +363,7 @@
 ### [GATE_2015_S1_Q5] GATE 2015 • Q.5 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q5.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q005.png)
 
 > **Answer:** `B`
 
@@ -379,7 +379,7 @@
 ### [GATE_2015_S1_Q6] GATE 2015 • Q.6 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q6.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q006.png)
 
 > **Answer:** `C`
 
@@ -395,7 +395,7 @@
 ### [GATE_2015_S1_Q7] GATE 2015 • Q.7 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q7.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q007.png)
 
 > **Answer:** `A`
 
@@ -411,7 +411,7 @@
 ### [GATE_2015_S1_Q8] GATE 2015 • Q.8 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q8.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q008.png)
 
 > **Answer:** `D`
 
@@ -427,7 +427,7 @@
 ### [GATE_2015_S1_Q9] GATE 2015 • Q.9 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q9.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q009.png)
 
 > **Answer:** `B`
 
@@ -443,7 +443,7 @@
 ### [GATE_2015_S1_Q10] GATE 2015 • Q.10 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S1_Q10.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S1_Q010.png)
 
 > **Answer:** `A`
 
@@ -459,7 +459,7 @@
 ### [GATE_2015_S2_Q1] GATE 2015 • Q.1 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q1.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q001.png)
 
 > **Answer:** `B`
 
@@ -475,7 +475,7 @@
 ### [GATE_2015_S2_Q2] GATE 2015 • Q.2 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q2.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q002.png)
 
 > **Answer:** `A`
 
@@ -491,7 +491,7 @@
 ### [GATE_2015_S2_Q3] GATE 2015 • Q.3 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q3.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q003.png)
 
 > **Answer:** `C`
 
@@ -507,7 +507,7 @@
 ### [GATE_2015_S2_Q4] GATE 2015 • Q.4 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q4.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q004.png)
 
 > **Answer:** `D`
 
@@ -523,7 +523,7 @@
 ### [GATE_2015_S2_Q5] GATE 2015 • Q.5 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q5.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q005.png)
 
 > **Answer:** `A`
 
@@ -539,7 +539,7 @@
 ### [GATE_2015_S2_Q6] GATE 2015 • Q.6 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q6.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q006.png)
 
 > **Answer:** `B`
 
@@ -555,7 +555,7 @@
 ### [GATE_2015_S2_Q7] GATE 2015 • Q.7 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q7.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q007.png)
 
 > **Answer:** `D`
 
@@ -571,7 +571,7 @@
 ### [GATE_2015_S2_Q8] GATE 2015 • Q.8 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q8.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q008.png)
 
 > **Answer:** `C`
 
@@ -587,7 +587,7 @@
 ### [GATE_2015_S2_Q9] GATE 2015 • Q.9 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q9.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q009.png)
 
 > **Answer:** `A`
 
@@ -603,7 +603,7 @@
 ### [GATE_2015_S2_Q10] GATE 2015 • Q.10 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S2_Q10.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S2_Q010.png)
 
 > **Answer:** `B`
 
@@ -619,7 +619,7 @@
 ### [GATE_2015_S3_Q1] GATE 2015 • Q.1 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q1.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q001.png)
 
 > **Answer:** `B`
 
@@ -635,7 +635,7 @@
 ### [GATE_2015_S3_Q2] GATE 2015 • Q.2 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q2.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q002.png)
 
 > **Answer:** `D`
 
@@ -651,7 +651,7 @@
 ### [GATE_2015_S3_Q3] GATE 2015 • Q.3 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q3.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q003.png)
 
 > **Answer:** `B`
 
@@ -667,7 +667,7 @@
 ### [GATE_2015_S3_Q4] GATE 2015 • Q.4 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q4.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q004.png)
 
 > **Answer:** `C`
 
@@ -683,7 +683,7 @@
 ### [GATE_2015_S3_Q5] GATE 2015 • Q.5 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q5.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q005.png)
 
 > **Answer:** `C`
 
@@ -699,7 +699,7 @@
 ### [GATE_2015_S3_Q6] GATE 2015 • Q.6 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q6.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q006.png)
 
 > **Answer:** `A`
 
@@ -715,7 +715,7 @@
 ### [GATE_2015_S3_Q7] GATE 2015 • Q.7 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q7.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q007.png)
 
 > **Answer:** `B`
 
@@ -731,7 +731,7 @@
 ### [GATE_2015_S3_Q8] GATE 2015 • Q.8 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q8.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q008.png)
 
 > **Answer:** `D`
 
@@ -747,7 +747,7 @@
 ### [GATE_2015_S3_Q9] GATE 2015 • Q.9 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q9.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q009.png)
 
 > **Answer:** `C`
 
@@ -763,7 +763,7 @@
 ### [GATE_2015_S3_Q10] GATE 2015 • Q.10 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2015_S3_Q10.png)
+![Diagram](../../08_VISUAL_ASSETS/2015/General_Aptitude/S3_Q010.png)
 
 > **Answer:** `A`
 
@@ -891,7 +891,7 @@
 ### [GATE_2017_S1_Q1] GATE 2017 • Q.1 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q1.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q001.png)
 
 > **Answer:** `A`
 
@@ -907,7 +907,7 @@
 ### [GATE_2017_S1_Q2] GATE 2017 • Q.2 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q2.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q002.png)
 
 > **Answer:** `C`
 
@@ -923,7 +923,7 @@
 ### [GATE_2017_S1_Q3] GATE 2017 • Q.3 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q3.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q003.png)
 
 > **Answer:** `B`
 
@@ -939,7 +939,7 @@
 ### [GATE_2017_S1_Q4] GATE 2017 • Q.4 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q4.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q004.png)
 
 > **Answer:** `D`
 
@@ -955,7 +955,7 @@
 ### [GATE_2017_S1_Q5] GATE 2017 • Q.5 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q5.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q005.png)
 
 > **Answer:** `C`
 
@@ -971,7 +971,7 @@
 ### [GATE_2017_S1_Q6] GATE 2017 • Q.6 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q6.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q006.png)
 
 > **Answer:** `B`
 
@@ -987,7 +987,7 @@
 ### [GATE_2017_S1_Q7] GATE 2017 • Q.7 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q7.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q007.png)
 
 > **Answer:** `A`
 
@@ -1003,7 +1003,7 @@
 ### [GATE_2017_S1_Q8] GATE 2017 • Q.8 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q8.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q008.png)
 
 > **Answer:** `D`
 
@@ -1019,7 +1019,7 @@
 ### [GATE_2017_S1_Q9] GATE 2017 • Q.9 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q9.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q009.png)
 
 > **Answer:** `B`
 
@@ -1035,7 +1035,7 @@
 ### [GATE_2017_S1_Q10] GATE 2017 • Q.10 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S1_Q10.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S1_Q010.png)
 
 > **Answer:** `A`
 
@@ -1051,7 +1051,7 @@
 ### [GATE_2017_S2_Q1] GATE 2017 • Q.1 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q1.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q001.png)
 
 > **Answer:** `C`
 
@@ -1067,7 +1067,7 @@
 ### [GATE_2017_S2_Q2] GATE 2017 • Q.2 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q2.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q002.png)
 
 > **Answer:** `B`
 
@@ -1083,7 +1083,7 @@
 ### [GATE_2017_S2_Q3] GATE 2017 • Q.3 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q3.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q003.png)
 
 > **Answer:** `D`
 
@@ -1099,7 +1099,7 @@
 ### [GATE_2017_S2_Q4] GATE 2017 • Q.4 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q4.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q004.png)
 
 > **Answer:** `A`
 
@@ -1115,7 +1115,7 @@
 ### [GATE_2017_S2_Q5] GATE 2017 • Q.5 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q5.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q005.png)
 
 > **Answer:** `B`
 
@@ -1131,7 +1131,7 @@
 ### [GATE_2017_S2_Q6] GATE 2017 • Q.6 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q6.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q006.png)
 
 > **Answer:** `C`
 
@@ -1147,7 +1147,7 @@
 ### [GATE_2017_S2_Q7] GATE 2017 • Q.7 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q7.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q007.png)
 
 > **Answer:** `A`
 
@@ -1163,7 +1163,7 @@
 ### [GATE_2017_S2_Q8] GATE 2017 • Q.8 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q8.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q008.png)
 
 > **Answer:** `D`
 
@@ -1179,7 +1179,7 @@
 ### [GATE_2017_S2_Q9] GATE 2017 • Q.9 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q9.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q009.png)
 
 > **Answer:** `B`
 
@@ -1195,7 +1195,7 @@
 ### [GATE_2017_S2_Q10] GATE 2017 • Q.10 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2017_S2_Q10.png)
+![Diagram](../../08_VISUAL_ASSETS/2017/General_Aptitude/S2_Q010.png)
 
 > **Answer:** `C`
 
@@ -1341,7 +1341,7 @@
 
 > The strategies that the company ______ to sell its products _______ house-to-house marketing. (A) use, includes (B) uses, include (C) used, includes (D) uses, including
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q1.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q001.png)
 
 > **Answer:** `B`
 
@@ -1357,7 +1357,7 @@
 ### [GATE_2019_Q2] GATE 2019 • Q.2 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q2.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q002.png)
 
 > **Answer:** `A`
 
@@ -1373,7 +1373,7 @@
 ### [GATE_2019_Q3] GATE 2019 • Q.3 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q3.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q003.png)
 
 > **Answer:** `C`
 
@@ -1389,7 +1389,7 @@
 ### [GATE_2019_Q4] GATE 2019 • Q.4 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q4.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q004.png)
 
 > **Answer:** `B`
 
@@ -1405,7 +1405,7 @@
 ### [GATE_2019_Q5] GATE 2019 • Q.5 (1 Mark)
 **Type:** MCQ | **Difficulty:** MODERATE
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q5.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q005.png)
 
 > **Answer:** `A`
 
@@ -1421,7 +1421,7 @@
 ### [GATE_2019_Q6] GATE 2019 • Q.6 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q6.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q006.png)
 
 > **Answer:** `D`
 
@@ -1437,7 +1437,7 @@
 ### [GATE_2019_Q7] GATE 2019 • Q.7 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q7.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q007.png)
 
 > **Answer:** `B`
 
@@ -1453,7 +1453,7 @@
 ### [GATE_2019_Q8] GATE 2019 • Q.8 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q8.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q008.png)
 
 > **Answer:** `C`
 
@@ -1469,7 +1469,7 @@
 ### [GATE_2019_Q9] GATE 2019 • Q.9 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q9.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q009.png)
 
 > **Answer:** `D`
 
@@ -1485,7 +1485,7 @@
 ### [GATE_2019_Q10] GATE 2019 • Q.10 (2 Mark)
 **Type:** MCQ | **Difficulty:** CHALLENGING
 
-![Diagram](../../08_VISUAL_ASSETS/GATE_2019_Single_Session_Q10.png)
+![Diagram](../../08_VISUAL_ASSETS/2019/General_Aptitude/Q010.png)
 
 > **Answer:** `A`
 
@@ -1871,7 +1871,7 @@
 
 > General Aptitude : Numerical Ability Which one of the following options represents the given graph? M C L B D I J A K F G f x ( ) 0 x ] (A) 2 ( ) 2 x f x x - = (B) ( ) 2 x f x x - = (C) ( ) 2 x f x x - = (D) ( ) 2 x f x x - =
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q07_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/General_Aptitude/Q007.png)
 
 > **Answer:** `A`
 
@@ -2001,7 +2001,7 @@
 
 > Identify the option that has the most appropriate sequence such that a coherent paragraph is formed : P. Over time, such adaptations lead to significant evolutionary changes with the potential to shape the development of new species. Q. In natural world, organisms constantly adapt to their environments in response to challenges and opportunities. ( ) f x (0,1) (0, 1) - x ( ) f x (0,1) (0, 1) - x ( ) f x (1,0) ( 1,0) - x ( ) f x (1,0) (0, 1) - x ] R. This process of adaptation is driven by the principle of natural selection, where favorable traits increase an organism's chances of survival and reproduction. S. As environments change, organisms that can adapt their behavior, structure and physiology to such changes are more likely to survive. (A) P Q R S → → → (B) Q S R P →→ → (C) R S Q P →→ → (D) S P R Q → → →
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q06_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/General_Aptitude/Q006.png)
 
 > **Answer:** `B`
 

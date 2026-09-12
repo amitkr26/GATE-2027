@@ -550,7 +550,7 @@
 
 > Mathematics The bar graph shows the frequency of the number of wickets taken in a match by a bowler in her career. For example, in 17 of her matches, the bowler has taken 5 wickets each. The median number of wickets taken by the bowler in a match is __________ (rounded off to one decimal place). Number of wickets in a match
 
-![Diagram](../../08_VISUAL_ASSETS/2022/MAIN/GATE_2022_MAIN_Q31_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2022/Communications/Q031.png)
 
 > **Answer:** `4`
 
@@ -664,7 +664,7 @@
 
 > Communication Systems : Baseband Transmission Let 1( ) x t and 2( ) x t are two band limited signal having bandwidth 3 4π 10 B = × rad/sec each. In the figure below, the Nyquist sampling frequency, in rad/sec, required to sample y(t) is (A) 3 20π 10 × (B) 3 40π 10 × (C) 3 8π 10 × (D) 3 32π 10 ×
 
-![Diagram](../../08_VISUAL_ASSETS/2023/MAIN/GATE_2023_MAIN_Q50_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2023/Communications/Q050.png)
 
 > **Answer:** `D`
 
@@ -810,7 +810,7 @@
 
 > Consider an additive white Gaussian noise (AWGN) channel with bandwidth W and noise power spectral density 0 . 2 N Let av P denote the average transmit power constraint. Which one of the following plots illustrates the dependence of the channel capacity C on the bandwidth W (keeping av P and 0 N fixed)? (A) (B) (C) (D)
 
-![Diagram](../../08_VISUAL_ASSETS/2025/MAIN/GATE_2025_MAIN_Q15_CLASS_V5_COMPLEX_GRAPH.png)
+![Diagram](../../08_VISUAL_ASSETS/2025/Communications/Q015.png)
 
 > **Answer:** `A`
 
