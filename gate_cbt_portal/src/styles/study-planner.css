@@ -1,0 +1,33 @@
+.planner-root{max-width:1200px;margin:0 auto 50px;color:#203951}
+.planner-head h2{color:#173154;font-size:26px;font-weight:800;margin:5px 0 9px}
+.planner-head>p{display:flex;gap:8px;align-items:center;color:#2b699f;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.planner-head>span,.planner-section-title p{color:#60758a;font-size:13px;line-height:1.7}
+.planner-warning{background:#fff8e7;border:1px solid #ead19a;border-radius:9px;display:flex;gap:10px;align-items:flex-start;padding:15px;margin:22px 0;color:#785c28;font-size:13px;line-height:1.6}
+.planner-warning svg{flex-shrink:0}
+.planner-tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.planner-tools>div,.planner-tools label{border-radius:10px;border:1px solid #d9e4ed;background:#fff;padding:15px;display:flex;flex-direction:column;gap:7px;font-size:12px;color:#61758a}
+.planner-tools select,.planner-toolbar select{background:white;color:#274765;border:1px solid #bfcedc;border-radius:6px;padding:9px;width:100%;font-size:13px}
+.planner-tools strong{font-weight:800;font-size:23px;color:#174b76}
+.planner-tools small{font-size:12px}
+.planner-progress{height:10px;background:#e5edf5;border-radius:7px;overflow:hidden;margin-bottom:23px}.planner-progress>div{height:100%;background:#2a9679;border-radius:7px}
+.planner-phase-section,.planner-subject{border:1px solid #d9e4ed;background:#fff;border-radius:10px;padding:20px;margin-bottom:16px}
+.planner-phase-section h3,.planner-section-title h3{color:#173154;font-size:18px;margin:0 0 15px}.planner-phase-section h3{display:flex;gap:9px;align-items:center}
+.planner-phases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.planner-phases>div{border:1px solid #e0e8f0;border-radius:8px;padding:13px;background:#f8fbfe}
+.planner-phases strong{font-size:13px;display:block;color:#244c71}.planner-phases span{font-size:12px;font-weight:700;color:#167f76;display:block;margin:7px 0}.planner-phases p{font-size:12px;color:#58718a;line-height:1.55}
+.planner-section-title{margin:28px 0 16px}
+.planner-toolbar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.planner-toolbar label{font-size:12px;font-weight:700;color:#60758a}.planner-toolbar>label:first-child{flex:1;min-width:215px}.planner-toolbar .planner-check{display:flex;gap:6px;align-items:center}
+.planner-toolbar button{padding:9px 12px;border:1px solid #cbd8e6;background:#fff;border-radius:6px;color:#52708d;font-size:12px;cursor:pointer}
+.planner-subject-heading{display:flex;justify-content:space-between;gap:14px;align-items:center;border-bottom:1px solid #e7edf3;padding-bottom:13px;margin-bottom:13px}
+.planner-subject-heading span{font-size:10px;font-weight:800;color:#3579af;letter-spacing:.07em}.planner-subject-heading h4{font-size:17px;color:#183b61;margin-top:4px}
+.planner-subject-heading small{font-size:11px;color:#76889b;line-height:1.5;max-width:280px;text-align:right}
+.planner-topic{display:flex;align-items:center;gap:10px;padding:11px 4px;border-bottom:1px solid #eff3f7}
+.planner-topic:last-child{border-bottom:0}
+.planner-checkbutton{border:0;background:transparent;padding:4px;color:#a4b6c6;cursor:pointer}
+.planner-done .planner-checkbutton{color:#23936f}.planner-done strong{text-decoration:line-through;color:#91a0ad!important}
+.planner-topic>div{flex:1;min-width:0}.planner-topic strong{display:block;font-size:13px;color:#243e5a}.planner-topic small{display:block;font-size:11px;color:#778da1;margin-top:3px}
+.planner-practice{display:flex;align-items:center;gap:5px;border:1px solid #c5d8e8;background:#eef7ff;border-radius:6px;color:#26699e;font-size:12px;font-weight:700;padding:7px 11px;cursor:pointer}
+.planner-all-done{font-size:12px;color:#268269}.planner-footer{color:#58718a;background:#edf5fb;border:1px solid #d1e3f1;border-radius:8px;padding:15px;font-size:13px;line-height:1.6;margin-top:24px}
+@media(max-width:850px){.planner-tools{grid-template-columns:repeat(2,minmax(0,1fr))}.planner-phases{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.planner-head h2{font-size:21px}.planner-phase-section,.planner-subject{padding:13px}.planner-phases{grid-template-columns:1fr}.planner-subject-heading{flex-direction:column;align-items:flex-start}.planner-subject-heading small{text-align:left}.planner-topic{gap:4px}.planner-practice{padding:7px}}
