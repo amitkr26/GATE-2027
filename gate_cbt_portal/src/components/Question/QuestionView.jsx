@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import NatKeypad from './NatKeypad';
+import { hasReliableWorkedSolution, answerKeyLabel } from '../../contentQuality.js';
 import { CheckCircle2, Bookmark, BookmarkCheck, HelpCircle, FileText } from 'lucide-react';
 
 export default function QuestionView({
@@ -93,7 +94,7 @@ export default function QuestionView({
         {isBoilerplateText ? (
           <div className="cbt-q-card-banner">
             <FileText size={16} />
-            <span>Official Examination Question Card — Please refer to the document card below for full problem statement, circuit diagrams, and options.</span>
+            <span>Source image card: inspect the displayed document for the complete statement, mathematical notation, diagrams and options.</span>
           </div>
         ) : (
           <div className="cbt-q-text">
@@ -181,8 +182,7 @@ export default function QuestionView({
                   <label 
                     key={opt.key}
                     className={`cbt-option-item ${isSelected ? 'selected' : ''}`}
-                    onClick={() => onAnswerChange(opt.key)}
-                  >
+                     >
                     <input 
                       type="radio"
                       name={`question_${question.id}`}
@@ -215,10 +215,7 @@ export default function QuestionView({
                   <label 
                     key={opt.key}
                     className={`cbt-option-item ${isSelected ? 'selected' : ''}`}
-                    onClick={(e) => {
-                      e.preventDefault();
-                      handleMsqToggle(opt.key);
-                    }}
+                    
                   >
                     <input 
                       type="checkbox"
@@ -253,18 +250,18 @@ export default function QuestionView({
               style={{ display: 'flex', alignItems: 'center', gap: '6px' }}
             >
               <HelpCircle size={16} />
-              <span>{showSolution ? 'Hide Solution' : 'Check Verified Solution & Derivation'}</span>
+              <span>{showSolution ? 'Hide Solution' : 'View supplied answer / available explanation'}</span>
             </button>
 
             {showSolution && (
               <div className="cbt-study-sol-box">
                 <div className="cbt-sol-header">
                   <CheckCircle2 size={18} color="#2f855a" />
-                  <span>Official Answer Key: {question.answer}</span>
+                  <span>{answerKeyLabel}: {question.answer}</span>
                 </div>
                 <div className="cbt-sol-body">
-                  <strong>Step-by-Step Analytical Derivation:</strong>
-                  <div style={{ marginTop: '6px' }}>{question.solution}</div>
+                  <strong>{hasReliableWorkedSolution(question.solution) ? 'Available explanation (not independently certified):' : 'Worked explanation pending source verification'}</strong>
+                  <div style={{ marginTop: '6px' }}>{hasReliableWorkedSolution(question.solution) ? question.solution : 'No question-specific verified derivation is currently available. Check the original PDF, formula and official answer key before relying on this response.'}</div>
                 </div>
               </div>
             )}
