@@ -18,6 +18,7 @@ import {
   X
 } from 'lucide-react';
 import '../../styles/launchpad.css';
+import { fullMock, shuffle } from '../../examIntegrity.js';
 
 // Subject icon mapping
 const SUBJECT_ICONS = {
@@ -112,8 +113,7 @@ export default function PracticeLaunchpad({
 
   // Launch test handler
   const handleLaunchConfiguredTest = () => {
-    let pool = [...filteredQuestions];
-    pool.sort(() => Math.random() - 0.5);
+    const pool = shuffle(filteredQuestions);
     const count = questionCount === 'ALL' ? pool.length : Math.min(parseInt(questionCount), pool.length);
     const selectedPool = pool.slice(0, count);
 
@@ -137,12 +137,11 @@ export default function PracticeLaunchpad({
 
   // Launch Full 65-Q Mock
   const handleLaunchFullMock = () => {
-    const aptQs = allQuestions.filter(q => q.subject === 'General Aptitude').sort(() => Math.random() - 0.5).slice(0, 10);
-    const techQs = allQuestions.filter(q => q.subject !== 'General Aptitude').sort(() => Math.random() - 0.5).slice(0, 55);
-    const fullPool = [...aptQs, ...techQs];
+    const fullPool = fullMock(allQuestions);
+    if (!fullPool) { window.alert('Not enough validated questions to generate a 100-mark mock. Use topic practice instead.'); return; }
 
     onStartTest({
-      title: "GATE ECE 2027 Full Official Mock Test",
+      title: "GATE ECE 2027 Full Practice Mock",
       paperName: "Electronics and Communication Engineering (EC) - 65 Qs / 100 Marks",
       questions: fullPool,
       isStudyMode: false,
@@ -157,10 +156,15 @@ export default function PracticeLaunchpad({
       .filter(q => q.year === year)
       .sort((a, b) => a.qn - b.qn);
 
+    const sessions = [...new Set(yearQs.map(q=>q.session || 'Unspecified'))];
+    const session = sessions.length === 1 ? sessions[0] : window.prompt('Select session: ' + sessions.join(', '), sessions[0]);
+    if (!sessions.includes(session)) return;
+    const selected = yearQs.filter(q=>(q.session || 'Unspecified')===session);
+    if (!selected.length) return;
     onStartTest({
-      title: `Official GATE ${year} EC Question Paper`,
+      title: `GATE ${year} ${session} — available verified-format questions (partial practice)`,
       paperName: `GATE ${year} Electronics and Communication Engineering`,
-      questions: yearQs,
+      questions: selected,
       isStudyMode: false,
       isUntimed: false,
       durationMinutes: 180
