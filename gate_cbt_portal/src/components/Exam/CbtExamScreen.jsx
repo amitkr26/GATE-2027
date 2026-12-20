@@ -121,10 +121,18 @@ export default function CbtExamScreen({
 
   // Answer change handler
   const handleAnswerChange = useCallback((val) => {
-    setUserAnswers(prev => ({
-      ...prev,
-      [currentIndex]: val
-    }));
+    const filled = val !== undefined && val !== null && val !== '' && (!Array.isArray(val) || val.length > 0);
+    setUserAnswers(prev => {
+      const next = { ...prev, [currentIndex]: val };
+      userAnswersRef.current = next; // Ensure immediate submit captures the latest response.
+      return next;
+    });
+    setQuestionStates(prev => {
+      const marked = ['marked', 'answered-marked'].includes(prev[currentIndex]);
+      const next = { ...prev, [currentIndex]: marked ? (filled ? 'answered-marked' : 'marked') : (filled ? 'answered' : 'not-answered') };
+      questionStatesRef.current = next;
+      return next;
+    });
   }, [currentIndex]);
 
   // 1. Save & Next action
@@ -144,13 +152,15 @@ export default function CbtExamScreen({
     setUserAnswers(prev => {
       const updated = { ...prev };
       delete updated[currentIndex];
+      userAnswersRef.current = updated;
       return updated;
     });
 
-    setQuestionStates(prev => ({
-      ...prev,
-      [currentIndex]: 'not-answered'
-    }));
+    setQuestionStates(prev => {
+      const next = { ...prev, [currentIndex]: 'not-answered' };
+      questionStatesRef.current = next;
+      return next;
+    });
   }, [currentIndex]);
 
   // 3. Mark for Review & Next action
@@ -181,7 +191,7 @@ export default function CbtExamScreen({
   // Keyboard Shortcuts for Rapid Practice
   useEffect(() => {
     const handleKeyDown = (e) => {
-      if (e.target.tagName === 'INPUT' || isSubmitModalOpen || isInstructionsOpen || isPaperOpen) {
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target?.tagName) || e.ctrlKey || e.metaKey || e.altKey || isSubmitModalOpen || isInstructionsOpen || isPaperOpen || isCalcOpen) {
         return;
       }
       const k = e.key.toUpperCase();
