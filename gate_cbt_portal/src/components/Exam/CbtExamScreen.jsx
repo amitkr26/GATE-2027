@@ -11,6 +11,8 @@ import SubmitSummaryModal from '../Modals/SubmitSummaryModal';
 
 export default function CbtExamScreen({
   config,
+  initialProgress,
+  onPersist,
   onCompleteTest,
   onExitTest,
   bookmarks = [],
@@ -19,9 +21,10 @@ export default function CbtExamScreen({
   const { title, paperName, questions, isStudyMode, isUntimed, durationMinutes } = config;
 
   // Question navigation & answers state
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [userAnswers, setUserAnswers] = useState({});
+  const [currentIndex, setCurrentIndex] = useState(() => Math.max(0, Math.min(questions.length-1, initialProgress?.currentIndex || 0)));
+  const [userAnswers, setUserAnswers] = useState(initialProgress?.userAnswers || {});
   const [questionStates, setQuestionStates] = useState(() => {
+    if(initialProgress?.questionStates) return initialProgress.questionStates;
     const init = {};
     questions.forEach((_, idx) => {
       init[idx] = idx === 0 ? 'not-answered' : 'not-visited';
@@ -43,7 +46,10 @@ export default function CbtExamScreen({
     return isUntimed ? 0 : (durationMinutes || 60) * 60;
   }, [isUntimed, durationMinutes]);
 
-  const [timeLeft, setTimeLeft] = useState(totalSeconds);
+  const [deadline] = useState(() => config.deadline || Date.now() + totalSeconds*1000);
+  const [timeLeft, setTimeLeft] = useState(() => isUntimed ? 0 : Math.max(0, Math.ceil((deadline-Date.now())/1000)));
+  const submitted = useRef(false);
+  useEffect(() => {if(!submitted.current) onPersist?.({currentIndex,userAnswers,questionStates});}, [currentIndex,userAnswers,questionStates,onPersist]);
 
   // Synchronized refs to avoid stale closure state-loss during auto-submit
   const userAnswersRef = useRef(userAnswers);
@@ -63,6 +69,8 @@ export default function CbtExamScreen({
   }, [timeLeft]);
 
   const doSubmit = useCallback(() => {
+    if(submitted.current) return;
+    submitted.current = true;
     setIsSubmitModalOpen(false);
     onCompleteTest({
       title,
@@ -81,18 +89,16 @@ export default function CbtExamScreen({
   // Countdown timer effect with zero stale-state capture
   useEffect(() => {
     if (isUntimed) return;
-    const timer = setInterval(() => {
-      setTimeLeft(prev => {
-        if (prev <= 1) {
-          clearInterval(timer);
-          doSubmitRef.current();
-          return 0;
-        }
-        return prev - 1;
-      });
-    }, 1000);
+    const tick = () => {
+      const remaining = Math.max(0, Math.ceil((deadline-Date.now())/1000));
+      timeLeftRef.current = remaining;
+      setTimeLeft(remaining);
+      if (remaining === 0) doSubmitRef.current();
+    };
+    tick();
+    const timer = setInterval(tick, 1000);
     return () => clearInterval(timer);
-  }, [isUntimed]);
+  }, [isUntimed, deadline]);
 
   // Current question data
   const currentQuestion = questions[currentIndex];
