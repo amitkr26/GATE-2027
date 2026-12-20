@@ -22,6 +22,7 @@ import '../../styles/launchpad.css';
 import { fullMock, shuffle } from '../../examIntegrity.js';
 import CoverageAnalytics from '../Insights/CoverageAnalytics.jsx';
 import QuestionLibrary from '../Library/QuestionLibrary.jsx';
+import StudyPlanner from '../Study/StudyPlanner.jsx';
 
 // Subject icon mapping
 const SUBJECT_ICONS = {
@@ -245,6 +246,9 @@ export default function PracticeLaunchpad({
           >
             <Award size={16} /> Full 65-Q CBT Mocks
           </button>
+          <button type="button" className={`launch-tab-btn ${activeTab === 'study' ? 'active' : ''}`} onClick={() => setActiveTab('study')}>
+            <BookOpen size={16} /> Study Planner
+          </button>
           <button type="button" className={`launch-tab-btn ${activeTab === 'library' ? 'active' : ''}`} onClick={() => setActiveTab('library')}>
             <BookOpen size={16} /> Question Library
           </button>
@@ -268,6 +272,9 @@ export default function PracticeLaunchpad({
 
       {/* Body Area */}
       <main className="launch-body">
+        {activeTab === 'study' && (
+          <StudyPlanner questions={allQuestions} onStartTest={onStartTest}/>
+        )}
         {activeTab === 'library' && (
           <QuestionLibrary indexedQuestions={indexedQuestions} activeQuestions={allQuestions} bookmarks={bookmarks} onStartTest={onStartTest} onToggleBookmark={onToggleBookmark}/>
         )}
