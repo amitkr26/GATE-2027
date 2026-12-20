@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import '../../styles/results.css';
 import { gradePaper } from '../../scoring.js';
+import { hasReliableWorkedSolution, answerKeyLabel } from '../../contentQuality.js';
 
 export default function ResultDashboard({
   testTitle,
@@ -282,7 +283,7 @@ export default function ResultDashboard({
                   </div>
 
                   <div className="ans-comp-item">
-                    <span className="ans-comp-label">Official IIT Key:</span>
+                    <span className="ans-comp-label">Supplied answer key:</span>
                     <span className="ans-comp-val val-correct">
                       {q.answer}
                     </span>
@@ -300,10 +301,10 @@ export default function ResultDashboard({
                 <div className="derivation-box">
                   <div className="derivation-title">
                     <HelpCircle size={15} />
-                    <span>Verified Step-by-Step Analytical Derivation:</span>
+                    <span>{hasReliableWorkedSolution(q.solution) ? 'Available explanation (source audit pending):' : 'Worked solution unavailable:'}</span>
                   </div>
                   <div className="derivation-text">
-                    {q.solution}
+                    {hasReliableWorkedSolution(q.solution) ? q.solution : 'A question-specific validated derivation has not yet been supplied for this record.'}
                   </div>
                 </div>
               </div>
