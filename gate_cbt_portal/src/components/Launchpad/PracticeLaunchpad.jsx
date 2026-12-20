@@ -47,7 +47,7 @@ export default function PracticeLaunchpad({
   quarantined = [],
   onToggleBookmark = () => {}
 }) {
-  const [activeTab, setActiveTab] = useState('insights'); // 'insights' | 'topics' | 'mocks' | 'years' | 'history'
+  const [activeTab, setActiveTab] = useState('home'); // 'insights' | 'topics' | 'mocks' | 'years' | 'history'
   const [selectedSubject, setSelectedSubject] = useState('Network Theory');
   const [selectedTopics, setSelectedTopics] = useState(['ALL']); // Multi-topic selection
   const [searchQuery, setSearchQuery] = useState('');
@@ -199,7 +199,7 @@ export default function PracticeLaunchpad({
             </div>
             <h1 className="hero-title">Berojgar Academy — GATE EC 2027</h1>
             <p className="hero-subtitle">
-              Previous-year-question practice, timed CBT-style mocks and transparent coverage analytics. Only quality-checked records enter scored tests.
+              Your dedicated Electronics and Communication Engineering preparation hub: study planning, chapter practice, PYQs, mock tests and revision.
             </p>
           </div>
 
@@ -227,6 +227,7 @@ export default function PracticeLaunchpad({
       {/* Tabs */}
       <div className="launch-tabs-bar">
         <div className="launch-tabs-inner">
+          <button type="button" className={`launch-tab-btn ${activeTab === "home" ? "active" : ""}`} onClick={()=>setActiveTab("home")}><BookOpen size={16}/> Preparation Hub</button>
           <button
             type="button"
             className={`launch-tab-btn ${activeTab === 'insights' ? 'active' : ''}`}
@@ -272,6 +273,24 @@ export default function PracticeLaunchpad({
 
       {/* Body Area */}
       <main className="launch-body">
+        {activeTab === 'home' && <section>
+          <div className="section-head"><div><h2 className="section-head-title">Your GATE EC preparation dashboard</h2><p className="section-head-desc">Learn the fundamentals, practice previous-year questions and track your progress.</p></div></div>
+          <div className="preset-cards-grid">
+            {[
+              ['study','Study roadmap','Plan your preparation and track chapter completion.'],
+              ['topics','Subject-wise practice','Choose a subject, topic and question type.'],
+              ['library','PYQ library','Browse indexed questions from 2007–2026.'],
+              ['years','Previous-year papers','Choose a year and session for timed practice.'],
+              ['insights','Historical analytics','Explore topic frequency and source coverage.'],
+              ['mocks','Mock tests','Practice under timed GATE-style conditions.'],
+              ['history','My revision','Review bookmarks and past scores.']
+            ].map(([tab,title,description])=><article className="preset-card" key={tab}><h3 className="preset-head">{title}</h3><p className="preset-meta">{description}</p><button type="button" className="preset-btn" onClick={()=>setActiveTab(tab)}>Explore <ArrowRight size={14}/></button></article>)}
+          </div>
+          <div className="section-head" style={{marginTop:28}}><div><h2 className="section-head-title">Explore all ten subjects</h2><p className="section-head-desc">Start with foundations before advanced problem solving.</p></div></div>
+          <div className="subjects-grid">{Object.keys(SUBJECT_ICONS).map(subject=><button type="button" key={subject} className="subj-card" onClick={()=>{setSelectedSubject(subject);setSelectedTopics(['ALL']);setSearchQuery('');setActiveTab('topics');}}><div className="subj-icon-wrap">{SUBJECT_ICONS[subject]}</div><strong>{subject}</strong><span>{subjectMap[subject]?.count || 0} playable questions</span></button>)}</div>
+          <p style={{marginTop:20,color:'#64748b'}}>Source verification is ongoing. The indexed archive is not a certified complete collection of official papers.</p>
+        </section>}
+
         {activeTab === 'study' && (
           <StudyPlanner questions={allQuestions} onStartTest={onStartTest}/>
         )}
