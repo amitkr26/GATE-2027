@@ -23,6 +23,7 @@ import { fullMock, shuffle } from '../../examIntegrity.js';
 import CoverageAnalytics from '../Insights/CoverageAnalytics.jsx';
 import QuestionLibrary from '../Library/QuestionLibrary.jsx';
 import StudyPlanner from '../Study/StudyPlanner.jsx';
+import LearningBank from '../Study/LearningBank.jsx';
 
 // Subject icon mapping
 const SUBJECT_ICONS = {
@@ -227,6 +228,7 @@ export default function PracticeLaunchpad({
       {/* Tabs */}
       <div className="launch-tabs-bar">
         <div className="launch-tabs-inner">
+          <button type="button" className={`launch-tab-btn ${activeTab === "learn" ? "active" : ""}`} onClick={()=>setActiveTab("learn")}><BookOpen size={16}/> Notes & Formulas</button>
           <button type="button" className={`launch-tab-btn ${activeTab === "home" ? "active" : ""}`} onClick={()=>setActiveTab("home")}><BookOpen size={16}/> Preparation Hub</button>
           <button
             type="button"
@@ -273,10 +275,12 @@ export default function PracticeLaunchpad({
 
       {/* Body Area */}
       <main className="launch-body">
+        {activeTab === 'learn' && <LearningBank questions={allQuestions} onStartTest={onStartTest}/>}
         {activeTab === 'home' && <section>
           <div className="section-head"><div><h2 className="section-head-title">Your GATE EC preparation dashboard</h2><p className="section-head-desc">Learn the fundamentals, practice previous-year questions and track your progress.</p></div></div>
           <div className="preset-cards-grid">
             {[
+              ['learn','Concept notes & formulas','Read foundational concepts, examples and common mistakes.'],
               ['study','Study roadmap','Plan your preparation and track chapter completion.'],
               ['topics','Subject-wise practice','Choose a subject, topic and question type.'],
               ['library','PYQ library','Browse indexed questions from 2007–2026.'],
