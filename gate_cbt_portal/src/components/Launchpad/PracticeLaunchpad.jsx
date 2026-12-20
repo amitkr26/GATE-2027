@@ -142,7 +142,7 @@ export default function PracticeLaunchpad({
   // Launch Full 65-Q Mock
   const handleLaunchFullMock = () => {
     const fullPool = fullMock(allQuestions);
-    if (!fullPool) { window.alert('Not enough validated questions to generate a 100-mark mock. Use topic practice instead.'); return; }
+    if (!fullPool) { window.alert('Not enough structurally playable questions to generate this 100-mark practice mock. Use topic practice instead.'); return; }
 
     onStartTest({
       title: "GATE ECE 2027 Full Practice Mock",
@@ -255,24 +255,9 @@ export default function PracticeLaunchpad({
           >
             <BookmarkCheck size={16} /> Bookmarks & Revision ({bookmarks.length})
           </button>
-          <a
-            href="/analytics.html"
-            className="launch-tab-btn"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{
-              textDecoration: 'none',
-              background: 'linear-gradient(135deg, rgba(79, 126, 247, 0.15), rgba(34, 211, 197, 0.15))',
-              border: '1.5px solid rgba(79, 126, 247, 0.5)',
-              color: '#0284c7',
-              fontWeight: 700,
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '6px'
-            }}
-          >
-            <Activity size={16} /> 📊 Legacy blueprint (provisional)
-          </a>
+          <button type="button" onClick={() => setActiveTab('insights')} className="launch-tab-btn" style={{fontWeight:700}}>
+            <BarChart3 size={16} /> Live PYQ Analytics
+          </button>
         </div>
       </div>
 
@@ -494,7 +479,7 @@ export default function PracticeLaunchpad({
                     disabled={filteredQuestions.length === 0}
                   >
                     <Zap size={18} />
-                    <span>Start Practice Test in NTA CBT Portal</span>
+                    <span>Start CBT-style practice</span>
                   </button>
                 </div>
               </div>
@@ -509,7 +494,7 @@ export default function PracticeLaunchpad({
               <div>
                 <h2 className="section-head-title">Full GATE ECE CBT Mock Tests</h2>
                 <div className="section-head-desc">
-                  Simulate the exact 3-Hour, 65-Question, 100-Mark official examination environment
+                  Attempt a 3-hour, 65-question, 100-mark GATE-style practice simulation
                 </div>
               </div>
             </div>
@@ -520,7 +505,7 @@ export default function PracticeLaunchpad({
                   <h3 className="preset-head">All-India GATE ECE Mock Test #1</h3>
                   <p className="preset-meta">65 Questions • 100 Marks • 180 Minutes • Negative Marking Active</p>
                   <p style={{ fontSize: '12.5px', color: '#4a5568', lineHeight: '1.5' }}>
-                    Comprehensive full-syllabus simulation featuring 10 General Aptitude + 55 Core EC/Math questions curated from official papers.
+                    Comprehensive full-syllabus simulation featuring 10 General Aptitude + 55 EC/Math questions sampled from the structurally playable database; not an original past-year paper.
                   </p>
                 </div>
                 <button 
