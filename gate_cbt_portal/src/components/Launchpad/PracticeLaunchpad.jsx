@@ -271,7 +271,7 @@ export default function PracticeLaunchpad({
               gap: '6px'
             }}
           >
-            <Activity size={16} /> 📊 2027 Analytics & Blueprint
+            <Activity size={16} /> 📊 Legacy blueprint (provisional)
           </a>
         </div>
       </div>
@@ -429,7 +429,7 @@ export default function PracticeLaunchpad({
                     </div>
                     <span style={{ fontSize: '11px', color: '#718096' }}>
                       {practiceMode === 'study' 
-                        ? 'Instant solution derivations available on each question.'
+                        ? 'Available solution notes shown during practice; some records may lack worked steps.'
                         : 'Timed CBT-style practice; available solutions revealed after submission.'
                       }
                     </span>
