@@ -30,6 +30,23 @@ export default function ResultDashboard({
     [questions, userAnswers, questionStates]
   );
 
+  const subjectBreakdown = useMemo(() => {
+    const bySubject = new Map();
+    for (const q of evaluatedResults.items) {
+      const name = q.subject || 'Unclassified';
+      if (!bySubject.has(name)) bySubject.set(name, { name, questions: 0, maxMarks: 0, scored: 0, correct: 0, wrong: 0, skipped: 0, mta: 0 });
+      const row = bySubject.get(name);
+      row.questions++;
+      row.maxMarks += q.marks || 0;
+      row.scored += q.scoreAwarded;
+      if (q.isMTA) row.mta++;
+      else if (!q.isAttempted) row.skipped++;
+      else if (q.isCorrect) row.correct++;
+      else row.wrong++;
+    }
+    return [...bySubject.values()].sort((a, b) => b.wrong - a.wrong || a.name.localeCompare(b.name));
+  }, [evaluatedResults.items]);
+
   // Filter items
   const filteredList = useMemo(() => {
     return evaluatedResults.items.filter(item => {
@@ -125,6 +142,27 @@ export default function ResultDashboard({
             </div>
           </div>
         </div>
+
+        <section style={{background:'#fff',border:'1px solid #d8e2ea',borderRadius:10,padding:'20px',marginBottom:24}}>
+          <h2 style={{fontSize:18,color:'#183858',marginBottom:8}}>Where to revise — subject-level breakdown</h2>
+          <p style={{fontSize:12,color:'#64748b',marginBottom:16,lineHeight:1.6}}>Prioritize the subjects with incorrect answers. Marks are raw test scores; this is not a GATE rank or official exam prediction.</p>
+          <div style={{overflowX:'auto'}}>
+            <table style={{width:'100%',borderCollapse:'collapse',fontSize:13,textAlign:'left'}}>
+              <thead><tr style={{background:'#f1f5f9',color:'#36516c'}}>
+                {['Subject','Questions','Raw marks','Correct','Wrong','Skipped','MTA'].map(x=><th key={x} style={{padding:'10px 8px'}}>{x}</th>)}
+              </tr></thead>
+              <tbody>{subjectBreakdown.map(row => <tr key={row.name} style={{borderBottom:'1px solid #e2e8f0'}}>
+                <td style={{padding:'10px 8px',fontWeight:700,color:'#1e3a5f'}}>{row.name}</td>
+                <td style={{padding:'10px 8px'}}>{row.questions}</td>
+                <td style={{padding:'10px 8px'}}>{Number(row.scored.toFixed(2))} / {row.maxMarks}</td>
+                <td style={{padding:'10px 8px'}}>{row.correct}</td>
+                <td style={{padding:'10px 8px',color:row.wrong?'#b42318':'inherit'}}>{row.wrong}</td>
+                <td style={{padding:'10px 8px'}}>{row.skipped}</td>
+                <td style={{padding:'10px 8px'}}>{row.mta}</td>
+              </tr>)}</tbody>
+            </table>
+          </div>
+        </section>
 
         {/* Filter Controls Bar */}
         <div className="review-controls-bar">
