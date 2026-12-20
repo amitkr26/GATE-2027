@@ -4,10 +4,16 @@ import CbtExamScreen from './components/Exam/CbtExamScreen';
 import ResultDashboard from './components/Results/ResultDashboard';
 import questionsData from './data/questions.json';
 import './styles/nta-portal.css';
+import { partitionQuestions } from './examIntegrity.js';
+const {active: activeQuestions} = partitionQuestions(questionsData);
+const storageKey = 'gate_active_exam_v1';
+function restoreExam(){try {const x=JSON.parse(localStorage.getItem(storageKey)); if(!x || !Array.isArray(x.config?.questions) || !x.config.questions.length)return null; const byId=new Map(activeQuestions.map(q=>[q.id,q])); const questions=x.config.questions.map(q=>byId.get(q.id)); if(questions.some(q=>!q))return null; return {...x,config:{...x.config,questions}};} catch{return null;}}
+function clearExam(){try{localStorage.removeItem(storageKey);}catch{}}
 
 export default function App() {
-  const [currentScreen, setCurrentScreen] = useState('launchpad'); // 'launchpad' | 'exam' | 'results'
-  const [testConfig, setTestConfig] = useState(null);
+  const [restored] = useState(restoreExam);
+  const [currentScreen, setCurrentScreen] = useState(restored ? 'exam' : 'launchpad'); // 'launchpad' | 'exam' | 'results'
+  const [testConfig, setTestConfig] = useState(restored?.config || null);
   const [testResults, setTestResults] = useState(null);
 
   // Persistent Bookmarks via LocalStorage (100% Free)
@@ -59,12 +65,14 @@ export default function App() {
 
   // Start test from launchpad
   const handleStartTest = (config) => {
-    setTestConfig(config);
+    clearExam();
+    setTestConfig({...config, deadline: config.isUntimed ? null : Date.now() + (config.durationMinutes || 60)*60000});
     setCurrentScreen('exam');
   };
 
   // Test completed / submitted
   const handleCompleteTest = (results) => {
+    clearExam();
     setTestResults(results);
     setHistory(prev => [
       {
@@ -80,6 +88,7 @@ export default function App() {
 
   // Return to launchpad
   const handleReturnToLaunchpad = () => {
+    clearExam();
     setTestConfig(null);
     setTestResults(null);
     setCurrentScreen('launchpad');
@@ -103,7 +112,7 @@ export default function App() {
     <div className="app-root">
       {currentScreen === 'launchpad' && (
         <PracticeLaunchpad
-          allQuestions={questionsData}
+          allQuestions={activeQuestions}
           onStartTest={handleStartTest}
           bookmarks={bookmarks}
           history={history}
@@ -113,6 +122,8 @@ export default function App() {
       {currentScreen === 'exam' && testConfig && (
         <CbtExamScreen
           config={testConfig}
+          initialProgress={restored?.config === testConfig ? restored.progress : null}
+          onPersist={progress => {try {localStorage.setItem(storageKey, JSON.stringify({config:testConfig,progress}));}catch(e){console.error('Exam recovery unavailable',e);}}}
           onCompleteTest={handleCompleteTest}
           onExitTest={handleReturnToLaunchpad}
           bookmarks={bookmarks}

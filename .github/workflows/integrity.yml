@@ -1,0 +1,21 @@
+name: CBT integrity
+on:
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: gate_cbt_portal
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: gate_cbt_portal/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run build

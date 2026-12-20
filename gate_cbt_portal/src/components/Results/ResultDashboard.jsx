@@ -9,6 +9,7 @@ import {
   Printer
 } from 'lucide-react';
 import '../../styles/results.css';
+import { natMatches } from '../../examIntegrity.js';
 
 export default function ResultDashboard({
   testTitle,
@@ -61,7 +62,7 @@ export default function ResultDashboard({
             scoreAwarded = marks;
           } else {
             isCorrect = false;
-            const penalty = marks === 1 ? 0.33 : 0.66;
+            const penalty = marks / 3;
             scoreAwarded = -penalty;
             negMarksTotal += penalty;
           }
@@ -76,33 +77,7 @@ export default function ResultDashboard({
             scoreAwarded = 0; // No negative for MSQ
           }
         } else if (q.type === 'NAT') {
-          const cleanU = String(uAns).replace(/[‐–—−]/g, '-').trim();
-          const uNum = parseFloat(cleanU);
-          
-          let matched = false;
-          if (!isNaN(uNum)) {
-            const subRanges = cleanA.split(';').map(s => s.trim()).filter(Boolean);
-            for (const sub of subRanges) {
-              if (sub.includes('to') || sub.includes(':')) {
-                const delimiter = sub.includes('to') ? 'to' : ':';
-                const [low, high] = sub.split(delimiter).map(x => parseFloat(x.trim()));
-                if (!isNaN(low) && !isNaN(high)) {
-                  const minVal = Math.min(low, high);
-                  const maxVal = Math.max(low, high);
-                  if (uNum >= minVal - 0.001 && uNum <= maxVal + 0.001) {
-                    matched = true;
-                    break;
-                  }
-                }
-              } else {
-                const exactA = parseFloat(sub);
-                if (!isNaN(exactA) && Math.abs(uNum - exactA) < 0.05) {
-                  matched = true;
-                  break;
-                }
-              }
-            }
-          }
+          const matched = natMatches(uAns, cleanA);
 
           if (matched) {
             isCorrect = true;
