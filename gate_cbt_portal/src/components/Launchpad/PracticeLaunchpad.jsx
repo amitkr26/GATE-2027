@@ -717,7 +717,7 @@ export default function PracticeLaunchpad({
                   <div key={item.id} style={{ background: '#ffffff', padding: '12px 18px', borderRadius: '6px', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                     <div>
                       <strong style={{ color: '#1a365d', fontSize: '14px' }}>{item.title}</strong>
-                      <div style={{ fontSize: '12px', color: '#718096' }}>{item.questionCount} Questions Attempted</div>
+                      <div style={{ fontSize: '12px', color: '#718096' }}>{item.questionCount} questions{Number.isFinite(item.score) ? ` · ${item.score}/${item.maxMarks} marks · ${item.accuracy}% accuracy` : ' · legacy attempt (score unavailable)'}</div>
                     </div>
                     <span style={{ fontSize: '12px', color: '#718096', fontWeight: 600 }}>{item.date}</span>
                   </div>
