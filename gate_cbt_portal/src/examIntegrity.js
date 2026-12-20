@@ -1,3 +1,4 @@
+import { isPlaceholderQuestion } from './contentQuality.js';
 export const numeric = value => {
   const s = String(value ?? '').trim().replace(/[‐–—−]/g, '-');
   return /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(s) && Number.isFinite(Number(s)) ? Number(s) : NaN;
@@ -28,7 +29,17 @@ export function partitionQuestions(rows) {
       } else if (!keys(q.answer).length || !keys(q.answer).every(k => /^[A-D]$/.test(k))) reasons.push('unresolved option key');
     }
     if (!String(q.text ?? '').trim()) reasons.push('missing question text');
-    if (q.type !== 'NAT' && (!Array.isArray(q.options) || q.options.length !== 4 || q.options.some(o => !String(o.text ?? '').trim() || /^Option [A-D]$/i.test(o.text.trim())))) reasons.push('options require source verification');
+    if (isPlaceholderQuestion(q.text) && !String(q.image ?? '').trim()) reasons.push('placeholder question without a source image');
+    if (q.type !== 'NAT') {
+      const options = q.options;
+      if (!Array.isArray(options) || options.length !== 4 ||
+          new Set(options.map(o => String(o?.key ?? '').toUpperCase())).size !== 4 ||
+          options.some(o => !/^[A-D]$/i.test(String(o?.key ?? '')) ||
+            !String(o?.text ?? '').trim() ||
+            /^(?:Option\s*\(?[A-D]\)?|\(?[A-D]\)?)$/i.test(String(o.text).trim()))) {
+        reasons.push('options require source verification');
+      }
+    }
     if (reasons.length) quarantine.push({id:q.id,reasons}); else active.push(q);
   }
   return {active,quarantine};

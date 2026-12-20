@@ -5,6 +5,7 @@ import ResultDashboard from './components/Results/ResultDashboard';
 import questionsData from './data/questions.json';
 import './styles/nta-portal.css';
 import { partitionQuestions } from './examIntegrity.js';
+import { gradePaper } from './scoring.js';
 const {active: activeQuestions, quarantine: quarantinedQuestions} = partitionQuestions(questionsData);
 const storageKey = 'gate_active_exam_v1';
 function restoreExam(){try {const x=JSON.parse(localStorage.getItem(storageKey)); if(!x || !Array.isArray(x.config?.questions) || !x.config.questions.length)return null; const byId=new Map(activeQuestions.map(q=>[q.id,q])); const questions=x.config.questions.map(q=>byId.get(q.id)); if(questions.some(q=>!q))return null; return {...x,config:{...x.config,questions}};} catch{return null;}}
@@ -72,6 +73,7 @@ export default function App() {
 
   // Test completed / submitted
   const handleCompleteTest = (results) => {
+    const graded = gradePaper(results.questions, results.userAnswers, results.questionStates);
     clearExam();
     setTestResults(results);
     setHistory(prev => [
@@ -79,7 +81,13 @@ export default function App() {
         id: Date.now(),
         title: results.title,
         date: new Date().toLocaleDateString(),
-        questionCount: results.questions.length
+        questionCount: results.questions.length,
+        score: graded.totalMarks,
+        maxMarks: graded.maxMarks,
+        accuracy: graded.accuracy,
+        correct: graded.correctCount,
+        wrong: graded.wrongCount,
+        mta: graded.mtaCount
       },
       ...prev.slice(0, 19) // keep last 20 tests
     ]);

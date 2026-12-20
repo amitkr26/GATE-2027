@@ -18,4 +18,5 @@ jobs:
           cache-dependency-path: gate_cbt_portal/package-lock.json
       - run: npm ci
       - run: npm test
+      - run: npm run audit
       - run: npm run build

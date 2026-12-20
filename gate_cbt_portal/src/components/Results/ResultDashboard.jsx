@@ -9,7 +9,8 @@ import {
   Printer
 } from 'lucide-react';
 import '../../styles/results.css';
-import { natMatches } from '../../examIntegrity.js';
+import { gradePaper } from '../../scoring.js';
+import { hasReliableWorkedSolution, answerKeyLabel } from '../../contentQuality.js';
 
 export default function ResultDashboard({
   testTitle,
@@ -23,117 +24,35 @@ export default function ResultDashboard({
 }) {
   const [filter, setFilter] = useState('ALL'); // 'ALL' | 'CORRECT' | 'WRONG' | 'UNATTEMPTED'
 
-  // Evaluate scores for all questions
-  const evaluatedResults = useMemo(() => {
-    let totalMarks = 0;
-    const maxMarks = questions.reduce((acc, q) => acc + (q.marks || 1), 0);
-    let correctCount = 0;
-    let wrongCount = 0;
-    let unattemptedCount = 0;
-    let negMarksTotal = 0;
+  // One shared scoring algorithm is also exercised by unit tests.
+  const evaluatedResults = useMemo(
+    () => gradePaper(questions, userAnswers, questionStates),
+    [questions, userAnswers, questionStates]
+  );
 
-    const items = [];
-    for (let idx = 0; idx < questions.length; idx++) {
-      const q = questions[idx];
-      const uAns = userAnswers[idx];
-      const marks = q.marks || 1;
-
-      let isAttempted = false;
-      let isCorrect = false;
-      let scoreAwarded = 0;
-
-      const cleanA = String(q.answer || '').replace(/[‐–—−]/g, '-').trim();
-      const isMTA = cleanA.toUpperCase() === 'MTA' || cleanA.toLowerCase().includes('marks to all');
-      const hasAnswer = uAns !== undefined && uAns !== null && uAns !== '' && (!Array.isArray(uAns) || uAns.length > 0);
-
-      if (isMTA) {
-        // Official GATE Rule: Marks to All awards full marks to all candidates
-        isAttempted = hasAnswer;
-        isCorrect = true;
-        scoreAwarded = marks;
-      } else if (hasAnswer) {
-        isAttempted = true;
-
-        if (q.type === 'MCQ') {
-          const cleanU = String(uAns).trim().toUpperCase();
-          const acceptableKeys = cleanA.split(/[\s,;]+|\bor\b/i).map(x => x.trim().toUpperCase()).filter(Boolean);
-          if (cleanU === cleanA.toUpperCase() || acceptableKeys.includes(cleanU)) {
-            isCorrect = true;
-            scoreAwarded = marks;
-          } else {
-            isCorrect = false;
-            const penalty = marks / 3;
-            scoreAwarded = -penalty;
-            negMarksTotal += penalty;
-          }
-        } else if (q.type === 'MSQ') {
-          const uList = Array.isArray(uAns) ? uAns.map(x => String(x).trim().toUpperCase()).sort() : [];
-          const aList = cleanA.split(/[,; ]+/).map(x => x.trim().toUpperCase()).sort();
-          if (uList.length > 0 && uList.join('') === aList.join('')) {
-            isCorrect = true;
-            scoreAwarded = marks;
-          } else {
-            isCorrect = false;
-            scoreAwarded = 0; // No negative for MSQ
-          }
-        } else if (q.type === 'NAT') {
-          const matched = natMatches(uAns, cleanA);
-
-          if (matched) {
-            isCorrect = true;
-            scoreAwarded = marks;
-          } else {
-            isCorrect = false;
-            scoreAwarded = 0; // No negative for NAT
-          }
-        }
-      } else {
-        isAttempted = false;
-        unattemptedCount++;
-      }
-
-      if (isAttempted) {
-        if (isCorrect) correctCount++;
-        else wrongCount++;
-      } else if (isMTA) {
-        correctCount++;
-      }
-
-      totalMarks += scoreAwarded;
-
-      items.push({
-        ...q,
-        originalIndex: idx,
-        userAnswer: uAns,
-        isAttempted,
-        isCorrect,
-        scoreAwarded,
-        state: questionStates[idx]
-      });
+  const subjectBreakdown = useMemo(() => {
+    const bySubject = new Map();
+    for (const q of evaluatedResults.items) {
+      const name = q.subject || 'Unclassified';
+      if (!bySubject.has(name)) bySubject.set(name, { name, questions: 0, maxMarks: 0, scored: 0, correct: 0, wrong: 0, skipped: 0, mta: 0 });
+      const row = bySubject.get(name);
+      row.questions++;
+      row.maxMarks += q.marks || 0;
+      row.scored += q.scoreAwarded;
+      if (q.isMTA) row.mta++;
+      else if (!q.isAttempted) row.skipped++;
+      else if (q.isCorrect) row.correct++;
+      else row.wrong++;
     }
-
-    const accuracy = (correctCount + wrongCount) > 0 
-      ? Math.round((correctCount / (correctCount + wrongCount)) * 100) 
-      : 0;
-
-    return {
-      items,
-      totalMarks: Number(totalMarks.toFixed(2)),
-      maxMarks,
-      correctCount,
-      wrongCount,
-      unattemptedCount,
-      negMarksTotal: Number(negMarksTotal.toFixed(2)),
-      accuracy
-    };
-  }, [questions, userAnswers, questionStates]);
+    return [...bySubject.values()].sort((a, b) => b.wrong - a.wrong || a.name.localeCompare(b.name));
+  }, [evaluatedResults.items]);
 
   // Filter items
   const filteredList = useMemo(() => {
     return evaluatedResults.items.filter(item => {
-      if (filter === 'CORRECT') return item.isAttempted && item.isCorrect;
-      if (filter === 'WRONG') return item.isAttempted && !item.isCorrect;
-      if (filter === 'UNATTEMPTED') return !item.isAttempted;
+      if (filter === 'CORRECT') return item.isAttempted && item.isCorrect && !item.isMTA;
+      if (filter === 'WRONG') return item.isAttempted && !item.isCorrect && !item.isMTA;
+      if (filter === 'UNATTEMPTED') return !item.isAttempted && !item.isMTA;
       return true;
     });
   }, [evaluatedResults.items, filter]);
@@ -148,7 +67,7 @@ export default function ResultDashboard({
               <Award size={13} /> PERFORMANCE SCORECARD
             </div>
             <h1 className="results-title">{testTitle}</h1>
-            <p className="results-subtitle">Verified Evaluation as per IIT GATE Scoring System</p>
+            <p className="results-subtitle">Practice evaluation using GATE marking rules; answer-key provenance may be provisional</p>
           </div>
 
           <div style={{ display: 'flex', gap: '10px' }}>
@@ -179,7 +98,7 @@ export default function ResultDashboard({
             <div className="score-card-label">Total Score</div>
             <div className="score-card-val">{evaluatedResults.totalMarks} / {evaluatedResults.maxMarks}</div>
             <div style={{ fontSize: '11px', color: '#718096', marginTop: '4px' }}>
-              GATE Scaled Marks
+              Raw practice marks (not normalized GATE score)
             </div>
           </div>
 
@@ -187,7 +106,7 @@ export default function ResultDashboard({
             <div className="score-card-label">Accuracy</div>
             <div className="score-card-val">{evaluatedResults.accuracy}%</div>
             <div style={{ fontSize: '11px', color: '#718096', marginTop: '4px' }}>
-              Attempt Precision
+              Accuracy excludes Marks-to-All questions
             </div>
           </div>
 
@@ -195,9 +114,17 @@ export default function ResultDashboard({
             <div className="score-card-label">Correct Answers</div>
             <div className="score-card-val">{evaluatedResults.correctCount}</div>
             <div style={{ fontSize: '11px', color: '#276749', marginTop: '4px' }}>
-              +{evaluatedResults.items.filter(x => x.isCorrect).reduce((acc, q) => acc + q.marks, 0)} Marks Earned
+              +{evaluatedResults.items.filter(x => x.isCorrect && !x.isMTA).reduce((acc, q) => acc + q.marks, 0)} Marks Earned
             </div>
           </div>
+
+          {evaluatedResults.mtaCount > 0 && (
+            <div className="score-card">
+              <div className="score-card-label">Marks to All</div>
+              <div className="score-card-val">{evaluatedResults.mtaCount}</div>
+              <div style={{fontSize:11,color:'#718096',marginTop:4}}>Already included in total score; not counted in accuracy</div>
+            </div>
+          )}
 
           <div className="score-card highlight-wrong">
             <div className="score-card-label">Incorrect Answers</div>
@@ -215,6 +142,27 @@ export default function ResultDashboard({
             </div>
           </div>
         </div>
+
+        <section style={{background:'#fff',border:'1px solid #d8e2ea',borderRadius:10,padding:'20px',marginBottom:24}}>
+          <h2 style={{fontSize:18,color:'#183858',marginBottom:8}}>Where to revise — subject-level breakdown</h2>
+          <p style={{fontSize:12,color:'#64748b',marginBottom:16,lineHeight:1.6}}>Prioritize the subjects with incorrect answers. Marks are raw test scores; this is not a GATE rank or official exam prediction.</p>
+          <div style={{overflowX:'auto'}}>
+            <table style={{width:'100%',borderCollapse:'collapse',fontSize:13,textAlign:'left'}}>
+              <thead><tr style={{background:'#f1f5f9',color:'#36516c'}}>
+                {['Subject','Questions','Raw marks','Correct','Wrong','Skipped','MTA'].map(x=><th key={x} style={{padding:'10px 8px'}}>{x}</th>)}
+              </tr></thead>
+              <tbody>{subjectBreakdown.map(row => <tr key={row.name} style={{borderBottom:'1px solid #e2e8f0'}}>
+                <td style={{padding:'10px 8px',fontWeight:700,color:'#1e3a5f'}}>{row.name}</td>
+                <td style={{padding:'10px 8px'}}>{row.questions}</td>
+                <td style={{padding:'10px 8px'}}>{Number(row.scored.toFixed(2))} / {row.maxMarks}</td>
+                <td style={{padding:'10px 8px'}}>{row.correct}</td>
+                <td style={{padding:'10px 8px',color:row.wrong?'#b42318':'inherit'}}>{row.wrong}</td>
+                <td style={{padding:'10px 8px'}}>{row.skipped}</td>
+                <td style={{padding:'10px 8px'}}>{row.mta}</td>
+              </tr>)}</tbody>
+            </table>
+          </div>
+        </section>
 
         {/* Filter Controls Bar */}
         <div className="review-controls-bar">
@@ -271,7 +219,9 @@ export default function ResultDashboard({
           {filteredList.map((q, idx) => {
             const isBookmarked = bookmarks.includes(q.id);
             let statusBadge = null;
-            if (!q.isAttempted) {
+            if (q.isMTA) {
+              statusBadge = <span className="review-status-badge badge-correct">Marks to All (+{q.marks})</span>;
+            } else if (!q.isAttempted) {
               statusBadge = <span className="review-status-badge badge-unattempted">Unattempted</span>;
             } else if (q.isCorrect) {
               statusBadge = <span className="review-status-badge badge-correct">Correct (+{q.marks})</span>;
@@ -371,7 +321,7 @@ export default function ResultDashboard({
                   </div>
 
                   <div className="ans-comp-item">
-                    <span className="ans-comp-label">Official IIT Key:</span>
+                    <span className="ans-comp-label">Supplied answer key:</span>
                     <span className="ans-comp-val val-correct">
                       {q.answer}
                     </span>
@@ -389,10 +339,10 @@ export default function ResultDashboard({
                 <div className="derivation-box">
                   <div className="derivation-title">
                     <HelpCircle size={15} />
-                    <span>Verified Step-by-Step Analytical Derivation:</span>
+                    <span>{hasReliableWorkedSolution(q.solution) ? 'Available explanation (source audit pending):' : 'Worked solution unavailable:'}</span>
                   </div>
                   <div className="derivation-text">
-                    {q.solution}
+                    {hasReliableWorkedSolution(q.solution) ? q.solution : 'A question-specific validated derivation has not yet been supplied for this record.'}
                   </div>
                 </div>
               </div>

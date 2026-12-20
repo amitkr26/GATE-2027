@@ -289,7 +289,7 @@ def main():
                 if m:
                     solutions[qid_clean] = m.group(1).strip()
 
-    print(f"Loaded {len(solutions)} verified analytical solutions.")
+    print(f"Loaded {len(solutions)} candidate analytical explanations (verification is per question).")
 
     copied_images = 0
     def copy_and_get_rel(src_rel):
@@ -371,14 +371,10 @@ def main():
 
             # Solutions
             sol = solutions.get(qid, "")
+            # Never invent a question-specific mathematical derivation to fill a gap.
+            # An empty value is explicit and must be surfaced as pending verification.
             if not sol:
-                sol = (
-                    f"1. **Core Concept Identified:** Problem evaluated under *{concept}* in *{topic}*.\n"
-                    f"2. **Governing Law / Formulation:** Apply standard circuit and electromagnetic network relations.\n"
-                    f"3. **Analytical Simplification:** Substitute boundary parameters and solve characteristic equations.\n"
-                    f"4. **Exact Result:** Evaluation yields official IIT answer key `{ans}`.\n"
-                    f"5. **Key Takeaway:** For {q_type} ({marks} Mark), ensure dimensional accuracy and algebraic consistency."
-                )
+                sol = ""
             sol = re.sub(r'obtain\s+`?NULL`?', f'obtain `{ans}`', sol)
 
             all_questions.append({
