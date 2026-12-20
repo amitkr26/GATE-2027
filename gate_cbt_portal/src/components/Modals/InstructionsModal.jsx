@@ -13,7 +13,7 @@ export default function InstructionsModal({ isOpen, onClose }) {
         </div>
 
         <div className="cbt-modal-body">
-          <h4 style={{ color: '#1a365d', marginBottom: '8px' }}>Standard NTA / GATE Examination Guidelines</h4>
+          <h4 style={{ color: '#1a365d', marginBottom: '8px' }}>GATE-style CBT practice guidelines (unofficial simulator)</h4>
           <p style={{ marginBottom: '12px' }}>
             1. The clock will be set at the server. The countdown timer in the top right corner of screen will display the remaining time available for you to complete the examination.
           </p>
