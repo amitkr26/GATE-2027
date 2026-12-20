@@ -36,7 +36,7 @@ export function gradeQuestion(q, userAnswer) {
     isCorrect = actual !== null && normalize(q.answer).split(/\s*(?:;|\bOR\b)\s*/).some(answer => canonicalSet(answer) === actual);
   }
   const negative = q.type === 'MCQ' && !isCorrect ? marks / 3 : 0;
-  return { isAttempted: true, isCorrect, scoreAwarded: isCorrect ? marks : -negative, negative, isMTA: false };
+  return { isAttempted: true, isCorrect, scoreAwarded: isCorrect ? marks : (negative ? -negative : 0), negative, isMTA: false };
 }
 
 export function gradePaper(questions, userAnswers = {}, questionStates = {}) {
