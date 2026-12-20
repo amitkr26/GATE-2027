@@ -37,7 +37,7 @@ body {
   background-color: var(--bg-page);
   color: var(--text-main);
   overflow-x: hidden;
-  user-select: none;
+  user-select: text;
 }
 
 /* --------------------------------------------------------------------------
