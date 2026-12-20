@@ -7,6 +7,7 @@ import {
   Cpu, 
   Radio, 
   Activity, 
+  BarChart3,
   Sliders, 
   GitBranch, 
   Compass, 
@@ -19,6 +20,7 @@ import {
 } from 'lucide-react';
 import '../../styles/launchpad.css';
 import { fullMock, shuffle } from '../../examIntegrity.js';
+import CoverageAnalytics from '../Insights/CoverageAnalytics.jsx';
 
 // Subject icon mapping
 const SUBJECT_ICONS = {
@@ -38,9 +40,11 @@ export default function PracticeLaunchpad({
   allQuestions, 
   onStartTest, 
   bookmarks = [],
-  history = [] 
+  history = [],
+  indexedQuestions = [],
+  quarantined = []
 }) {
-  const [activeTab, setActiveTab] = useState('topics'); // 'topics' | 'mocks' | 'years' | 'history'
+  const [activeTab, setActiveTab] = useState('insights'); // 'insights' | 'topics' | 'mocks' | 'years' | 'history'
   const [selectedSubject, setSelectedSubject] = useState('Network Theory');
   const [selectedTopics, setSelectedTopics] = useState(['ALL']); // Multi-topic selection
   const [searchQuery, setSearchQuery] = useState('');
@@ -150,24 +154,19 @@ export default function PracticeLaunchpad({
     });
   };
 
-  // Launch Year-wise Exam
-  const handleLaunchYearExam = (year) => {
-    const yearQs = allQuestions
-      .filter(q => q.year === year)
-      .sort((a, b) => a.qn - b.qn);
-
-    const sessions = [...new Set(yearQs.map(q=>q.session || 'Unspecified'))];
-    const session = sessions.length === 1 ? sessions[0] : window.prompt('Select session: ' + sessions.join(', '), sessions[0]);
-    if (!sessions.includes(session)) return;
-    const selected = yearQs.filter(q=>(q.session || 'Unspecified')===session);
+  // An independent year/session is never merged with a different paper.
+  const handleLaunchYearExam = (year, session = 'Single paper') => {
+    const selected = allQuestions.filter(q => q.year === year && (q.session || 'Single paper') === session).sort((a, b) => a.qn - b.qn);
     if (!selected.length) return;
+    const marks = selected.reduce((total, q) => total + q.marks, 0);
+    const fullPaper = selected.length === 65 && marks === 100;
     onStartTest({
-      title: `GATE ${year} ${session} — available verified-format questions (partial practice)`,
-      paperName: `GATE ${year} Electronics and Communication Engineering`,
+      title: fullPaper ? `GATE EC ${year} ${session} — complete year paper` : `GATE EC ${year} ${session} — partial validated PYQ drill (${selected.length}/65 questions)`,
+      paperName: fullPaper ? 'Historical GATE EC paper · 65 questions / 100 marks' : 'Partial practice · not a complete official examination paper',
       questions: selected,
       isStudyMode: false,
       isUntimed: false,
-      durationMinutes: 180
+      durationMinutes: fullPaper ? 180 : Math.max(15, Math.ceil(selected.length * 180 / 65))
     });
   };
 
@@ -193,25 +192,25 @@ export default function PracticeLaunchpad({
         <div className="launch-hero-inner">
           <div>
             <div className="hero-tag">
-              <Zap size={14} /> Berojgar Academy • NTA CBT Engine
+              <Zap size={14} /> Berojgar Academy • GATE EC aspirant hub
             </div>
-            <h1 className="hero-title">Berojgar Academy CBT Portal</h1>
+            <h1 className="hero-title">Berojgar Academy — GATE EC 2027</h1>
             <p className="hero-subtitle">
-              GATE ECE Master Preparation System — Topic-wise & subject-wise practice with authentic NTA / TCS iON exam simulation.
+              Previous-year-question practice, timed CBT-style mocks and transparent coverage analytics. Only quality-checked records enter scored tests.
             </p>
           </div>
 
           <div className="hero-stats-row">
             <div className="hero-stat-card">
               <div className="hero-stat-num">{allQuestions.length}</div>
-              <div className="hero-stat-label">Verified Qs</div>
+              <div className="hero-stat-label">Playable Qs</div>
             </div>
             <div className="hero-stat-card">
-              <div className="hero-stat-num">10</div>
+              <div className="hero-stat-num">{new Set(allQuestions.map(q => q.subject)).size}</div>
               <div className="hero-stat-label">Subjects</div>
             </div>
             <div className="hero-stat-card">
-              <div className="hero-stat-num">61</div>
+              <div className="hero-stat-num">{new Set(allQuestions.map(q => q.subject + '/' + (q.topic || 'Other'))).size}</div>
               <div className="hero-stat-label">Topics</div>
             </div>
             <div className="hero-stat-card">
@@ -225,6 +224,13 @@ export default function PracticeLaunchpad({
       {/* Tabs */}
       <div className="launch-tabs-bar">
         <div className="launch-tabs-inner">
+          <button
+            type="button"
+            className={`launch-tab-btn ${activeTab === 'insights' ? 'active' : ''}`}
+            onClick={() => setActiveTab('insights')}
+          >
+            <BarChart3 size={16} /> Year-wise & Topic Analysis
+          </button>
           <button 
             className={`launch-tab-btn ${activeTab === 'topics' ? 'active' : ''}`}
             onClick={() => setActiveTab('topics')}
@@ -265,13 +271,16 @@ export default function PracticeLaunchpad({
               gap: '6px'
             }}
           >
-            <Activity size={16} /> 📊 2027 Analytics & Blueprint
+            <Activity size={16} /> 📊 Legacy blueprint (provisional)
           </a>
         </div>
       </div>
 
       {/* Body Area */}
       <main className="launch-body">
+        {activeTab === 'insights' && (
+          <CoverageAnalytics allQuestions={allQuestions} indexedQuestions={indexedQuestions} quarantined={quarantined} onStartTest={onStartTest}/>
+        )}
         {/* Instant Search Bar */}
         <div style={{ background: '#ffffff', border: '1.5px solid #cbd5e0', borderRadius: '8px', padding: '12px 16px', marginBottom: '24px', display: 'flex', alignItems: 'center', gap: '12px', boxShadow: '0 2px 6px rgba(0,0,0,0.04)' }}>
           <Search size={20} color="#718096" />
@@ -420,8 +429,8 @@ export default function PracticeLaunchpad({
                     </div>
                     <span style={{ fontSize: '11px', color: '#718096' }}>
                       {practiceMode === 'study' 
-                        ? 'Instant solution derivations available on each question.'
-                        : 'Strict NTA countdown timer; solutions revealed after submit.'
+                        ? 'Available solution notes shown during practice; some records may lack worked steps.'
+                        : 'Timed CBT-style practice; available solutions revealed after submission.'
                       }
                     </span>
                   </div>
@@ -596,36 +605,35 @@ export default function PracticeLaunchpad({
           <div>
             <div className="section-head">
               <div>
-                <h2 className="section-head-title">Attempt Historical GATE Papers (2007–2026)</h2>
-                <div className="section-head-desc">
-                  Practice any official GATE paper from the past 20 years in authentic CBT format
-                </div>
+                <h2 className="section-head-title">GATE EC Year-wise Papers · 2007–2026</h2>
+                <div className="section-head-desc">Choose an exam session. A complete year paper requires 65 playable questions worth 100 marks; smaller sets are explicitly partial practice.</div>
               </div>
             </div>
-
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(180px, 1fr))', gap: '14px' }}>
-              {[2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2011, 2010, 2009, 2008, 2007].map(year => {
-                const count = allQuestions.filter(q => q.year === year).length;
+            <div style={{background:'#fff8ea',padding:'14px 16px',border:'1px solid #f2d19d',borderRadius:8,marginBottom:20,color:'#75521a',fontSize:13,lineHeight:1.5}}>
+              Source PDF links and a session-by-session audit are available in <button type="button" onClick={() => setActiveTab('insights')} style={{background:'transparent',border:0,color:'#165f97',textDecoration:'underline',cursor:'pointer',fontWeight:700}}>Year-wise &amp; Topic Analysis</button>. Missing or placeholder-option questions are withheld from graded tests.
+            </div>
+            <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill, minmax(235px, 1fr))',gap:14}}>
+              {Array.from({length:20},(_,i)=>2026-i).map(year => {
+                const source = indexedQuestions.filter(q => q.year === year);
+                const sessions = [...new Set(source.map(q => q.session || 'Single paper'))];
+                const names = sessions.length ? sessions : ['Single paper'];
+                const ready = allQuestions.filter(q => q.year === year);
                 return (
-                  <div 
-                    key={year}
-                    className="subj-card"
-                    style={{ padding: '14px', alignItems: 'center', textAlign: 'center' }}
-                  >
-                    <div style={{ fontSize: '18px', fontWeight: 800, color: '#1a365d' }}>
-                      GATE {year}
-                    </div>
-                    <div style={{ fontSize: '12px', color: '#718096', margin: '4px 0 10px' }}>
-                      {count} Questions
-                    </div>
-                    <button
-                      type="button"
-                      className="preset-btn"
-                      style={{ width: '100%' }}
-                      onClick={() => handleLaunchYearExam(year)}
-                    >
-                      Attempt in CBT
-                    </button>
+                  <div key={year} className="subj-card" style={{padding:18,alignItems:'stretch',textAlign:'left',gap:10}}>
+                    <div style={{display:'flex',justifyContent:'space-between',alignItems:'center'}}><strong style={{fontSize:18,color:'#1a365d'}}>GATE {year}</strong><span style={{fontSize:11,color:'#526d83'}}>{ready.length}/{source.length} playable</span></div>
+                    {names.map(name => {
+                      const qs = ready.filter(q => (q.session || 'Single paper') === name);
+                      const count = source.filter(q => (q.session || 'Single paper') === name).length;
+                      const marks = qs.reduce((n,q)=>n+q.marks,0);
+                      const fullPaper = qs.length === 65 && marks === 100;
+                      return <div key={name} style={{display:'flex',flexDirection:'column',gap:7,borderTop:'1px solid #e2e8f0',paddingTop:10}}>
+                        <div style={{fontSize:12,fontWeight:700,color:'#294861'}}>{name}</div>
+                        <div style={{fontSize:12,color:'#677b8f'}}>{qs.length}/{count} questions · {marks} playable marks</div>
+                        <button type="button" className="preset-btn" disabled={!qs.length} onClick={() => handleLaunchYearExam(year,name)} style={{width:'100%',opacity:qs.length?1:0.55,cursor:qs.length?'pointer':'not-allowed'}}>
+                          {fullPaper ? 'Attempt complete paper' : qs.length ? 'Attempt partial PYQ drill' : 'Awaiting question verification'}
+                        </button>
+                      </div>;
+                    })}
                   </div>
                 );
               })}
