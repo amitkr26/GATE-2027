@@ -5,7 +5,7 @@ import ResultDashboard from './components/Results/ResultDashboard';
 import questionsData from './data/questions.json';
 import './styles/nta-portal.css';
 import { partitionQuestions } from './examIntegrity.js';
-const {active: activeQuestions} = partitionQuestions(questionsData);
+const {active: activeQuestions, quarantine: quarantinedQuestions} = partitionQuestions(questionsData);
 const storageKey = 'gate_active_exam_v1';
 function restoreExam(){try {const x=JSON.parse(localStorage.getItem(storageKey)); if(!x || !Array.isArray(x.config?.questions) || !x.config.questions.length)return null; const byId=new Map(activeQuestions.map(q=>[q.id,q])); const questions=x.config.questions.map(q=>byId.get(q.id)); if(questions.some(q=>!q))return null; return {...x,config:{...x.config,questions}};} catch{return null;}}
 function clearExam(){try{localStorage.removeItem(storageKey);}catch{}}
@@ -116,6 +116,8 @@ export default function App() {
           onStartTest={handleStartTest}
           bookmarks={bookmarks}
           history={history}
+          indexedQuestions={questionsData}
+          quarantined={quarantinedQuestions}
         />
       )}
 
