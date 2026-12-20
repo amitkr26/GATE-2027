@@ -21,6 +21,7 @@ import {
 import '../../styles/launchpad.css';
 import { fullMock, shuffle } from '../../examIntegrity.js';
 import CoverageAnalytics from '../Insights/CoverageAnalytics.jsx';
+import QuestionLibrary from '../Library/QuestionLibrary.jsx';
 
 // Subject icon mapping
 const SUBJECT_ICONS = {
@@ -42,7 +43,8 @@ export default function PracticeLaunchpad({
   bookmarks = [],
   history = [],
   indexedQuestions = [],
-  quarantined = []
+  quarantined = [],
+  onToggleBookmark = () => {}
 }) {
   const [activeTab, setActiveTab] = useState('insights'); // 'insights' | 'topics' | 'mocks' | 'years' | 'history'
   const [selectedSubject, setSelectedSubject] = useState('Network Theory');
@@ -243,6 +245,9 @@ export default function PracticeLaunchpad({
           >
             <Award size={16} /> Full 65-Q CBT Mocks
           </button>
+          <button type="button" className={`launch-tab-btn ${activeTab === 'library' ? 'active' : ''}`} onClick={() => setActiveTab('library')}>
+            <BookOpen size={16} /> Question Library
+          </button>
           <button 
             className={`launch-tab-btn ${activeTab === 'years' ? 'active' : ''}`}
             onClick={() => setActiveTab('years')}
@@ -263,6 +268,9 @@ export default function PracticeLaunchpad({
 
       {/* Body Area */}
       <main className="launch-body">
+        {activeTab === 'library' && (
+          <QuestionLibrary indexedQuestions={indexedQuestions} activeQuestions={allQuestions} bookmarks={bookmarks} onStartTest={onStartTest} onToggleBookmark={onToggleBookmark}/>
+        )}
         {activeTab === 'insights' && (
           <CoverageAnalytics allQuestions={allQuestions} indexedQuestions={indexedQuestions} quarantined={quarantined} onStartTest={onStartTest}/>
         )}
