@@ -126,6 +126,7 @@ export default function App() {
           history={history}
           indexedQuestions={questionsData}
           quarantined={quarantinedQuestions}
+          onToggleBookmark={toggleBookmark}
         />
       )}
 
