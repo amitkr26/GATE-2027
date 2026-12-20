@@ -46,7 +46,7 @@ export default function ExamHeader({
         <button 
           className="cbt-calc-btn" 
           onClick={onToggleCalculator}
-          title="Open Official Virtual Scientific Calculator"
+          title="Open practice virtual scientific calculator"
         >
           <Calculator size={16} />
           <span>Calculator</span>
