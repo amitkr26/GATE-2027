@@ -2,7 +2,7 @@
 
 A React + Vite GATE Electronics & Communication (EC) practice portal.
 
-The portal indexes historical GATE EC material from **2007–2026**. It offers a searchable question library, CBT-style timed practice, topic drills, analytics, local bookmarks, an exam timer and subject-wise result review.
+The portal indexes historical GATE EC material from **2007–2026**. It offers a searchable question library, CBT-style timed practice, topic drills, analytics, an adjustable 30–120-day study planner, local bookmarks, an exam timer and subject-wise result review.
 
 > **Accuracy notice:** The question bank is **not yet a fully independently verified record of every official session**. Some old records contain placeholder text/options, OCR issues, or missing/uncertain keys. The portal does not claim that passing its structural integrity check proves official authenticity.
 
@@ -35,6 +35,7 @@ npm run build
 |---|---|
 | Year-wise & Topic Analysis | Filter playable subset by year/subject/keyword; see counts and coverage audit |
 | Question Library | Browse indexed questions including read-only historical source-image cards; search, filter, bookmark and launch playable individual questions |
+| Study Planner | Foundation-first 30/60/90/120-day preparation outline, local topic checklist and quick chapter drills |
 | Topic & Subject Practice | Choose subject, chapter/topic, marks and question type |
 | Full CBT Practice Mock | Generate 65 questions / 100 marks from playable records, not an original historical paper |
 | Past Year Papers | Session-aware selection. 65 playable questions / 100 marks required for full paper; otherwise marked partial |
@@ -48,6 +49,7 @@ npm run build
 - `src/scoring.js` — shared, tested GATE mark-calculation rules.
 - `src/contentQuality.js` — detect generic question/solution templates.
 - `src/components/Library/QuestionLibrary.jsx` — searchable reading library.
+- `src/components/Study/StudyPlanner.jsx` — adjustable foundation-first study and revision checklist.
 - `src/components/Insights/CoverageAnalytics.jsx` — audit and year/topic analysis.
 - `src/components/Exam/` — timed CBT-like interface and answer tracking.
 - `src/components/Results/` — score and revision breakdown.
